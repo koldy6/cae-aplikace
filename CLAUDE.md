@@ -34,3 +34,8 @@ Build an excellent AI-powered application for preparing for Cambridge C1 Advance
 
 ## Status
 - SPEC.md and ARCHITECTURE.md approved (2026-11-23); work follows `docs/TASKS.md`.
+
+## Publishing
+- Only this folder is public, as repo `koldy6/cae-aplikace` (remote `cae`); the studio repo stays local.
+- Publish: `git subtree split --prefix=projects/cae-english -b cae-aplikace` then `git push cae cae-aplikace:main`.
+- The workflow tests, builds and pushes `dist` to `gh-pages`; live at https://koldy6.github.io/cae-aplikace/
