@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "g-09",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Linking ideas: contrast, reason, result",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Rozlišujte spojky (za nimi je věta), předložky (za nimi jméno nebo '-ing') a větná příslovce (samostatná věta).",
+  "points": [
+    {
+      "ruleCs": "Kontrast: 'although, even though, whereas' + věta; 'despite, in spite of' + jméno / '-ing'.",
+      "examples": [
+        "Although it was late, we stayed.",
+        "Despite the late hour, we stayed."
+      ]
+    },
+    {
+      "ruleCs": "Důvod: 'since, as' + věta; 'due to, owing to, on account of' + jméno; 'on the grounds that' + věta.",
+      "examples": [
+        "Owing to the strike, all trains were cancelled.",
+        "He was refused entry on the grounds that he was late."
+      ]
+    },
+    {
+      "ruleCs": "Výsledek: 'therefore, consequently, as a result' začínají novou větu nebo stojí za středníkem.",
+      "examples": [
+        "Sales fell. As a result, two shops closed."
+      ]
+    },
+    {
+      "ruleCs": "Účel: 'so that, in order to, with a view to' + '-ing'.",
+      "examples": [
+        "They met with a view to signing a contract."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Despite of the rain, we went.",
+      "right": "Despite the rain, we went."
+    },
+    {
+      "wrong": "Although the rain, we went.",
+      "right": "In spite of the rain, we went."
+    },
+    {
+      "wrong": "It was late, therefore we left.",
+      "right": "It was late; therefore, we left."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "___ being tired, she kept working.",
+      "answer": "Despite / In spite of",
+      "whyCs": "Před '-ing' musí být předložka."
+    },
+    {
+      "question": "The match was cancelled ___ to bad weather.",
+      "answer": "due / owing",
+      "whyCs": "'Due to' a 'owing to' + jméno."
+    },
+    {
+      "question": "My sister loves crowds, ___ I hate them.",
+      "answer": "whereas / while",
+      "whyCs": "Porovnání dvou osob."
+    },
+    {
+      "question": "He left early so ___ he could catch the train.",
+      "answer": "that",
+      "whyCs": "'So that' + věta = aby."
+    }
+  ]
+}

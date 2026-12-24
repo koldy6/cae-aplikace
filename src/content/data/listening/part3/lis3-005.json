@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-005",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who designs playgrounds",
+  "topic": "play, risk and design",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with a playground designer called Marcus Reed."
+    },
+    {
+      "speaker": "A",
+      "text": "Marcus, most of us think that all playgrounds look the same. A slide, two swings and a rubber floor."
+    },
+    {
+      "speaker": "B",
+      "text": "And most of us are right, sadly. I've got photographs from eleven countries, and I couldn't tell you which was which. You buy them from a catalogue. Somebody at the council chooses page fourteen, because nobody has ever been sued over page fourteen."
+    },
+    {
+      "speaker": "A",
+      "text": "So it's about the fear of accidents?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's about paper. Accidents are actually no rarer than they were when I was a boy. We've spent a fortune on soft floors, and children break their arms just as often, because they trust the floor and jump from higher up."
+    },
+    {
+      "speaker": "B",
+      "text": "What has changed is that there's now a form to fill in afterwards, and nobody wants to be the person who signed it."
+    },
+    {
+      "speaker": "A",
+      "text": "Your playgrounds have fires, and tools, and very tall towers. Parents must be horrified."
+    },
+    {
+      "speaker": "B",
+      "text": "You'd be surprised. They're nervous for about ten minutes. Then they remember something. Nearly every one of them comes up to me and tells me about a tree or a river or an empty house. It's always a place where there were no adults."
+    },
+    {
+      "speaker": "B",
+      "text": "The people who object are usually those without children. I get wonderful letters from them."
+    },
+    {
+      "speaker": "A",
+      "text": "How do you begin when you're planning a new site?"
+    },
+    {
+      "speaker": "B",
+      "text": "I go and sit there, for days sometimes. I look for the paths in the grass, because children have always decided already where they want to go. I was once asked to improve a park where nobody used the climbing frame. They were all behind it, in the mud, by the fence."
+    },
+    {
+      "speaker": "B",
+      "text": "So we took away the climbing frame and gave them more mud. It cost almost nothing. The council was rather upset. I think they'd wanted something to photograph."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you ask the children themselves?"
+    },
+    {
+      "speaker": "B",
+      "text": "I used to. I'd go into schools and say, draw me your perfect playground. And do you know what you get? Swimming pools with sharks. Chocolate. They draw what they think will amuse you."
+    },
+    {
+      "speaker": "B",
+      "text": "It's a lovely morning, but you don't learn anything. If you want to know what children like, don't listen to them. Watch their feet."
+    },
+    {
+      "speaker": "A",
+      "text": "Is there one design that you regret?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, yes. Early on, I built a beautiful wooden ship. It won a prize, and it's on the cover of a book. And after a month, nobody went near it. It took me years to understand. A ship can only be a ship. I had done all the imagining myself, and there was nothing left for them to do."
+    },
+    {
+      "speaker": "B",
+      "text": "Give them a pile of planks, and it's a ship on Monday and a hospital on Tuesday."
+    },
+    {
+      "speaker": "A",
+      "text": "You've recently started to work with older people as well. How did that happen?"
+    },
+    {
+      "speaker": "B",
+      "text": "By accident. We'd opened a site next to a home for the elderly, and the residents used to come and watch. One day a lady of eighty-one asked me whether the low rope bridge would take her weight. I said, let's find out."
+    },
+    {
+      "speaker": "B",
+      "text": "The staff nearly fainted. But she'd been told to do balance exercises every day in a room with a television, and she hated it. Now there are twelve of them who come every morning, before school. Their doctor says that he's never seen anything like it."
+    },
+    {
+      "speaker": "A",
+      "text": "So what would you say to people who are in charge of our parks?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd say, stop asking whether something is safe. Nothing's safe. Ask whether it's worth it. A scratched knee is a very good price for finding out what you can do. We've been so busy protecting children from small harms that we've forgotten the big one, which is growing up afraid."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "According to Marcus, why are most playgrounds so similar?",
+      "options": {
+        "A": "Councils have too little money to spend.",
+        "B": "Officials are afraid of being held responsible.",
+        "C": "Research has shown which equipment is best.",
+        "D": "Children prefer what they already know."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'Nobody has ever been sued over page fourteen', and 'nobody wants to be the person who signed' the form. Money is mentioned only as having been wasted on soft floors.",
+        "cs": "Úředníci se bojí odpovědnosti ('sued, signed the form'). O nedostatku peněz nemluví."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Marcus say about parents at his playgrounds?",
+      "options": {
+        "A": "They are reminded of their own childhood freedom.",
+        "B": "They complain more than people without children.",
+        "C": "They prefer to stay close to their children.",
+        "D": "They ask him for advice about safety."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "After ten minutes 'they remember something': a tree, a river, 'a place where there were no adults'. It is people without children who object (B).",
+        "cs": "Rodiče si vzpomenou na vlastní dobrodružství bez dospělých. Stěžují si hlavně bezdětní."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the story about the park with the climbing frame show?",
+      "options": {
+        "A": "Expensive equipment lasts longer.",
+        "B": "Councils understand what families need.",
+        "C": "Children should be kept away from dirty areas.",
+        "D": "Good design starts from how a place is already used."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "He looks for 'the paths in the grass' and gave the children 'more mud' where they already played. The council was upset, so B is wrong.",
+        "cs": "Návrh má vycházet z toho, kde si děti už hrají. Rada města byla naopak zklamaná."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What is Marcus's opinion of asking children for their ideas?",
+      "options": {
+        "A": "It should be done before the adults are consulted.",
+        "B": "It gives them confidence in their creativity.",
+        "C": "It does not reveal what they really enjoy.",
+        "D": "It takes up too much time at school."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It's a lovely morning, but you don't learn anything.' Children draw 'what they think will amuse you', so you should 'watch their feet'.",
+        "cs": "Děti kreslí to, co pobaví dospělé. Lepší je pozorovat, co opravdu dělají ('Watch their feet')."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why does Marcus think the wooden ship was a failure?",
+      "options": {
+        "A": "It was too similar to other designs.",
+        "B": "It left no room for imagination.",
+        "C": "It was too difficult to climb.",
+        "D": "It received too much publicity."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'A ship can only be a ship. I had done all the imagining myself.' The prize and the book are mentioned to contrast with the children's lack of interest.",
+        "cs": "Loď byla hotový nápad a na dětech už nic nezbylo. Cena a obálka knihy jen zdůrazňují kontrast."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is Marcus's main message to those in charge of parks?",
+      "options": {
+        "A": "They should close playgrounds that cause injuries.",
+        "B": "They should build more places for elderly people.",
+        "C": "They should accept some risk because of its benefits.",
+        "D": "They should explain the dangers to children."
+      },
+      "answer": "C",
+      "type": "gist",
+      "explanation": {
+        "en": "'Stop asking whether something is safe... Ask whether it's worth it.' A small injury is 'a very good price for finding out what you can do'.",
+        "cs": "Riziko má svou hodnotu: 'Ask whether it's worth it'. Senioři jsou jen jeden z příkladů."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-004",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The woman who listens to buildings",
+  "topic": "acoustics and architecture",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Before Ingrid Solberg enters a concert hall for the first time, she stops at the door and claps her hands once. Ushers have learned to expect it. The clap, she explains, tells her more in two seconds than the architect's drawings will in two hours: how long the sound lingers, which walls throw it back and where it simply vanishes. 'Most people walk into a room and look up,' she says. 'I walk in and shut my eyes.'\n\nSolberg is an acoustician, one of a few dozen people in the world whom orchestras call when a hall does not sound right. It is a profession that attracts little glory. When a new venue is praised, the architect takes the bow; when it is criticised, the acoustician's name suddenly appears in the newspapers. She tells me this without a trace of bitterness, in the tone of someone describing the weather. If anything, she seems to enjoy the anonymity. 'Nobody thanks the plumber when the water runs,' she says. 'But they do notice when it doesn't.'\n\nThe science behind her work is surprisingly young. The great halls of the nineteenth century, still regarded by many musicians as the finest ever built, were designed largely by copying whatever had worked before. Their narrow shape, heavy plaster and rows of statues were chosen for reasons of cost and fashion. That these features also happened to scatter sound beautifully was, to put it kindly, a happy accident. Only around 1900 did a young physicist, armed with an organ pipe and a stopwatch, work out how to calculate how long a sound would take to die away. For the first time, a hall could be heard, at least on paper, before it was built.\n\nToday Solberg can go much further. In her studio in Bergen, she sits me in a chair surrounded by forty loudspeakers and plays me the same cello recording in six halls that do not yet exist. The differences are startling. In one, the instrument seems close enough to touch; in another, it might be playing at the far end of a cathedral. She watches my face carefully. Then she asks which I preferred, and when I tell her, she laughs. I have chosen the hall that every one of her professional musicians rejected. 'Good,' she says. 'Now you know why my job is impossible.'\n\nWhat she means is that there is no perfect sound, only a series of compromises. Musicians want to hear one another; audiences want to feel surrounded; conductors want every detail to be clear. Lengthen the echo and a symphony glows while a string quartet turns to soup. Many modern halls try to escape the dilemma with movable ceilings and curtains hidden in the walls. Solberg has designed several of these, yet she speaks of them with a certain weariness. A hall that can do everything, she suggests, risks being remembered for nothing. Players learn a building in the way they learn an instrument, and an instrument that changes every night is hard to love.\n\nHer own favourite is not a concert hall at all but a disused grain store on the Danish coast, where a local choir has sung every winter since the 1970s. The roof leaks, the seats are borrowed from a school, and by any measurement she could make, the echo is far too long. She has been asked twice to improve it. On both occasions she drove out there, clapped her hands, listened and drove home again. The bill she sent the choir was for the petrol.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does the writer describe Solberg clapping her hands in the first paragraph?",
+      "options": {
+        "A": "to suggest that she enjoys being the centre of attention",
+        "B": "to show that she relies on hearing where others rely on sight",
+        "C": "to criticise architects for producing inaccurate drawings",
+        "D": "to illustrate how unusual her behaviour seems to concert staff"
+      },
+      "answer": "B",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The clap leads to the quotation 'Most people walk into a room and look up... I walk in and shut my eyes', which contrasts hearing with sight. D is wrong because the ushers 'have learned to expect it'.",
+        "cs": "Tlesknutí uvádí rozdíl mezi pohledem a sluchem: 'I walk in and shut my eyes'. Uvaděči jsou na to zvyklí, takže D neplatí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How does Solberg feel about the lack of recognition for acousticians?",
+      "options": {
+        "A": "She resents the fame that architects enjoy.",
+        "B": "She worries that it discourages young people.",
+        "C": "She believes that newspapers should be fairer.",
+        "D": "She accepts it as a natural part of the job."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "She speaks 'without a trace of bitterness', as if 'describing the weather', and even seems 'to enjoy the anonymity'. A is contradicted by this description.",
+        "cs": "'Without a trace of bitterness' = bez náznaku hořkosti. Přirovnání k počasí ukazuje, že to bere jako samozřejmost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What point is made about the concert halls of the nineteenth century?",
+      "options": {
+        "A": "Their good sound was not the result of deliberate planning.",
+        "B": "Their designers understood more science than is believed.",
+        "C": "Their decoration was added to improve the acoustics.",
+        "D": "Their reputation among musicians is no longer deserved."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "Their features were chosen 'for reasons of cost and fashion', and the good sound was 'a happy accident'. C reverses this: the statues were not added for acoustic reasons.",
+        "cs": "Dobrý zvuk byl 'a happy accident', šťastná náhoda. Sochy a štuky se volily kvůli ceně a módě, ne kvůli zvuku (past v C)."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does Solberg's reaction to the writer's choice of hall imply?",
+      "options": {
+        "A": "The writer has no ear for music.",
+        "B": "The technology in her studio is unreliable.",
+        "C": "People judge the quality of sound very differently.",
+        "D": "Professional musicians are too difficult to please."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "The writer preferred the hall all the musicians rejected, and she says 'Now you know why my job is impossible'. The next paragraph confirms it: 'there is no perfect sound'.",
+        "cs": "Autor si vybral sál, který hudebníci odmítli. Z toho plyne, že každý vnímá zvuk jinak, ne že by autor neměl sluch (A je příliš silné)."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What reservation does Solberg have about halls with movable parts?",
+      "options": {
+        "A": "They are too expensive for most cities.",
+        "B": "They may lack a character of their own.",
+        "C": "They produce an echo that is too long.",
+        "D": "They are unpopular with audiences."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'A hall that can do everything... risks being remembered for nothing', and it is hard to love an instrument 'that changes every night'. Cost and audiences are not mentioned as problems.",
+        "cs": "'Risks being remembered for nothing' = hrozí, že nebude mít vlastní tvář. Cena se v textu vůbec neřeší."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why did Solberg charge the choir only for petrol?",
+      "options": {
+        "A": "She knew that the choir could not afford her fee.",
+        "B": "She had been unable to carry out any measurements.",
+        "C": "She was embarrassed that her advice had not worked.",
+        "D": "She had decided that the building should be left alone."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "She 'clapped her hands, listened and drove home again': although the echo is 'far too long' in theory, it is her favourite place, so she changed nothing. The choir's finances are not given as a reason.",
+        "cs": "Budovu nechala, jak je, protože ji má nejraději. Nic neudělala, tak účtovala jen benzin. Peníze sboru text jako důvod neuvádí."
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-003",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a restaurant critic",
+  "topic": "food writing and criticism",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with a restaurant critic called Fiona Drake."
+    },
+    {
+      "speaker": "B",
+      "text": "Fiona, you've been reviewing restaurants for eighteen years. Did you always want to do this?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not at all. I was a sports reporter, and a rather bad one. Then the food critic went on holiday and never came back. He'd opened a bar in Portugal. The editor looked round the office, and I was the only person eating."
+    },
+    {
+      "speaker": "A",
+      "text": "So he threw me the job, for a fortnight, until they could find somebody suitable. As far as I know, they're still looking."
+    },
+    {
+      "speaker": "B",
+      "text": "Were you qualified in any way?"
+    },
+    {
+      "speaker": "A",
+      "text": "I couldn't cook an egg. And for the first year I was terrified that somebody would notice. I used to copy long words out of French cookery books."
+    },
+    {
+      "speaker": "A",
+      "text": "Then a reader wrote to me. She said, dear Miss Drake, I have read your column twice, and I still don't know whether I'd enjoy my dinner. I've got that letter on my wall. It taught me who I was working for."
+    },
+    {
+      "speaker": "B",
+      "text": "You visit every restaurant at least twice. Why is that?"
+    },
+    {
+      "speaker": "A",
+      "text": "Because anybody can have a bad Tuesday. The chef's got a cold, the fish didn't arrive. If I'm going to say something that may cost people their jobs, I want to be certain it wasn't just the Tuesday."
+    },
+    {
+      "speaker": "A",
+      "text": "My newspaper complains about the bill, naturally. They think that once is enough. I pay for the second visit myself, if I have to."
+    },
+    {
+      "speaker": "B",
+      "text": "You're famous for a few very cruel reviews."
+    },
+    {
+      "speaker": "A",
+      "text": "I am, and I'm not proud of it. When I was younger, I wrote one about a little place by the harbour. It was terribly funny. People quoted it to me at parties. Six months later I walked past, and it was a mobile phone shop."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, I'm not saying that I closed it. The food really was dreadful. But I had enjoyed myself, and you shouldn't enjoy that. These days, if a small family place is bad, I simply don't write about it. If it's a big company with forty branches, that's another matter."
+    },
+    {
+      "speaker": "B",
+      "text": "What about the internet? Everybody's a critic now."
+    },
+    {
+      "speaker": "A",
+      "text": "People expect me to be furious about that. I read those reviews all the time. If two hundred people say that the soup was cold, then the soup was cold. They're much better than I am at that sort of thing."
+    },
+    {
+      "speaker": "A",
+      "text": "What they can't do is tell you why it matters. They'll tell you what they had. I try to tell you what the place is trying to be, and whether it gets there. Those are different jobs."
+    },
+    {
+      "speaker": "B",
+      "text": "Has the work changed the way you eat at home?"
+    },
+    {
+      "speaker": "A",
+      "text": "My husband does the cooking. He's a dentist, he makes about five dishes, and he makes them all quite badly. And I look forward to them all day long."
+    },
+    {
+      "speaker": "A",
+      "text": "You see, when I'm working, I can't stop taking notes in my head. Is it too salty? Is the waiter unhappy? At home, someone puts a plate in front of me, and all I have to do is eat it. People think I'm being kind to him. I'm really not."
+    },
+    {
+      "speaker": "B",
+      "text": "And finally, what advice would you give to somebody who wants your job?"
+    },
+    {
+      "speaker": "A",
+      "text": "Don't start with food. Everyone who writes to me loves food. That's like wanting to be a novelist because you love paper. Learn to notice things and to write a clear sentence. Go and report on football, if necessary."
+    },
+    {
+      "speaker": "A",
+      "text": "And learn to be hungry. I mean it. If you've lost your appetite for new things, in any sense, it's time to let somebody else have the table."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did Fiona become a restaurant critic?",
+      "options": {
+        "A": "She was asked to fill in temporarily for someone.",
+        "B": "She had impressed the editor with her knowledge of food.",
+        "C": "She was looking for a change from sports reporting.",
+        "D": "She replied to an advertisement in the newspaper."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "The editor gave her the job 'for a fortnight, until they could find somebody suitable'. He chose her because she was eating, not because of her knowledge (B).",
+        "cs": "Měla zaskočit na čtrnáct dní ('for a fortnight'). O jídle nic nevěděla, jen zrovna jedla."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What did Fiona learn from the reader's letter?",
+      "options": {
+        "A": "Her knowledge of French cooking was poor.",
+        "B": "Her reviews were too short to be useful.",
+        "C": "She should write for the benefit of ordinary readers.",
+        "D": "She should admit that she had no training."
+      },
+      "answer": "C",
+      "type": "gist",
+      "explanation": {
+        "en": "The reader could not tell 'whether I'd enjoy my dinner', and the letter 'taught me who I was working for'. The French words are what made her unclear, not what the letter discussed.",
+        "cs": "'It taught me who I was working for' = pro koho píšu. Dopis kritizoval nesrozumitelnost, ne neznalost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Fiona visits each restaurant more than once because she wants to",
+      "options": {
+        "A": "try as many dishes as possible.",
+        "B": "satisfy the demands of her newspaper.",
+        "C": "see how the staff treat regular customers.",
+        "D": "be sure that her judgement is fair."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'Anybody can have a bad Tuesday', and she wants to be certain before she writes something 'that may cost people their jobs'. The newspaper thinks one visit is enough (B).",
+        "cs": "Chce být spravedlivá: jeden špatný den nic neznamená. Noviny by naopak chtěly jen jednu návštěvu."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How does Fiona feel about the review of the place by the harbour?",
+      "options": {
+        "A": "proud that people still remember it",
+        "B": "uncomfortable about the pleasure she took in it",
+        "C": "convinced that it caused the restaurant to close",
+        "D": "sorry that she had misjudged the food"
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I had enjoyed myself, and you shouldn't enjoy that.' She says 'I'm not saying that I closed it' and that the food 'really was dreadful', so C and D are wrong.",
+        "cs": "Vadí jí, že si kritiku užívala. Jídlo opravdu bylo špatné (ne D) a zavření si nepřipisuje (ne C)."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Fiona think about reviews written by the public?",
+      "options": {
+        "A": "They are often unfair to small businesses.",
+        "B": "They have made professional critics unnecessary.",
+        "C": "They are reliable about facts but offer little interpretation.",
+        "D": "They would be better if people wrote more carefully."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "They are right that 'the soup was cold', but they cannot 'tell you why it matters'. She says that these 'are different jobs', so B is wrong.",
+        "cs": "V faktech jsou spolehlivé, ale neřeknou, proč na tom záleží. Podle ní jde o dvě různé práce."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does Fiona enjoy her husband's cooking?",
+      "options": {
+        "A": "It allows her to relax and not analyse her food.",
+        "B": "It is a sign of his affection for her.",
+        "C": "It is better than most restaurant food.",
+        "D": "It gives her ideas for her writing."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "At work she 'can't stop taking notes in my head', but at home 'all I have to do is eat it'. The dishes are made 'quite badly', so C is wrong.",
+        "cs": "Doma nemusí nic hodnotit. Manžel vaří 'quite badly', takže nejde o kvalitu jídla."
+      }
+    }
+  ]
+}

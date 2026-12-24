@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "s-007",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Celebrations and memories",
+  "topic": "celebrations and traditions",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "What do you usually do to relax after a busy day?",
+      "Which subject at school has turned out to be the most useful for you?",
+      "Do you prefer to spend your free time indoors or outdoors? Why?",
+      "How important is it for you to follow the news?",
+      "What would you change about your daily routine if you could?",
+      "Who has had the greatest influence on you so far?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people celebrating something. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A large family is sitting at a long table in a garden. An elderly woman at the head of the table is about to blow out the candles on a cake, and a small child is trying to help her.",
+      "Three students in graduation gowns are throwing their hats in the air in front of an old university building, while a fourth is on the phone with tears in her eyes.",
+      "The members of a football team, covered in mud, are jumping on one another in the rain. In the background, there are only about twenty spectators."
+    ],
+    "question": "Why might these moments be important to the people, and how long might they remember them?",
+    "partnerQuestion": "Which of these celebrations would you most like to take part in? Why?"
+  },
+  "part3": {
+    "question": "Why do celebrations and traditions matter to people?",
+    "options": [
+      "bringing families together",
+      "marking important stages in life",
+      "keeping local history alive",
+      "giving people something to look forward to",
+      "helping businesses"
+    ],
+    "decisionQuestion": "Which of these reasons do you think will still be important in fifty years?"
+  },
+  "part4": {
+    "questions": [
+      "Do you think that some celebrations have become too commercial?",
+      "Is it important for young people to keep up old traditions? Why, or why not?",
+      "Some people prefer to remember events by taking a lot of photographs. Is this a good idea?",
+      "Should companies celebrate the success of their employees more often?",
+      "How might the way in which people celebrate change in the future?"
+    ]
+  },
+  "tipsCs": "Srovnání: Both groups are clearly delighted, but for quite different reasons.\nSpekulace: It could be her ninetieth birthday. / They must have won against the odds.\nPocity: be overcome with emotion, be over the moon, a sense of achievement\nPart 3: That's closely linked to... / I'm not sure it matters as much as...\nPart 4: It depends on what you mean by... / Take my own family, for example."
+}

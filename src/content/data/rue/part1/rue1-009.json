@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-009",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A museum of mistakes",
+  "topic": "failure and innovation",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When a psychologist opened a museum devoted to failed products, many people assumed it was a joke. In [[1]], the collection has a serious purpose. Its founder had grown tired of business books that dwell [[2]] the same handful of success stories, and he wanted to draw [[3]] to a less comfortable truth: the vast [[4]] of new products never make a profit. Among the exhibits are bottled water for pets and a perfume launched by a motorcycle company, whose loyal customers were far from [[5]].\n\nVisitors tend to laugh at first, but the laughter soon [[6]] way to curiosity about what went wrong. Companies are often [[7]] to admit their mistakes, which means that valuable lessons are lost. If there is one message the museum hopes to get [[8]], it is that progress is impossible without a willingness to be wrong.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "fact",
+        "B": "case",
+        "C": "turn",
+        "D": "time"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'In fact' corrects the idea that the museum was a joke. 'In turn' and 'in time' do not express contrast.",
+        "cs": "'In fact' = ve skutečnosti; opravuje předchozí domněnku. 'In turn' = postupně, 'in time' = časem."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "with"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "'Dwell on' means to think or talk about something for too long.",
+        "cs": "'Dwell on sth' = příliš se něčím zabývat. Předložka je 'on'."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "notice",
+        "B": "attention",
+        "C": "concern",
+        "D": "interest"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "en": "'Draw attention to' is the collocation. 'Notice' goes with 'take' ('take notice of').",
+        "cs": "'Draw attention to' = upozornit na. 'Notice' se pojí jinak: 'take notice of'."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "plenty",
+        "B": "mass",
+        "C": "percentage",
+        "D": "majority"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "en": "'The vast majority of' means 'nearly all'. The other nouns do not combine with 'the vast' + plural noun in this meaning.",
+        "cs": "'The vast majority of' = drtivá většina. S 'percentage' by šlo jen 'a large percentage'."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "impressed",
+        "B": "appealed",
+        "C": "desired",
+        "D": "fulfilled"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'Far from impressed' means 'not at all pleased'. 'Appealed' would need a thing as its subject: the perfume appealed to them.",
+        "cs": "'Far from impressed' = vůbec ne nadšení. 'Appeal' by mělo podmět věc: 'the perfume appealed to them'."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "makes",
+        "B": "takes",
+        "C": "gives",
+        "D": "leads"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Give way to' means to be replaced by. 'Make way' is followed by 'for', not 'to'.",
+        "cs": "'Give way to' = ustoupit něčemu. Pozor na 'make way for' – tam je jiná předložka."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "opposed",
+        "B": "resistant",
+        "C": "averse",
+        "D": "reluctant"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "'Reluctant' is followed by 'to' + infinitive. The other three take 'to' + -ing or a noun.",
+        "cs": "'Reluctant to do', ale 'opposed / resistant / averse to doing'. Za mezerou je infinitiv 'admit'."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "about",
+        "B": "across",
+        "C": "around",
+        "D": "along"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Get a message across' means to make people understand it. 'Get along' and 'get around' have other meanings.",
+        "cs": "'Get sth across' = srozumitelně předat. 'Get along' = vycházet spolu, 'get around' = obejít."
+      }
+    }
+  ]
+}

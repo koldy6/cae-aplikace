@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "g-02",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Conditionals: mixed and advanced",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Kromě základních typů potřebujete na C1 smíšené podmínky, vypuštění 'if' a výrazy, které 'if' nahrazují.",
+  "points": [
+    {
+      "ruleCs": "Smíšená podmínka: minulá příčina, přítomný následek.",
+      "examples": [
+        "If I had studied medicine, I would be a doctor now.",
+        "If you had slept, you would not be so tired."
+      ]
+    },
+    {
+      "ruleCs": "Smíšená podmínka: trvalá vlastnost, minulý následek.",
+      "examples": [
+        "If she were more careful, she would not have lost the keys."
+      ]
+    },
+    {
+      "ruleCs": "Bez 'if' pomocí inverze: 'had', 'were', 'should' na začátku.",
+      "examples": [
+        "Had I known, I would have come.",
+        "Were he to resign, we would be in trouble.",
+        "Should you need any help, call me."
+      ]
+    },
+    {
+      "ruleCs": "Náhrady 'if': 'unless, provided (that), as long as, otherwise, but for, supposing'.",
+      "examples": [
+        "But for your help, we would have failed.",
+        "You can go, provided that you are back by ten."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would know, I would tell you.",
+      "right": "If I knew, I would tell you."
+    },
+    {
+      "wrong": "Unless you do not hurry, we will be late.",
+      "right": "Unless you hurry, we will be late."
+    },
+    {
+      "wrong": "Had I would known, ...",
+      "right": "Had I known, ..."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "If he ___ (not miss) the train yesterday, he would be here now.",
+      "answer": "had not missed",
+      "whyCs": "Minulá příčina: předminulý čas; následek je teď."
+    },
+    {
+      "question": "Přepište: If you should see Ann, tell her to ring me. (Should ...)",
+      "answer": "Should you see Ann, tell her to ring me.",
+      "whyCs": "Vypustí se 'if' a 'should' jde dopředu."
+    },
+    {
+      "question": "___ for the rain, it would have been perfect.",
+      "answer": "But",
+      "whyCs": "'But for' = nebýt."
+    },
+    {
+      "question": "Přepište bez if: If I had listened to you... (Had ...)",
+      "answer": "Had I listened to you...",
+      "whyCs": "Inverze ve třetím kondicionálu."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "g-01",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Inversion after negative expressions",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Když větu začneme záporným nebo omezujícím výrazem, slovosled se změní jako v otázce. Dodává to důraz a hodí se do formálního Writingu i do transformací (Part 4).",
+  "points": [
+    {
+      "ruleCs": "Záporný výraz na začátku + pomocné sloveso + podmět.",
+      "examples": [
+        "Never have I seen such a mess.",
+        "Rarely do we get a second chance.",
+        "Under no circumstances should you open this door."
+      ]
+    },
+    {
+      "ruleCs": "'No sooner ... than' a 'Hardly ... when': předminulý čas a inverze v první části.",
+      "examples": [
+        "No sooner had we sat down than the phone rang.",
+        "Hardly had the film started when the lights went out."
+      ]
+    },
+    {
+      "ruleCs": "Po 'Not until' a 'Only when' je inverze až v hlavní větě, ne hned za výrazem.",
+      "examples": [
+        "Not until I got home did I notice the mistake.",
+        "Only when she spoke did I recognise her."
+      ]
+    },
+    {
+      "ruleCs": "'Not only ... but (also)': inverze jen v první části.",
+      "examples": [
+        "Not only did he forget my birthday, but he also blamed me for it."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Never I have seen this.",
+      "right": "Never have I seen this."
+    },
+    {
+      "wrong": "No sooner had I left when it rained.",
+      "right": "No sooner had I left than it rained."
+    },
+    {
+      "wrong": "Only when did he call I understood.",
+      "right": "Only when he called did I understand."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Seldom ___ such a good performance. (we / see)",
+      "answer": "do we see / have we seen",
+      "whyCs": "Po 'seldom' následuje pomocné sloveso a podmět."
+    },
+    {
+      "question": "Přepište: I had never felt so embarrassed. (Never ...)",
+      "answer": "Never had I felt so embarrassed.",
+      "whyCs": "'Had' se přesune před podmět."
+    },
+    {
+      "question": "Not until the next day ___ the truth. (they / learn)",
+      "answer": "did they learn",
+      "whyCs": "Inverze je až v hlavní větě."
+    },
+    {
+      "question": "Hardly had we arrived ___ it began to snow.",
+      "answer": "when",
+      "whyCs": "'Hardly' se pojí s 'when', 'no sooner' s 'than'."
+    }
+  ]
+}

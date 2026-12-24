@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-008",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The trouble with choice",
+  "topic": "consumer psychology",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Walk into any large supermarket and you may find as [[1]] as forty varieties of jam. It seems obvious that [[2]] more options we have, the happier we will be. Research suggests [[3]]. In a well-known experiment, shoppers who were offered twenty-four jams were far less likely to buy one [[4]] those who were offered only six. Too much choice, [[5]] seems, leaves us anxious, and once we have finally made up our [[6]], we cannot help wondering whether we should have chosen differently.\n\nNot everyone is equally affected. 'Satisficers', who settle [[7]] anything that is good enough, tend to be more content than 'maximisers', who will not rest [[8]] they have compared every alternative.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "many"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "en": "'As many as' + number stresses that the number is surprisingly high.",
+        "cs": "'As many as forty' = až čtyřicet. U počitatelných 'many', ne 'much'."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "the"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "en": "'The more ... the happier' is a double comparative.",
+        "cs": "Vazba 'the more ..., the happier ...' = čím více, tím šťastnější."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "otherwise"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Suggest otherwise' means to suggest that something is not true.",
+        "cs": "'Suggest otherwise' = naznačovat opak."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "en": "'Less likely ... than' is a comparison.",
+        "cs": "Komparativ 'less likely' vyžaduje 'than', i když je od něj daleko."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "en": "'It seems' uses the dummy subject 'it' as a comment inside the sentence.",
+        "cs": "'It seems' = zdá se; angličtina potřebuje formální podmět 'it'."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "minds",
+        "mind"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Make up your mind' means to decide. With 'our', the plural 'minds' is usual.",
+        "cs": "'Make up one's mind' = rozhodnout se. U 'our' se obvykle používá 'minds'."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "for"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Settle for' means to accept something that is not the best.",
+        "cs": "'Settle for' = spokojit se s."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "until",
+        "till"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'Not rest until' means to continue working up to the point when something is done.",
+        "cs": "'Not rest until' = nepřestat, dokud. V češtině je po 'dokud' zápor, v angličtině ne."
+      }
+    }
+  ]
+}

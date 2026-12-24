@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-004",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five books about walking",
+  "topic": "book reviews",
+  "difficulty": 3,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The Long Way Round, by Peter Asher",
+      "text": "Asher set out to walk the entire coast of Britain and, to his credit, tells us on the first page that he failed. A broken ankle in Wales ended the adventure after nineteen hundred miles, and the book is all the better for it, because it frees him from the need to be heroic. He is excellent company: curious, funny and hopelessly bad at reading maps. Readers who want practical advice will have to look elsewhere, since he forgets to mention distances and at one point loses his tent. My only complaint is the length. There are, it turns out, a limited number of ways to describe a wet beach, and by page four hundred he has used all of them."
+    },
+    {
+      "id": "B",
+      "heading": "Footnotes, by Hanna Lind",
+      "text": "This is a history of walking by a scholar who, on the evidence of these pages, rarely leaves the library. I do not mean that as an insult. Lind has read everything, from the diaries of pilgrims to the police records of nineteenth-century Paris, and she has a gift for the detail that makes you put the book down and stare out of the window. Who knew that some ladies once hired guides to walk in front of them and describe the mud? The chapters can be read in any order, which is just as well, because the author's argument, if there is one, escaped me. I have already given away three copies."
+    },
+    {
+      "id": "C",
+      "heading": "Uphill, by Marcus Bell",
+      "text": "Bell is a famous climber, and his publishers have evidently decided that his name will sell anything. It may well do so, but this account of a month in the Pyrenees reads as if it had been dictated on the way down. The same three adjectives do all the work. People he meets are 'characters', and we learn nothing else about them. It is a pity, for there are glimpses of a better book, above all in the few pages about his father, who taught him to walk again after an accident. There the writing slows down and becomes exact, and one suddenly wants to know more. The photographs, it must be said, are magnificent, and I suspect that most buyers will be content with those."
+    },
+    {
+      "id": "D",
+      "heading": "City on Foot, by Leila Haddad",
+      "text": "I began this book on a train and missed my stop. Haddad walked across her home city of Beirut every day for a year, always between the same two points and never by the same route, and out of this simple rule she has made something extraordinary. She notices everything: the shoes outside a mosque, the sound of a generator, a balcony that has been repaired with a road sign. Politics is never discussed and always present. I had expected a gloomy book and found instead one that is full of jokes, most of them made by taxi drivers who cannot understand why she will not get in. I shall be surprised if I read anything better this year."
+    },
+    {
+      "id": "E",
+      "heading": "Ten Thousand Steps, by Dr Ian Moss",
+      "text": "The title is a joke, for Moss's first act is to show that the famous figure was invented by a company that wanted to sell pedometers. He then goes calmly through what the research really says, and he is not afraid to admit when it says very little. There is a sensible chapter on shoes and an even better one on why we think more clearly when our legs are moving. I read it with a pencil in my hand. It will not make anybody laugh or cry, and the prose has the flavour of a well-written report. But I have changed two of my habits because of it, and that is more than I can say for most of the books on my shelf."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "suggests that the book was written in too much of a hurry?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Bell's account 'reads as if it had been dictated on the way down'.",
+        "cs": "'As if it had been dictated on the way down' = jako nadiktované cestou z kopce, tedy narychlo."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "says that the book corrects a widespread belief?",
+      "answer": "E",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Moss shows that the figure of ten thousand steps 'was invented by a company'.",
+        "cs": "Moss vyvrací mýtus o deseti tisících krocích."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "thinks that the book goes on for too long?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'My only complaint is the length.'",
+        "cs": "Přímé vyjádření: 'My only complaint is the length'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "became so absorbed in the book that they lost track of where they were?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'I began this book on a train and missed my stop.'",
+        "cs": "Recenzent přejel zastávku, tak ho kniha pohltila."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "had difficulty in identifying the author's main point?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'The author's argument, if there is one, escaped me.' 'Escape somebody' means they did not manage to understand or notice it.",
+        "cs": "'Escaped me' = unikl mi. Kniha nemá jasnou hlavní tezi."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "admires one section of a book that is otherwise disappointing?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "In 'the few pages about his father' the writing 'becomes exact, and one suddenly wants to know more'.",
+        "cs": "Chválí jen pasáž o otci ('glimpses of a better book'), jinak je kniha slabá."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "has altered their own behaviour as a result of the book?",
+      "answer": "E",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I have changed two of my habits because of it.'",
+        "cs": "Kniha změnila dva recenzentovy zvyky."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "believes that the author's lack of success improved the book?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Asher failed, 'and the book is all the better for it, because it frees him from the need to be heroic'.",
+        "cs": "'All the better for it' = o to lepší. Neúspěch knize prospěl."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "found the tone of the book different from what they had anticipated?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'I had expected a gloomy book and found instead one that is full of jokes.'",
+        "cs": "Čekal pochmurnou knihu, ale našel plno vtipů."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "has recommended the book to others by giving it as a present?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I have already given away three copies.'",
+        "cs": "Rozdal už tři výtisky, tedy knihu doporučuje dál."
+      }
+    }
+  ]
+}

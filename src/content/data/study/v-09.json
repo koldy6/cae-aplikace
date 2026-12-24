@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-09",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Health and lifestyle",
+  "topic": "health",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "well-being",
+      "cs": "pohoda, duševní a tělesné zdraví",
+      "example": "Exercise improves your well-being."
+    },
+    {
+      "en": "sedentary",
+      "cs": "sedavý",
+      "example": "Office workers have a sedentary lifestyle."
+    },
+    {
+      "en": "to be out of shape",
+      "cs": "nebýt v kondici",
+      "example": "I'm out of shape after the winter."
+    },
+    {
+      "en": "to take up",
+      "cs": "začít (s koníčkem)",
+      "example": "She took up yoga last year."
+    },
+    {
+      "en": "to give up",
+      "cs": "přestat s",
+      "example": "He gave up smoking."
+    },
+    {
+      "en": "to cut down on",
+      "cs": "omezit",
+      "example": "I'm trying to cut down on sugar."
+    },
+    {
+      "en": "nutritious",
+      "cs": "výživný",
+      "example": "Beans are cheap and nutritious."
+    },
+    {
+      "en": "to recover from",
+      "cs": "zotavit se z",
+      "example": "She is recovering from an operation."
+    },
+    {
+      "en": "side effect",
+      "cs": "vedlejší účinek",
+      "example": "The tablets have no side effects."
+    },
+    {
+      "en": "to come down with",
+      "cs": "onemocnět (čím)",
+      "example": "I'm coming down with a cold."
+    },
+    {
+      "en": "to prescribe",
+      "cs": "předepsat",
+      "example": "The doctor prescribed antibiotics."
+    },
+    {
+      "en": "burnout",
+      "cs": "vyhoření",
+      "example": "Burnout is common among nurses."
+    },
+    {
+      "en": "to unwind",
+      "cs": "odreagovat se",
+      "example": "I unwind by playing the guitar."
+    },
+    {
+      "en": "life expectancy",
+      "cs": "střední délka života",
+      "example": "Life expectancy has risen."
+    },
+    {
+      "en": "addictive",
+      "cs": "návykový",
+      "example": "Some games are highly addictive."
+    },
+    {
+      "en": "in moderation",
+      "cs": "s mírou",
+      "example": "Coffee is fine in moderation."
+    }
+  ]
+}

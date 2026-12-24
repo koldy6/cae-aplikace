@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-003",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a school garden, a train delay, a second-hand suit",
+  "topic": "everyday life and small decisions",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two teachers, Karen and Joe, talking about the garden at their school. Karen speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "So the garden's been going for a year now, Joe. I have to say, I was one of the people who thought it would be a muddy disaster."
+        },
+        {
+          "speaker": "B",
+          "text": "You weren't alone. The head only agreed to it because it cost next to nothing."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've changed my tune. It's not the vegetables. We got about nine carrots. It's the children who never say a word in class."
+        },
+        {
+          "speaker": "A",
+          "text": "Put a spade in their hands and suddenly they're explaining things to the others. I had one boy give a whole speech about worms."
+        },
+        {
+          "speaker": "B",
+          "text": "I've noticed that too. My worry is the summer. Everything we plant now will be ready in August, when there's nobody here to pick it."
+        },
+        {
+          "speaker": "A",
+          "text": "Couldn't the parents take turns?"
+        },
+        {
+          "speaker": "B",
+          "text": "We asked. Three said yes. I think we've simply been growing the wrong things. If we put in vegetables that are ready by June, or not until October, the problem goes away."
+        },
+        {
+          "speaker": "A",
+          "text": "That's so obvious, I'm embarrassed we didn't think of it."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What has impressed Karen about the school garden?",
+          "options": {
+            "A": "the quality of the food it has produced",
+            "B": "its effect on children who are usually quiet",
+            "C": "the low cost of setting it up"
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "Karen says 'It's not the vegetables... It's the children who never say a word in class'. Joe, not Karen, mentions the cost.",
+            "cs": "Karen výslovně odmítá zeleninu ('It's not the vegetables') a mluví o tichých dětech. Náklady zmiňuje Joe."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does Joe suggest they should do?",
+          "options": {
+            "A": "choose different things to plant",
+            "B": "ask more parents to help in the holidays",
+            "C": "give the harvest away before the summer"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "Joe says they have been 'growing the wrong things' and should plant vegetables that are ready by June or in October. The parents were asked, but only three agreed.",
+            "cs": "Joe navrhuje jiné plodiny. Rodiče už zkusili, ale souhlasili jen tři, proto B neplatí."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man leaving a voice message for a friend about a train journey."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, it's Will. I'm still at the station in York, so please start dinner without me. The train's been cancelled, and the next one's in two hours."
+        },
+        {
+          "speaker": "B",
+          "text": "Now, normally you know what I'm like. I'd be at the information desk by now, demanding to see the manager."
+        },
+        {
+          "speaker": "B",
+          "text": "But the funniest thing happened. There's a piano here, in the waiting area, and this elderly lady sat down and began to play. Really play, I mean. Jazz."
+        },
+        {
+          "speaker": "B",
+          "text": "Within about five minutes there were fifty people around her, and nobody was looking at the departure board. I've been listening for an hour. I actually feel sorry that I'll have to get on the train."
+        },
+        {
+          "speaker": "B",
+          "text": "Anyway, the reason I'm ringing is the key. If you're going to bed before eleven, could you leave it under the blue flowerpot? Not the red one, because next door's cat sits on that. Thanks. You're a star."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "How does Will feel about the delay?",
+          "options": {
+            "A": "annoyed by the lack of information",
+            "B": "anxious about arriving late",
+            "C": "unexpectedly content"
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "He would normally complain, but now he feels 'sorry that I'll have to get on the train'. The information desk is what he would usually visit.",
+            "cs": "Obvykle by si stěžoval, ale dnes je spokojený: je mu líto, že bude muset odjet. Slovo 'normally' signalizuje, že teď je to jinak."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Why is Will calling?",
+          "options": {
+            "A": "to make sure that he can get into the house",
+            "B": "to ask his friend to meet him at the station",
+            "C": "to apologise for missing a meal"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'The reason I'm ringing is the key.' He mentions dinner, but only to say that they should start without him.",
+            "cs": "'The reason I'm ringing is the key' – chce se dostat dovnitř. Večeře zazní jen na začátku."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends, Beth and Marco, talking about clothes. Beth speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a very smart suit, Marco. Is it new?"
+        },
+        {
+          "speaker": "B",
+          "text": "New to me. I got it from a charity shop for twenty pounds. I haven't bought anything brand new since January."
+        },
+        {
+          "speaker": "A",
+          "text": "To save money?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's what everyone thinks. I do save a bit, but I spend it again on having things altered. No, I read an article about how much water it takes to make one cotton shirt, and I couldn't get it out of my head."
+        },
+        {
+          "speaker": "A",
+          "text": "I ought to do the same, but I can never find anything in those shops. It's all so badly arranged."
+        },
+        {
+          "speaker": "B",
+          "text": "That's half the fun. You go in for a jumper and come out with a lamp."
+        },
+        {
+          "speaker": "A",
+          "text": "What I'd like is one website with everything on it, properly photographed, in my size."
+        },
+        {
+          "speaker": "B",
+          "text": "They exist. But then you get the vans and the packaging, and I'm not convinced it's any better than buying new."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm, you may have a point there. I hadn't thought about the deliveries."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why did Marco stop buying new clothes?",
+          "options": {
+            "A": "He wanted to spend less money.",
+            "B": "He was worried about the environment.",
+            "C": "He enjoys looking for unusual things."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "He could not forget an article 'about how much water it takes to make one cotton shirt'. He says money is 'what everyone thinks', and the fun is an extra.",
+            "cs": "Důvodem byl článek o spotřebě vody. Peníze jsou jen domněnka ostatních ('That's what everyone thinks')."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What do Beth and Marco agree about?",
+          "options": {
+            "A": "Second-hand shops are difficult to use.",
+            "B": "Clothes should be repaired, not replaced.",
+            "C": "Buying second-hand clothes online has a disadvantage."
+          },
+          "answer": "C",
+          "type": "speaker-agreement",
+          "explanation": {
+            "en": "Marco mentions 'the vans and the packaging', and Beth replies 'you may have a point there'. Only Beth finds the shops difficult; Marco enjoys them.",
+            "cs": "Shodnou se na nevýhodě online nákupu ('you may have a point'). Obchody vadí jen Beth."
+          }
+        }
+      ]
+    }
+  ]
+}

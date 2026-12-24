@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-14",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Speaking toolkit: useful phrases",
+  "topic": "speaking",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "Both pictures show..., but...",
+      "cs": "obě situace ukazují..., ale...",
+      "example": "Both pictures show people learning, but in very different ways."
+    },
+    {
+      "en": "whereas in the other one...",
+      "cs": "kdežto v té druhé...",
+      "example": "Here they look happy, whereas in the other one they look tired."
+    },
+    {
+      "en": "They may well be...",
+      "cs": "dost možná jsou...",
+      "example": "They may well be waiting for news."
+    },
+    {
+      "en": "It looks as if...",
+      "cs": "vypadá to, jako by...",
+      "example": "It looks as if they've just arrived."
+    },
+    {
+      "en": "I'd imagine that...",
+      "cs": "řekl(a) bych, že...",
+      "example": "I'd imagine that he's nervous."
+    },
+    {
+      "en": "Shall we start with...?",
+      "cs": "začneme s...?",
+      "example": "Shall we start with cost?"
+    },
+    {
+      "en": "What's your take on this?",
+      "cs": "jak to vidíš ty?",
+      "example": "I think it's vital. What's your take on this?"
+    },
+    {
+      "en": "I see your point, but...",
+      "cs": "chápu, ale...",
+      "example": "I see your point, but it's expensive."
+    },
+    {
+      "en": "That's a good point.",
+      "cs": "to je dobrý postřeh",
+      "example": "That's a good point. I hadn't thought of that."
+    },
+    {
+      "en": "I couldn't agree more.",
+      "cs": "naprosto souhlasím",
+      "example": "I couldn't agree more. It's essential."
+    },
+    {
+      "en": "I'm not entirely convinced.",
+      "cs": "nejsem úplně přesvědčen(a)",
+      "example": "I'm not entirely convinced that it would work."
+    },
+    {
+      "en": "Let me put it another way.",
+      "cs": "řeknu to jinak",
+      "example": "Let me put it another way: we need time."
+    },
+    {
+      "en": "Off the top of my head, ...",
+      "cs": "takhle z hlavy...",
+      "example": "Off the top of my head, I'd say twenty."
+    },
+    {
+      "en": "That's a tricky question.",
+      "cs": "to je ošidná otázka",
+      "example": "That's a tricky question. Let me think."
+    },
+    {
+      "en": "It depends on...",
+      "cs": "záleží na...",
+      "example": "It depends on the situation."
+    },
+    {
+      "en": "So, are we agreed on...?",
+      "cs": "shodneme se tedy na...?",
+      "example": "So, are we agreed on the first two?"
+    }
+  ]
+}

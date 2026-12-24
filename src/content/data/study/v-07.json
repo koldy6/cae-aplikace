@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-07",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Work and career",
+  "topic": "work",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "to be made redundant",
+      "cs": "být propuštěn pro nadbytečnost",
+      "example": "Fifty workers were made redundant."
+    },
+    {
+      "en": "job security",
+      "cs": "jistota zaměstnání",
+      "example": "I value job security more than money."
+    },
+    {
+      "en": "work-life balance",
+      "cs": "rovnováha práce a života",
+      "example": "Flexible hours improve work-life balance."
+    },
+    {
+      "en": "workload",
+      "cs": "pracovní zátěž",
+      "example": "My workload has doubled."
+    },
+    {
+      "en": "to be snowed under",
+      "cs": "být zavalen prací",
+      "example": "I'm snowed under this week."
+    },
+    {
+      "en": "to climb the career ladder",
+      "cs": "stoupat v kariéře",
+      "example": "She climbed the career ladder quickly."
+    },
+    {
+      "en": "perk",
+      "cs": "zaměstnanecká výhoda",
+      "example": "A company car is a nice perk."
+    },
+    {
+      "en": "probation period",
+      "cs": "zkušební doba",
+      "example": "The probation period is three months."
+    },
+    {
+      "en": "to hand in your notice",
+      "cs": "dát výpověď",
+      "example": "He handed in his notice on Friday."
+    },
+    {
+      "en": "applicant",
+      "cs": "uchazeč",
+      "example": "There were ninety applicants for the job."
+    },
+    {
+      "en": "hands-on experience",
+      "cs": "praktická zkušenost",
+      "example": "The course gives you hands-on experience."
+    },
+    {
+      "en": "to delegate",
+      "cs": "delegovat",
+      "example": "A good manager knows how to delegate."
+    },
+    {
+      "en": "rewarding",
+      "cs": "přinášející uspokojení",
+      "example": "Teaching is a rewarding job."
+    },
+    {
+      "en": "demanding",
+      "cs": "náročný",
+      "example": "It's a demanding job with long hours."
+    },
+    {
+      "en": "to be cut out for",
+      "cs": "mít na (co) předpoklady",
+      "example": "I'm not cut out for office work."
+    },
+    {
+      "en": "self-employed",
+      "cs": "samostatně výdělečný",
+      "example": "More people are becoming self-employed."
+    }
+  ]
+}

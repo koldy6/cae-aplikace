@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-01",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Phrasal verbs 1: people and relationships",
+  "topic": "phrasal verbs",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "get on with",
+      "cs": "vycházet s",
+      "example": "Do you get on with your boss?"
+    },
+    {
+      "en": "fall out with",
+      "cs": "pohádat se s",
+      "example": "He fell out with his brother over money."
+    },
+    {
+      "en": "make up (with)",
+      "cs": "usmířit se",
+      "example": "They argued, but they made up the next day."
+    },
+    {
+      "en": "look up to",
+      "cs": "vzhlížet k, obdivovat",
+      "example": "She has always looked up to her aunt."
+    },
+    {
+      "en": "look down on",
+      "cs": "dívat se svrchu na",
+      "example": "He looks down on people without a degree."
+    },
+    {
+      "en": "put up with",
+      "cs": "snášet, tolerovat",
+      "example": "I can't put up with this noise any longer."
+    },
+    {
+      "en": "stand up for",
+      "cs": "zastat se",
+      "example": "You should stand up for your friends."
+    },
+    {
+      "en": "let somebody down",
+      "cs": "zklamat",
+      "example": "I promised to help, and I won't let you down."
+    },
+    {
+      "en": "take after",
+      "cs": "být po (kom)",
+      "example": "He takes after his father."
+    },
+    {
+      "en": "bring up",
+      "cs": "vychovat; nadnést (téma)",
+      "example": "She was brought up by her grandparents."
+    },
+    {
+      "en": "get over",
+      "cs": "překonat, dostat se z",
+      "example": "It took him months to get over the shock."
+    },
+    {
+      "en": "turn to",
+      "cs": "obrátit se na (o pomoc)",
+      "example": "She had nobody to turn to."
+    },
+    {
+      "en": "talk somebody into",
+      "cs": "přemluvit k",
+      "example": "They talked me into joining the choir."
+    },
+    {
+      "en": "talk somebody out of",
+      "cs": "rozmluvit",
+      "example": "I talked him out of selling the house."
+    },
+    {
+      "en": "tell off",
+      "cs": "vynadat",
+      "example": "The teacher told us off for being late."
+    },
+    {
+      "en": "get away with",
+      "cs": "projít (beztrestně)",
+      "example": "He cheated and got away with it."
+    }
+  ]
+}

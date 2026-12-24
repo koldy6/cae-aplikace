@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "v-05",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Idioms and fixed phrases",
+  "topic": "idioms",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "by and large",
+      "cs": "celkem vzato",
+      "example": "By and large, the trip was a success."
+    },
+    {
+      "en": "in the long run",
+      "cs": "z dlouhodobého hlediska",
+      "example": "It is cheaper in the long run."
+    },
+    {
+      "en": "at short notice",
+      "cs": "narychlo, bez předstihu",
+      "example": "Thank you for coming at such short notice."
+    },
+    {
+      "en": "once in a blue moon",
+      "cs": "jednou za uherský rok",
+      "example": "We eat out once in a blue moon."
+    },
+    {
+      "en": "the last straw",
+      "cs": "poslední kapka",
+      "example": "The broken lift was the last straw."
+    },
+    {
+      "en": "get cold feet",
+      "cs": "dostat strach (před rozhodnutím)",
+      "example": "He got cold feet and cancelled the wedding."
+    },
+    {
+      "en": "be in two minds",
+      "cs": "být na vážkách",
+      "example": "I'm in two minds about the offer."
+    },
+    {
+      "en": "go the extra mile",
+      "cs": "udělat něco navíc",
+      "example": "Good teachers go the extra mile."
+    },
+    {
+      "en": "be up to scratch",
+      "cs": "být na úrovni",
+      "example": "Your work isn't up to scratch."
+    },
+    {
+      "en": "keep an eye on",
+      "cs": "dávat pozor na",
+      "example": "Could you keep an eye on my bag?"
+    },
+    {
+      "en": "cut corners",
+      "cs": "šidit, dělat ledabyle",
+      "example": "They cut corners to save money."
+    },
+    {
+      "en": "be a far cry from",
+      "cs": "být na hony vzdálený",
+      "example": "The flat is a far cry from what they promised."
+    },
+    {
+      "en": "bite off more than you can chew",
+      "cs": "vzít si velké sousto",
+      "example": "I think I've bitten off more than I can chew."
+    },
+    {
+      "en": "turn a blind eye to",
+      "cs": "přimhouřit oko nad",
+      "example": "The school turned a blind eye to the problem."
+    },
+    {
+      "en": "be on the same page",
+      "cs": "shodovat se, rozumět si",
+      "example": "Let's make sure we're on the same page."
+    },
+    {
+      "en": "play it by ear",
+      "cs": "improvizovat, uvidí se",
+      "example": "We have no plan; we'll play it by ear."
+    },
+    {
+      "en": "see eye to eye",
+      "cs": "shodnout se",
+      "example": "They don't see eye to eye on politics."
+    },
+    {
+      "en": "have second thoughts",
+      "cs": "rozmyslet si to",
+      "example": "I'm having second thoughts about moving."
+    }
+  ]
+}

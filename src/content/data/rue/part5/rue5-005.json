@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-005",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "In praise of doing things badly",
+  "topic": "hobbies and achievement",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "Last month a colleague asked me what I did at weekends, and I made the mistake of telling her that I paint. Her next question arrived before I had finished the sentence. Did I sell them? When I admitted that I did not, she looked at me with a sort of kindly concern and assured me that, with a bit of confidence, I easily could. I had not the heart to tell her that my paintings are terrible. I had even less heart to tell her that I know this perfectly well, and that it is not the reason I do it.\n\nThe word 'amateur' comes, by way of French, from the Latin for 'lover'. For a couple of centuries it was a compliment. Amateurs discovered comets, classified beetles and wrote the first dictionaries, and to do such things for money was thought slightly vulgar. At some point the meaning turned over in its sleep. An amateurish job is now a poor one, and an amateur is somebody who has not yet managed to become a professional. Love has dropped out of the picture altogether.\n\nI do not wish to be sentimental about the past. The gentleman amateur could afford to chase butterflies because other people were cooking his dinner, and a great many talented women and poor men were never given the chance to be amateurs of anything. Yet something valuable was lost along with the servants and the butterfly nets: the idea that an activity might justify itself, without results, without an audience and without any prospect of improvement.\n\nConsider what has happened to running. A generation ago, people who ran went out in old shoes, got wet and came home. Now a watch records the distance, the pace and the heartbeat, an app compares them with last week's, and strangers send congratulations or, worse, advice. I am told that this is motivating, and I am sure that for many people it is. But notice what has been smuggled in along with the motivation. A run that is slower than the last one has become a kind of failure, and a run that nobody measured has scarcely happened at all.\n\nThe usual defence is that goals give shape to our lives, and that a person without ambition will never discover what they are capable of. I accept every word of it, as far as work is concerned. I am glad that my dentist does not pull teeth simply for the joy of it. My objection is to the way the habits of the office have followed us home, so that even our rest must show a profit. When children draw, they do not ask whether they are making progress. They ask for more paper.\n\nThere is also, I have found, a peculiar freedom in incompetence. At work I am supposed to know what I am doing, and I spend a tiring amount of energy making sure that nobody suspects otherwise. In front of an easel there is nothing to protect. My trees look like broccoli. My one attempt at a portrait so alarmed its subject that we have agreed not to mention it. And yet for two hours on a Sunday I look at the world, really look at it, with an attention that I bring to almost nothing else; and on Monday, on the way to the station, I notice that shadows are not grey at all but blue.\n\nMy colleague has since sent me a link to a website where I could open an online shop. It was generous of her, and I thanked her. Then I went home and painted a boat that would certainly sink.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did the writer react to the colleague's comments about selling paintings?",
+      "options": {
+        "A": "with irritation at being asked a personal question",
+        "B": "with doubt about whether the praise was sincere",
+        "C": "with a feeling that she had missed the point",
+        "D": "with regret at not having more confidence"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "The writer knows the paintings are terrible 'and that it is not the reason I do it': the colleague assumes the aim is to sell. A and D do not match the gentle tone of 'kindly concern'.",
+        "cs": "Kolegyně předpokládá, že cílem je prodej, ale to 'is not the reason I do it'. Nejde o podráždění ani o nedostatek sebevědomí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the writer mean by 'the meaning turned over in its sleep' in the second paragraph?",
+      "options": {
+        "A": "The word changed its sense without people really noticing.",
+        "B": "The word stopped being used for a long period.",
+        "C": "The word was misunderstood by later writers.",
+        "D": "The word became popular again after many years."
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "The image of turning over in sleep suggests a complete change that happens unnoticed: a compliment became a criticism. There is no suggestion that the word disappeared (B).",
+        "cs": "Obraz obrácení se ve spánku = význam se otočil nepozorovaně. Slovo se používat nepřestalo, jen změnilo smysl."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does the writer mention servants and people who were poor?",
+      "options": {
+        "A": "to explain why amateur science came to an end",
+        "B": "to argue that hobbies should cost less money",
+        "C": "to suggest that professionals work harder than amateurs",
+        "D": "to admit that the older idea of the amateur was unfair"
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The paragraph opens with 'I do not wish to be sentimental about the past' and concedes that many people never got the chance. It prepares for 'Yet something valuable was lost'.",
+        "cs": "Jde o ústupek (concession): autor připouští nespravedlnost, aby pak za 'Yet' pokračoval ve svém argumentu."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What concerns the writer about modern running?",
+      "options": {
+        "A": "People take advice from those who are not qualified.",
+        "B": "An unrecorded run seems to have lost its value.",
+        "C": "Runners put too much trust in inaccurate data.",
+        "D": "The equipment makes a simple hobby expensive."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'A run that nobody measured has scarcely happened at all.' Advice from strangers is mentioned, but nothing is said about their qualifications (A).",
+        "cs": "Klíčová věta: 'a run that nobody measured has scarcely happened at all'. Rady cizích lidí jsou jen poznámka na okraj."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does 'it' refer to in the phrase 'I accept every word of it' in the fifth paragraph?",
+      "options": {
+        "A": "the argument that people need ambition",
+        "B": "the idea that work should be enjoyable",
+        "C": "the writer's own objection to setting goals",
+        "D": "the belief that children learn by drawing"
+      },
+      "answer": "A",
+      "type": "reference",
+      "explanation": {
+        "en": "'It' refers back to 'the usual defence': goals shape our lives and a person without ambition will not discover their abilities. The objection (C) comes only afterwards.",
+        "cs": "'It' odkazuje zpět na 'the usual defence', tedy na obhajobu cílů a ambicí. Vlastní námitka autora přichází až potom."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What benefit of painting does the writer describe in the sixth paragraph?",
+      "options": {
+        "A": "It gives relief from the company of colleagues.",
+        "B": "It has gradually improved the writer's technique.",
+        "C": "It makes the writer more observant in everyday life.",
+        "D": "It provides amusing stories to tell other people."
+      },
+      "answer": "C",
+      "type": "gist",
+      "explanation": {
+        "en": "The writer looks at the world 'with an attention that I bring to almost nothing else', and on Monday notices that shadows are blue. B is contradicted by 'My trees look like broccoli'.",
+        "cs": "Malování učí autora dívat se: v pondělí si všimne, že stíny jsou modré. Technika se nezlepšila ('trees look like broccoli')."
+      }
+    }
+  ]
+}

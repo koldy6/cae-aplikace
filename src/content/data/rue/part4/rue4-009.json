@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-009",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: at the office",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "A technician checks our printers every six months.",
+      "keyWord": "SERVICED",
+      "before": "We",
+      "after": "every six months.",
+      "parts": [
+        {
+          "accepted": [
+            "have our printers",
+            "get our printers"
+          ]
+        },
+        {
+          "accepted": [
+            "printers serviced"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "have our printers serviced",
+        "get our printers serviced"
+      ],
+      "type": "causative",
+      "explanation": {
+        "en": "Part 1: 'have/get something done' shows that somebody else does the job. Part 2: the past participle 'serviced' comes after the object.",
+        "cs": "Část 1: 'have / get' + předmět. Část 2: příčestí 'serviced' až za předmětem: necháváme si servisovat."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "Ms Ortega is responsible for the marketing department.",
+      "keyWord": "CHARGE",
+      "before": "Ms Ortega",
+      "after": "the marketing department.",
+      "parts": [
+        {
+          "accepted": [
+            "is in"
+          ]
+        },
+        {
+          "accepted": [
+            "charge of"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "is in charge of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: 'is in' begins the phrase. Part 2: 'charge of' takes the preposition 'of', while 'responsible' takes 'for'.",
+        "cs": "Část 1: 'is in'. Část 2: 'charge of' – pozor, u 'responsible' je 'for'."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "You must never share your password with anyone.",
+      "keyWord": "ACCOUNT",
+      "before": "On",
+      "after": "share your password with anyone.",
+      "parts": [
+        {
+          "accepted": [
+            "no account"
+          ]
+        },
+        {
+          "accepted": [
+            "should you",
+            "must you"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "no account should you",
+        "no account must you"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "en": "Part 1: 'on no account' means 'never, for any reason'. Part 2: a negative phrase at the front causes inversion.",
+        "cs": "Část 1: 'On no account' = za žádných okolností. Část 2: po něm následuje inverze 'must you'."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "The staff didn't like being asked to work at weekends.",
+      "keyWord": "OBJECTED",
+      "before": "The staff",
+      "after": "asked to work at weekends.",
+      "parts": [
+        {
+          "accepted": [
+            "objected to"
+          ]
+        },
+        {
+          "accepted": [
+            "being"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "objected to being"
+      ],
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "Part 1: 'object' takes the preposition 'to'. Part 2: after the preposition, the passive -ing form 'being' is used.",
+        "cs": "Část 1: 'object to'. Část 2: 'to' je předložka, proto 'being', ne 'be'."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "Karl rejected the job offer because the salary was too low.",
+      "keyWord": "TURNED",
+      "before": "The job offer",
+      "after": "Karl because the salary was too low.",
+      "parts": [
+        {
+          "accepted": [
+            "was turned"
+          ]
+        },
+        {
+          "accepted": [
+            "down by"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "was turned down by"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "Part 1: the passive 'was turned' is needed. Part 2: 'turn down' means 'reject', and 'by' introduces the person.",
+        "cs": "Část 1: trpný rod 'was turned'. Část 2: 'turn down' = odmítnout, původce s 'by'."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "'I'm sorry I missed the meeting,' said Eva.",
+      "keyWord": "APOLOGISED",
+      "before": "Eva",
+      "after": "the meeting.",
+      "parts": [
+        {
+          "accepted": [
+            "apologised for"
+          ]
+        },
+        {
+          "accepted": [
+            "missing",
+            "having missed"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "apologised for missing",
+        "apologised for having missed"
+      ],
+      "type": "reported-speech",
+      "explanation": {
+        "en": "Part 1: 'apologise for' something. Part 2: -ing follows the preposition.",
+        "cs": "Část 1: 'apologise for'. Část 2: po předložce '-ing'."
+      }
+    }
+  ]
+}

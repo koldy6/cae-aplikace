@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "s-006",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning new things",
+  "topic": "learning and education",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "What do you enjoy most about the place where you live?",
+      "How do you prefer to travel when you go on longer journeys?",
+      "What kind of music do you listen to, and has your taste changed?",
+      "Is there a skill that you would like to learn in the next few years? Why?",
+      "How do you usually keep in touch with friends who live far away?",
+      "What was the last thing that made you laugh?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people learning something new. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A grandfather is sitting at a kitchen table with his teenage granddaughter, who is showing him how to use a tablet. He is frowning at the screen with his glasses pushed up on his forehead.",
+      "A group of adults in aprons is standing around a baker, trying to copy the way in which she shapes a loaf. One of them is holding up a very strange-looking piece of dough and laughing.",
+      "A young man is alone in a library late at night, surrounded by open books. His coffee is cold, and he is resting his head on one hand while he writes."
+    ],
+    "question": "What might the people find difficult about learning these things, and how motivated do they seem to be?",
+    "partnerQuestion": "Which of these people do you think will remember what they have learned for the longest time? Why?"
+  },
+  "part3": {
+    "question": "What makes it easier for people to learn something new?",
+    "options": [
+      "having a good teacher",
+      "being interested in the subject",
+      "learning with other people",
+      "having plenty of time",
+      "being afraid of failure"
+    ],
+    "decisionQuestion": "Which of these things do you think makes the biggest difference to how well people learn?"
+  },
+  "part4": {
+    "questions": [
+      "Some people say that schools teach us facts but not how to learn. What is your opinion?",
+      "Is it harder to learn new things as an adult? Why, or why not?",
+      "Do you think that technology will ever replace teachers?",
+      "Should everybody have the right to free education throughout their lives?",
+      "How far do you agree that we learn more from other people than from books?"
+    ]
+  },
+  "tipsCs": "Srovnání: While the grandfather is being taught by..., the student has to rely on...\nSpekulace: He may well be struggling with... / Judging by her expression, ...\nMotivace: be driven by, be keen to, lose heart, pick something up quickly\nPart 3: Shall we start with...? / What about you, how do you feel about...?\nRozhodnutí: If I had to choose just one, I'd go for..."
+}

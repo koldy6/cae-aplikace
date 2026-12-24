@@ -372,6 +372,24 @@ export const speakingSchema = z
   })
   .superRefine((v, ctx) => checkSource(ctx, v));
 
+// ---- Study: grammar topics and vocabulary lists (read, reveal, no scoring) ----
+const studyBase = { ...common, paper: z.literal('study') };
+export const studySchema = z.discriminatedUnion('kind', [
+  z.strictObject({
+    ...studyBase,
+    kind: z.literal('grammar'),
+    introCs: noAngle,
+    points: z.array(z.strictObject({ ruleCs: noAngle, examples: strs(1, 6) })).min(1),
+    mistakes: z.array(z.strictObject({ wrong: noAngle, right: noAngle })).min(1),
+    quiz: z.array(z.strictObject({ question: noAngle, answer: noAngle, whyCs: noAngle })).min(1),
+  }),
+  z.strictObject({
+    ...studyBase,
+    kind: z.literal('vocab'),
+    words: z.array(z.strictObject({ en: noAngle, cs: noAngle, example: noAngle })).min(1),
+  }),
+]);
+
 // ---- Reference: official format facts used by prompts (ARCHITECTURE 5.4) ----
 const criterion = z.strictObject({ name: str, descriptionEn: str, descriptionCs: str });
 export const referenceSchema = z.strictObject({
@@ -406,6 +424,7 @@ export const schemas = {
   'writing/2': writingSchema,
   'speaking/undefined': speakingSchema,
   'reference/undefined': referenceSchema,
+  'study/undefined': studySchema,
 } as const;
 export type SchemaKey = keyof typeof schemas;
 

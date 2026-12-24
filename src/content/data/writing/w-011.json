@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-011",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Preparing for the world of work",
+  "topic": "education and employment",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has listened to a radio programme about how universities can prepare students for work. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which method universities should give priority to, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How should universities prepare students for work?\n\nOpinions expressed on the programme:\n'Three months in a real company taught me more than three years of lectures.'\n'Employers can teach skills; universities should teach people to think.'\n'I had a degree, but I had no idea how to behave in an interview.'",
+  "points": [
+    "work placements",
+    "critical thinking",
+    "careers advice"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: zaměstnavatelé si stěžují na nepřipravenost absolventů; co rozebereš.\n- 2. odstavec: stáže - praxe, kontakty, ale nerovný přístup (unpaid placements).\n- 3. odstavec: kritické myšlení - hodí se v každém oboru, déle vydrží.\n- Závěr: čemu dát přednost a proč.\n- Jazyk: hands-on experience, equip students with, in the long run, take priority over."
+}

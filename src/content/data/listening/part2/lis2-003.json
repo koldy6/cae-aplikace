@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-003",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: life as a lighthouse volunteer",
+  "topic": "lighthouses and conservation",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Megan Price talking about a month she spent as a volunteer at a lighthouse."
+    },
+    {
+      "speaker": "A",
+      "text": "Good evening. I'm Megan Price, and last year I spent a month living in a lighthouse. People imagine that I'm a sailor, or that I was running away from something. In fact, I'm an accountant, and I saw an advertisement."
+    },
+    {
+      "speaker": "A",
+      "text": "The lighthouse stands on an island off the west coast of Scotland. It hasn't needed a keeper since 1988, because the lamp is controlled by a computer in Edinburgh. But the building needs people in it, or it falls apart."
+    },
+    {
+      "speaker": "A",
+      "text": "To get there, you take a ferry and then a small fishing boat. There used to be a helicopter, but it became too expensive. I'm not a good traveller, and I won't describe the last part in detail."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd been told to bring food for thirty days, because nothing can be delivered in bad weather. I packed carefully. I had pasta, rice and tins of tomatoes. What I forgot, unbelievably, was salt."
+    },
+    {
+      "speaker": "A",
+      "text": "You would be amazed how much you can miss salt. By the second week I was thinking about it at night."
+    },
+    {
+      "speaker": "A",
+      "text": "My main job was painting. I had pictured myself on a ladder, making the tower white again, like a postcard. But professionals do that. I was given the railings, four hundred metres of them, and a small brush."
+    },
+    {
+      "speaker": "A",
+      "text": "The enemy is rust. The wind carries sea water over everything, and the metal starts to turn orange within weeks. By the time I had finished at one end, I could have started again at the other."
+    },
+    {
+      "speaker": "A",
+      "text": "I was also asked to keep a record of the birds. There were puffins, of course, which everybody loves. But the scientists were mostly interested in a small brown bird called the storm petrel, which only comes to land after dark."
+    },
+    {
+      "speaker": "A",
+      "text": "So every evening, at about ten, sorry, at about eleven, because it was June and the sky stayed light for so long, I sat on a wall with a torch and counted."
+    },
+    {
+      "speaker": "A",
+      "text": "People ask if I was lonely. There were two other volunteers, so I had company at meals. What I did find difficult was the noise. I'd expected silence, and instead there was the wind, all day and all night, like a motorway."
+    },
+    {
+      "speaker": "A",
+      "text": "Then one morning it stopped. I woke up because of the quiet. I remember standing outside in my pyjamas, and I could hear a seal breathing down on the rocks."
+    },
+    {
+      "speaker": "A",
+      "text": "I've been asked what I learned. I'd like to say patience, but my family would laugh. I think it was attention. I had nothing to look at except what was there, and there turned out to be a great deal."
+    },
+    {
+      "speaker": "A",
+      "text": "If you're interested, the charity takes about sixty volunteers a year. You don't need experience, but you will need a medical certificate, and they won't accept you without one. Applications open in January. Thank you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Megan works as an",
+      "after": ".",
+      "answers": [
+        "accountant"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "She rejects 'a sailor' and says 'In fact, I'm an accountant'.",
+        "cs": "Nejdřív uvede, co si lidé myslí ('sailor'), pak skutečnost. 'In fact' signalizuje odpověď."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The last part of the journey to the island is made in a small",
+      "after": ".",
+      "answers": [
+        "fishing boat",
+        "boat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You take a ferry and then a small fishing boat.' The helicopter is no longer used.",
+        "cs": "Pořadí: trajekt, potom rybářská loď. Vrtulník už nelétá ('there used to be')."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Megan forgot to pack any",
+      "after": ".",
+      "answers": [
+        "salt"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What I forgot, unbelievably, was salt.' Pasta, rice and tomatoes were in her luggage.",
+        "cs": "Pasta, rýže a rajčata jsou návnady, ty měla. Zapomněla 'salt'."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Megan's main task was to paint the",
+      "after": ".",
+      "answers": [
+        "railings"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Professionals paint the tower; she 'was given the railings'.",
+        "cs": "Věž natírají profesionálové, ona dostala 'railings' (zábradlí)."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Megan spent a lot of time fighting against the",
+      "after": "caused by sea water.",
+      "answers": [
+        "rust"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The enemy is rust.'",
+        "cs": "'Rust' = rez. Nápovědou je i 'turn orange'."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Megan began to count birds at about",
+      "after": "o'clock in the evening.",
+      "answers": [
+        "11",
+        "eleven"
+      ],
+      "type": "self-correction",
+      "explanation": {
+        "en": "She says 'at about ten, sorry, at about eleven', so the second number is correct.",
+        "cs": "Mluvčí se opraví: 'ten, sorry, eleven'. Platí druhý údaj."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Megan was troubled by the",
+      "after": "on the island.",
+      "answers": [
+        "noise",
+        "wind"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What I did find difficult was the noise', which came from the wind. She was not lonely.",
+        "cs": "Nevadila jí samota, ale hluk větru. Čekala ticho, opak byl pravdou."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Volunteers are not accepted unless they have a",
+      "after": ".",
+      "answers": [
+        "medical certificate"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You will need a medical certificate, and they won't accept you without one.' Experience is not necessary.",
+        "cs": "Zkušenosti nejsou nutné, ale lékařské potvrzení ano."
+      }
+    }
+  ]
+}

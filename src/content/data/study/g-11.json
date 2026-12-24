@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "g-11",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Reported speech and reporting verbs",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Místo 'said that' používejte přesnější slovesa. Každé má svou vazbu a přesně ty zkouší Part 4.",
+  "points": [
+    {
+      "ruleCs": "Sloveso + 'to do': 'agree, offer, promise, refuse, threaten'.",
+      "examples": [
+        "She offered to help me."
+      ]
+    },
+    {
+      "ruleCs": "Sloveso + osoba + 'to do': 'advise, remind, warn, urge, encourage, persuade'.",
+      "examples": [
+        "He warned us not to swim there."
+      ]
+    },
+    {
+      "ruleCs": "Sloveso + '-ing': 'admit, deny, suggest, recommend'.",
+      "examples": [
+        "They admitted breaking the window."
+      ]
+    },
+    {
+      "ruleCs": "Sloveso (+ osoba) + předložka + '-ing': 'accuse sb of, apologise for, insist on, blame sb for, congratulate sb on, prevent sb from'.",
+      "examples": [
+        "She accused him of lying.",
+        "He insisted on paying."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She suggested me to go.",
+      "right": "She suggested that I (should) go."
+    },
+    {
+      "wrong": "He apologised for to be late.",
+      "right": "He apologised for being late."
+    },
+    {
+      "wrong": "They accused him for stealing.",
+      "right": "They accused him of stealing."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "'I'll call the police!' he said. = He threatened ___.",
+      "answer": "to call the police",
+      "whyCs": "'Threaten to do'."
+    },
+    {
+      "question": "'Well done, you've passed!' = She congratulated me ___.",
+      "answer": "on passing / on having passed",
+      "whyCs": "'Congratulate sb on' + '-ing'."
+    },
+    {
+      "question": "'Don't forget your keys.' = He reminded me ___.",
+      "answer": "to take my keys / not to forget my keys",
+      "whyCs": "'Remind sb to do'."
+    },
+    {
+      "question": "'It was your fault!' = She blamed me ___ it.",
+      "answer": "for",
+      "whyCs": "'Blame sb for sth'."
+    }
+  ]
+}

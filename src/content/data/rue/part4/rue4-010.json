@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-010",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: chances and choices",
+  "topic": "mixed grammar",
+  "difficulty": 3,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "We only found the house because Nina had a map.",
+      "keyWord": "NOT",
+      "before": "If Nina had",
+      "after": "we would never have found the house.",
+      "parts": [
+        {
+          "accepted": [
+            "not had",
+            "not brought",
+            "not been"
+          ]
+        },
+        {
+          "accepted": [
+            "a map"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "not had a map",
+        "not brought a map"
+      ],
+      "type": "conditional",
+      "explanation": {
+        "en": "Part 1: the third conditional needs 'had not had'. Part 2: the object 'a map' stays the same.",
+        "cs": "Část 1: 3. kondicionál: 'had not had'. Část 2: 'a map'. Dvojí 'had' je správně: pomocné a významové sloveso."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "It is very probable that the price will rise again.",
+      "keyWord": "LIKELIHOOD",
+      "before": "In",
+      "after": "will rise again.",
+      "parts": [
+        {
+          "accepted": [
+            "all likelihood"
+          ]
+        },
+        {
+          "accepted": [
+            "the price"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "all likelihood the price"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: 'in all likelihood' means 'very probably'. Part 2: normal word order follows, without inversion.",
+        "cs": "Část 1: 'in all likelihood' = se vší pravděpodobností. Část 2: běžný slovosled, žádná inverze."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "If you practise regularly, you will feel more confident.",
+      "keyWord": "MORE",
+      "before": "The more regularly you practise,",
+      "after": "feel.",
+      "parts": [
+        {
+          "accepted": [
+            "the more confident"
+          ]
+        },
+        {
+          "accepted": [
+            "you will",
+            "you'll"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "the more confident you will",
+        "the more confident you'll"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "en": "Part 1: the double comparative needs 'the' in both halves. Part 2: the subject comes before the verb.",
+        "cs": "Část 1: 'the more..., the more...' – 'the' v obou částech. Část 2: slovosled podmět + sloveso."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "I don't want you to tell anyone about this.",
+      "keyWord": "RATHER",
+      "before": "I'd",
+      "after": "anyone about this.",
+      "parts": [
+        {
+          "accepted": [
+            "rather you",
+            "rather that you"
+          ]
+        },
+        {
+          "accepted": [
+            "didn't tell",
+            "did not tell"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "rather you didn't tell",
+        "rather you did not tell"
+      ],
+      "type": "wish-regret",
+      "explanation": {
+        "en": "Part 1: 'would rather' + a different person. Part 2: the past simple is used, but the meaning is present or future.",
+        "cs": "Část 1: 'I'd rather you'. Část 2: minulý čas 'didn't tell', i když jde o budoucnost."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "It wasn't necessary for you to buy so much food, but you did.",
+      "keyWord": "BOUGHT",
+      "before": "You",
+      "after": "so much food.",
+      "parts": [
+        {
+          "accepted": [
+            "needn't have",
+            "need not have"
+          ]
+        },
+        {
+          "accepted": [
+            "have bought"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "needn't have bought",
+        "need not have bought"
+      ],
+      "type": "modal-verb",
+      "explanation": {
+        "en": "Part 1: 'needn't have' means that something was done unnecessarily. Part 2: the past participle 'bought'.",
+        "cs": "Část 1: 'needn't have' = zbytečně jsi to udělal. 'Didn't need to' neříká, zda se to stalo. Část 2: 'bought'."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "It is not important to me whether we eat in or go out.",
+      "keyWord": "DIFFERENCE",
+      "before": "It makes",
+      "after": "whether we eat in or go out.",
+      "parts": [
+        {
+          "accepted": [
+            "no difference",
+            "little difference"
+          ]
+        },
+        {
+          "accepted": [
+            "to me",
+            "difference to me"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "no difference to me"
+      ],
+      "type": "nominalisation",
+      "explanation": {
+        "en": "Part 1: 'make no difference' means 'not be important'. Part 2: the person follows 'to'.",
+        "cs": "Část 1: 'make no difference'. Část 2: 'to me' = pro mě."
+      }
+    }
+  ]
+}

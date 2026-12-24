@@ -329,3 +329,7 @@ a.part-tile:hover { border-color: var(--c-primary); }
 
 /* T31: mini mock */
 .mock-bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3); padding: var(--s-2) var(--s-3); background: Canvas; color: CanvasText; border-bottom: 1px solid currentColor; }
+
+/* Study: reveal cards */
+.card { padding: 0 var(--s-3); background: var(--c-surface); border-radius: var(--radius); }
+.card summary { padding: var(--s-3) 0; min-height: var(--tap); cursor: pointer; font-weight: 600; }

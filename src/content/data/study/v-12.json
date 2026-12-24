@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "v-12",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Word families for Part 3",
+  "topic": "word formation",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "strong - strength, strengthen",
+      "cs": "silný - síla, posílit",
+      "example": "Exercise strengthens your heart."
+    },
+    {
+      "en": "long - length, lengthen, lengthy",
+      "cs": "dlouhý - délka, prodloužit, zdlouhavý",
+      "example": "It was a lengthy process."
+    },
+    {
+      "en": "able - ability, enable, disabled",
+      "cs": "schopný - schopnost, umožnit, postižený",
+      "example": "The grant enabled her to study."
+    },
+    {
+      "en": "rely - reliable, unreliable, reliance",
+      "cs": "spoléhat - spolehlivý, nespolehlivý, závislost",
+      "example": "Our reliance on cars must end."
+    },
+    {
+      "en": "sense - sensible, sensitive, nonsense",
+      "cs": "smysl - rozumný, citlivý, nesmysl",
+      "example": "He talks complete nonsense."
+    },
+    {
+      "en": "compete - competitor, competition, competitive",
+      "cs": "soutěžit - konkurent, soutěž, soutěživý",
+      "example": "It's a highly competitive market."
+    },
+    {
+      "en": "succeed - success, successful, unsuccessfully",
+      "cs": "uspět - úspěch, úspěšný, neúspěšně",
+      "example": "They tried unsuccessfully to sell it."
+    },
+    {
+      "en": "believe - belief, believable, unbelievably",
+      "cs": "věřit - víra, uvěřitelný, neuvěřitelně",
+      "example": "It was unbelievably cheap."
+    },
+    {
+      "en": "decide - decision, decisive, indecisive",
+      "cs": "rozhodnout - rozhodnutí, rozhodný, nerozhodný",
+      "example": "I'm hopelessly indecisive."
+    },
+    {
+      "en": "know - knowledge, knowledgeable, acknowledge",
+      "cs": "vědět - znalost, znalý, uznat",
+      "example": "The guide was very knowledgeable."
+    },
+    {
+      "en": "produce - product, productive, productivity",
+      "cs": "vyrábět - výrobek, produktivní, produktivita",
+      "example": "Productivity rose by a tenth."
+    },
+    {
+      "en": "vary - variety, various, variable, invariably",
+      "cs": "lišit se - rozmanitost, různý, proměnlivý, vždy",
+      "example": "He is invariably late."
+    },
+    {
+      "en": "deep - depth, deepen, deeply",
+      "cs": "hluboký - hloubka, prohloubit, hluboce",
+      "example": "The crisis has deepened."
+    },
+    {
+      "en": "poor - poverty, impoverished",
+      "cs": "chudý - chudoba, zbídačený",
+      "example": "Millions still live in poverty."
+    },
+    {
+      "en": "broad - breadth, broaden",
+      "cs": "široký - šíře, rozšířit",
+      "example": "Travel broadens the mind."
+    },
+    {
+      "en": "wide - width, widen, widespread",
+      "cs": "široký - šířka, rozšířit, rozšířený",
+      "example": "There is widespread support for the plan."
+    },
+    {
+      "en": "come - outcome, income, newcomer",
+      "cs": "přijít - výsledek, příjem, nováček",
+      "example": "Nobody could predict the outcome."
+    },
+    {
+      "en": "take - mistaken, intake, undertake",
+      "cs": "vzít - mylný, příjem (jídla), podniknout",
+      "example": "Cut down your salt intake."
+    }
+  ]
+}

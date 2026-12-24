@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-010",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Books for the ears",
+  "topic": "audiobooks",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Not so long ago, audiobooks were mainly [[1]] at people with impaired sight. Today they are one of the fastest-growing branches of publishing, [[2]] largely to the smartphone, which has turned every commuter into a potential listener. Purists sometimes argue that listening is a lazy [[3]] for reading, but research does not entirely [[4]] this out: for straightforward stories, comprehension appears to be much the same. Where listening does fall [[5]] is with dense, technical material, since it is harder to go back over a difficult passage.\n\nChoosing the right narrator is of [[6]] importance. A gifted reader can breathe life into a mediocre novel, [[7]] a dull one can ruin a masterpiece. It is hardly surprising, then, that well-known actors are now in great [[8]], with some recording as many as thirty titles a year.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "intended",
+        "B": "aimed",
+        "C": "designed",
+        "D": "meant"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "'Aimed at' is the only combination that works with 'at'. The others are followed by 'for'.",
+        "cs": "Jen 'aimed' se pojí s 'at'. 'Intended', 'designed' i 'meant' mají 'for'."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "thanks",
+        "B": "because",
+        "C": "depending",
+        "D": "according"
+      },
+      "answer": "A",
+      "type": "linking",
+      "explanation": {
+        "en": "'Thanks to' introduces a positive cause. 'Because' would need 'of', and 'according to' introduces a source of information.",
+        "cs": "'Thanks to' = díky. U 'because' by muselo být 'of'; 'according to' = podle."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "alternative",
+        "B": "equivalent",
+        "C": "option",
+        "D": "substitute"
+      },
+      "answer": "D",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "A 'substitute for' something replaces it. 'Alternative' and 'equivalent' are followed by 'to'.",
+        "cs": "'Substitute for' = náhrada za. 'Alternative' a 'equivalent' mají předložku 'to'."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "carry",
+        "B": "hold",
+        "C": "bear",
+        "D": "stand"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Bear something out' means to confirm that it is true. 'Carry out' means to perform a task.",
+        "cs": "'Bear sth out' = potvrdit. 'Carry out' = provést, 'stand out' = vynikat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "low",
+        "B": "under",
+        "C": "away",
+        "D": "short"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Fall short' means to fail to reach the standard needed. 'Fall away' means to decrease or disappear.",
+        "cs": "'Fall short' = nestačit, zaostat za očekáváním. Ostatní slova s 'fall' tento význam nemají."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "paramount",
+        "B": "heavy",
+        "C": "steep",
+        "D": "strict"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "en": "'Of paramount importance' is a formal collocation meaning 'more important than anything else'.",
+        "cs": "'Of paramount importance' = prvořadého významu. Hodí se i do formálního Writingu."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "despite",
+        "B": "whereas",
+        "C": "unless",
+        "D": "whereby"
+      },
+      "answer": "B",
+      "type": "linking",
+      "explanation": {
+        "en": "'Whereas' contrasts a gifted reader with a dull one. 'Despite' cannot be followed by subject + verb.",
+        "cs": "'Whereas' staví dvě věci do protikladu (= kdežto). Po 'despite' nemůže stát celá věta."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "request",
+        "B": "need",
+        "C": "demand",
+        "D": "popularity"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'In great demand' means wanted by many people. 'In great need' would mean the actors lacked something.",
+        "cs": "'In great demand' = velmi žádaný. 'In need' = v nouzi, to by význam obrátilo."
+      }
+    }
+  ]
+}

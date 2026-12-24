@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-13",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Writing toolkit: useful phrases",
+  "topic": "writing",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "It is often argued that...",
+      "cs": "často se tvrdí, že...",
+      "example": "It is often argued that exams are unfair."
+    },
+    {
+      "en": "There is no denying that...",
+      "cs": "nelze popřít, že...",
+      "example": "There is no denying that prices have risen."
+    },
+    {
+      "en": "On balance, ...",
+      "cs": "po zvážení všeho",
+      "example": "On balance, the benefits outweigh the costs."
+    },
+    {
+      "en": "to outweigh",
+      "cs": "převážit",
+      "example": "The advantages outweigh the disadvantages."
+    },
+    {
+      "en": "In addition to this, ...",
+      "cs": "kromě toho",
+      "example": "In addition to this, the scheme is cheap."
+    },
+    {
+      "en": "This is largely due to...",
+      "cs": "je to hlavně kvůli...",
+      "example": "This is largely due to poor planning."
+    },
+    {
+      "en": "The aim of this report is to...",
+      "cs": "cílem této zprávy je...",
+      "example": "The aim of this report is to assess the visit."
+    },
+    {
+      "en": "The majority of participants felt that...",
+      "cs": "většina účastníků měla pocit, že...",
+      "example": "The majority of participants felt that the week was too short."
+    },
+    {
+      "en": "I would strongly recommend + -ing",
+      "cs": "důrazně doporučuji",
+      "example": "I would strongly recommend extending the visit."
+    },
+    {
+      "en": "It would be advisable to...",
+      "cs": "bylo by vhodné...",
+      "example": "It would be advisable to book early."
+    },
+    {
+      "en": "With regard to...",
+      "cs": "pokud jde o...",
+      "example": "With regard to the food, opinions were mixed."
+    },
+    {
+      "en": "I am writing in response to...",
+      "cs": "píši v reakci na...",
+      "example": "I am writing in response to your article."
+    },
+    {
+      "en": "I look forward to hearing from you.",
+      "cs": "těším se na vaši odpověď",
+      "example": "I look forward to hearing from you."
+    },
+    {
+      "en": "What makes it stand out is...",
+      "cs": "vyniká tím, že...",
+      "example": "What makes it stand out is the music."
+    },
+    {
+      "en": "My only reservation is...",
+      "cs": "mou jedinou výhradou je...",
+      "example": "My only reservation is the price."
+    },
+    {
+      "en": "well worth a visit",
+      "cs": "rozhodně stojí za návštěvu",
+      "example": "The museum is well worth a visit."
+    }
+  ]
+}

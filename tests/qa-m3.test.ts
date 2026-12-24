@@ -58,9 +58,9 @@ describe('QA M3: Listening content', () => {
 });
 
 describe('QA M3: Writing and Speaking content', () => {
-  it('Writing: 4 Part 1 essays and Part 2 letter/proposal/report/review, all 220-260 words, ai-generated', () => {
-    expect(writingTasks.filter((t) => t.part === 1 && t.taskType === 'essay').length).toBe(4);
-    expect(writingTasks.filter((t) => t.part === 2).map((t) => t.taskType).sort()).toEqual(['letter', 'proposal', 'report', 'review']);
+  it('Writing: at least 4 Part 1 essays and Part 2 letter/proposal/report/review, all 220-260 words, ai-generated', () => {
+    expect(writingTasks.filter((t) => t.part === 1 && t.taskType === 'essay').length).toBeGreaterThanOrEqual(4);
+    expect(writingTasks.filter((t) => t.part === 2).map((t) => t.taskType)).toEqual(expect.arrayContaining(['letter', 'email', 'proposal', 'report', 'review']));
     for (const t of writingTasks) {
       expect([t.wordMin, t.wordMax], t.id).toEqual([220, 260]);
       expect(t.label, t.id).toBe('ai-generated');

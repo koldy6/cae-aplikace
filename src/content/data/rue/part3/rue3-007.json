@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-007",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Foxes in the city",
+  "topic": "urban wildlife",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Foxes were first recorded in British cities in the 1930s, and they have proved [[1]] good at urban life. Their success is largely due to their [[2]]: they will eat almost anything and sleep almost anywhere. Residents are divided. Some enjoy watching a wild animal from the kitchen window, while others complain about the [[3]] mess left when bins are knocked over.\n\nAttacks on people are [[4]] rare, and scientists see little [[5]] for removing foxes from cities. Attempts to do so in the past ended in [[6]], because empty territories were quickly occupied by [[7]]. Experts therefore recommend [[8]] foxes from gardens, for example by securing rubbish, rather than trying to get rid of them.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SURPRISE",
+      "answers": [
+        "surprisingly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb is needed before the adjective 'good': surprise - surprising - surprisingly.",
+        "cs": "Před přídavným jménem 'good' je potřeba příslovce: 'surprisingly'."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ADAPT",
+      "answers": [
+        "adaptability"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "After 'their' a noun is needed. 'Adaptability' is the quality; 'adaptation' is a process.",
+        "cs": "'Adaptability' = přizpůsobivost (vlastnost). 'Adaptation' = proces přizpůsobení, sem se nehodí."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SIGHT",
+      "answers": [
+        "unsightly"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "'Unsightly' means ugly to look at. The negative meaning fits 'complain'.",
+        "cs": "'Unsightly' = nevzhledný. Napovídá 'complain about'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "EXCEPT",
+      "answers": [
+        "exceptionally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "Except - exceptional - exceptionally: an adverb modifies 'rare'.",
+        "cs": "'Except' - 'exceptional' - 'exceptionally' (výjimečně). Dva kroky odvození."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "JUSTIFY",
+      "answers": [
+        "justification"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'Little' + uncountable noun: 'little justification for'.",
+        "cs": "'Justification for' = odůvodnění. Po 'little' je nepočitatelné podstatné jméno."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "FAIL",
+      "answers": [
+        "failure"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'End in failure' is a common collocation.",
+        "cs": "'End in failure' = skončit neúspěchem."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "NEW",
+      "answers": [
+        "newcomers"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "en": "'Newcomers' are people or animals that have recently arrived. The plural is needed.",
+        "cs": "'Newcomer' = nově příchozí. Je třeba množné číslo."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "COURAGE",
+      "answers": [
+        "discouraging"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "'Recommend' is followed by -ing, and the meaning is negative: discourage foxes from gardens.",
+        "cs": "Po 'recommend' je '-ing'; význam je záporný ('dis-'): odrazovat."
+      }
+    }
+  ]
+}

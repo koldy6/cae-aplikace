@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-003",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who moved to the countryside",
+  "topic": "moving from the city to the country",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "We had a lovely flat, right in the centre, and we could hear the neighbours' television through the wall. We could have moved to a quieter street. But the figures didn't work. For the price of two rooms in the city, we got a farmhouse with an orchard."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to tell you that it was about fresh air. It wasn't. I was dreading the winters, and they're not bad at all. What gets me is the driving. If you run out of milk, that's forty minutes in the car. I seem to live behind a steering wheel."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "My mother had a fall two years ago, and she wasn't going to leave the house that she was born in. So I came to her. It was meant to be for a month. I'd grown up here and couldn't wait to get away, so I expected to be bored to tears."
+        },
+        {
+          "speaker": "B",
+          "text": "What I hadn't expected was that everybody would know my business. I bought a bottle of champagne in the village shop, and by the evening three people had asked me what we were celebrating. They mean well, but I do find it hard."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a potter, and in town I was working in a cupboard, more or less. I'd had complaints about the dust, and I couldn't have a proper kiln. Here I've got a barn. I've got room to make things as big as I am."
+        },
+        {
+          "speaker": "A",
+          "text": "People ask if I miss the theatre and the restaurants. I never went! What I do miss, oddly, is being anonymous on a bus. And the internet is a nightmare. I sell my work online, and when it rains the connection simply gives up. I've had to upload photographs from the car park of the library."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "Our son was eight, and he had never climbed a tree. He'd developed a cough that wouldn't go away, and the doctor asked us how near we lived to the main road. We could see it from his bed. We put the flat up for sale that week."
+        },
+        {
+          "speaker": "B",
+          "text": "He's a different child now. I'm the one who struggles. I'd imagined long, peaceful nights. Well, nobody tells you about cows. Or church bells, or the birds that start at four in the morning. I haven't slept properly since we came."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd been a manager for twenty-two years, and I was good at it. One day I realised that I'd eaten lunch at my desk every day since Christmas, and it was June. I handed in my notice. I wanted fewer meetings, and time to notice what month it was."
+        },
+        {
+          "speaker": "A",
+          "text": "I've certainly got that. The village is beautiful, and I grow my own potatoes. But I'm on my own, and people here have known one another since they were at school. They're perfectly polite. In three years, though, only one of them has asked me in for a cup of tea."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker move to the countryside?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to protect a child's health",
+      "B": "to get away from noisy neighbours",
+      "C": "to have a slower pace of life",
+      "D": "to look after a relative",
+      "E": "to take up a new job",
+      "F": "to be able to afford a bigger home",
+      "G": "to have enough space for their work",
+      "H": "to return to a place they had always loved"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker find difficult about living there?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "the lack of cultural events",
+      "B": "the poor internet connection",
+      "C": "the cold winters",
+      "D": "the distance to shops and services",
+      "E": "the difficulty of making friends",
+      "F": "the lack of privacy",
+      "G": "the sounds of nature and the village",
+      "H": "the cost of repairs to the house"
+    }
+  },
+  "answers1": [
+    "F",
+    "D",
+    "G",
+    "A",
+    "C"
+  ],
+  "answers2": [
+    "D",
+    "F",
+    "B",
+    "G",
+    "E"
+  ],
+  "explanations1": [
+    {
+      "en": "'For the price of two rooms in the city, we got a farmhouse.' The neighbours' television was a problem, but they 'could have moved to a quieter street' (not B).",
+      "cs": "Rozhodly peníze: za cenu dvou pokojů dům se sadem. Hluk sousedů by vyřešila i jiná ulice, proto ne B."
+    },
+    {
+      "en": "His mother had a fall and would not leave her house, 'so I came to her'. He grew up there but 'couldn't wait to get away' (not H).",
+      "cs": "Přijel se postarat o matku. Rodný kraj rád neměl ('couldn't wait to get away'), takže H je past."
+    },
+    {
+      "en": "She is a potter who worked 'in a cupboard' and now has a barn with 'room to make things as big as I am'. It is the same job in a new place (not E).",
+      "cs": "Hrnčířka potřebovala prostor. Práci nezměnila, jen místo, proto ne E."
+    },
+    {
+      "en": "Their son had 'a cough that wouldn't go away' and lived close to a main road.",
+      "cs": "Šlo o zdraví syna: kašel a bydlení u hlavní silnice."
+    },
+    {
+      "en": "She wanted 'fewer meetings, and time to notice what month it was'. She left a job and did not take a new one (not E).",
+      "cs": "Chtěla zpomalit. Dala výpověď, ale do nového zaměstnání nenastoupila."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'What gets me is the driving': milk is forty minutes away. She was 'dreading the winters', but they are 'not bad at all' (not C).",
+      "cs": "Vadí jí dojíždění pro všechno. Zim se bála zbytečně, proto C neplatí."
+    },
+    {
+      "en": "He finds it hard 'that everybody would know my business'. He expected to be bored, but that is not his complaint.",
+      "cs": "'Know my business' = vědět o všem, co dělám. Jde o nedostatek soukromí."
+    },
+    {
+      "en": "'The internet is a nightmare': the connection fails when it rains. She never went to the theatre, so she does not miss it (not A).",
+      "cs": "Při dešti nefunguje internet. Divadlo nepostrádá, nikdy tam nechodila."
+    },
+    {
+      "en": "Cows, church bells and early birds stop him from sleeping: 'I haven't slept properly since we came.'",
+      "cs": "Budí ho krávy, zvony a ptáci. Čekal klidné noci."
+    },
+    {
+      "en": "People are polite, but in three years 'only one of them has asked me in for a cup of tea'.",
+      "cs": "Lidé jsou zdvořilí, ale nepustí ji mezi sebe: těžko se tam hledají přátelé."
+    }
+  ]
+}

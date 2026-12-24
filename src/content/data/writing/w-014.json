@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-014",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Making the college greener",
+  "topic": "environment at college",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "proposal",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nThe principal of your college has asked students to send in proposals for making the college more environmentally friendly. There is a small budget for one project.\n\nIn your proposal, you should describe the most serious environmental problem at the college, suggest one project, and explain how the project would benefit both the college and its students.\n\nWrite your proposal.",
+  "inputText": "From the principal: 'We have enough money for one good project, not for ten small ones. Tell me what the problem is, what you would do about it, and why it is worth doing.'",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Nadpis a krátké podnadpisy (Introduction, The current situation, Recommended project, Benefits, Conclusion).\n- Introduction: The aim of this proposal is to...\n- Současný stav: jeden konkrétní problém s příkladem (např. jednorázové kelímky, topení při otevřených oknech).\n- Projekt: co, kdo, za kolik zhruba, jak dlouho.\n- Přínosy: pro školu (úspory) i pro studenty (zkušenost, prostředí).\n- Styl: formální, doporučovací jazyk (I would strongly recommend + -ing, It is suggested that...)."
+}

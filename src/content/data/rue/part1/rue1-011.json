@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-011",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The mathematics of waiting",
+  "topic": "queues and psychology",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Few everyday experiences are as frustrating as standing in a queue, and businesses go to great [[1]] to make waiting bearable. Mathematicians have studied the problem for over a century, ever [[2]] a Danish engineer tried to work out how many telephone lines a small town needed. They have shown that a single line feeding several counters is fairer than separate ones, as nobody is [[3]] up behind one slow customer.\n\nPsychologists, [[4]], are more interested in how long a wait feels. When passengers at one airport complained about baggage delays, managers did not speed things up; they simply moved the arrival gates further away. Passengers now spent the time walking, and complaints all but [[5]]. The same [[6]] explains why there are mirrors beside so many lifts. People will [[7]] up with a long delay provided that they know the reason for it and are told roughly how long it will [[8]].",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "distances",
+        "B": "heights",
+        "C": "lengths",
+        "D": "depths"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Go to great lengths to do' means to try very hard. The other nouns of measurement are not used in this idiom.",
+        "cs": "'Go to great lengths to do sth' = vynaložit velké úsilí. Jiné rozměry se v idiomu nepoužívají."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "since",
+        "B": "when",
+        "C": "while",
+        "D": "after"
+      },
+      "answer": "A",
+      "type": "linking",
+      "explanation": {
+        "en": "'Ever since' means 'from that time until now' and fits the present perfect 'have studied'.",
+        "cs": "'Ever since' = od té doby, co. Napovídá předpřítomný čas 'have studied'."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "kept",
+        "B": "stopped",
+        "C": "pulled",
+        "D": "held"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Be held up' means to be delayed. 'Kept up' and 'pulled up' have different meanings.",
+        "cs": "'Be held up' = zdržet se. 'Keep up' = držet krok, 'pull up' = zastavit (auto)."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "moreover",
+        "B": "meanwhile",
+        "C": "otherwise",
+        "D": "therefore"
+      },
+      "answer": "B",
+      "type": "linking",
+      "explanation": {
+        "en": "'Meanwhile' moves to a different group and its different interest. 'Therefore' would present this as a result, which it is not.",
+        "cs": "'Meanwhile' tu převádí pozornost k jiné skupině (= zatímco psychologové...). Nejde o důsledek, proto ne 'therefore'."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "disappeared",
+        "B": "excluded",
+        "C": "missed",
+        "D": "removed"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'All but disappeared' means 'almost completely stopped'. 'Removed' and 'excluded' would need an object.",
+        "cs": "'All but' = téměř. 'Complaints all but disappeared' = stížnosti skoro ustaly. Ostatní slovesa potřebují předmět."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "motive",
+        "B": "condition",
+        "C": "principle",
+        "D": "element"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "A 'principle' is a general idea that explains how something works. A 'motive' is a person's reason for acting.",
+        "cs": "'Principle' = princip, který něco vysvětluje. 'Motive' = pohnutka člověka."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "come",
+        "B": "put",
+        "C": "get",
+        "D": "take"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Put up with' means to tolerate. 'Come up with' means to think of an idea.",
+        "cs": "'Put up with' = snášet. 'Come up with' = vymyslet, to je častá záměna."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "keep",
+        "B": "stay",
+        "C": "endure",
+        "D": "last"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'Last' is used for how much time something continues. 'Endure' is not used for ordinary delays.",
+        "cs": "'Last' = trvat. 'Endure' = přetrvat nebo snášet, na běžné zpoždění se nehodí."
+      }
+    }
+  ]
+}

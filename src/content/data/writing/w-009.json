@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-009",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Helping people to be more active",
+  "topic": "health and exercise",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has attended a panel discussion on how to encourage people to take more exercise. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which approach is likely to be more effective, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "Which approaches would encourage people to be more active?\n\nOpinions expressed during the discussion:\n'If the cycle paths were safe, I would never take the car.'\n'Children who enjoy sport at school keep it up as adults.'\n'People only change their habits when it saves them money.'",
+  "points": [
+    "town planning",
+    "school sport",
+    "financial rewards"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: proč je nedostatek pohybu problém; uveď dva přístupy, které porovnáš.\n- 2. odstavec: např. plánování měst - bezpečné stezky, pohyb jako součást dne (it becomes part of the daily routine).\n- 3. odstavec: např. sport ve škole - návyky od dětství, ale výsledek až po letech.\n- Závěr: rozhodni, co je účinnější a proč (the more effective of the two).\n- Jazyk: be likely to, have a lasting effect, provided that, whereas."
+}

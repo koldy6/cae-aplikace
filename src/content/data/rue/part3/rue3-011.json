@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-011",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Older than the pyramids",
+  "topic": "ancient trees",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "High in the mountains of California stands a pine tree that is nearly five thousand years old. Its exact [[1]] is kept secret for fear that visitors might damage it. Bristlecone pines grow [[2]] slowly, and it is the very [[3]] of their surroundings that protects them: few insects or rival plants can survive there. The dense wood is highly [[4]] to rot, and a trunk may remain standing for centuries after the tree's [[5]].\n\nFor scientists, these trees are [[6]] archives, since each ring reflects the [[7]] of a single year. What worries them now is that rising temperatures are helping other species to climb higher, while [[8]] droughts are weakening trees that have outlived whole civilisations.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "LOCATE",
+      "answers": [
+        "location"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'Its exact' needs a noun.",
+        "cs": "'Exact location' = přesná poloha."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "EXTREME",
+      "answers": [
+        "extremely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb modifies the adverb 'slowly'.",
+        "cs": "Příslovce 'slowly' rozvíjí jen další příslovce: 'extremely'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SEVERE",
+      "answers": [
+        "severity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'The very' + noun: severe - severity.",
+        "cs": "'The very severity' = právě ona drsnost. Koncovka '-ity'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "RESIST",
+      "answers": [
+        "resistant"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "en": "'Highly resistant to' describes the wood.",
+        "cs": "'Resistant to' = odolný vůči."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "DIE",
+      "answers": [
+        "death"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "After the possessive 'tree's' a noun is needed.",
+        "cs": "Po přivlastňovacím ''s' je podstatné jméno: 'death'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "VALUE",
+      "answers": [
+        "invaluable",
+        "valuable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "en": "'Invaluable' means extremely useful; it is not the opposite of 'valuable'.",
+        "cs": "Pozor: 'invaluable' = neocenitelný (velmi cenný), není to opak 'valuable'. Opakem je 'worthless'."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "RAIN",
+      "answers": [
+        "rainfall"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "en": "'Rainfall' is the amount of rain in a period.",
+        "cs": "'Rainfall' = množství srážek."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "PRECEDENT",
+      "answers": [
+        "unprecedented"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "'Unprecedented' means never having happened before.",
+        "cs": "'Unprecedented' = bezprecedentní, dosud nevídaný."
+      }
+    }
+  ]
+}

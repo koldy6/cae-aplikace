@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-004",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The office or the kitchen table?",
+  "topic": "remote working",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "Priya Raman, company founder",
+      "text": "When I closed our office four years ago, I was told that the business would fall apart. It has doubled in size. People get more done at home, and our figures leave no room for argument: without the journeys, the meetings and the interruptions, a task that used to fill a day is finished by lunchtime. I will not pretend that nothing has been lost. The jokes, the shared lunches, the sense of being on the same side: these do not travel well through a screen, and we have to work hard at them. It is new recruits who concern me most. I learned my trade by sitting next to someone who was good at it and listening to her telephone calls. I have not found a way to offer that online, and I am not sure that there is one. Still, I believe the change is permanent. Anyone who expects the old office week to return is waiting for a train on a line that has been closed."
+    },
+    {
+      "id": "B",
+      "heading": "Martin Kessler, economist",
+      "text": "Surveys in which employees report that they work better at home should be read with some caution; one might as well ask children whether they need less homework. The more careful studies suggest that output is roughly the same, and in creative work it may even fall. What nobody disputes is that the bonds between colleagues grow weaker when they rarely meet, and it is on such bonds that companies depend in difficult times. The young pay a further price. A trainee who never overhears an experienced colleague dealing with an angry client is missing half of his or her education. I expect a gradual return. Fashions in management come and go, and once unemployment rises and employers feel stronger, the empty desks will fill up again, whatever people are saying today."
+    },
+    {
+      "id": "C",
+      "heading": "Lucy Hartnell, psychologist",
+      "text": "My research follows six hundred workers in three countries, and the picture is more cheerful than the headlines suggest. Freed from noise and from the need to look busy, most of them concentrate for longer and produce more. Nor do they become strangers to one another. The groups I study have invented their own rituals, from Friday quizzes to walking meetings by phone, and many describe their team as closer than the one they had in the office, where they shared a corridor but never really talked. Beginners are a different matter. They hesitate to interrupt somebody they cannot see, and so small misunderstandings grow into large ones. Employers will have to bring them in more often than the rest. But I do not expect the majority to come back. Having organised their lives around school gates and evening classes, people will not give that up without a fight."
+    },
+    {
+      "id": "D",
+      "heading": "Owen Blake, trade union official",
+      "text": "My members were delighted to be sent home, and most would not go back for any money. They tell me that they get through more work, and I believe them, partly because so many are still answering messages at nine in the evening. That is what worries me. It is also harder to stand up for one another when you have never met, and I have seen how quickly people who work alone stop feeling that they belong to anything. I am less anxious than some about newcomers. The young people I deal with have made friends and learned skills online all their lives, and they ask questions in a chat window that they would never have dared to ask across a desk. As to the future, the buildings have been sold and the contracts rewritten. This is how we work now, and our job is to make it fair."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from the others about the effect of home working on how much people achieve?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B says that output is 'roughly the same' and 'may even fall'. A, C and D all believe that people get more done at home.",
+        "cs": "B: výkon je zhruba stejný nebo nižší. A ('get more done'), C ('produce more') i D ('get through more work') tvrdí opak."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer disagrees with Martin Kessler about relationships between colleagues who work from home?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B says the bonds 'grow weaker'. C says they do not 'become strangers' and that many teams are 'closer'. A and D also see a loss.",
+        "cs": "Podle B vztahy slábnou. C jediná tvrdí, že týmy jsou si často bližší."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer expresses a different view from the others on how well new employees learn when working remotely?",
+      "answer": "D",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "D is 'less anxious than some about newcomers', because they ask questions online that they would not ask across a desk. A, B and C all see a problem for beginners.",
+        "cs": "D se o nováčky nebojí. A, B i C v tom vidí problém."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares Lucy Hartnell's prediction about the future of office work, and also her view of how newcomers are affected?",
+      "answer": "A",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A says the change is 'permanent' and also worries about new recruits, like C. D agrees about the future but not about newcomers, and B expects a return to the office.",
+        "cs": "Musí platit obě podmínky. D souhlasí jen s budoucností, B jen s nováčky; A splňuje obojí."
+      }
+    }
+  ]
+}

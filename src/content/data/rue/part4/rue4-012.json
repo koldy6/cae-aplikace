@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-012",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: health and habits",
+  "topic": "health and daily life",
+  "difficulty": 2,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "The doctor said I should eat less sugar.",
+      "keyWord": "CUT",
+      "before": "The doctor advised me",
+      "after": "on sugar.",
+      "parts": [
+        {
+          "accepted": [
+            "to cut"
+          ]
+        },
+        {
+          "accepted": [
+            "cut down",
+            "cut back"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "to cut down",
+        "to cut back"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "Part 1: 'advise somebody to do'. Part 2: 'cut down on' means to reduce.",
+        "cs": "Část 1: 'advise sb to do'. Část 2: 'cut down / back on' = omezit."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "Lucas often checks his phone during meals.",
+      "keyWord": "HABIT",
+      "before": "Lucas is",
+      "after": "his phone during meals.",
+      "parts": [
+        {
+          "accepted": [
+            "in the habit"
+          ]
+        },
+        {
+          "accepted": [
+            "of checking"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "in the habit of checking"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: 'be in the habit'. Part 2: 'of' + -ing.",
+        "cs": "Část 1: 'in the habit'. Část 2: 'of checking' = má ve zvyku."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "I advise you to see a specialist.",
+      "keyWord": "WERE",
+      "before": "If",
+      "after": "see a specialist.",
+      "parts": [
+        {
+          "accepted": [
+            "i were you"
+          ]
+        },
+        {
+          "accepted": [
+            "i would",
+            "i'd"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "I were you I would",
+        "I were you I'd"
+      ],
+      "type": "conditional",
+      "explanation": {
+        "en": "Part 1: 'If I were you' gives advice. Part 2: the main clause needs 'would'.",
+        "cs": "Část 1: 'If I were you' = na tvém místě. Část 2: 'I would'."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "Dana sleeps four hours a night, but her brother sleeps eight.",
+      "keyWord": "TWICE",
+      "before": "Dana's brother sleeps",
+      "after": "Dana.",
+      "parts": [
+        {
+          "accepted": [
+            "twice as"
+          ]
+        },
+        {
+          "accepted": [
+            "long as",
+            "much as"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "twice as long as",
+        "twice as much as"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "en": "Part 1: 'twice as' multiplies. Part 2: the adverb + 'as', not 'than'.",
+        "cs": "Část 1: 'twice as'. Část 2: 'long as' – po násobku není 'than'."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "An optician tested Paul's eyes last week.",
+      "keyWord": "EYES",
+      "before": "Paul",
+      "after": "last week.",
+      "parts": [
+        {
+          "accepted": [
+            "had his eyes",
+            "got his eyes"
+          ]
+        },
+        {
+          "accepted": [
+            "eyes tested",
+            "eyes checked"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "had his eyes tested",
+        "got his eyes tested",
+        "had his eyes checked",
+        "got his eyes checked"
+      ],
+      "type": "causative",
+      "explanation": {
+        "en": "Part 1: 'had his eyes' begins the causative. Part 2: the participle 'tested' follows the object.",
+        "cs": "Část 1: 'had his eyes'. Část 2: 'tested' za předmětem – nechal si vyšetřit."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "Her health has improved a lot since the operation.",
+      "keyWord": "IMPROVEMENT",
+      "before": "There has been",
+      "after": "her health since the operation.",
+      "parts": [
+        {
+          "accepted": [
+            "a great",
+            "a big",
+            "a huge",
+            "a major",
+            "a significant",
+            "a considerable",
+            "a marked",
+            "a vast"
+          ]
+        },
+        {
+          "accepted": [
+            "improvement in"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "a great improvement in",
+        "a big improvement in",
+        "a huge improvement in",
+        "a major improvement in",
+        "a significant improvement in",
+        "a considerable improvement in",
+        "a marked improvement in",
+        "a vast improvement in"
+      ],
+      "type": "nominalisation",
+      "explanation": {
+        "en": "Part 1: 'a' + adjective replaces 'a lot'. Part 2: 'improvement in' something.",
+        "cs": "Část 1: 'a great' místo 'a lot'. Část 2: předložka 'in': 'improvement in'."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "g-12",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Articles and determiners",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Čeština členy nemá, proto jsou častou chybou ve Writingu i v Part 2.",
+  "points": [
+    {
+      "ruleCs": "Bez členu: obecné pojmy, množné číslo a nepočitatelná jména obecně.",
+      "examples": [
+        "Life is short.",
+        "Dogs are loyal animals.",
+        "Education is important."
+      ]
+    },
+    {
+      "ruleCs": "'The': konkrétní nebo jediná věc, určená dalším textem.",
+      "examples": [
+        "The life of an artist is not easy.",
+        "the environment, the government, the internet"
+      ]
+    },
+    {
+      "ruleCs": "'The' + přídavné jméno = skupina lidí.",
+      "examples": [
+        "The rich should pay more than the poor."
+      ]
+    },
+    {
+      "ruleCs": "'Few / little' = skoro žádné; 'a few / a little' = několik, trochu. 'Each / every' + jednotné číslo.",
+      "examples": [
+        "Few people know this.",
+        "I have a few ideas.",
+        "Every student has a locker."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The nature is beautiful here.",
+      "right": "Nature is beautiful here. / The countryside is beautiful here."
+    },
+    {
+      "wrong": "She is teacher.",
+      "right": "She is a teacher."
+    },
+    {
+      "wrong": "I have few friends, so I am never lonely.",
+      "right": "I have a few friends, so I am never lonely."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "___ unemployed need better support.",
+      "answer": "The",
+      "whyCs": "Skupina lidí: 'the' + přídavné jméno."
+    },
+    {
+      "question": "He gave me ___ useful advice.",
+      "answer": "some / (bez členu)",
+      "whyCs": "'Advice' je nepočitatelné, nikdy 'an advice'."
+    },
+    {
+      "question": "There is ___ point in waiting; nobody will come.",
+      "answer": "little / no",
+      "whyCs": "Záporný význam bez členu."
+    },
+    {
+      "question": "It was such ___ awful weather that we stayed in.",
+      "answer": "(nic)",
+      "whyCs": "'Weather' je nepočitatelné: 'such awful weather'."
+    }
+  ]
+}

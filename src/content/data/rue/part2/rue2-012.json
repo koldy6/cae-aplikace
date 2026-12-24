@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-012",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The summer of the Great Stink",
+  "topic": "history of London",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "In the summer of 1858, London smelt [[1]] terrible that Members of Parliament considered moving out of the city. The Thames had become an open sewer, and with temperatures well [[2]] 30 degrees, the smell was unbearable. At the time, most doctors believed that diseases [[3]] as cholera were spread by bad air [[4]] than by dirty water. They were wrong, but their mistake had a fortunate result: [[5]] order to get rid of the smell, the government paid for a huge network of underground sewers.\n\nThe engineer in charge, Joseph Bazalgette, is said to have worked out how wide the tunnels needed to be and then doubled the figure, on the grounds [[6]] nobody could predict the future. [[7]] he chosen the smaller size, the system would have been full long ago. More than 150 years [[8]], much of it is still in use.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "so"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'So' + adjective + 'that' expresses a result. 'Such' would need a noun.",
+        "cs": "'So terrible that' = tak hrozně, že. 'Such' by potřebovalo podstatné jméno."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "above",
+        "over"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'Well above' means much higher than.",
+        "cs": "'Well above' = vysoko nad. 'Well' zde zesiluje."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "such"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Such as' introduces an example.",
+        "cs": "'Such as' = jako například."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "rather"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "en": "'Rather than' means 'and not'.",
+        "cs": "'Rather than' = spíše než."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "in"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'In order to' expresses purpose.",
+        "cs": "'In order to' = aby, za účelem."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'On the grounds that' introduces a reason.",
+        "cs": "'On the grounds that' = z toho důvodu, že. Formální spojka vhodná i do Writingu."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "had"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "en": "'Had he chosen' replaces 'If he had chosen'.",
+        "cs": "Inverze místo 'if': 'Had he chosen' = kdyby byl zvolil."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "later",
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'150 years later' or '150 years on' looks at the time that has passed since then.",
+        "cs": "'150 years later / on' = o 150 let později."
+      }
+    }
+  ]
+}

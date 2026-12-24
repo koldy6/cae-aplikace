@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-012",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "In other people's words",
+  "topic": "ghostwriting",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Many best-selling celebrity [[1]] were not written by the person on the cover. They are the work of ghostwriters, whose [[2]] is often mentioned only in small print, if at all. The job requires an [[3]] mix of skills. Ghostwriters must win a stranger's trust, ask [[4]] questions and then reproduce another person's voice so [[5]] that not even close friends notice.\n\nDeadlines can be [[6]], and there is little public [[7]] for a job well done. The pay, on the other hand, may be generous, and many ghostwriters say that what they value most is the [[8]] to move from one life to another.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "BIOGRAPHY",
+      "answers": [
+        "autobiographies"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "A book that a person claims to have written about their own life is an 'autobiography'. The verb 'were' needs a plural.",
+        "cs": "'Autobiography' = vlastní životopis. 'Were' vyžaduje množné číslo '-ies'."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "INVOLVE",
+      "answers": [
+        "involvement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'Whose' + noun: involvement.",
+        "cs": "'Involvement' = zapojení, účast."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "USUAL",
+      "answers": [
+        "unusual"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "The article 'an' shows that the word begins with a vowel sound: unusual.",
+        "cs": "Člen 'an' napovídá, že slovo začíná samohláskou: 'unusual'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SENSE",
+      "answers": [
+        "sensitive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "en": "'Sensitive questions' need tact. 'Sensible' means reasonable.",
+        "cs": "'Sensitive questions' = choulostivé otázky. 'Sensible' = rozumný (častá záměna)."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CONVINCE",
+      "answers": [
+        "convincingly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb describes how they 'reproduce' the voice.",
+        "cs": "Sloveso 'reproduce' rozvíjí příslovce: 'convincingly' = přesvědčivě."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "REASON",
+      "answers": [
+        "unreasonable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "The context is negative ('little recognition' follows): reason - reasonable - unreasonable.",
+        "cs": "Předpona i přípona: 'un-reason-able' = nepřiměřený."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "RECOGNISE",
+      "answers": [
+        "recognition"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'Little public' needs an uncountable noun.",
+        "cs": "'Recognition' = uznání."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FREE",
+      "answers": [
+        "freedom"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'The' + noun + 'to move': freedom.",
+        "cs": "'Freedom to do' = svoboda něco dělat."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-006",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The piano in the hallway",
+  "topic": "fiction: a family story",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "The piano arrived on a Tuesday, which my mother later said was typical of my uncle Frank, since Tuesday was the one day of the week when nobody could possibly be at home to receive it. I was, as it happened. I was eleven and had a cold that I had been encouraging since Sunday night.\n\nTwo men carried it as far as the hallway, and there it stopped. It would not go round the corner into the living room. They tried it upright and they tried it at an angle; they took off the front door and then, with a politeness that was beginning to wear thin, they asked me whether there was a grown-up they could speak to. I said there would be one at half past five. They looked at each other. Then they looked at the piano, put the door back on its hinges and left, and I heard the van start before I had thought of anything to say.\n\nSo we lived with it there. To reach the kitchen you had to turn sideways and breathe in. My father, who was a large man, took to going round by the garden, even in the rain. Visitors were told that it was a temporary arrangement, and my mother went on using that expression, with the same bright smile, for nine years.\n\nThere was a letter from Frank, of course. It came a week after the piano and explained that he was going abroad for a while, that the instrument had belonged to a lady in Vienna and that he knew we would take care of it. He did not say who the lady was. My father read this aloud at supper in a voice with no expression in it, folded the page and remarked that it was a pity Frank could not have left us something smaller, such as the money he owed. 'He means well,' my mother said. She always said it, and she always said it to the window.\n\nNobody in the house could play. It was understood, without anything being said, that I would learn, and on Thursdays I was sent across the road to Miss Abbott, who smelled of peppermint and counted aloud in a way that suggested I was doing it on purpose. I was not gifted. But the hallway had a stone floor and a high ceiling, and even my scales came back to me rounder and grander than I had sent them out. I began to play in the evenings with the lights off. I told myself that it was to improve my memory.\n\nOne night, when I was perhaps fourteen, I stopped in the middle of a piece because I had forgotten how it went on, and in the silence I heard someone breathing. My father was sitting on the stairs above me in the dark. He had his coat on; he must have come in by the front for once and then not liked to push past. I do not know how long he had been there. I waited for him to say something about the hour, or the electricity I was at least not using. 'It's the next bit I like,' he said.\n\nI couldn't remember the next bit. I made something up, and it was dreadful, and he sat and listened to the end of it. Then he said good night and went up, and in the morning he walked round by the garden as usual.\n\nWhen the house was sold, the new people asked whether the piano was included. The agent said that he supposed it would have to be. I was twenty by then and had come home to help with the boxes. I turned sideways, breathed in and went through to the kitchen, where my mother was wrapping cups in newspaper, and I told her what they had said. She laughed until she had to sit down. My father had gone outside. I could see him through the window, standing in the wet grass with his back to us, looking up at the house as if somebody inside it had just stopped playing.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What do we understand about the narrator on the day the piano arrived?",
+      "options": {
+        "A": "He or she had been told to wait for the delivery.",
+        "B": "He or she was not as ill as the family believed.",
+        "C": "He or she had been looking forward to the piano.",
+        "D": "He or she was afraid of being left alone."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'A cold that I had been encouraging since Sunday night' implies that the child exaggerated the illness to stay at home. Nobody expected the delivery, so A is wrong.",
+        "cs": "'A cold I had been encouraging' = rýma, kterou jsem si pěstoval(a), tedy předstírání nemoci. Doručení nikdo nečekal."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How did the delivery men feel by the end of their visit?",
+      "options": {
+        "A": "guilty about damaging the door",
+        "B": "amused by the unusual situation",
+        "C": "sorry for the child in the house",
+        "D": "keen to escape from the problem"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "Their politeness 'was beginning to wear thin' and they left so quickly that the van started before the narrator could speak. The door was put back, so there is no sign of damage (A).",
+        "cs": "Trpělivost jim docházela ('wear thin') a rychle odjeli. Dveře vrátili na místo, takže o poškození nejde."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the detail 'she always said it to the window' suggest about the mother?",
+      "options": {
+        "A": "She did not fully believe what she was saying.",
+        "B": "She was not interested in the conversation.",
+        "C": "She was hoping that Frank would return soon.",
+        "D": "She wanted to avoid upsetting the narrator."
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "Looking away while repeating 'He means well' suggests she cannot say it with conviction to her husband's face. Nothing suggests she expects Frank back (C).",
+        "cs": "Dívá se stranou, když bratra omlouvá, protože tomu sama úplně nevěří. Je to typická otázka na nepřímou charakteristiku."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why did the narrator play in the dark?",
+      "options": {
+        "A": "because the family wanted to save electricity",
+        "B": "because it helped with learning pieces by heart",
+        "C": "because of the pleasure that the sound gave",
+        "D": "because of embarrassment about making mistakes"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "The hallway made even scales sound 'rounder and grander'. 'I told myself that it was to improve my memory' shows that B was only an excuse.",
+        "cs": "Chodba dávala hře krásný zvuk. 'I told myself that...' signalizuje výmluvu, proto je B past."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the father's behaviour on the stairs reveal?",
+      "options": {
+        "A": "He was annoyed that his way was blocked.",
+        "B": "He enjoyed the music more than he usually showed.",
+        "C": "He wanted to test how well the narrator could play.",
+        "D": "He was worried about the narrator staying up late."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "He had been listening in silence and says 'It's the next bit I like', so he knows the piece. The narrator expected a complaint about the hour, but it never came (D).",
+        "cs": "Věta 'It's the next bit I like' prozrazuje, že skladbu zná a poslouchá pravidelně. Výtka kvůli pozdní hodině nepřišla."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What impression does the final paragraph give of the family and the piano?",
+      "options": {
+        "A": "They were relieved to be rid of it at last.",
+        "B": "They regretted that they had never moved it.",
+        "C": "They thought the new owners had been foolish.",
+        "D": "They had become more attached to it than they admitted."
+      },
+      "answer": "D",
+      "type": "gist",
+      "explanation": {
+        "en": "The narrator still turns sideways out of habit, the mother laughs until she must sit down, and the father looks at the house 'as if somebody inside it had just stopped playing'. The tone is tender, not relieved (A).",
+        "cs": "Závěr je dojemný: otec stojí v trávě, jako by někdo právě dohrál. Náklonnost ke klavíru nikdo nevysloví nahlas."
+      }
+    }
+  ]
+}

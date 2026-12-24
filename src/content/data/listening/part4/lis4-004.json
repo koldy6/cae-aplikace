@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-004",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who learned a skill from a video",
+  "topic": "learning from online videos",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "The tap in the kitchen had been dripping since Easter, and I'd rung three plumbers. Two never came, and the third wanted a hundred and fifty pounds just to look at it. So one Sunday I sat down with my tablet and thought, how hard can it be?"
+        },
+        {
+          "speaker": "B",
+          "text": "It wasn't hard, as it happens. My advice, though, is to watch the whole thing first. I took everything apart as I went along, and only in the last minute did he mention that you ought to turn the water off. I had to buy a new carpet."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "My daughter's getting married to a man from Buenos Aires, and there's going to be a tango. I'm her father's ex-wife, I'm sixty, and I wasn't going to sit in the corner looking sad. There aren't any classes near us, so I cleared the furniture."
+        },
+        {
+          "speaker": "A",
+          "text": "It's gone quite well, but I'd say you do need another person in the room. For three weeks I thought I was marvellous. Then my neighbour watched me and said, why are you holding your breath? You can't see yourself, you see. A video can't tell you."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd been off work with a broken leg for six weeks, and I'd watched every series there was. I was going slightly mad. So I started folding paper. Just cranes at first. My wife came home and there were two hundred of them."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm quite good now. I've been asked to teach a class, which is funny, because I've never had one. What I'd tell people is, don't buy anything. There are whole kits, special paper, special tools. I learned with old bus tickets. See if you like it first."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "I've been a hairdresser for nine years, and clients had started to ask for a kind of braid that I'd never been taught. I'd been sending them to a salon across town. My boss wasn't pleased, and I can't say I blamed her."
+        },
+        {
+          "speaker": "A",
+          "text": "I learned it in a fortnight, at night, on my poor sister. You have to be careful whom you follow, that's all. The most popular video had four million views, and it was wrong. It damages the hair. I'd check whether the person actually does it for a living."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "My grandfather used to make a kind of bread with potatoes in it. Nobody had written down how. Then I found a film of an old man, in the next village to his, making exactly that. He even used the same words for things. I watched it with my mother, and neither of us could speak."
+        },
+        {
+          "speaker": "B",
+          "text": "The first ten loaves went to the ducks. That's what I would say to anybody. In the film it takes six minutes, and he's been doing it for seventy years. Don't expect it to work quickly. The eleventh one was perfect."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker decide to learn the skill?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to impress a new partner",
+      "B": "to pass the time while they were unable to work",
+      "C": "to avoid losing customers",
+      "D": "to save money on a repair",
+      "E": "to take part in a family celebration",
+      "F": "to earn some extra income",
+      "G": "to keep a family tradition alive",
+      "H": "to win a bet with a friend"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What advice does each speaker give about learning from videos?",
+    "type": "advice-recommendation",
+    "options": {
+      "A": "choose the shortest video available",
+      "B": "make sure that the teacher is really an expert",
+      "C": "do not spend money on equipment at the beginning",
+      "D": "practise at the same time every day",
+      "E": "ask somebody to watch you",
+      "F": "take notes while you are watching",
+      "G": "be patient and expect to fail at first",
+      "H": "watch the video to the end before you start"
+    }
+  },
+  "answers1": [
+    "D",
+    "E",
+    "B",
+    "C",
+    "G"
+  ],
+  "answers2": [
+    "H",
+    "E",
+    "C",
+    "B",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "The plumber wanted 'a hundred and fifty pounds just to look at it', so he did the job himself.",
+      "cs": "Instalatér byl drahý, tak kohoutek opravil sám."
+    },
+    {
+      "en": "Her daughter's wedding will include a tango, and she did not want to 'sit in the corner'. The man from Buenos Aires is her daughter's partner, not hers (not A).",
+      "cs": "Chtěla tančit na dceřině svatbě. Nový partner patří dceři, proto ne A."
+    },
+    {
+      "en": "He was 'off work with a broken leg' and 'going slightly mad'. The class he may teach came later (not F).",
+      "cs": "Se zlomenou nohou se nudil. Nabídka učit kurz přišla až potom, nebyla důvodem."
+    },
+    {
+      "en": "Clients wanted a braid she could not do, and she had been 'sending them to a salon across town'.",
+      "cs": "Klientky musela posílat jinam, takže o ně přicházela."
+    },
+    {
+      "en": "He wanted to make his grandfather's bread, which nobody 'had written down'.",
+      "cs": "Chtěl zachovat dědův chléb, na který neexistoval recept."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'Watch the whole thing first': the most important instruction came 'only in the last minute'.",
+      "cs": "Nejdřív se podívat na celé video. Pokyn zavřít vodu zazněl až na konci."
+    },
+    {
+      "en": "'You do need another person in the room', because 'you can't see yourself'.",
+      "cs": "Je potřeba někdo, kdo vás sleduje: sami chyby nevidíte."
+    },
+    {
+      "en": "'Don't buy anything... See if you like it first.' He used old bus tickets.",
+      "cs": "Zpočátku nekupovat vybavení, on začínal se starými jízdenkami."
+    },
+    {
+      "en": "'I'd check whether the person actually does it for a living.' The most popular video was wrong.",
+      "cs": "'Do sth for a living' = živit se tím. Počet zhlédnutí nic nezaručuje."
+    },
+    {
+      "en": "The first ten loaves 'went to the ducks': 'Don't expect it to work quickly.' The film is short, but he does not recommend short videos (not A).",
+      "cs": "Trpělivost: prvních deset pokusů se nepovedlo. Délka filmu je jen kontrast k sedmdesáti letům praxe."
+    }
+  ]
+}

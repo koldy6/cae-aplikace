@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "v-11",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "False friends and confusing pairs",
+  "topic": "common mistakes",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "actually",
+      "cs": "ve skutečnosti (ne: aktuálně = currently)",
+      "example": "Actually, I've never been there."
+    },
+    {
+      "en": "eventually",
+      "cs": "nakonec (ne: eventuálně = possibly)",
+      "example": "Eventually, we found the hotel."
+    },
+    {
+      "en": "sympathetic",
+      "cs": "soucitný (ne: sympatický = nice, likeable)",
+      "example": "The nurse was very sympathetic."
+    },
+    {
+      "en": "sensible",
+      "cs": "rozumný (ne: senzibilní = sensitive)",
+      "example": "That's a sensible decision."
+    },
+    {
+      "en": "chef",
+      "cs": "šéfkuchař (ne: šéf = boss)",
+      "example": "The chef recommends the fish."
+    },
+    {
+      "en": "gymnasium",
+      "cs": "tělocvična (ne: gymnázium = grammar school)",
+      "example": "The gymnasium is closed for repairs."
+    },
+    {
+      "en": "fabric",
+      "cs": "látka (ne: fabrika = factory)",
+      "example": "The dress is made of light fabric."
+    },
+    {
+      "en": "preservative",
+      "cs": "konzervant (ne: prezervativ = condom)",
+      "example": "This jam contains no preservatives."
+    },
+    {
+      "en": "to realise",
+      "cs": "uvědomit si (ne: realizovat = carry out)",
+      "example": "I didn't realise how late it was."
+    },
+    {
+      "en": "to control",
+      "cs": "ovládat, řídit (ne: kontrolovat = check)",
+      "example": "The computer controls the temperature."
+    },
+    {
+      "en": "economic / economical",
+      "cs": "ekonomický / úsporný",
+      "example": "An economic crisis; an economical car."
+    },
+    {
+      "en": "historic / historical",
+      "cs": "historicky významný / týkající se historie",
+      "example": "A historic moment; a historical novel."
+    },
+    {
+      "en": "affect / effect",
+      "cs": "ovlivnit / účinek",
+      "example": "Stress affects sleep; it has an effect on sleep."
+    },
+    {
+      "en": "rise / raise",
+      "cs": "stoupat / zvednout",
+      "example": "Prices rise; shops raise prices."
+    },
+    {
+      "en": "lie / lay",
+      "cs": "ležet / položit",
+      "example": "She lay in bed; he laid the table."
+    },
+    {
+      "en": "advice / advise",
+      "cs": "rada / radit",
+      "example": "He gave me advice; he advised me to wait."
+    },
+    {
+      "en": "lend / borrow",
+      "cs": "půjčit (komu) / půjčit si",
+      "example": "Can you lend me a pen? Can I borrow a pen?"
+    },
+    {
+      "en": "remind / remember",
+      "cs": "připomenout / pamatovat si",
+      "example": "Remind me to call her; I remember her well."
+    }
+  ]
+}

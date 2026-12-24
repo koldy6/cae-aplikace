@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-009",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The record that refused to die",
+  "topic": "music industry",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When compact discs arrived in the 1980s, the [[1]] of the vinyl record seemed certain. Yet sales have been rising for years, to the [[2]] of an industry that had closed most of its factories. The sound is often said to be warmer, but the [[3]] goes beyond that. In an age when almost any song is [[4]] available, there is something [[5]] about placing a needle on a record and listening to a whole album. The sleeve matters too: serious [[6]] will pay hundreds for a rare one.\n\nNot everyone is convinced. Being made of plastic, records are [[7]] questionable, and small bands complain that long delays at the few remaining factories make it [[8]] to release their music on time.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "APPEAR",
+      "answers": [
+        "disappearance"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "A noun with a negative meaning is needed: disappear - disappearance.",
+        "cs": "'Disappearance' = zmizení. Potřebujete předponu i příponu."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ASTONISH",
+      "answers": [
+        "astonishment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'To the astonishment of' is a fixed pattern with a noun.",
+        "cs": "'To the astonishment of sb' = k úžasu někoho."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "ATTRACT",
+      "answers": [
+        "attraction",
+        "attractiveness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'The' + noun: the attraction of vinyl goes beyond the sound.",
+        "cs": "Po 'the' následuje podstatné jméno: 'attraction' = přitažlivost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "INSTANT",
+      "answers": [
+        "instantly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb modifies 'available'.",
+        "cs": "'Instantly available' = okamžitě dostupný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SATISFY",
+      "answers": [
+        "satisfying"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "en": "'Something' + adjective: 'satisfying' describes the action; 'satisfied' would describe a person.",
+        "cs": "'Satisfying' = uspokojující (činnost). 'Satisfied' = spokojený (člověk)."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "COLLECT",
+      "answers": [
+        "collectors"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "The people who pay are 'collectors'; the plural is needed.",
+        "cs": "Osoba = 'collector'; bez členu musí být množné číslo."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ENVIRONMENT",
+      "answers": [
+        "environmentally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb modifies 'questionable': environment - environmental - environmentally.",
+        "cs": "'Environmentally questionable' = ekologicky sporný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "POSSIBLE",
+      "answers": [
+        "impossible"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "Long delays are a problem, so the negative form is needed.",
+        "cs": "Smysl je záporný (zpoždění), proto 'im-': 'impossible'."
+      }
+    }
+  ]
+}

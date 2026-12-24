@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-014",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: a final challenge",
+  "topic": "mixed grammar",
+  "difficulty": 3,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "If you had told me earlier, I would have helped.",
+      "keyWord": "HAD",
+      "before": "",
+      "after": "me earlier, I would have helped.",
+      "parts": [
+        {
+          "accepted": [
+            "had you"
+          ]
+        },
+        {
+          "accepted": [
+            "told"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "had you told"
+      ],
+      "type": "conditional",
+      "explanation": {
+        "en": "Part 1: the inversion 'Had you' replaces 'If you had'. Part 2: the participle 'told'.",
+        "cs": "Část 1: 'Had you' místo 'If you had'. Část 2: příčestí 'told'."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "Everyone in the village respects the old doctor.",
+      "keyWord": "LOOKED",
+      "before": "The old doctor",
+      "after": "everyone in the village.",
+      "parts": [
+        {
+          "accepted": [
+            "is looked"
+          ]
+        },
+        {
+          "accepted": [
+            "up to by"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "is looked up to by"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "Part 1: the passive 'is looked'. Part 2: 'look up to' means 'respect'; both particles stay, and 'by' introduces the people.",
+        "cs": "Část 1: trpný rod 'is looked'. Část 2: 'up to by' – obě částice zůstávají a přidá se 'by'."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "The twins are so alike that I can't distinguish them.",
+      "keyWord": "TELL",
+      "before": "The twins are so alike that I can't",
+      "after": "them.",
+      "parts": [
+        {
+          "accepted": [
+            "tell the difference"
+          ]
+        },
+        {
+          "accepted": [
+            "difference between"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "tell the difference between"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: 'tell' is the verb used with 'the difference'. Part 2: the preposition is 'between'.",
+        "cs": "Část 1: 'tell the difference' = rozeznat. Část 2: 'between'."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "You should start thinking about your future.",
+      "keyWord": "TIME",
+      "before": "It's high",
+      "after": "thinking about your future.",
+      "parts": [
+        {
+          "accepted": [
+            "time you"
+          ]
+        },
+        {
+          "accepted": [
+            "started",
+            "began"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "time you started",
+        "time you began"
+      ],
+      "type": "wish-regret",
+      "explanation": {
+        "en": "Part 1: 'It's high time' + subject. Part 2: the past simple is used, but the meaning is present.",
+        "cs": "Část 1: 'It's high time you'. Část 2: minulý čas 'started', význam je přítomný."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "'I didn't take the money,' said the assistant.",
+      "keyWord": "DENIED",
+      "before": "The assistant",
+      "after": "the money.",
+      "parts": [
+        {
+          "accepted": [
+            "denied having"
+          ]
+        },
+        {
+          "accepted": [
+            "taken",
+            "stolen"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "denied having taken",
+        "denied having stolen"
+      ],
+      "type": "reported-speech",
+      "explanation": {
+        "en": "Part 1: 'deny' is followed by -ing; 'having' shows that the action was earlier. Part 2: the participle 'taken'. The shorter 'denied taking' has only two words, so it does not fit the 3-6 word limit.",
+        "cs": "Část 1: 'deny' + '-ing' ('having'). Část 2: 'taken'. Kratší 'denied taking' má jen 2 slova, limit je 3–6."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "I don't intend to sell this house.",
+      "keyWord": "INTENTION",
+      "before": "I have",
+      "after": "this house.",
+      "parts": [
+        {
+          "accepted": [
+            "no intention"
+          ]
+        },
+        {
+          "accepted": [
+            "of selling"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "no intention of selling"
+      ],
+      "type": "nominalisation",
+      "explanation": {
+        "en": "Part 1: 'have no intention'. Part 2: 'of' + -ing.",
+        "cs": "Část 1: 'no intention'. Část 2: 'of selling' – ne infinitiv."
+      }
+    }
+  ]
+}

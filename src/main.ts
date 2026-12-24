@@ -8,6 +8,7 @@ import { homeScreen, partScreen, settingsScreen } from './screens/home';
 import { progressScreen, retryScreen, weakScreen } from './screens/progress';
 import { writingListScreen, writingScreen } from './screens/writing';
 import { speakingListScreen, speakingSetScreen } from './screens/speaking';
+import { studyListScreen, studyScreen } from './screens/study';
 import { mockScreen } from './screens/mock';
 import { reviewScreen } from './screens/review';
 import { footer } from './ui/components';
@@ -28,6 +29,7 @@ store.onMemoryMode(showBanner);
 
 const nav = h('nav', { class: 'site-nav', 'aria-label': 'Hlavní' },
   h('a', { href: '#/', 'data-path': '/' }, 'Domů'),
+  h('a', { href: '#/study', 'data-path': '/study' }, 'Učivo'),
   h('a', { href: '#/writing', 'data-path': '/writing' }, 'Writing'),
   h('a', { href: '#/speaking', 'data-path': '/speaking' }, 'Speaking'),
   h('a', { href: '#/mock', 'data-path': '/mock' }, 'Mini mock'),
@@ -48,6 +50,8 @@ const routes: Route[] = [
   { pattern: /^\/writing\/([\w-]+)$/, render: ([id]) => writingScreen(store, id ?? '') },
   { pattern: /^\/speaking$/, render: () => speakingListScreen(store) },
   { pattern: /^\/speaking\/([\w-]+)$/, render: ([id]) => speakingSetScreen(store, id ?? '') },
+  { pattern: /^\/study$/, render: () => studyListScreen() },
+  { pattern: /^\/study\/([\w-]+)$/, render: ([id]) => studyScreen(id ?? '') },
   { pattern: /^\/progress$/, render: () => progressScreen(store) },
   { pattern: /^\/weak$/, render: () => weakScreen(store) },
   { pattern: /^\/retry$/, render: () => retryScreen(store) },

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-008",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Rubbish in orbit",
+  "topic": "space technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The space around our planet is becoming [[1]] crowded. Along with working satellites, there are millions of fragments left over from old missions, most of them too small to be tracked with any [[2]]. Even a flake of paint can cause [[3]] damage when it is travelling at 28,000 kilometres an hour. Engineers fear a chain reaction in which each [[4]] creates more debris, eventually making some orbits [[5]].\n\nSeveral [[6]] have been proposed, including nets, harpoons and lasers, although none has yet proved [[7]] attractive to private companies. International [[8]] on who should pay for the clean-up seems as far away as ever.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "INCREASE",
+      "answers": [
+        "increasingly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb modifies 'crowded': increase - increasing - increasingly.",
+        "cs": "'Increasingly crowded' = stále přeplněnější."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ACCURATE",
+      "answers": [
+        "accuracy"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'With any' needs a noun. The ending changes from -ate to -acy.",
+        "cs": "'Accurate' - 'accuracy' (přesnost). Stejně tvoří 'private' - 'privacy'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CONSIDER",
+      "answers": [
+        "considerable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "en": "'Considerable' means large. 'Considerate' means kind to others.",
+        "cs": "'Considerable' = značný. Pozor na 'considerate' = ohleduplný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "COLLIDE",
+      "answers": [
+        "collision"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "The noun from 'collide' is 'collision', with a spelling change.",
+        "cs": "'Collide' - 'collision', podobně 'decide' - 'decision'."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "USE",
+      "answers": [
+        "unusable",
+        "useless"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "'Unusable' means that something can no longer be used; 'useless' is also possible.",
+        "cs": "'Unusable' = nepoužitelný. Uznává se i 'useless'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "SOLVE",
+      "answers": [
+        "solutions"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'Several' needs a plural noun: solutions.",
+        "cs": "Po 'several' musí být množné číslo: 'solutions'."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ECONOMY",
+      "answers": [
+        "economically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "en": "An adverb modifies 'attractive': economy - economic - economically.",
+        "cs": "'Economically attractive' = ekonomicky zajímavý. Koncovka '-ically'."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "AGREE",
+      "answers": [
+        "agreement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'International' describes a noun, and 'seems' shows it is singular.",
+        "cs": "'Agreement on' = shoda na. Jednotné číslo podle 'seems'."
+      }
+    }
+  ]
+}

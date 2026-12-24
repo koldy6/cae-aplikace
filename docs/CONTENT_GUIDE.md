@@ -219,6 +219,10 @@ Forbidden in any `ai-generated` set and in UI text about AI items (SPEC §7):
 
 For `content.test.ts` (T04): ARCHITECTURE §5.5 checks "official Cambridge question", "real exam" and "authentic exam" in all strings. Suggested addition: also reject "official", "authentic" and "past paper" in `title`, `topic` and label fields only. Exam texts may use these words naturally (e.g. "an authentic recipe"), so do not ban them in `text`.
 
+## Study topics (`data/study`)
+- `kind: grammar`: Czech intro and rules, English examples, wrong/right pairs, quiz with a hidden answer and a Czech reason.
+- `kind: vocab`: English, Czech, one English example per word. Read-only: no scoring, not counted in progress or weak areas.
+
 ## 8. Reviewer checklist (per set)
 - Format matches SPEC §4 and §7 (counts, options, word limits).
 - Exactly one defensible key; alternatives listed for open answers.

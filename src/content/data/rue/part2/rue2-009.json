@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-009",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Taking the plunge",
+  "topic": "cold-water swimming",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Until recently, anyone who went swimming outdoors in January would have [[1]] considered slightly mad. These days, lakes and harbours are busy all year [[2]], and enthusiasts claim that cold water does wonders [[3]] their mental health. There is some evidence to back this [[4]]. Immersion in cold water causes the body to release adrenaline, [[5]] may explain the sense of well-being that many swimmers describe.\n\nExperts nevertheless urge caution. The sudden shock can leave you gasping [[6]] breath, and [[7]] matter how fit you are, your muscles will start to weaken within minutes. The safest approach is to enter slowly, never swim on your [[8]] and get dressed as soon as you come out.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "been"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "en": "'Would have been considered' is a passive with a modal perfect.",
+        "cs": "Trpný rod: 'would have been' + příčestí = byl by považován."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "round",
+        "around",
+        "long"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'All year round' means during the whole year.",
+        "cs": "'All year round' = po celý rok."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'Do wonders for' means to have a very good effect on.",
+        "cs": "'Do wonders for sth' = dělat s něčím zázraky."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Back something up' means to support a claim with evidence.",
+        "cs": "'Back sth up' = podložit, podpořit (tvrzení důkazem)."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "en": "'Which' refers to the whole previous clause. 'That' is not possible after the comma.",
+        "cs": "'Which' za čárkou odkazuje na celou předchozí větu (= což). 'That' tu být nemůže."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'Gasp for breath' means to breathe with difficulty.",
+        "cs": "'Gasp for breath' = lapat po dechu."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "no"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'No matter how' + adjective means 'however'.",
+        "cs": "'No matter how fit' = bez ohledu na to, jak."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "own"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'On your own' means alone. 'By yourself' has the same meaning but a different structure.",
+        "cs": "'On your own' = sám. Stejný význam má 'by yourself'."
+      }
+    }
+  ]
+}

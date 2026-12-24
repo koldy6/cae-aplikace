@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-008",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Working under pressure",
+  "topic": "work and stress",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "What is your favourite time of the year, and why?",
+      "Do you enjoy cooking for other people?",
+      "What are your plans for the coming months?",
+      "How would your friends describe you?",
+      "Have you ever kept something for a long time because of the memories?",
+      "Would you rather live in a big city or a small town in the future?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people working under pressure. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A chef in a small, crowded kitchen is putting the last touches to six plates at once, while a waiter leans through the door and points at his watch.",
+      "A journalist is sitting on the floor of a railway station with a laptop on her knees. She is typing quickly and holding a phone between her ear and her shoulder.",
+      "Two paramedics are carrying equipment up the stairs of a block of flats. A worried man is holding the door open for them."
+    ],
+    "question": "What kind of pressure are the people under, and what skills might they need in order to cope with it?",
+    "partnerQuestion": "Which of these jobs do you think would be the most satisfying? Why?"
+  },
+  "part3": {
+    "question": "What can people do to deal with stress at work?",
+    "options": [
+      "taking regular breaks",
+      "talking to colleagues",
+      "being well organised",
+      "saying no to extra work",
+      "doing sport after work"
+    ],
+    "decisionQuestion": "Which of these would be the most effective in the long term?"
+  },
+  "part4": {
+    "questions": [
+      "Is a certain amount of pressure good for people? Why, or why not?",
+      "Do you think that people work harder now than they did in the past?",
+      "Should employers be responsible for the mental health of their staff?",
+      "Some people choose a job with less money and less stress. Would you do the same?",
+      "How has technology changed the boundary between work and free time?",
+      "Why do some people find it so hard to switch off?"
+    ]
+  },
+  "tipsCs": "Srovnání: The chef has to deal with..., whereas for the paramedics it may be a matter of life and death.\nDovednosti: keep a cool head, prioritise, multitask, make snap decisions\nStres: meet a deadline, be snowed under, burn out, take its toll on\nPart 3: I'd say that's easier said than done. / That may work in the short term, but...\nPart 4: There's a fine line between... and..."
+}

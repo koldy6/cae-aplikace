@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-005",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people talking about a difficult decision",
+  "topic": "life decisions",
+  "difficulty": 3,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd been offered a place at the best music college in the country, and I'd wanted it since I was seven. And I sat there with the letter and felt nothing. My parents had already rung all the relatives."
+        },
+        {
+          "speaker": "A",
+          "text": "I talked to my teacher, my friends, everybody, and they all said the same thing. In the end I went for a walk without my phone, and when I came back I wrote and said no. I did feel terrible about my parents. They'd paid for all those lessons."
+        },
+        {
+          "speaker": "A",
+          "text": "I still can't quite look at the piano when I'm at their house."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "We had our dog for fourteen years, and then my wife got a job in Singapore. You can't put an old dog through that. I made one of those lists, with two columns. It came out exactly even, which was no help at all."
+        },
+        {
+          "speaker": "B",
+          "text": "Then my sister said, stop asking what you want, and ask what he'd want. And that was that. He went to live with her. I expected to be heartbroken. I was, for a week. But she sent us pictures, lying in the sun like a king, and honestly, a great weight fell off me."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "I found out that a colleague had been taking money. Small amounts, but for years. He was a friend, he had three children, and nobody else knew. I didn't sleep for a week."
+        },
+        {
+          "speaker": "A",
+          "text": "I looked at the company rules, but they didn't tell me anything that I didn't know. Finally I imagined explaining it to my daughter, whichever way I went. There was only one version that I could say out loud. So I reported it. People tell me I was brave. I'm just angry, to be truthful."
+        },
+        {
+          "speaker": "A",
+          "text": "He put me in that position, and he's never said a word about it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I was forty-one, with a good salary, and I had an idea for a business. My accountant said that it was madness. My brother said go for it, but then he always does. I was going round in circles."
+        },
+        {
+          "speaker": "B",
+          "text": "So I tossed a coin. I'm quite serious. It came down on the side that said stay where you are, and I heard myself say, best of three? And I thought, well, there's your answer. We've been open for two years now. We've had some terrifying months."
+        },
+        {
+          "speaker": "B",
+          "text": "But I walk in every morning and I think, I made this. I can't get over it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "The doctors gave me a choice. An operation, with a certain risk, or tablets for the rest of my life. They were very kind, and they wouldn't tell me what to do. I asked them for the numbers and I went through them properly, like a piece of homework."
+        },
+        {
+          "speaker": "A",
+          "text": "Once I had seen it on paper, it was perfectly clear. I had the operation, and I'm fine. What's strange is that I keep thinking about the other road. Would I have been fine anyway? I don't regret it exactly. I just wonder. I suppose that I always will."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What helped each speaker to reach a decision?",
+    "type": "experience-event",
+    "options": {
+      "A": "following the advice of an expert",
+      "B": "seeing their own reaction to chance",
+      "C": "spending some time alone",
+      "D": "making a list of advantages and disadvantages",
+      "E": "studying the statistics",
+      "F": "thinking about it from another point of view",
+      "G": "imagining having to justify it",
+      "H": "reading a set of rules"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: How does each speaker feel now about the decision?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "proud of what followed",
+      "B": "embarrassed that it took so long",
+      "C": "guilty about disappointing others",
+      "D": "relieved that it turned out well",
+      "E": "surprised by the reaction of friends",
+      "F": "resentful about having had to make it",
+      "G": "curious about what might have been",
+      "H": "determined not to repeat it"
+    }
+  },
+  "answers1": [
+    "C",
+    "F",
+    "G",
+    "B",
+    "E"
+  ],
+  "answers2": [
+    "C",
+    "D",
+    "F",
+    "A",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "Everybody she talked to 'said the same thing', but it was a walk 'without my phone' that decided it.",
+      "cs": "Rozhodla se až o samotě na procházce. Rady ostatních ji nepřesvědčily."
+    },
+    {
+      "en": "His sister told him to 'ask what he'd want', that is, what the dog would want. The list 'was no help at all' (not D).",
+      "cs": "Pomohl pohled z perspektivy psa. Seznam pro a proti nepomohl, takže D je past."
+    },
+    {
+      "en": "She 'imagined explaining it to my daughter', and only one version was possible. The company rules did not help (not H).",
+      "cs": "Představila si, jak to vysvětluje dceři. Firemní pravidla jí nic nového neřekla."
+    },
+    {
+      "en": "He tossed a coin and his answer, 'best of three?', showed what he really wanted. He did not follow the accountant (not A).",
+      "cs": "Hod mincí mu odhalil, co doopravdy chce: výsledek se mu nelíbil."
+    },
+    {
+      "en": "She 'asked them for the numbers' and studied them 'like a piece of homework'. The doctors would not advise her (not A).",
+      "cs": "Prostudovala čísla. Lékaři jí radit odmítli, proto ne A."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I did feel terrible about my parents', and she still 'can't quite look at the piano' in their house.",
+      "cs": "Cítí vinu vůči rodičům, kteří platili hodiny."
+    },
+    {
+      "en": "'A great weight fell off me' when he saw how happy the dog was.",
+      "cs": "'A weight fell off me' = spadl mi kámen ze srdce, tedy úleva."
+    },
+    {
+      "en": "'I'm just angry... He put me in that position.' People call her brave, but that is their view.",
+      "cs": "Zlobí se, že ji kolega do té situace dostal ('resentful' = zatrpklý). Statečnost jí připisují jiní."
+    },
+    {
+      "en": "'I walk in every morning and I think, I made this.'",
+      "cs": "Je hrdý na to, co vybudoval. Těžké měsíce zmiňuje, ale pocit je pozitivní."
+    },
+    {
+      "en": "'I keep thinking about the other road... I just wonder.' She does not regret the operation.",
+      "cs": "Přemýšlí, co by bylo kdyby. Výslovně říká, že nelituje."
+    }
+  ]
+}

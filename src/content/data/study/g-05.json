@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "g-05",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Gerund or infinitive",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Volba tvaru závisí na předchozím slovesu. U některých sloves se s tvarem mění i význam.",
+  "points": [
+    {
+      "ruleCs": "Jen '-ing': 'avoid, admit, deny, risk, suggest, consider, postpone, involve, can't help'.",
+      "examples": [
+        "He denied taking the money.",
+        "I suggest leaving early."
+      ]
+    },
+    {
+      "ruleCs": "Jen 'to' + infinitiv: 'manage, refuse, fail, tend, threaten, afford, be bound, be reluctant'.",
+      "examples": [
+        "She managed to finish on time.",
+        "Prices are bound to rise."
+      ]
+    },
+    {
+      "ruleCs": "Změna významu: 'remember, forget, stop, try, regret, mean, go on'.",
+      "examples": [
+        "I remember locking the door. (vím, že jsem zamkl)",
+        "Remember to lock the door. (nezapomeň)",
+        "We regret to inform you that... (s lítostí oznamujeme)"
+      ]
+    },
+    {
+      "ruleCs": "'To' jako předložka + '-ing': 'look forward to, object to, be used to, be committed to'.",
+      "examples": [
+        "I am looking forward to seeing you.",
+        "She objects to working on Sundays."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He suggested to go home.",
+      "right": "He suggested going home."
+    },
+    {
+      "wrong": "I look forward to hear from you.",
+      "right": "I look forward to hearing from you."
+    },
+    {
+      "wrong": "I am used to get up early.",
+      "right": "I am used to getting up early."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "I cannot help ___ (laugh).",
+      "answer": "laughing",
+      "whyCs": "'Can't help' + '-ing' = nemohu si pomoct."
+    },
+    {
+      "question": "We stopped ___ (have) a coffee, because we were tired.",
+      "answer": "to have",
+      "whyCs": "Zastavili jsme, abychom si dali kávu. 'Stopped having' = přestali jsme pít."
+    },
+    {
+      "question": "He is committed to ___ (improve) the service.",
+      "answer": "improving",
+      "whyCs": "'To' je tu předložka."
+    },
+    {
+      "question": "It means ___ (get) up at five.",
+      "answer": "getting",
+      "whyCs": "'Mean doing' = obnášet; 'mean to do' = mít v úmyslu."
+    }
+  ]
+}

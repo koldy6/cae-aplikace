@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "v-03",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Collocations with common verbs",
+  "topic": "collocations",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "make an effort",
+      "cs": "vynaložit úsilí",
+      "example": "You could at least make an effort."
+    },
+    {
+      "en": "make allowances for",
+      "cs": "brát ohled na",
+      "example": "We must make allowances for his age."
+    },
+    {
+      "en": "make do with",
+      "cs": "vystačit si s",
+      "example": "We had to make do with one room."
+    },
+    {
+      "en": "do harm",
+      "cs": "uškodit",
+      "example": "Too much sun can do harm."
+    },
+    {
+      "en": "do somebody a favour",
+      "cs": "udělat laskavost",
+      "example": "Could you do me a favour?"
+    },
+    {
+      "en": "take something for granted",
+      "cs": "brát jako samozřejmost",
+      "example": "We take clean water for granted."
+    },
+    {
+      "en": "take advantage of",
+      "cs": "využít",
+      "example": "Take advantage of the good weather."
+    },
+    {
+      "en": "take into account",
+      "cs": "vzít v úvahu",
+      "example": "They didn't take the cost into account."
+    },
+    {
+      "en": "take a toll on",
+      "cs": "podepsat se na",
+      "example": "Night shifts take a toll on your health."
+    },
+    {
+      "en": "pose a threat",
+      "cs": "představovat hrozbu",
+      "example": "Plastic poses a threat to sea life."
+    },
+    {
+      "en": "raise awareness",
+      "cs": "zvyšovat povědomí",
+      "example": "The campaign raised awareness of the problem."
+    },
+    {
+      "en": "raise a question",
+      "cs": "vyvolat otázku",
+      "example": "The report raises several questions."
+    },
+    {
+      "en": "reach a conclusion",
+      "cs": "dospět k závěru",
+      "example": "We reached the same conclusion."
+    },
+    {
+      "en": "meet a deadline",
+      "cs": "stihnout termín",
+      "example": "I worked all night to meet the deadline."
+    },
+    {
+      "en": "pay attention to",
+      "cs": "věnovat pozornost",
+      "example": "Pay attention to the details."
+    },
+    {
+      "en": "draw a conclusion",
+      "cs": "vyvodit závěr",
+      "example": "It is too early to draw conclusions."
+    },
+    {
+      "en": "come to terms with",
+      "cs": "smířit se s",
+      "example": "He has come to terms with his illness."
+    },
+    {
+      "en": "gain experience",
+      "cs": "získat zkušenosti",
+      "example": "I want to gain experience abroad."
+    },
+    {
+      "en": "strike a balance",
+      "cs": "najít rovnováhu",
+      "example": "It is hard to strike a balance between work and family."
+    },
+    {
+      "en": "run the risk of",
+      "cs": "riskovat",
+      "example": "You run the risk of losing everything."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-004",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two researchers on a year in Antarctica",
+  "topic": "polar research and isolation",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a radio interview with two scientists, Kate Lowell and Ivan Marek, who spent a year at a research station in Antarctica. Kate speaks first."
+    },
+    {
+      "speaker": "A",
+      "text": "The question everyone asks is about the cold. And you do get used to the cold. What I wasn't ready for was the colour. For months there's white, and there's dark blue. I dreamed about lemons."
+    },
+    {
+      "speaker": "B",
+      "text": "For me it was smell. There isn't any. When the first ship came in after the winter, I could smell the sailors' soap from a hundred metres away. I nearly cried."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd applied because of the research, of course. I study ice, so it's the obvious place. But I'll be honest. I'd also been offered a promotion that I didn't want, and this was a very elegant way of saying no."
+    },
+    {
+      "speaker": "B",
+      "text": "You never told me that! I'd read a book about Shackleton when I was nine. There was no decision to make. It was only a matter of when they'd let me go."
+    },
+    {
+      "speaker": "A",
+      "text": "Before you leave, there's a week of training, with psychologists. They put fourteen of you in a hut and watch. I thought it was rather silly at the time."
+    },
+    {
+      "speaker": "B",
+      "text": "So did I. But then it turned out to be the most useful week of all. Not because of what they taught us. Because by the end, we'd already had our first quarrel, and we knew we could get over it."
+    },
+    {
+      "speaker": "A",
+      "text": "That's right. It was about the washing-up. All the quarrels are about the washing-up. Nobody at the station ever had an argument about science or politics."
+    },
+    {
+      "speaker": "B",
+      "text": "There was one man, I won't say who, who used to whistle. The same four notes. By August I was hiding in the store to get away from it."
+    },
+    {
+      "speaker": "A",
+      "text": "It was me, Ivan. We all know it was me."
+    },
+    {
+      "speaker": "B",
+      "text": "I was trying to be polite!"
+    },
+    {
+      "speaker": "A",
+      "text": "The station leader was very clever about that sort of thing. She never discussed a problem at the table. She'd ask the two people to go and check a piece of equipment together. It was usually a long walk away, and there was usually nothing wrong with it."
+    },
+    {
+      "speaker": "B",
+      "text": "I must have checked that weather mast thirty times."
+    },
+    {
+      "speaker": "A",
+      "text": "People imagine that we worked all day long. In fact, there were weeks when a storm kept us indoors. I had taken twenty serious books with me. I read two of them. We played cards. We made a cinema out of a bed sheet."
+    },
+    {
+      "speaker": "B",
+      "text": "And we cooked. I'd never understood before why meals matter so much. On Saturdays we put on clean shirts and used the good plates. You'd think that was ridiculous, in a place like that. But if we'd let it go, I think we'd have let everything go."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. It was the thing that kept the week in one piece."
+    },
+    {
+      "speaker": "B",
+      "text": "Coming home was harder than going. I stood in a supermarket in front of the breakfast cereals, and I couldn't choose. There were sixty kinds. I walked out without buying anything."
+    },
+    {
+      "speaker": "A",
+      "text": "Everybody warns you about that, and you don't believe them. What I found difficult was the talking. People wanted a story. They wanted penguins and danger. And what I had was, well, it was mostly quiet, and I'd liked it, and I couldn't explain why."
+    },
+    {
+      "speaker": "B",
+      "text": "Would you go back?"
+    },
+    {
+      "speaker": "A",
+      "text": "They've asked me. I said that I would think about it. My sister says that she can tell from my face that I've already packed."
+    },
+    {
+      "speaker": "B",
+      "text": "I've got two small children now, so not this year. But I've bought them the book."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What did Kate find most surprising about living in Antarctica?",
+      "options": {
+        "A": "how quickly she adapted to the cold",
+        "B": "how much she missed fresh fruit",
+        "C": "how long the winter seemed to last",
+        "D": "how little variety there was in what she saw"
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'What I wasn't ready for was the colour': there was only white and dark blue. The lemons are something colourful that she dreamed about, not a complaint about food.",
+        "cs": "Překvapila ji jednobarevnost okolí. Citrony symbolizují barvu, ne chybějící ovoce (past v B)."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What do we learn about Kate's reasons for going?",
+      "options": {
+        "A": "It gave her an excuse to avoid something at work.",
+        "B": "It was an ambition that she had had since childhood.",
+        "C": "It was a condition of being promoted.",
+        "D": "It was suggested to her by a colleague."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "She had 'been offered a promotion that I didn't want', and this was 'a very elegant way of saying no'. The childhood dream is Ivan's.",
+        "cs": "Chtěla se elegantně vyhnout povýšení. Dětský sen (Shackleton) patří Ivanovi."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What do the two speakers agree about the training week?",
+      "options": {
+        "A": "It should have been longer.",
+        "B": "Its real value was not clear to them at first.",
+        "C": "The psychologists gave them excellent advice.",
+        "D": "It made them doubt their decision to go."
+      },
+      "answer": "B",
+      "type": "speaker-agreement",
+      "explanation": {
+        "en": "Kate thought it 'rather silly at the time' and Ivan says 'So did I', but it was 'the most useful week of all'. This was 'not because of what they taught us', so C is wrong.",
+        "cs": "Oba ho nejdřív považovali za zbytečný, později ocenili. Ne kvůli radám psychologů ('Not because of what they taught us')."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why did the station leader send pairs of people to check equipment?",
+      "options": {
+        "A": "to make sure that nobody was ever alone outside",
+        "B": "to give them some exercise during bad weather",
+        "C": "to let them settle their differences in private",
+        "D": "to prevent expensive breakdowns"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "She 'never discussed a problem at the table', and there was 'usually nothing wrong' with the equipment. The walk gave people time to sort things out.",
+        "cs": "Kontrola zařízení byla záminka. Vedoucí tak nechala dva lidi vyřešit spor o samotě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What do Kate and Ivan both say about the Saturday meals?",
+      "options": {
+        "A": "They helped to maintain a sense of order.",
+        "B": "They were a chance to learn new skills.",
+        "C": "They were rather ridiculous in the circumstances.",
+        "D": "They were spoiled by arguments."
+      },
+      "answer": "A",
+      "type": "speaker-agreement",
+      "explanation": {
+        "en": "Ivan: 'if we'd let it go... we'd have let everything go'. Kate: 'the thing that kept the week in one piece'. Ivan mentions 'ridiculous' only as what others might think.",
+        "cs": "Sobotní večeře držely týden pohromadě. Slovo 'ridiculous' vyjadřuje domnělý názor posluchače, ne jejich."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What do we understand about Kate's plans for the future?",
+      "options": {
+        "A": "She is worried about disappointing her family.",
+        "B": "She would prefer to work in a busier place.",
+        "C": "She has turned down an invitation to return.",
+        "D": "She is likely to go to Antarctica again."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "She told them she 'would think about it', but her sister 'can tell from my face that I've already packed'. She has not refused (C).",
+        "cs": "Sestra na ní vidí, že už je v duchu sbalená. Nabídku neodmítla, jen si nechala čas na rozmyšlenou."
+      }
+    }
+  ]
+}

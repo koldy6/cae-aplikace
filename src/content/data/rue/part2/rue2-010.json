@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-010",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Islands that never were",
+  "topic": "maps and history",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For more than a century, some maps of the Pacific showed a place called Sandy Island. [[1]] was only in 2012 that a team of scientists sailed to the spot and found nothing [[2]] open sea. Sandy Island is [[3]] from being unique. Old charts are full of so-called phantom islands, some of [[4]] were reported by sailors who had mistaken fog or floating rock [[5]] land. Others may have been invented on purpose, in [[6]] to flatter a wealthy sponsor.\n\nOnce an island had appeared on one map, other mapmakers would copy it, since leaving it [[7]] might put ships in danger. The strange thing is [[8]] such errors survived into the age of satellites. It goes to show how much we trust what we see in print.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "en": "'It was only in 2012 that' is a cleft sentence that stresses the time.",
+        "cs": "Vytýkací věta: 'It was only in 2012 that...' = teprve v roce 2012."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "but",
+        "except"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Nothing but' means 'only'.",
+        "cs": "'Nothing but' = nic než, pouze."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "far"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Far from being' means 'not at all'.",
+        "cs": "'Far from being' = zdaleka ne."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "en": "'Some of which' refers to things. 'Some of them' would need a new sentence.",
+        "cs": "'Some of which' spojuje věty. Po čárce nemůže být 'some of them' bez spojky."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'Mistake A for B' means to think wrongly that A is B.",
+        "cs": "'Mistake A for B' = splést si A s B."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "order"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'In order to' expresses purpose.",
+        "cs": "'In order to' = za účelem, aby."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "out",
+        "off"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Leave out' means to omit something.",
+        "cs": "'Leave out' = vynechat."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "that",
+        "how"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'The strange thing is that' introduces a noun clause.",
+        "cs": "'The strange thing is that...' = zvláštní je, že..."
+      }
+    }
+  ]
+}

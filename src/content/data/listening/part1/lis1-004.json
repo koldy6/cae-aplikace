@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-004",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a new boss, a documentary, a marathon",
+  "topic": "work, media and sport",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two colleagues, Nina and Paul, talking about their new manager. Nina speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "So, three weeks in. What do you make of her?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, she's certainly different. Mr Harris used to know everybody's birthday. She walked past me in the lift this morning as if I were a plant."
+        },
+        {
+          "speaker": "A",
+          "text": "She's shy, I think. But have you noticed the meetings? Half an hour, and we actually decide something."
+        },
+        {
+          "speaker": "B",
+          "text": "That's true. I got home before six twice last week. My children thought I'd been sacked."
+        },
+        {
+          "speaker": "A",
+          "text": "And she reads things. I sent her a report on Tuesday and it came back with questions in the margin. Good ones, too, which was slightly alarming."
+        },
+        {
+          "speaker": "B",
+          "text": "Harris never got beyond the first page of mine."
+        },
+        {
+          "speaker": "A",
+          "text": "What I'd like to know is whether she'll stand up for us when the budget's decided next month. It's all very well being efficient."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that'll be the real test, won't it?"
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What do both speakers appreciate about the new manager?",
+          "options": {
+            "A": "She does not waste their time.",
+            "B": "She takes an interest in their lives.",
+            "C": "She praises good work."
+          },
+          "answer": "A",
+          "type": "speaker-agreement",
+          "explanation": {
+            "en": "Nina says that in half an hour 'we actually decide something', and Paul agrees: 'That's true. I got home before six.' She ignores Paul in the lift, so B is wrong.",
+            "cs": "Oba oceňují krátké a účinné porady ('That's true'). O životy kolegů se zajímal bývalý šéf, ne ona."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What is Nina uncertain about?",
+          "options": {
+            "A": "whether the manager understands her reports",
+            "B": "whether the manager will stay for long",
+            "C": "whether the manager will defend the team"
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "She wants to know 'whether she'll stand up for us when the budget's decided'. The manager's good questions show that she does understand the reports.",
+            "cs": "'Stand up for sb' = zastat se někoho. Zprávám nadřízená rozumí, klade dobré otázky."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear part of an interview with a woman who has made a documentary about lorry drivers."
+        },
+        {
+          "speaker": "B",
+          "text": "Your film follows three drivers across Europe. What drew you to them, Alice?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to say that I had a grand idea about the economy. The truth is that my car broke down, and a driver called Piotr gave me a lift. Four hours. By the end, I'd forgotten about the car."
+        },
+        {
+          "speaker": "A",
+          "text": "He told me he had watched his daughter learn to walk on a telephone screen. I thought, everything on my table came to me through somebody like him, and I've never once wondered who that person was."
+        },
+        {
+          "speaker": "B",
+          "text": "Some critics have said that the film is rather slow."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, they have, and I can't really complain. There's a scene where nothing happens for four minutes. He waits. The rain falls. I fought to keep that in, because the waiting is the job."
+        },
+        {
+          "speaker": "A",
+          "text": "If you came out of the cinema feeling a little bit bored and a little bit lonely, then I'd say it worked."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What gave Alice the idea for the film?",
+          "options": {
+            "A": "reading about economic problems",
+            "B": "a meeting that happened by chance",
+            "C": "the experience of someone in her family"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "Her car broke down 'and a driver called Piotr gave me a lift'. She says she did not have 'a grand idea about the economy'.",
+            "cs": "Nápad vznikl náhodou: porouchalo se jí auto a řidič ji svezl. Ekonomiku výslovně popírá."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "How does Alice respond to the criticism of her film?",
+          "options": {
+            "A": "She thinks the critics did not watch it carefully.",
+            "B": "She wishes she had made it shorter.",
+            "C": "She believes the slow pace serves a purpose."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "She fought to keep the slow scene 'because the waiting is the job'. She accepts that the film is slow but does not regret it.",
+            "cs": "Pomalost je záměr: 'the waiting is the job'. Kritiku uznává, ale nelituje."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends, Greg and Lena, talking after a marathon. Lena speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You did it! Forty-two kilometres. How do you feel?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ask me when I can feel my legs. No, I'm pleased. A bit flat, if I'm honest."
+        },
+        {
+          "speaker": "A",
+          "text": "Flat? You beat your time by six minutes!"
+        },
+        {
+          "speaker": "B",
+          "text": "I know. It's just that I've been getting up at five since April. For months I knew exactly what I had to do every day. Tomorrow I'll wake up, and there'll be nothing on the chart."
+        },
+        {
+          "speaker": "A",
+          "text": "Then sleep, you lunatic. I'd have thought you would be sick of it."
+        },
+        {
+          "speaker": "B",
+          "text": "You'd think so, wouldn't you? Anyway, you should have a go next year."
+        },
+        {
+          "speaker": "A",
+          "text": "Me? I get out of breath looking for my keys. But I'll tell you what. I saw the people handing out water at the thirty-kilometre mark. They were singing. Now that I could do."
+        },
+        {
+          "speaker": "B",
+          "text": "They're always short of volunteers. I'll send you the link tonight, before you change your mind."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why does Greg feel less happy than Lena expected?",
+          "options": {
+            "A": "He had hoped to finish in a better time.",
+            "B": "He is disappointed that his preparation is over.",
+            "C": "He is in too much pain to enjoy it."
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "He knows that tomorrow 'there'll be nothing on the chart' after months of training. He improved his time, and the remark about his legs is a joke.",
+            "cs": "Chybí mu cíl a režim. Čas si zlepšil o šest minut, takže A je opak skutečnosti."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does Lena say she would like to do next year?",
+          "options": {
+            "A": "help at the event",
+            "B": "run a shorter distance",
+            "C": "join a singing group"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "She saw people 'handing out water' and says 'that I could do'. They were singing, but she means the volunteering.",
+            "cs": "Lena chce být dobrovolnice s vodou. Zpěv je jen detail, který ji pobavil (past v C)."
+          }
+        }
+      ]
+    }
+  ]
+}

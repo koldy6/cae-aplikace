@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "g-04",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Passive and reporting structures",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Trpný rod je na C1 důležitý hlavně v neosobních vazbách typu 'he is said to' a u konstrukce 'have something done'.",
+  "points": [
+    {
+      "ruleCs": "'It is said that...' nebo 'He is said to...'",
+      "examples": [
+        "It is believed that the picture is genuine.",
+        "The picture is believed to be genuine."
+      ]
+    },
+    {
+      "ruleCs": "Pro minulost: 'to have' + příčestí.",
+      "examples": [
+        "She is thought to have left the country.",
+        "Two people are reported to have been injured."
+      ]
+    },
+    {
+      "ruleCs": "'Have / get something done': práci udělá někdo jiný.",
+      "examples": [
+        "We are having the roof repaired.",
+        "I need to get my hair cut."
+      ]
+    },
+    {
+      "ruleCs": "'Have' lze použít i pro nepříjemnou událost.",
+      "examples": [
+        "He had his wallet stolen on the bus."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He is said that he is rich.",
+      "right": "He is said to be rich."
+    },
+    {
+      "wrong": "I cut my hair yesterday. (u kadeřníka)",
+      "right": "I had my hair cut yesterday."
+    },
+    {
+      "wrong": "She was made cry.",
+      "right": "She was made to cry."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "People say that he lives abroad. = He ___ abroad.",
+      "answer": "is said to live",
+      "whyCs": "Osobní vazba + infinitiv."
+    },
+    {
+      "question": "They think that the thief escaped. = The thief is thought ___.",
+      "answer": "to have escaped",
+      "whyCs": "Minulý děj: 'to have' + příčestí."
+    },
+    {
+      "question": "Someone is painting our house. = We ___ painted.",
+      "answer": "are having our house",
+      "whyCs": "'Have' + předmět + příčestí."
+    },
+    {
+      "question": "They made him apologise. = He was made ___.",
+      "answer": "to apologise",
+      "whyCs": "V trpném rodě se vrací 'to'."
+    }
+  ]
+}

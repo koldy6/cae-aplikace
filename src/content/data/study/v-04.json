@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "v-04",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Words with dependent prepositions",
+  "topic": "prepositions",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "capable of",
+      "cs": "schopný (čeho)",
+      "example": "She is capable of better work."
+    },
+    {
+      "en": "prone to",
+      "cs": "náchylný k",
+      "example": "He is prone to headaches."
+    },
+    {
+      "en": "keen on",
+      "cs": "nadšený do",
+      "example": "I'm not keen on horror films."
+    },
+    {
+      "en": "aware of",
+      "cs": "vědomý si",
+      "example": "Are you aware of the risks?"
+    },
+    {
+      "en": "resistant to",
+      "cs": "odolný vůči",
+      "example": "The material is resistant to heat."
+    },
+    {
+      "en": "responsible for",
+      "cs": "zodpovědný za",
+      "example": "Who is responsible for safety?"
+    },
+    {
+      "en": "involved in",
+      "cs": "zapojený do",
+      "example": "Many people were involved in the project."
+    },
+    {
+      "en": "familiar with",
+      "cs": "obeznámený s",
+      "example": "Are you familiar with this program?"
+    },
+    {
+      "en": "dedicated to",
+      "cs": "oddaný, věnovaný",
+      "example": "A museum dedicated to toys has opened."
+    },
+    {
+      "en": "lack of",
+      "cs": "nedostatek (čeho)",
+      "example": "There is a lack of affordable housing."
+    },
+    {
+      "en": "demand for",
+      "cs": "poptávka po",
+      "example": "Demand for bikes has doubled."
+    },
+    {
+      "en": "solution to",
+      "cs": "řešení (čeho)",
+      "example": "There is no easy solution to the problem."
+    },
+    {
+      "en": "increase in",
+      "cs": "nárůst (čeho)",
+      "example": "There was an increase in prices."
+    },
+    {
+      "en": "impact on",
+      "cs": "dopad na",
+      "example": "It had a big impact on my life."
+    },
+    {
+      "en": "attitude to",
+      "cs": "postoj k",
+      "example": "His attitude to work has changed."
+    },
+    {
+      "en": "insist on",
+      "cs": "trvat na",
+      "example": "She insisted on paying."
+    },
+    {
+      "en": "succeed in",
+      "cs": "uspět v",
+      "example": "They succeeded in raising the money."
+    },
+    {
+      "en": "benefit from",
+      "cs": "mít prospěch z",
+      "example": "Everybody will benefit from the change."
+    },
+    {
+      "en": "result in",
+      "cs": "vést k, mít za následek",
+      "example": "The storm resulted in serious damage."
+    },
+    {
+      "en": "result from",
+      "cs": "vyplývat z",
+      "example": "The accident resulted from a mistake."
+    }
+  ]
+}

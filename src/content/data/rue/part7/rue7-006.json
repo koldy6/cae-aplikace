@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-006",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A year without flying",
+  "topic": "travel and climate",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "I should say at the start that I am not a saint. I like airports. I like the small bottles of water and the feeling of having escaped from my own life by half past seven in the morning. So when I announced to my family that I would not set foot on a plane for twelve months, the first reaction was laughter.\n\n[[1]]\n\nThat figure settled the matter. Everything else that I did for the planet, the cycling, the jars of lentils, the cold bedroom, had been cancelled out several times over by a handful of cheap weekends that I could barely remember. I deleted the airline's app from my phone that evening.\n\n[[2]]\n\nThe first real test came in March, when my oldest friend got married in Lisbon. By air it would have taken two and a half hours. By rail it took two days, four trains and one unplanned night on a bench at the Spanish border, and it cost almost three times as much.\n\n[[3]]\n\nI arrived with a stiff neck and something I had never had at the end of a flight: a sense of how far I had come. I had watched the fields turn from green to brown and the roofs from grey to red. When I walked into the church, I felt that I had earned my seat.\n\n[[4]]\n\nMy employer, to my surprise, was less of an obstacle than I had feared. Of the nine meetings abroad that had been in my diary, six turned out to work perfectly well on a screen, and two, when we looked at them closely, had no purpose that anybody could remember.\n\n[[5]]\n\nI could not have done that with small children, or with parents on another continent, and I have become impatient with people who speak as if it were merely a question of character. It is a question of money, holidays and luck. A choice that is open only to the comfortable is not yet a solution.\n\n[[6]]\n\nThe twelve months ended in January. I have not made a new promise, but I have not reinstalled the app either. Last week my sister rang to say that there were seats to Rome for less than the price of a pair of shoes. I told her that I would think about it, and then I looked up the trains.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "That left one, in Helsinki, which could not be avoided. I took a ferry, worked in the cabin and spent the money I had saved on the hotel. My manager described it as eccentric, but she has since done the same thing herself."
+    },
+    {
+      "id": "B",
+      "text": "There were others who took the opposite view. A colleague pointed out that the plane would leave with or without me, and that my empty seat would not save a single gram of fuel. I had no good answer, and I lay awake over it more than once."
+    },
+    {
+      "id": "C",
+      "text": "What changed my mind about changing my mind, if I can put it like that, was a calculation. A friend who works in environmental research had offered to estimate my yearly emissions, and I had agreed in the comfortable belief that I would do rather well. More than two thirds of the total, it turned out, came from flying."
+    },
+    {
+      "id": "D",
+      "text": "I would be lying if I said that I enjoyed every minute. At four in the morning, with my head on my suitcase, I looked up the price of a flight home and held my thumb over the screen for some time."
+    },
+    {
+      "id": "E",
+      "text": "What would help, I have come to believe, is not more guilt but better timetables. If night trains ran as they did in my grandmother's youth, and if a ticket across three countries could be bought in one place, a great many people would choose them without thinking of themselves as heroes."
+    },
+    {
+      "id": "F",
+      "text": "The bride, I should add, had not noticed that I was missing from the dinner the night before. But several of the guests wanted to hear about the journey, and by the end of the evening I had drawn the route on a napkin for two of them."
+    },
+    {
+      "id": "G",
+      "text": "For a few weeks this required no effort at all. It is easy to give something up in January, when nobody is offering it to you. I went to work, I went to the shops, and I told rather too many people about my decision."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "C explains why the writer decided in spite of the laughter. 'That figure' after the gap refers to 'more than two thirds of the total'.",
+        "cs": "'That figure' za mezerou odkazuje na 'more than two thirds'. C vysvětluje důvod rozhodnutí."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'This' refers to deleting the app and not flying, which was easy at first. 'The first real test' after the gap contrasts with 'no effort at all'.",
+        "cs": "'This required no effort' kontrastuje s 'The first real test' za mezerou."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "D",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'With my head on my suitcase' at four in the morning describes the night on the bench. 'I arrived with a stiff neck' follows it.",
+        "cs": "Noc na lavičce před mezerou pokračuje v D ('my head on my suitcase') a vysvětluje 'a stiff neck'."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'The bride' and 'the guests' continue the scene in the church. After the gap, the text moves to a new subject, the employer.",
+        "cs": "'The bride, the guests' patří ke svatbě. Za mezerou začíná nové téma: zaměstnavatel."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "Nine meetings minus six and two 'left one'. 'I could not have done that with small children' refers to the slow ferry trip.",
+        "cs": "Počty: 9 - 6 - 2 = 1, proto 'That left one'. 'Done that' za mezerou = cesta trajektem."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "E",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'What would help' offers a real answer after 'not yet a solution'. B also gives a view, but 'others who took the opposite view' needs a first group of people before it.",
+        "cs": "'What would help' reaguje na 'not yet a solution'. B je navíc: 'others' by potřebovalo předchozí skupinu lidí s názorem."
+      }
+    }
+  ]
+}

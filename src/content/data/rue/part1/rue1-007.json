@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-007",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The smell of rain",
+  "topic": "science of smell",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Almost everyone recognises the smell that rises when rain falls on dry ground, but few people could put a name [[1]] it. The word is 'petrichor', and it was [[2]] in 1964 by two Australian chemists who wanted a term for the oil they had extracted from rocks and soil. During dry spells, this oil gradually [[3]] up in the ground; when the first drops land, it is released into the air.\n\nPart of the scent also comes from geosmin, a substance produced by bacteria, to which the human nose is [[4]] sensitive: we can detect it at a few parts per trillion. Some scientists [[5]] this ability down to evolution, arguing that our ancestors' survival depended on finding water. [[6]] the explanation, the smell has a powerful effect on our mood, and perfume makers have been quick to [[7]] advantage of it. In one Indian town, the scent has been captured and bottled for generations, a craft which now [[8]] the risk of disappearing as younger people seek work elsewhere.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "on",
+        "B": "to",
+        "C": "for",
+        "D": "with"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Put a name to something' is a fixed phrase meaning to know or remember what it is called. The other prepositions do not complete it.",
+        "cs": "Ustálené spojení 'put a name to sth' = umět něco pojmenovat. Předložka je vždy 'to'."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "coined",
+        "B": "founded",
+        "C": "composed",
+        "D": "drafted"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "en": "You 'coin' a new word or phrase. 'Compose' is for music or letters, 'found' for organisations and 'draft' for documents.",
+        "cs": "Nové slovo se anglicky 'coin' (razí se jako mince). 'Compose' patří k hudbě, 'found' k institucím."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "makes",
+        "B": "sets",
+        "C": "brings",
+        "D": "builds"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Build up' means to increase gradually, which 'gradually' confirms. 'Make up' and 'set up' have other meanings.",
+        "cs": "'Build up' = postupně se hromadit; nápovědou je 'gradually'. 'Make up' = vymyslet nebo tvořit, 'set up' = založit."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "sharply",
+        "B": "strictly",
+        "C": "acutely",
+        "D": "heavily"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "en": "'Acutely sensitive' is a strong collocation. 'Sharply' goes with changes such as 'rise sharply', not with 'sensitive'.",
+        "cs": "'Acutely sensitive / aware' = mimořádně citlivý / vědomý si. 'Sharply' se pojí se změnou ('rise sharply')."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "put",
+        "B": "set",
+        "C": "lay",
+        "D": "bring"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Put something down to' means to say that something is the cause. 'Set down' and 'lay down' are used for writing or making rules.",
+        "cs": "'Put sth down to sth' = připisovat něco něčemu. Všimněte si 'down to' za mezerou."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "However",
+        "B": "Whether",
+        "C": "Whereas",
+        "D": "Whatever"
+      },
+      "answer": "D",
+      "type": "linking",
+      "explanation": {
+        "en": "'Whatever the explanation' means 'it does not matter what the explanation is'. 'However' needs an adjective or adverb after it in this structure.",
+        "cs": "'Whatever' + podstatné jméno = ať už je ... jakékoli. 'However' by potřebovalo přídavné jméno ('however strange')."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "make",
+        "B": "take",
+        "C": "gain",
+        "D": "do"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "en": "'Take advantage of' is the fixed collocation. 'Gain an advantage' exists, but it is followed by 'over', not 'of'.",
+        "cs": "'Take advantage of' = využít. 'Gain an advantage' se pojí s 'over', ne s 'of'."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "meets",
+        "B": "holds",
+        "C": "runs",
+        "D": "enters"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "en": "'Run the risk of' + -ing is the standard expression. The other verbs do not combine with 'the risk of'.",
+        "cs": "'Run the risk of doing' = vystavovat se riziku. Jde o pevnou kolokaci."
+      }
+    }
+  ]
+}

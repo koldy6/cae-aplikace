@@ -1,5 +1,5 @@
 import type { z } from 'zod';
-import type { rue1Schema, rue2Schema, rue3Schema, rue4Schema, rue5Schema, rue6Schema, rue7Schema, rue8Schema, lis1Schema, lis2Schema, lis3Schema, lis4Schema, writingSchema, speakingSchema, referenceSchema } from './schema';
+import type { rue1Schema, rue2Schema, rue3Schema, rue4Schema, rue5Schema, rue6Schema, rue7Schema, rue8Schema, lis1Schema, lis2Schema, lis3Schema, lis4Schema, writingSchema, speakingSchema, referenceSchema, studySchema } from './schema';
 
 export type Rue1Set = z.infer<typeof rue1Schema>;
 export type Rue2Set = z.infer<typeof rue2Schema>;
@@ -20,3 +20,6 @@ export type Explanation = Rue1Set['questions'][number]['explanation'];
 export type WritingTask = z.infer<typeof writingSchema>;
 export type FormatReference = z.infer<typeof referenceSchema>;
 export type SpeakingSet = z.infer<typeof speakingSchema>;
+export type StudyTopic = z.infer<typeof studySchema>;
+export type GrammarTopic = Extract<StudyTopic, { kind: 'grammar' }>;
+export type VocabTopic = Extract<StudyTopic, { kind: 'vocab' }>;

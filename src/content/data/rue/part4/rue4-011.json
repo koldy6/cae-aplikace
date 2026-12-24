@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-011",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: rules and results",
+  "topic": "mixed grammar",
+  "difficulty": 3,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "I hate it when people tell me what to do.",
+      "keyWord": "BEING",
+      "before": "I can't",
+      "after": "what to do.",
+      "parts": [
+        {
+          "accepted": [
+            "stand being",
+            "bear being"
+          ]
+        },
+        {
+          "accepted": [
+            "told"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "stand being told",
+        "bear being told"
+      ],
+      "type": "passive",
+      "explanation": {
+        "en": "Part 1: 'can't stand' is followed by -ing. Part 2: the passive needs the past participle 'told'.",
+        "cs": "Část 1: 'can't stand / bear' + '-ing'. Část 2: trpný rod 'being told'."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "I only understood the joke when I got home.",
+      "keyWord": "UNTIL",
+      "before": "It was not",
+      "after": "I understood the joke.",
+      "parts": [
+        {
+          "accepted": [
+            "until i got"
+          ]
+        },
+        {
+          "accepted": [
+            "home that"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "until I got home that"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "en": "Part 1: 'not until I got' stresses the time. Part 2: 'It was ... that' is a cleft structure.",
+        "cs": "Část 1: 'not until I got'. Část 2: 'It was ... that' – vytýkací věta. Tady inverze není."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "After three months in Spain, late dinners no longer seemed strange to me.",
+      "keyWord": "USED",
+      "before": "After three months in Spain, I had",
+      "after": "dinner late.",
+      "parts": [
+        {
+          "accepted": [
+            "got used",
+            "become used",
+            "grown used"
+          ]
+        },
+        {
+          "accepted": [
+            "to having",
+            "to eating"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "got used to having",
+        "got used to eating",
+        "become used to having",
+        "become used to eating",
+        "grown used to having",
+        "grown used to eating"
+      ],
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "Part 1: 'get used to' describes the process of something becoming normal. Part 2: 'to' is a preposition here, so -ing follows.",
+        "cs": "Část 1: 'get used' = zvyknout si. Část 2: 'to' + '-ing'. Nezaměňujte s 'used to do'."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "Take some cash because the machine might not accept cards.",
+      "keyWord": "CASE",
+      "before": "Take some cash",
+      "after": "accept cards.",
+      "parts": [
+        {
+          "accepted": [
+            "in case"
+          ]
+        },
+        {
+          "accepted": [
+            "the machine doesn't",
+            "the machine does not",
+            "the machine won't",
+            "the machine will not"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "in case the machine doesn't",
+        "in case the machine does not"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "Part 1: 'in case' gives a reason for being prepared. Part 2: the present simple is used after it.",
+        "cs": "Část 1: 'in case' = pro případ, že. Část 2: následuje přítomný čas, ne 'will'."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "I haven't spoken or written to my cousin for years.",
+      "keyWord": "TOUCH",
+      "before": "I",
+      "after": "my cousin for years.",
+      "parts": [
+        {
+          "accepted": [
+            "haven't been in",
+            "have not been in",
+            "have been out of"
+          ]
+        },
+        {
+          "accepted": [
+            "touch with"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "have been out of touch with",
+        "have not been in touch with"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: 'have been out of' or 'have not been in'. Part 2: 'touch with' somebody.",
+        "cs": "Část 1: předpřítomný čas 'have been out of / have not been in'. Část 2: 'touch with'."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "'I really must pay for the meal,' said Uncle Joe.",
+      "keyWord": "INSISTED",
+      "before": "Uncle Joe",
+      "after": "for the meal.",
+      "parts": [
+        {
+          "accepted": [
+            "insisted on"
+          ]
+        },
+        {
+          "accepted": [
+            "paying"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "insisted on paying"
+      ],
+      "type": "reported-speech",
+      "explanation": {
+        "en": "Part 1: 'insist on'. Part 2: -ing after the preposition.",
+        "cs": "Část 1: 'insist on'. Část 2: 'paying' po předložce."
+      }
+    }
+  ]
+}

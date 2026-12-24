@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-06",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Environment and climate",
+  "topic": "environment",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "carbon footprint",
+      "cs": "uhlíková stopa",
+      "example": "Flying increases your carbon footprint."
+    },
+    {
+      "en": "renewable energy",
+      "cs": "obnovitelná energie",
+      "example": "Wind is a source of renewable energy."
+    },
+    {
+      "en": "sustainable",
+      "cs": "udržitelný",
+      "example": "We need a more sustainable way of life."
+    },
+    {
+      "en": "biodiversity",
+      "cs": "biologická rozmanitost",
+      "example": "Farming has reduced biodiversity."
+    },
+    {
+      "en": "endangered species",
+      "cs": "ohrožený druh",
+      "example": "The lynx is an endangered species in some countries."
+    },
+    {
+      "en": "habitat",
+      "cs": "přirozené prostředí",
+      "example": "The forest is a habitat for owls."
+    },
+    {
+      "en": "single-use",
+      "cs": "jednorázový",
+      "example": "Single-use plastics should be banned."
+    },
+    {
+      "en": "to tackle climate change",
+      "cs": "řešit změnu klimatu",
+      "example": "Governments must tackle climate change."
+    },
+    {
+      "en": "drought",
+      "cs": "sucho",
+      "example": "The drought destroyed the harvest."
+    },
+    {
+      "en": "to dispose of",
+      "cs": "zbavit se, zlikvidovat",
+      "example": "How do you dispose of old batteries?"
+    },
+    {
+      "en": "landfill",
+      "cs": "skládka",
+      "example": "Most of it ends up in landfill."
+    },
+    {
+      "en": "emissions",
+      "cs": "emise",
+      "example": "The city wants to cut emissions by half."
+    },
+    {
+      "en": "to be on the verge of",
+      "cs": "být na pokraji",
+      "example": "The species is on the verge of extinction."
+    },
+    {
+      "en": "to phase out",
+      "cs": "postupně zrušit",
+      "example": "Coal is being phased out."
+    },
+    {
+      "en": "detrimental to",
+      "cs": "škodlivý pro",
+      "example": "Noise is detrimental to wildlife."
+    },
+    {
+      "en": "irreversible",
+      "cs": "nevratný",
+      "example": "The damage may be irreversible."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-008",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: people and opinions",
+  "topic": "mixed grammar",
+  "difficulty": 2,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "'You broke my phone, Dan!' said Mia.",
+      "keyWord": "ACCUSED",
+      "before": "Mia",
+      "after": "her phone.",
+      "parts": [
+        {
+          "accepted": [
+            "accused dan"
+          ]
+        },
+        {
+          "accepted": [
+            "of breaking",
+            "of having broken"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "accused Dan of breaking",
+        "accused Dan of having broken"
+      ],
+      "type": "reported-speech",
+      "explanation": {
+        "en": "Part 1: 'accuse' takes a person as its object. Part 2: it is followed by 'of' + -ing.",
+        "cs": "Část 1: 'accuse sb'. Část 2: 'of doing sth'."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "The second series is much less interesting than the first.",
+      "keyWord": "NEARLY",
+      "before": "The second series is",
+      "after": "the first.",
+      "parts": [
+        {
+          "accepted": [
+            "not nearly as",
+            "not nearly so"
+          ]
+        },
+        {
+          "accepted": [
+            "interesting as"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "not nearly as interesting as",
+        "not nearly so interesting as"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "en": "Part 1: 'not nearly as' shows a big difference. Part 2: the positive adjective 'interesting' + 'as'.",
+        "cs": "Část 1: 'not nearly as' = zdaleka ne tak. Část 2: 'interesting as' – ne 'than'."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "Have you decided where to go on holiday yet?",
+      "keyWord": "MIND",
+      "before": "Have you",
+      "after": "where to go on holiday yet?",
+      "parts": [
+        {
+          "accepted": [
+            "made up",
+            "made your"
+          ]
+        },
+        {
+          "accepted": [
+            "your mind"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "made up your mind",
+        "made your mind up"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: the verb of the idiom is 'make up'. Part 2: 'your mind' completes the idiom that means 'decide'.",
+        "cs": "Část 1: 'made up'. Část 2: 'your mind'; 'make up one's mind' = rozhodnout se."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "I'm sure Lara didn't write this letter, because it isn't her handwriting.",
+      "keyWord": "HAVE",
+      "before": "Lara",
+      "after": "this letter, because it isn't her handwriting.",
+      "parts": [
+        {
+          "accepted": [
+            "can't have",
+            "cannot have",
+            "couldn't have",
+            "could not have"
+          ]
+        },
+        {
+          "accepted": [
+            "written"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "can't have written",
+        "cannot have written",
+        "couldn't have written",
+        "could not have written"
+      ],
+      "type": "modal-verb",
+      "explanation": {
+        "en": "Part 1: 'can't have' expresses certainty that something did not happen. Part 2: the past participle 'written'.",
+        "cs": "Část 1: 'can't have' = určitě ne (o minulosti). 'Mustn't have' se v britské angličtině nepoužívá. Část 2: příčestí 'written'."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "Although he was exhausted, Tom finished the race.",
+      "keyWord": "SPITE",
+      "before": "Tom finished the race",
+      "after": "exhausted.",
+      "parts": [
+        {
+          "accepted": [
+            "in spite of"
+          ]
+        },
+        {
+          "accepted": [
+            "being",
+            "feeling"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "in spite of being",
+        "in spite of feeling"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "Part 1: 'in spite of' replaces 'although'. Part 2: it is followed by -ing, not by a full clause.",
+        "cs": "Část 1: 'in spite of' místo 'although'. Část 2: následuje '-ing' nebo podstatné jméno, ne celá věta."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "The new teacher really impressed the students.",
+      "keyWord": "IMPRESSION",
+      "before": "The new teacher",
+      "after": "the students.",
+      "parts": [
+        {
+          "accepted": [
+            "made a great",
+            "made a good",
+            "made a big",
+            "made a strong",
+            "made a real"
+          ]
+        },
+        {
+          "accepted": [
+            "impression on"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "made a great impression on",
+        "made a good impression on",
+        "made a big impression on",
+        "made a strong impression on",
+        "made a real impression on"
+      ],
+      "type": "nominalisation",
+      "explanation": {
+        "en": "Part 1: the verb used with 'impression' is 'make', and an adjective replaces 'really'. Part 2: the preposition is 'on'.",
+        "cs": "Část 1: 'make a ... impression'. Část 2: předložka 'on' (udělat dojem na)."
+      }
+    }
+  ]
+}

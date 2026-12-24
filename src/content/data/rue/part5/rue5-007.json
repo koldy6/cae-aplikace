@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-007",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The forecasters",
+  "topic": "predicting the future",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "In the autumn of 2011, an American intelligence agency invited several teams of researchers to take part in an unusual competition. The task was to predict the future. Would a certain president still be in office in a year's time? Would the price of oil rise above a given figure? Hundreds of such questions were asked over four years, and since every one of them had a definite answer in the end, the forecasts could be marked like a school test. The winning team did not consist of professors or spies. It had been recruited largely through blogs and newsletters, and among its stars were a retired computer programmer, a former dancer and a man who had spent his career installing pipes.\n\nThe psychologist who led the team, Philip Tetlock, was perhaps less surprised than most. Years earlier he had collected tens of thousands of predictions from political experts and waited patiently to see what happened. The results, on average, were only a little better than guessing. What caught the public's imagination was his joke that the experts had been beaten by a chimpanzee throwing darts. What interested Tetlock was something the joke left out: a minority of the experts had done consistently better than the rest, and they had not been the famous ones. If anything, the more often an expert appeared on television, the worse the forecasts tended to be.\n\nThere is a certain logic to this. Television has little use for somebody who says that three outcomes are possible and that the second is slightly more likely than it was on Monday. It wants a clear story told with conviction, and people who are good at telling clear stories are often reluctant to spoil them with awkward facts. The best forecasters in the competition behaved quite differently. They broke large questions into small ones. They began by asking how often similar things had happened in the past, and only then looked at what was special about the present case. Above all, they changed their minds, not dramatically but in tiny steps, moving from sixty per cent to sixty-four as the news came in.\n\nIt would be pleasant to conclude that anyone can learn to do this, and to some extent it is true. An hour's training in basic probability produced a small improvement that lasted for a year. Working in teams helped as well, provided that the members felt free to disagree. But the best forecasters also shared something harder to teach. They were, for want of a better word, curious, and they were not offended by being wrong. Several told the researchers that they kept notes on their mistakes and read them for pleasure, much as other people look at old holiday photographs.\n\nI have been trying to imitate them. For the past year I have written down a prediction every Sunday evening, with a percentage beside it, and the exercise has been humbling. It is not that I am always wrong. It is that, before I kept the notebook, I had no idea how often I was wrong, because my memory had been quietly correcting the record in my favour. I was certain that I had seen last summer's election result coming. The notebook, in my own handwriting, says otherwise.\n\nNone of this means that the future can be known. Even the best of the forecasters did little better than chance when asked about events more than a few years away, and they were the first to say so. But most of the decisions we make, about jobs and houses and whether to take an umbrella, depend on the next few months rather than the next few decades. In that modest territory, it seems, we could all see a little further than we do. We would merely have to give up the pleasure of being sure.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does the writer list the backgrounds of some team members?",
+      "options": {
+        "A": "to show that forecasting skill is not limited to specialists",
+        "B": "to suggest that the competition was not taken seriously",
+        "C": "to explain why the team needed a professional leader",
+        "D": "to criticise the way in which the teams were chosen"
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The dancer and the pipe installer are contrasted with 'professors or spies': ordinary people won. Nothing suggests the contest was not serious (B).",
+        "cs": "Výčet neobvyklých profesí má ukázat, že vyhráli běžní lidé, ne odborníci ('did not consist of professors or spies')."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What did Tetlock find most significant in his earlier study?",
+      "options": {
+        "A": "Most political experts refused to admit mistakes.",
+        "B": "Experts were no more accurate than animals.",
+        "C": "The public misunderstood the purpose of the study.",
+        "D": "Some people were regularly more accurate than others."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'What interested Tetlock was something the joke left out: a minority of the experts had done consistently better'. The chimpanzee (B) is what interested the public.",
+        "cs": "Rozlište, co zaujalo veřejnost (vtip o šimpanzovi) a co zaujalo Tetlocka (menšina s trvale lepšími výsledky)."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the writer imply about experts who often appear on television?",
+      "options": {
+        "A": "They are given too little time to explain their ideas.",
+        "B": "They are chosen for their confidence, not their accuracy.",
+        "C": "They deliberately give the public false information.",
+        "D": "They change their opinions in order to seem interesting."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "Television 'wants a clear story told with conviction', and good storytellers ignore 'awkward facts'. This is not the same as lying on purpose (C).",
+        "cs": "Televize chce jasný příběh a přesvědčivost. Autor netvrdí, že experti lžou záměrně, to by šlo za text."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "According to the writer, successful forecasters",
+      "options": {
+        "A": "wait until all the news is available before deciding.",
+        "B": "pay attention mainly to what makes each case unique.",
+        "C": "adjust their estimates gradually as they learn more.",
+        "D": "prefer to work on their own rather than in groups."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "They changed their minds 'in tiny steps, moving from sixty per cent to sixty-four as the news came in'. B is the second step, not the main one: they first looked at similar past cases.",
+        "cs": "'In tiny steps' = po malých krocích. U B pozor: jedinečnost případu posuzovali až jako druhou věc."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What has the writer learned from keeping a notebook?",
+      "options": {
+        "A": "that predictions about elections are especially difficult",
+        "B": "that memory had given a false picture of past judgements",
+        "C": "that writing by hand helps people to remember",
+        "D": "that being wrong is less common than expected"
+      },
+      "answer": "B",
+      "type": "gist",
+      "explanation": {
+        "en": "'My memory had been quietly correcting the record in my favour.' D is the opposite of what the writer found: 'I had no idea how often I was wrong'.",
+        "cs": "Paměť autorovi přikrášlovala minulé odhady. Volební výsledek je jen příklad, ne hlavní poznatek (past v A)."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is the writer's conclusion in the final paragraph?",
+      "options": {
+        "A": "Long-term planning is a waste of effort.",
+        "B": "Forecasting should be left to those with talent.",
+        "C": "People should worry less about everyday decisions.",
+        "D": "Better short-term judgement requires accepting doubt."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "We could see 'a little further' in the next few months if we gave up 'the pleasure of being sure'. The writer says distant events are hard to predict but does not call planning a waste (A).",
+        "cs": "'Give up the pleasure of being sure' = vzdát se jistoty. To je cena za lepší krátkodobý úsudek."
+      }
+    }
+  ]
+}

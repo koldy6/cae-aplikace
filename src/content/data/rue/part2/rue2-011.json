@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-011",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The coffee-shop effect",
+  "topic": "work and concentration",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Many freelancers find [[1]] easier to concentrate in a busy cafe than in a silent office. [[2]] strange this may sound, there is a scientific explanation. A moderate level of background noise appears to make us slightly less focused, [[3]] in turn encourages more creative thinking. Silence, [[4]] the other hand, can turn every small sound into a distraction. There is also the presence of other people to take [[5]] account. Seeing strangers hard [[6]] work makes us less likely to waste time ourselves.\n\nCafe owners have mixed feelings. Customers who make a single coffee [[7]] for three hours are hardly good for business, and some places have gone so [[8]] as to cover their power sockets at lunchtime.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "en": "'Find it easier to do' needs the empty object 'it' before the adjective.",
+        "cs": "'Find it easy to do': formální předmět 'it' nesmí chybět."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "however"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "'However' + adjective means 'no matter how'.",
+        "cs": "'However strange' = ať to zní jakkoli zvláštně."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "en": "'Which' refers back to the whole idea of being less focused.",
+        "cs": "'Which' = což, odkazuje na celou předchozí myšlenku."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'On the other hand' introduces a contrast.",
+        "cs": "'On the other hand' = na druhou stranu."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "into"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Take into account' means to consider. The object can come first.",
+        "cs": "'Take sth into account' = vzít v úvahu."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'Hard at work' means working busily.",
+        "cs": "'Hard at work' = v plném pracovním nasazení."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "last"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Make something last' means to use it slowly so that it is not finished quickly.",
+        "cs": "'Make sth last' = vystačit s něčím dlouho. Po 'make' je infinitiv bez 'to'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "far"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Go so far as to do' means to take a surprising or extreme step.",
+        "cs": "'Go so far as to do' = zajít tak daleko, že."
+      }
+    }
+  ]
+}

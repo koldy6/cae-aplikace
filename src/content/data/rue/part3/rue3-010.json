@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-010",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Lost in business",
+  "topic": "intercultural communication",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Doing business abroad can be full of traps for the [[1]]. A gesture that signals [[2]] in one country may cause offence in another, and [[3]], which makes many Europeans uncomfortable, is regarded in some cultures as a sign of [[4]]. Every year, companies lose contracts because of such [[5]].\n\nTraining courses can help to [[6]] awareness of these differences, but good trainers warn against relying on [[7]] lists of rules. In the end, a [[8]] to listen, to ask questions and to laugh at your own mistakes matters more than any guidebook.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "WARY",
+      "answers": [
+        "unwary"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "'The' + adjective refers to a group of people: 'the unwary' are those who are not careful.",
+        "cs": "'The unwary' = neopatrní lidé ('the' + přídavné jméno = skupina lidí)."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "APPROVE",
+      "answers": [
+        "approval"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'Signals' needs an object, so a noun: approval.",
+        "cs": "'Approve' - 'approval' (souhlas), podobně 'arrive' - 'arrival'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SILENT",
+      "answers": [
+        "silence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "The subject of 'makes' and 'is regarded' must be a noun.",
+        "cs": "Podmět věty musí být podstatné jméno: 'silence'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "THOUGHT",
+      "answers": [
+        "thoughtfulness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'A sign of' + noun: thought - thoughtful - thoughtfulness.",
+        "cs": "'Thoughtfulness' = rozvážnost, ohleduplnost. Dvě přípony za sebou."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "UNDERSTAND",
+      "answers": [
+        "misunderstandings"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "en": "'Mis-' means 'wrongly', and 'such' without 'a' needs a plural here.",
+        "cs": "'Mis-' = chybně. 'Such' bez 'a' ukazuje na množné číslo."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "HIGH",
+      "answers": [
+        "heighten"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "en": "'Help to' + verb: high - height - heighten. 'Heighten awareness' is a collocation.",
+        "cs": "'Heighten awareness' = zvýšit povědomí. 'High' - 'height' - 'heighten'."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SIMPLE",
+      "answers": [
+        "simplistic",
+        "oversimplified",
+        "simplified"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "en": "'Simplistic' means too simple and is negative. It fits 'warn against'.",
+        "cs": "'Simplistic' = příliš zjednodušený (záporné). Není totéž co 'simple'."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "WILL",
+      "answers": [
+        "willingness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "en": "'A' + noun + 'to listen': willing - willingness.",
+        "cs": "'Willingness to do' = ochota něco dělat."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "s-009",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Journeys",
+  "topic": "travel and transport",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "How do you get to school or work, and what do you do on the way?",
+      "What is the most interesting place that you have ever visited?",
+      "Do you prefer to plan your holidays or to decide things at the last minute?",
+      "Is there a place near your home that you would show to visitors?",
+      "What do you always take with you when you go away?",
+      "Would you enjoy a job that involved a lot of travelling?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people on a journey. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A family is standing beside a car at the side of a mountain road. Smoke is coming from the engine, the father is on the phone, and the children are having a picnic on the grass.",
+      "A young woman with a huge rucksack is looking out of the window of an old train. The other passengers in the compartment are sharing their food with her.",
+      "Hundreds of commuters are standing close together on an underground train. Nearly all of them are looking at their phones, except for one man who is reading a newspaper."
+    ],
+    "question": "How might the people be feeling about their journeys, and what might they remember about them?",
+    "partnerQuestion": "Which of these journeys would you least like to be on? Why?"
+  },
+  "part3": {
+    "question": "How do these things influence the way in which people choose to travel?",
+    "options": [
+      "the cost",
+      "the effect on the environment",
+      "speed",
+      "comfort",
+      "the chance to meet other people"
+    ],
+    "decisionQuestion": "Which two of these things will influence travellers the most in the future?"
+  },
+  "part4": {
+    "questions": [
+      "Do people travel too much nowadays? Why, or why not?",
+      "Can we really get to know another culture on a short holiday?",
+      "Should cities make public transport free for everybody?",
+      "Some people say that it is the journey that matters, not the destination. Do you agree?",
+      "How can popular tourist places be protected without closing them to visitors?"
+    ]
+  },
+  "tipsCs": "Srovnání: Unlike the commuters, who are probably on autopilot, the young woman...\nSpekulace: They might be making the best of a bad situation.\nCestování: break down, be stuck in, off the beaten track, broaden your horizons\nPart 3: Cost is bound to play a part, but... / Would you go along with that?\nPart 4: Up to a point, yes, but we shouldn't forget that..."
+}

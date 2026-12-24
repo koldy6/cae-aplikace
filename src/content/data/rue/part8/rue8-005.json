@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-005",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Starting again",
+  "topic": "career change",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Ruth, from banker to baker",
+      "text": "People like to imagine that I walked out of the bank one morning and never looked back. In truth I planned my escape for three years, with a spreadsheet. I took evening classes, I saved, and I worked every Sunday in a friend's bakery to make certain that I was in love with the job and not merely with the idea of it. I earn a third of what I used to, and I miss the holidays. What I do not miss is the feeling, at the end of the day, that I could not explain to my children what I had done. The hardest part was telling my father. He had been so proud of my business cards that he kept one in his wallet, and I believe that he still does."
+    },
+    {
+      "id": "B",
+      "heading": "Idris, from footballer to teacher",
+      "text": "My career ended at twenty-six, on an ordinary Tuesday, with a sound like a breaking branch. Nobody had prepared me for it, and for a year I did very little apart from watching other people play on television. It was my old headmaster who rang and asked whether I would help with a reading group, and I went only because I could not think of an excuse. The boys had come to meet a footballer. By the third week they had forgotten about that and were arguing about the book. I qualified as a teacher at thirty. I am often asked whether I would swap back. For a Cup final, perhaps, but only if I could be home in time to do my marking."
+    },
+    {
+      "id": "C",
+      "heading": "Greta, from lawyer to gardener",
+      "text": "I had always assumed that outdoor work would be peaceful. It is certainly quiet, but I have never been so busy, or so worried about the weather. My old colleagues sigh when they hear what I do and tell me how lucky I am. I do not argue, but luck had little to do with it, and neither did courage. I was ill. The doctor gave me the choice of changing my life or losing it, and gardening was the only thing on my list that did not involve a chair. What nobody warned me about was being a beginner again. At forty-five I was being shown how to hold a spade by a boy of nineteen, and he was quite right: I was holding it wrongly."
+    },
+    {
+      "id": "D",
+      "heading": "Samir, from engineer to actor",
+      "text": "My wife says that she married a sensible man and that she would like to know where he has gone. I had acted at university, given it up for a proper job and spent twenty years building bridges, quite happily. Then the company needed somebody to appear in a safety film. I had four lines. When the director shouted 'cut', I realised that my heart was beating as it had not done since I was twenty. I still take engineering work between plays, and I have stopped being embarrassed about it. Directors like the fact that I arrive on time. What I bring from the bridges, I think, is patience: you may rehearse for six weeks before anything stands up on its own."
+    },
+    {
+      "id": "E",
+      "heading": "Nell, from nurse to software developer",
+      "text": "I did not leave nursing because I had stopped caring about it. I left because I was spending half of each shift fighting with a computer system that had obviously been designed by someone who had never met a patient. I complained for years. Then I thought that somebody ought to do something, and that it might as well be me. I taught myself to program at night, after work, with a baby asleep on my shoulder. In my first technology job I was the oldest person in the room by a decade, and I said nothing in meetings for a month. Now I am the one they turn to, since I am the only one who knows what a ward is like at four in the morning. The system I hated has been replaced. I wrote part of the new one."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "tested their interest in a new occupation before committing to it?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Ruth worked every Sunday in a bakery 'to make certain that I was in love with the job and not merely with the idea of it'.",
+        "cs": "Ruth si práci vyzkoušela předem, aby si byla jistá."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "made the change in order to solve a problem they had met at work?",
+      "answer": "E",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Nell left because of a bad computer system and decided 'that somebody ought to do something'.",
+        "cs": "Nell chtěla opravit špatný počítačový systém, který ji v práci trápil."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "was reminded by chance of an old passion?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Samir had four lines in a safety film and felt his heart beat 'as it had not done since I was twenty'.",
+        "cs": "Samir náhodou hrál v bezpečnostním filmu a vrátila se mu vášeň pro herectví."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "agreed to try something new without any real enthusiasm?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Idris went to the reading group 'only because I could not think of an excuse'.",
+        "cs": "Idris šel jen proto, že ho nenapadla výmluva."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "thinks that other people have a false idea of why they changed career?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Greta's colleagues call her lucky, but 'luck had little to do with it, and neither did courage. I was ill.' Ruth corrects how it happened, not why.",
+        "cs": "Gretu ostatní považují za šťastnou, ale důvodem byla nemoc. U Ruth jde o to 'jak', ne 'proč'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "continues to do some work in their former profession?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Samir still takes 'engineering work between plays'.",
+        "cs": "Samir mezi představeními dál pracuje jako inženýr."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "was concerned about a relative's reaction?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'The hardest part was telling my father', who was proud of her job at the bank.",
+        "cs": "Nejtěžší bylo říct to otci. Samirova žena jen žertuje."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "went through a period of inactivity before finding a new direction?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'For a year I did very little apart from watching other people play on television.'",
+        "cs": "Idris rok téměř nic nedělal."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "found it strange to be taught by somebody much younger?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Greta at forty-five was 'shown how to hold a spade by a boy of nineteen'. Nell was older than her colleagues, but they did not teach her.",
+        "cs": "Gretu učil devatenáctiletý chlapec. Nell byla nejstarší, ale o výuce mladším nemluví."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "is valued by colleagues for knowledge gained in a previous job?",
+      "answer": "E",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'Now I am the one they turn to, since I am the only one who knows what a ward is like.'",
+        "cs": "Kolegové se na Nell obracejí kvůli zkušenosti z nemocnice."
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "g-13",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Future forms and the future in the past",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Volba tvaru vyjadřuje plán, předpověď nebo jistotu. Na C1 přibývají ustálené vazby s 'be'.",
+  "points": [
+    {
+      "ruleCs": "Budoucí průběhový a předbudoucí čas.",
+      "examples": [
+        "This time tomorrow I will be flying to Rome.",
+        "By June, she will have finished her degree."
+      ]
+    },
+    {
+      "ruleCs": "'Be about to, be due to, be bound to, be likely to, be on the point of' + '-ing'.",
+      "examples": [
+        "The train is due to arrive at six.",
+        "They are bound to win.",
+        "He was on the point of leaving."
+      ]
+    },
+    {
+      "ruleCs": "Po 'when, until, as soon as, by the time' není 'will'.",
+      "examples": [
+        "I will call you as soon as I arrive."
+      ]
+    },
+    {
+      "ruleCs": "Budoucnost v minulosti: 'was going to, would, was to'.",
+      "examples": [
+        "She was to become a famous writer.",
+        "I was going to call you, but I forgot."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I will arrive, I will call.",
+      "right": "When I arrive, I will call."
+    },
+    {
+      "wrong": "By 2030 they will finish the bridge. (dokončeno do té doby)",
+      "right": "By 2030 they will have finished the bridge."
+    },
+    {
+      "wrong": "He is about leaving.",
+      "right": "He is about to leave."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "By the time you get here, we ___ (eat).",
+      "answer": "will have eaten",
+      "whyCs": "Hotovo před okamžikem v budoucnosti."
+    },
+    {
+      "question": "The plane is ___ to land at noon.",
+      "answer": "due",
+      "whyCs": "'Be due to' = má podle plánu."
+    },
+    {
+      "question": "I was on the ___ of giving up.",
+      "answer": "point",
+      "whyCs": "'On the point of' + '-ing'."
+    },
+    {
+      "question": "Wait here until I ___ (come) back.",
+      "answer": "come",
+      "whyCs": "Po 'until' přítomný čas."
+    }
+  ]
+}

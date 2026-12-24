@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-010",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Making the right impression",
+  "topic": "communication and first impressions",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "How do you feel about meeting new people?",
+      "Do you prefer to phone people or to send them messages? Why?",
+      "How much time do you spend choosing what to wear?",
+      "What do you think people notice about you first?",
+      "Have you ever given a talk in front of a lot of people?",
+      "What kind of people do you find it easy to get on with?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people trying to make a good impression. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A young man in a new suit that is slightly too big for him is sitting in a waiting room. He is reading his notes, and one of his knees is shaking.",
+      "A woman is giving a presentation to a large audience. She has stepped away from the desk and is smiling, but her hands are holding a small card very tightly.",
+      "A couple is arriving at the door of a house with flowers and a cake. An older couple is opening the door, and the four of them are shaking hands."
+    ],
+    "question": "Why might it be important for the people to make a good impression, and how successful do you think they will be?",
+    "partnerQuestion": "Which of these situations would make you the most nervous? Why?"
+  },
+  "part3": {
+    "question": "What helps people to make a good first impression?",
+    "options": [
+      "their clothes",
+      "their body language",
+      "what they say",
+      "being on time",
+      "showing interest in others"
+    ],
+    "decisionQuestion": "Which of these is the hardest to change if you want to make a better impression?"
+  },
+  "part4": {
+    "questions": [
+      "Do you think that first impressions are usually right?",
+      "Is appearance given too much importance in our society?",
+      "How is making an impression online different from doing it in person?",
+      "Should schools teach children how to speak in public? Why, or why not?",
+      "Some people always say exactly what they think. Is this a good quality?",
+      "How can people recover from a bad start in a new job?"
+    ]
+  },
+  "tipsCs": "Srovnání: In both cases a lot is at stake, but the young man...\nSpekulace: His suit suggests that... / She comes across as confident, even though...\nDojem: come across as, break the ice, put somebody at ease, get off on the wrong foot\nPart 3: Don't you think that...? / I see what you mean, but...\nPart 4: Generally speaking, ... / There are exceptions, of course."
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "v-10",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Feelings and character",
+  "topic": "people",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "apprehensive",
+      "cs": "plný obav",
+      "example": "I felt apprehensive before the interview."
+    },
+    {
+      "en": "overwhelmed",
+      "cs": "zahlcený, přemožený",
+      "example": "She was overwhelmed by the kindness of strangers."
+    },
+    {
+      "en": "relieved",
+      "cs": "ulehčeno",
+      "example": "I was relieved to hear the news."
+    },
+    {
+      "en": "reluctant",
+      "cs": "neochotný, váhavý",
+      "example": "He was reluctant to talk about it."
+    },
+    {
+      "en": "indifferent to",
+      "cs": "lhostejný k",
+      "example": "They seemed indifferent to our problems."
+    },
+    {
+      "en": "resentful",
+      "cs": "zatrpklý",
+      "example": "He's still resentful about losing his job."
+    },
+    {
+      "en": "thrilled",
+      "cs": "nadšený",
+      "example": "We were thrilled with the result."
+    },
+    {
+      "en": "stubborn",
+      "cs": "tvrdohlavý",
+      "example": "My grandfather is as stubborn as a mule."
+    },
+    {
+      "en": "considerate",
+      "cs": "ohleduplný",
+      "example": "It was considerate of you to call."
+    },
+    {
+      "en": "sensible",
+      "cs": "rozumný",
+      "example": "Be sensible and take a coat."
+    },
+    {
+      "en": "sensitive",
+      "cs": "citlivý",
+      "example": "He's very sensitive to criticism."
+    },
+    {
+      "en": "open-minded",
+      "cs": "otevřený novému",
+      "example": "Travelling makes you more open-minded."
+    },
+    {
+      "en": "outgoing",
+      "cs": "společenský",
+      "example": "She's outgoing and makes friends easily."
+    },
+    {
+      "en": "conscientious",
+      "cs": "svědomitý",
+      "example": "He's a conscientious student."
+    },
+    {
+      "en": "ruthless",
+      "cs": "bezohledný",
+      "example": "She's a ruthless businesswoman."
+    },
+    {
+      "en": "down-to-earth",
+      "cs": "praktický, bez póz",
+      "example": "He's famous but very down-to-earth."
+    },
+    {
+      "en": "to come across as",
+      "cs": "působit jako",
+      "example": "She comes across as confident."
+    },
+    {
+      "en": "to lose your temper",
+      "cs": "ztratit nervy",
+      "example": "He rarely loses his temper."
+    }
+  ]
+}

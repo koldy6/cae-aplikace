@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-004",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Over the mountains on an old bicycle",
+  "topic": "cycling and travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The bicycle was older than I was. It had belonged to my grandfather, who had ridden it over the Alps in the summer of 1958, and for as long as I could remember it had hung upside down from the ceiling of his garage like a large, patient bat. When he died, nobody else in the family wanted it. I asked for it mostly because I could not bear the thought of its being thrown away.\n\n[[1]]\n\nIt was these notes, rather than the machine itself, that gave me the idea. I was thirty-four, I had not taken more than a week's holiday in years, and I had the route in his own handwriting. If he had managed it on bread, cheese and three gears, surely I could.\n\n[[2]]\n\nI ignored him, naturally. For the first two days I was glad that I had. The road followed a river, the sun shone, and the old wheels hummed along as if they had been waiting for this. I began to compose, in my head, the modest speech that I would make when I got home.\n\n[[3]]\n\nI walked the last four kilometres to the village, pushing the bicycle through the rain. By the time I reached the only inn, I had decided to take the train home. I said as much to the woman behind the bar, who was staring not at me but at the thing dripping on her doormat.\n\n[[4]]\n\nI do not want to make too much of a coincidence. Travellers have to sleep somewhere, and there were not many inns on that road. But I looked at the date and the slanting signature for a long time, and in the morning I did not ask about trains.\n\n[[5]]\n\nWhat I remember of the top is not the view, since there was none. A cloud had settled on the pass like a lid. There was a stone marker, a closed cafe and a German couple in a warm car, who gave me half a chocolate bar and asked politely whether I had lost a bet.\n\n[[6]]\n\nThe bicycle is back on its hook now, this time in my own hall. My daughter, who is three, calls it the bat. I have put the notebook in a drawer, with a few pages of my own at the end, and I have left plenty of room.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "Her mother, she said at last, used to talk about a young man with a bicycle like that, who had arrived soaked to the skin and mended the kitchen clock in return for his supper. She went away and came back with a guest book, its pages brown at the edges, and opened it at August 1958."
+    },
+    {
+      "id": "B",
+      "text": "The third day put an end to that. The climb began before breakfast and showed no sign of finishing by lunch, and somewhere above the last trees the brakes, which had been complaining since morning, gave up altogether. Then it started to pour."
+    },
+    {
+      "id": "C",
+      "text": "My friends were divided. Some thought the plan romantic, and others thought it was a cry for help. The man at the cycle shop, who had agreed to look the bicycle over, was in no doubt at all: it belonged in a museum, he said, and so would I if I tried to take it down a mountain."
+    },
+    {
+      "id": "D",
+      "text": "The following summer I repeated the journey with two friends and a modern bicycle. It was faster, drier and in every way more comfortable, and I can recall almost nothing about it."
+    },
+    {
+      "id": "E",
+      "text": "Only when I took it down did I find the notebook. It was wrapped in oilcloth under the saddle, and in it he had recorded every day of his journey: the distance, the weather, what he had eaten and, now and then, a few words about the people he had met."
+    },
+    {
+      "id": "F",
+      "text": "I had not, although I could see why they might think so. I sat on the marker and ate the chocolate, and I tried to feel something important. What I felt was cold, and hungry, and, quite unexpectedly, in company."
+    },
+    {
+      "id": "G",
+      "text": "The innkeeper's son found me a set of brake blocks that very nearly fitted. It took me the whole of that day to reach the pass, and I stopped so often to get my breath back that a farmer on a tractor overtook me twice."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'When I took it down' refers to the bicycle hanging from the ceiling. 'These notes' after the gap refers to the notebook introduced in E.",
+        "cs": "'Took it down' navazuje na kolo visící u stropu a 'these notes' za mezerou odkazuje na zápisník v odstavci E."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I ignored him' needs a man who gives a warning: the man at the cycle shop. 'The plan' refers to the idea of repeating the route.",
+        "cs": "Za mezerou 'I ignored him' potřebuje muže, který varoval: opraváře z cykloobchodu v C."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "type": "chronology",
+      "explanation": {
+        "en": "'The third day' follows 'the first two days', and 'that' refers to the happy mood and the speech. The rain after the gap begins at the end of B.",
+        "cs": "Po 'first two days' následuje 'The third day'. Déšť z konce B pokračuje za mezerou ('through the rain')."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Her mother' refers to the woman behind the bar. The guest book explains 'the date and the slanting signature' after the gap.",
+        "cs": "'Her' = žena za barem. Kniha hostů vysvětluje 'the date and the signature' za mezerou."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "chronology",
+      "explanation": {
+        "en": "'That day' follows 'in the morning', and the broken brakes are repaired. It ends at the pass, which 'the top' then describes.",
+        "cs": "Po 'in the morning' následuje oprava brzd a výstup do sedla; za mezerou už je popis vrcholu."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "F",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'I had not' answers the question 'whether I had lost a bet', and 'the chocolate' was given by the couple. D also comes later in time, but nothing before the gap leads to it.",
+        "cs": "'I had not' odpovídá na otázku, zda prohrál(a) sázku. Odstavec D je navíc: další léto s okolím mezery nesouvisí."
+      }
+    }
+  ]
+}

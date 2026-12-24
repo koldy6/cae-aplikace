@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-005",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last typewriter doctor",
+  "topic": "traditional trades",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There is no sign outside Mr Lindqvist's workshop, and if you ring to ask for directions he will tell you, not unkindly, that if you need a typewriter mended badly enough you will find it. I needed one mended rather badly. It took me forty minutes and two wrong staircases.\n\n[[1]]\n\nHe is seventy-eight and has been doing this since he was sixteen. In those days, he told me, clearing a chair for me by moving a pile of springs, there were eleven repair shops in the city, and his employer kept four men busy simply visiting banks.\n\n[[2]]\n\nThe others retired or retrained. Lindqvist, who had a family to feed, spent a miserable year selling the very computers that had ruined him. He was good at it, he says, in the way that one can be good at having a tooth out. Then his old employer died and left him the tools.\n\n[[3]]\n\nWho were they, these people who still wanted a machine with no memory and no screen? To begin with, they were mostly old: retired secretaries, a judge, a poet who distrusted electricity. Lindqvist assumed that he and his customers would disappear together, at about the same speed.\n\n[[4]]\n\nHe finds their enthusiasm slightly comic, but he does not laugh at it. One of them, a student of nineteen, explained to him that when she writes on a laptop she corrects every sentence before it is finished, whereas on a typewriter she has to go on. He has thought about that a good deal. It had never occurred to him, he says, that the fault might be the point.\n\n[[5]]\n\nHe has therefore started to do something that he swore he would never do. On Tuesday evenings the workshop is open to anyone who wants to learn, and half a dozen people bend over the benches with small screwdrivers. He is a strict teacher. Nobody is allowed to touch a letter until they have cleaned one.\n\n[[6]]\n\nMine was ready in a week. A single screw had worked loose, and he refused to charge me for it. When I sat down to write this article I put in a sheet of paper, typed the first line, saw that it was wrong, and went on.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "This revival has brought a new difficulty. The factories that made the parts closed decades ago, and what Lindqvist cannot find in the drawers of dead machines he has to make by hand. Demand is no longer the problem. Time is, and there is only one of him."
+    },
+    {
+      "id": "B",
+      "text": "For ten years the telephone rang perhaps twice a week. It was hardly a living, but he rented the smallest room he could find, put the tools on the wall in the order in which they had always hung, and waited to see who would come."
+    },
+    {
+      "id": "C",
+      "text": "By the time I arrived he had put the kettle on. The room is no bigger than a railway carriage, and every wall is lined with machines: black ones, green ones, one in a startling shade of pink, all of them, he assured me, in perfect working order."
+    },
+    {
+      "id": "D",
+      "text": "Among them is the student, who turns out to have a surgeon's hands. He has not told her so. He mentioned it to me in a low voice at the door, with the expression of a man who has found a banknote in an old coat, and then asked what was the matter with my typewriter."
+    },
+    {
+      "id": "E",
+      "text": "Computers, he believes, are not to blame for this. People had stopped caring for their possessions long before that, and a generation which throws away a kettle because the lid is loose will hardly spend a morning oiling a typewriter."
+    },
+    {
+      "id": "F",
+      "text": "Then, about eight years ago, the voices on the telephone began to sound younger. They had found a typewriter in an attic or seen one in a film, and they wanted to know whether it could be saved. Some of them had never used a machine that did not need to be plugged in."
+    },
+    {
+      "id": "G",
+      "text": "All that ended with a speed which still seems to astonish him. In 1986 the banks had four hundred typewriters between them; five years later they had none, and the men who had looked after them were called into an office one by one."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "type": "chronology",
+      "explanation": {
+        "en": "'By the time I arrived' follows the search that took 'forty minutes'. C describes the workshop before 'He is seventy-eight' introduces the man.",
+        "cs": "'By the time I arrived' navazuje na čtyřicet minut hledání. Popis dílny předchází představení pana Lindqvista."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'All that' refers to the busy trade with eleven shops. 'The others' after the gap are the men who were called into the office.",
+        "cs": "'All that' = někdejší rušný obchod. 'The others' za mezerou jsou muži z konce odstavce G."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'The tools' that he inherited are put on the wall in B. 'To see who would come' leads to the question 'Who were they?'",
+        "cs": "Zděděné 'tools' se objevují v B a 'who would come' vede k otázce 'Who were they?'"
+      }
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "type": "chronology",
+      "explanation": {
+        "en": "'Then, about eight years ago' marks the change after the period with old customers. 'Their enthusiasm' after the gap refers to the younger callers.",
+        "cs": "'Then, about eight years ago' = zlom. 'Their enthusiasm' za mezerou patří mladším zákazníkům."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'This revival' sums up the new interest. The lack of time explains why 'he has therefore started' to teach others after the gap.",
+        "cs": "'This revival' shrnuje nový zájem. Nedostatek času vysvětluje 'therefore' za mezerou: proto začal učit."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Among them' refers to the half a dozen learners, and 'the student' is the one mentioned earlier. The final question leads to 'Mine was ready in a week'. E begins with 'this', but there is no such criticism before any gap.",
+        "cs": "'Among them' = účastníci kurzu. Otázka na autorův stroj vede k 'Mine was ready'. Odstavec E je navíc."
+      }
+    }
+  ]
+}

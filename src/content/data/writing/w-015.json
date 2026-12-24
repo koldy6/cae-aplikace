@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-015",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A student exchange visit",
+  "topic": "exchange programmes",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "report",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou recently took part in a two-week exchange visit to a school abroad. The organiser has asked you to write a report on the visit.\n\nIn your report, you should explain what the purpose of the visit was, say how successful the different parts of the programme were, and recommend changes for next year.\n\nWrite your report.",
+  "inputText": "Programme: morning lessons with the host school, afternoon visits, one weekend with a host family, a joint project presented on the last day.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Nadpis a podnadpisy: Introduction, Lessons and visits, Host families, The joint project, Recommendations.\n- Úvod: účel zprávy a pobytu (This report evaluates...).\n- Hodnocení: co fungovalo a co ne, věcně a s důkazy (the majority of participants felt that...).\n- Doporučení: 2-3 konkrétní změny (longer stay with families, smaller groups).\n- Styl: neosobní, trpný rod, žádné oslovení ani podpis."
+}

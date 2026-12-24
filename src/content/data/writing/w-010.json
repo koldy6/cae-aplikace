@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-010",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Protecting local culture",
+  "topic": "culture and tradition",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has watched a debate about how small communities can keep their traditions alive. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which method is more important, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can communities keep their traditions alive?\n\nOpinions expressed in the debate:\n'A festival once a year makes everybody proud of where they live.'\n'If grandparents do not teach the songs, nobody will.'\n'Tourists pay for the craftsmen we could not afford to keep.'",
+  "points": [
+    "festivals",
+    "passing on skills within families",
+    "tourism"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: tradice mizí s odchodem mladých a globalizací; dvě metody.\n- 2. odstavec: první metoda + konkrétní příklad (třeba z ČR: folklorní slavnosti, řemesla).\n- 3. odstavec: druhá metoda + možná nevýhoda (tradition may turn into a show for visitors).\n- Závěr: jasný výběr s důvodem.\n- Jazyk: die out, hand down from generation to generation, at the expense of, a sense of belonging."
+}

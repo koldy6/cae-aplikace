@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-013",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: formal and informal",
+  "topic": "register",
+  "difficulty": 3,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "I'm certain that the new law will cause problems.",
+      "keyWord": "BOUND",
+      "before": "The new law",
+      "after": "problems.",
+      "parts": [
+        {
+          "accepted": [
+            "is bound"
+          ]
+        },
+        {
+          "accepted": [
+            "to cause",
+            "to create"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "is bound to cause",
+        "is bound to create"
+      ],
+      "type": "modal-verb",
+      "explanation": {
+        "en": "Part 1: 'be bound' expresses certainty. Part 2: it is followed by 'to' + infinitive.",
+        "cs": "Část 1: 'is bound' = určitě. Část 2: 'to cause'."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "The match was cancelled because the pitch was in bad condition.",
+      "keyWord": "OWING",
+      "before": "The match was cancelled",
+      "after": "of the pitch.",
+      "parts": [
+        {
+          "accepted": [
+            "owing to"
+          ]
+        },
+        {
+          "accepted": [
+            "the bad condition",
+            "the poor condition"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "owing to the bad condition",
+        "owing to the poor condition"
+      ],
+      "type": "linking",
+      "explanation": {
+        "en": "Part 1: 'owing to' is a formal way to say 'because of'. Part 2: a noun phrase replaces the clause.",
+        "cs": "Část 1: 'owing to' = kvůli (formální). Část 2: místo věty jmenná fráze 'the bad condition'."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "It is useless to complain, because nobody will listen.",
+      "keyWord": "POINT",
+      "before": "There is",
+      "after": "because nobody will listen.",
+      "parts": [
+        {
+          "accepted": [
+            "no point",
+            "little point",
+            "no point in"
+          ]
+        },
+        {
+          "accepted": [
+            "complaining",
+            "in complaining"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "no point in complaining",
+        "no point complaining",
+        "little point in complaining"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "Part 1: 'There is no point'. Part 2: '(in)' + -ing.",
+        "cs": "Část 1: 'there is no point'. Část 2: '(in) complaining' = nemá smysl."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "Passengers must not open this door for any reason.",
+      "keyWord": "CIRCUMSTANCES",
+      "before": "Under",
+      "after": "open this door.",
+      "parts": [
+        {
+          "accepted": [
+            "no circumstances"
+          ]
+        },
+        {
+          "accepted": [
+            "must passengers",
+            "should passengers",
+            "may passengers",
+            "are passengers to"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "no circumstances must passengers",
+        "no circumstances should passengers",
+        "no circumstances may passengers",
+        "no circumstances are passengers to"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "en": "Part 1: 'Under no circumstances'. Part 2: inversion of the modal and the subject.",
+        "cs": "Část 1: 'Under no circumstances' = za žádných okolností. Část 2: inverze 'must passengers'."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "People say that this castle is haunted.",
+      "keyWord": "SUPPOSED",
+      "before": "This castle",
+      "after": "haunted.",
+      "parts": [
+        {
+          "accepted": [
+            "is supposed"
+          ]
+        },
+        {
+          "accepted": [
+            "to be"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "is supposed to be"
+      ],
+      "type": "passive",
+      "explanation": {
+        "en": "Part 1: 'is supposed' here means 'is said'. Part 2: 'to be' + adjective.",
+        "cs": "Část 1: 'is supposed' = údajně. Část 2: 'to be'."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "You really should visit the old town if you have time.",
+      "keyWord": "WORTH",
+      "before": "The old town is",
+      "after": "if you have time.",
+      "parts": [
+        {
+          "accepted": [
+            "well worth",
+            "really worth",
+            "certainly worth",
+            "definitely worth"
+          ]
+        },
+        {
+          "accepted": [
+            "visiting",
+            "a visit"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "well worth visiting",
+        "well worth a visit",
+        "really worth visiting",
+        "really worth a visit",
+        "certainly worth visiting",
+        "definitely worth visiting"
+      ],
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "Part 1: 'well worth' keeps the strength of 'really should'. Part 2: 'worth' + -ing or a noun.",
+        "cs": "Část 1: 'well worth' = rozhodně stojí za. Část 2: 'visiting' nebo 'a visit', ne infinitiv."
+      }
+    }
+  ]
+}

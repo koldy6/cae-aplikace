@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "g-06",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Modal verbs of deduction and criticism",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Modální slovesa vyjadřují jistotu, domněnku i výtku. Pro minulost používáme 'have' + příčestí.",
+  "points": [
+    {
+      "ruleCs": "Jistota: 'must have done' a opak 'can't have done'.",
+      "examples": [
+        "They must have forgotten about the meeting.",
+        "She can't have seen us."
+      ]
+    },
+    {
+      "ruleCs": "Možnost: 'may / might / could have done'.",
+      "examples": [
+        "He might have missed the bus."
+      ]
+    },
+    {
+      "ruleCs": "Výtka: 'should / ought to have done', důrazněji 'could / might have done'.",
+      "examples": [
+        "You should have told me.",
+        "You might have warned me!"
+      ]
+    },
+    {
+      "ruleCs": "Zbytečná činnost: 'needn't have done'. 'Didn't need to do' = nebylo to nutné.",
+      "examples": [
+        "You needn't have cooked; we've eaten.",
+        "I didn't need to pay, so I didn't."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She mustn't have heard you.",
+      "right": "She can't have heard you."
+    },
+    {
+      "wrong": "You should told me.",
+      "right": "You should have told me."
+    },
+    {
+      "wrong": "He must have went home.",
+      "right": "He must have gone home."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "I'm sure he was tired. = He ___ tired.",
+      "answer": "must have been",
+      "whyCs": "Jistota o minulosti."
+    },
+    {
+      "question": "I'm certain she didn't do it. = She ___ it.",
+      "answer": "can't have done / couldn't have done",
+      "whyCs": "Opakem 'must have' je 'can't have'."
+    },
+    {
+      "question": "It was wrong of you to lie. = You ___.",
+      "answer": "shouldn't have lied",
+      "whyCs": "Výtka za minulost."
+    },
+    {
+      "question": "Perhaps they got lost. = They ___ lost.",
+      "answer": "may / might / could have got",
+      "whyCs": "Domněnka."
+    }
+  ]
+}

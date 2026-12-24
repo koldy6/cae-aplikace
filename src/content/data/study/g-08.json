@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "g-08",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Cleft sentences and emphasis",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Vytýkací věty zdůrazní jednu informaci. Hodí se do Speakingu, protože znějí přirozeně, a do Part 2 a 4.",
+  "points": [
+    {
+      "ruleCs": "'It is / was ... that / who'.",
+      "examples": [
+        "It was Tom who broke the window.",
+        "It was not until midnight that they arrived."
+      ]
+    },
+    {
+      "ruleCs": "'What' + věta + 'is / was'.",
+      "examples": [
+        "What I like about her is her honesty.",
+        "What we need is more time."
+      ]
+    },
+    {
+      "ruleCs": "'All' = jediná věc; 'the reason why', 'the thing that'.",
+      "examples": [
+        "All I want is a quiet weekend.",
+        "The reason why I called is to apologise."
+      ]
+    },
+    {
+      "ruleCs": "Důraz pomocí 'do / does / did' v kladné větě.",
+      "examples": [
+        "I do understand your point.",
+        "She did warn us."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It was in May when we met.",
+      "right": "It was in May that we met."
+    },
+    {
+      "wrong": "What do I need is a rest.",
+      "right": "What I need is a rest."
+    },
+    {
+      "wrong": "It were the neighbours who called.",
+      "right": "It was the neighbours who called."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Zdůrazněte: I need a holiday. (What ...)",
+      "answer": "What I need is a holiday.",
+      "whyCs": "Slovosled po 'what' je oznamovací."
+    },
+    {
+      "question": "Zdůrazněte: Anna found the key. (It ...)",
+      "answer": "It was Anna who found the key.",
+      "whyCs": "O lidech 'who' nebo 'that'."
+    },
+    {
+      "question": "___ I can say is that I am sorry.",
+      "answer": "All",
+      "whyCs": "'All I can say' = jediné, co mohu říct."
+    },
+    {
+      "question": "It was only later ___ I understood.",
+      "answer": "that",
+      "whyCs": "Vytýkací věta končí 'that'."
+    }
+  ]
+}

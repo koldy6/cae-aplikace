@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-012",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Reducing noise in cities",
+  "topic": "city life and environment",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has read a report on noise in large cities. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which measure would improve life in cities more, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "What could cities do about noise?\n\nOpinions expressed in the report:\n'Electric buses would change our street overnight.'\n'Bars should close at eleven, and that is that.'\n'We cannot stop the noise, but we can build better walls.'",
+  "points": [
+    "quieter transport",
+    "stricter rules for businesses",
+    "better building standards"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: hluk jako podceňovaný problém (an underestimated threat to health).\n- 2. odstavec: první opatření - dopad a pro koho.\n- 3. odstavec: druhé opatření - výhody i odpor (it is bound to meet with resistance from...).\n- Závěr: které zlepší život víc a proč.\n- Jazyk: come into force, impose restrictions on, in the vicinity of, not only... but also."
+}

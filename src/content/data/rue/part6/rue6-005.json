@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-005",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Children and competitive sport",
+  "topic": "sport in childhood",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "Coach Elena Duarte",
+      "text": "I have trained children for twenty-five years, and I have yet to meet one who did not want to know the score. Competition is not something that adults impose on them; take away the scoreboard and they will count the goals themselves. Losing on a Saturday teaches a nine-year-old more about disappointment than any lesson at school, and it does so safely. The trouble comes from the side of the pitch. I have seen fathers shouting at referees and mothers in tears over a place in the team, and I now ask parents to watch in silence or stay at home. I am equally firm about variety. The boy who plays nothing but football at eight is often injured or bored by fourteen, whereas those who also swim, climb and dance become better players in the end. What I cannot accept is the idea that sport is getting too expensive for ordinary families. A ball costs less than a computer game, and most clubs will quietly help."
+    },
+    {
+      "id": "B",
+      "heading": "Dr James Whitlock, sports doctor",
+      "text": "The children I see have usually been doing one sport, and only one, since they were six or seven. Their bones are still growing, and their knees belong to people three times their age. I would forbid early specialisation if I could. I am not against competition as such; handled gently, it gives children a goal and shows them that a defeat is not the end of the world. Nor do I join in the fashionable criticism of parents. Those who sit in my waiting room have driven hundreds of miles, given up their weekends and asked sensible questions, and without them there would be no children's sport at all. What troubles me is who is missing from the waiting room. Between equipment, travel and club fees, serious sport is turning into a hobby for the well-off, and talent in poorer areas is simply never seen."
+    },
+    {
+      "id": "C",
+      "heading": "Naomi Fields, education researcher",
+      "text": "Ask adults why they hate exercise, and a remarkable number will describe a particular afternoon at school when they were chosen last. Before the age of about twelve, competition does more harm than good. It rewards the children who happen to have grown early and persuades the rest that sport is not for them. Parents often make matters worse, however good their intentions, by treating a children's game as a judgement on the family. On the question of specialising, I find myself in agreement with most doctors: a wide range of activities protects both the body and the enthusiasm. And we should be honest about money. In my last study, children from the poorest homes were three times less likely to belong to a club, and the reason their parents gave was not a lack of interest but the price."
+    },
+    {
+      "id": "D",
+      "heading": "Tomas Reyes, former professional",
+      "text": "I picked up a racket at four and never put it down, and I am not going to apologise for it. People say that children should try everything, but the ones I grew up with who tried everything are good at nothing in particular. If a child has found something that he or she loves, let it be. Of course it was competitive, and that was half of the joy; I learned to lose long before I learned to win, and it has been useful in every part of my life. My parents drove me everywhere and never once told me what I had done wrong, and I meet plenty of others like them, though they do not make the newspapers. They were not rich. My father sold his car to pay for one summer of tournaments. Today, even that would not be enough, and I wonder how many boys like me are being left behind."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from the others about the value of competition for young children?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C says that before twelve, competition 'does more harm than good'. A, B and D all think children learn from losing.",
+        "cs": "Jen C považuje soutěžení malých dětí za škodlivé. Ostatní tvrdí, že prohra děti něco naučí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares Elena Duarte's view of the behaviour of parents?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A says the trouble 'comes from the side of the pitch'; C says parents 'often make matters worse'. B and D both defend parents.",
+        "cs": "A i C rodiče kritizují. B je výslovně hájí a D vzpomíná na podporující rodiče."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer expresses a different view from the others on whether children should concentrate on a single sport?",
+      "answer": "D",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "D says those 'who tried everything are good at nothing in particular'. A, B and C all recommend variety.",
+        "cs": "D jako jediný obhajuje ranou specializaci. A, B i C doporučují více sportů."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer has a different opinion from Dr James Whitlock about the cost of children's sport?",
+      "answer": "A",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B says sport is 'turning into a hobby for the well-off'. A 'cannot accept' that it is too expensive. C and D agree with B.",
+        "cs": "A odmítá, že by sport byl příliš drahý ('What I cannot accept is...'). C a D s B souhlasí."
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "g-07",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Relative and participle clauses",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Vztažné a příčestní věty zhušťují informaci. Ve Writingu ukazují pestrost struktur.",
+  "points": [
+    {
+      "ruleCs": "Neomezující věta (s čárkami) nikdy nemá 'that'.",
+      "examples": [
+        "My brother, who lives in Oslo, is a chef.",
+        "The hotel was full, which was a pity."
+      ]
+    },
+    {
+      "ruleCs": "Předložka před 'which / whom' zní formálně.",
+      "examples": [
+        "The company for which she works is Danish.",
+        "There were ten guests, most of whom I knew."
+      ]
+    },
+    {
+      "ruleCs": "Příčestí přítomné a minulé místo celé věty.",
+      "examples": [
+        "Feeling tired, I went to bed.",
+        "Built in 1900, the house needs a lot of work."
+      ]
+    },
+    {
+      "ruleCs": "'Having' + příčestí: děj, který se stal dřív.",
+      "examples": [
+        "Having finished the report, she went home."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The man, that I met, is a doctor.",
+      "right": "The man, whom I met, is a doctor. / The man that I met is a doctor."
+    },
+    {
+      "wrong": "Most of them were late, what annoyed me.",
+      "right": "Most of them were late, which annoyed me."
+    },
+    {
+      "wrong": "Walking home, the rain started.",
+      "right": "Walking home, I got caught in the rain."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "He has three sisters, none of ___ is married.",
+      "answer": "whom",
+      "whyCs": "Po předložce o lidech 'whom'."
+    },
+    {
+      "question": "___ (not know) what to say, I kept quiet.",
+      "answer": "Not knowing",
+      "whyCs": "Zápor stojí před příčestím."
+    },
+    {
+      "question": "As I had read the book, I knew the ending. = ___ the book, I knew the ending.",
+      "answer": "Having read",
+      "whyCs": "Dřívější děj."
+    },
+    {
+      "question": "She passed, ___ surprised everybody.",
+      "answer": "which",
+      "whyCs": "'Which' = což."
+    }
+  ]
+}

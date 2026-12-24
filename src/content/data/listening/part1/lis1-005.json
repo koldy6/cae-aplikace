@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-005",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a language app, a restored boat, a neighbourhood map",
+  "topic": "learning, craft and community",
+  "difficulty": 3,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends, Omar and Tess, talking about learning Japanese. Tess speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "How's the Japanese going? Are you still using that app with the little bird?"
+        },
+        {
+          "speaker": "B",
+          "text": "Every day for four hundred and twelve days. I've got a golden crown."
+        },
+        {
+          "speaker": "A",
+          "text": "Impressive! So you can chat to people?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's just it. I met a woman from Osaka at a conference last week, and I couldn't get past good morning. I can tell you that the turtle drinks milk. I can't ask where the toilet is."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh dear. So it's useless?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wouldn't go that far. I can read far more than I expected. But I've realised I was playing a game and calling it studying. I liked the crown more than the Japanese."
+        },
+        {
+          "speaker": "A",
+          "text": "When I was learning Italian, I got nowhere until I found somebody to talk to. We met in a cafe once a week and just made mistakes at each other."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I've been putting that off because it's embarrassing. That's rather the point, I suppose."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What has Omar realised about the app?",
+          "options": {
+            "A": "He was motivated by the wrong thing.",
+            "B": "It contains too many mistakes.",
+            "C": "It is suitable only for beginners."
+          },
+          "answer": "A",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'I was playing a game and calling it studying. I liked the crown more than the Japanese.' He does not say that the app itself contains errors.",
+            "cs": "Omar zjistil, že ho bavily odměny, ne jazyk. Chyby v aplikaci nezmiňuje."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What point does Tess make about learning a language?",
+          "options": {
+            "A": "It is easier to learn a language that is similar to your own.",
+            "B": "It is important to have regular lessons with a teacher.",
+            "C": "It is necessary to speak, even if you do it badly."
+          },
+          "answer": "C",
+          "type": "gist",
+          "explanation": {
+            "en": "She 'got nowhere until I found somebody to talk to', and they 'just made mistakes at each other'. This was a partner in a cafe, not a teacher.",
+            "cs": "Tess radí mluvit i s chybami. Nešlo o učitele, ale o partnera v kavárně, proto ne B."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man called Ray talking about a fishing boat that he has restored."
+        },
+        {
+          "speaker": "B",
+          "text": "I found her in a field, with a tree growing through the deck. The farmer wanted a hundred pounds and I think he felt guilty taking it."
+        },
+        {
+          "speaker": "B",
+          "text": "Everyone told me to use modern materials. It would have been quicker, and half the price. But I'd worked in plastics for thirty years, and the last thing I wanted to see on my day off was plastic."
+        },
+        {
+          "speaker": "B",
+          "text": "So I had to learn how to bend oak with steam. There's one man left in the county who can do it, and he's eighty-four. He didn't say much. He'd look at what I had done, and either nod or walk away."
+        },
+        {
+          "speaker": "B",
+          "text": "It took six years. The day we put her in the water, people came with cameras and champagne. I wasn't watching the boat, to be honest. I was watching him. He was standing at the back, by the wall."
+        },
+        {
+          "speaker": "B",
+          "text": "He nodded. I'd have done another six years for that."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "Why did Ray decide against using modern materials?",
+          "options": {
+            "A": "They would have cost too much.",
+            "B": "They reminded him of his job.",
+            "C": "They were not strong enough."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "He had 'worked in plastics for thirty years' and did not want to see plastic on his day off. Modern materials would have been 'half the price'.",
+            "cs": "Plasty mu připomínaly práci. Cenově by naopak vyšly levněji, takže A je opak."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What was the most rewarding moment for Ray?",
+          "options": {
+            "A": "receiving an expert's approval",
+            "B": "seeing the boat float for the first time",
+            "C": "being congratulated by the public"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "He was watching the old man, not the boat: 'He nodded. I'd have done another six years for that.'",
+            "cs": "Největší odměnou bylo přikývnutí starého mistra. Na loď se podle svých slov ani nedíval."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two neighbours, Diane and Leo, talking about a map of their area. Diane speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Have you seen the map they've put up by the library, Leo? The one the children made?"
+        },
+        {
+          "speaker": "B",
+          "text": "With the haunted garage and the good puddle? I loved it. I stood there for ten minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "So did I. I've lived here for twenty years and I'd never heard of the good puddle. My first thought was that the council should give a copy to everybody who moves in."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd go further. When they redesign the square, they ought to look at it before they look at anything else. The official plan has a cycle path going straight through the place where the children say they play."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you think anybody will listen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not unless somebody makes a noise about it. The plan goes to a vote on the nineteenth, and members of the public can speak for three minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "You should do it."
+        },
+        {
+          "speaker": "B",
+          "text": "I was rather thinking that the children should. We'd only need to book them the time."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What do the two neighbours agree about?",
+          "options": {
+            "A": "The map contains some mistakes.",
+            "B": "The map should be easier to find.",
+            "C": "The map contains useful information."
+          },
+          "answer": "C",
+          "type": "speaker-agreement",
+          "explanation": {
+            "en": "Diane wants every newcomer to have a copy, and Leo wants the planners to use it. Neither of them criticises the map.",
+            "cs": "Oba považují mapu za užitečnou, každý pro někoho jiného. Nikdo ji nekritizuje."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What is Leo suggesting at the end of the conversation?",
+          "options": {
+            "A": "that they organise a petition in the area",
+            "B": "that the children present their views at a meeting",
+            "C": "that Diane speak to the council herself"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "Members of the public can speak for three minutes before the vote, and Leo thinks 'the children should' do it. Diane proposed Leo, not herself.",
+            "cs": "Leo chce, aby na jednání promluvily děti ('the children should'). O petici nepadlo ani slovo."
+          }
+        }
+      ]
+    }
+  ]
+}

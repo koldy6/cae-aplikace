@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-003",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My first job",
+  "topic": "early work experience",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Clara, television producer",
+      "text": "At sixteen I sold tickets on a pleasure boat, or rather I stood on the quay in a paper sailor's hat and tried to persuade people that it was not going to rain. I was painfully shy, and for the first week I spoke so quietly that customers walked past me. What saved me was a decision to pretend that I was someone else. I invented a loud, cheerful girl called Kitty, and Kitty sold every seat. I still borrow her when I have to speak to a room full of investors. The money was poor and the hat was worse, but I doubt that any course in communication could have done as much for me. My parents, who had wanted me to spend the summer revising, have never quite admitted that I was right."
+    },
+    {
+      "id": "B",
+      "heading": "Dev, hospital consultant",
+      "text": "I washed dishes in the kitchen of a large hotel. The work was hot, greasy and endless, and I had taken it for the simplest of reasons: I wanted a motorcycle. I had expected to be bored. Instead I found the place fascinating. Forty people, few of whom shared a language, produced four hundred meals an evening without anybody writing anything down. When I began to work in emergency medicine, I recognised the atmosphere at once, down to the swearing. What I regret is my own arrogance. I was going to university in the autumn, and I made sure that everybody knew it. The head chef had left school at twelve and spoke five languages. It took me far too long to ask him a single question."
+    },
+    {
+      "id": "C",
+      "heading": "Marta, novelist",
+      "text": "My aunt had a flower shop, and I helped there every Saturday from the age of fourteen, without ever being asked whether I would like to. I did not mind the cold or the early mornings. What I found hard was the customers, because so many of them were sad. People buy flowers for funerals, for hospitals and to apologise, and they will tell a girl with a pair of scissors things that they would not tell their doctor. I used to go home and write it all down. I cannot say that I was a good florist; my aunt let me go, very gently, after I had sent the wrong card to a wedding. But I left with six full notebooks, and there is something from them in each of my books."
+    },
+    {
+      "id": "D",
+      "heading": "Jonas, architect",
+      "text": "I spent one summer on a building site, carrying things from one place to another and, quite often, back again. I had been told that it would be useful for my studies, and so it was, though not in the way that my professor had imagined. I learned what a drawing looks like to the person who has to build it in the rain. There was a staircase, designed by somebody famous, which could not be built at all as it had been drawn, and the men solved the problem in ten minutes with a pencil and a piece of wood. Nobody ever told the architect. I think about that whenever I am tempted to be clever. I had also imagined that I was fit. By the second morning I could not lift my arms high enough to comb my hair."
+    },
+    {
+      "id": "E",
+      "heading": "Aisha, lawyer",
+      "text": "I delivered newspapers, which sounds charming and was not. I got up at five, six days a week, for two years, in a town where it seemed to be permanently November. There were dogs. There was a man who complained if his paper was folded. But I had the streets to myself, and I have never since had so much time to think; I planned my whole future between the church and the railway bridge, and most of it has come true. I also learned to read a contract. The shop had been paying us less than it had promised, and I was the only one who had kept the piece of paper. I was thirteen, my voice shook, and we got every penny back. I sometimes tell my clients that it was my first case."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "was surprised by how physically demanding the work was?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Jonas 'had also imagined that I was fit', but soon could not lift his arms. Aisha and Dev describe hard conditions, but not a surprise about their own strength.",
+        "cs": "Jonas si myslel, že má kondici ('I had imagined that I was fit'). Klíčové je překvapení, ne jen náročnost."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "took the job in order to be able to buy something?",
+      "answer": "B",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Dev took the job because he 'wanted a motorcycle'.",
+        "cs": "Dev: 'I wanted a motorcycle'. Ostatní konkrétní nákup nezmiňují."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "was eventually asked to leave the job?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Marta's aunt 'let me go, very gently' after a mistake. 'Let somebody go' is a polite way of saying 'dismiss'.",
+        "cs": "'Let sb go' = zdvořile propustit. Pozor, neznamená to jen nechat odejít."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "overcame a personal difficulty by acting a part?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Clara was 'painfully shy' and invented 'a loud, cheerful girl called Kitty'.",
+        "cs": "Clara překonala stydlivost tím, že hrála vymyšlenou Kitty ('pretend that I was someone else')."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "is ashamed of an attitude they had at the time?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Dev regrets his 'own arrogance' towards people like the head chef.",
+        "cs": "Dev: 'What I regret is my own arrogance'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "stood up for their rights and those of others?",
+      "answer": "E",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Aisha showed that the shop paid less than promised, and 'we got every penny back'.",
+        "cs": "Aisha vymohla dlužné peníze pro všechny ('we got every penny back')."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "gained respect for people who carry out the plans of others?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Jonas saw workers solve a famous architect's mistake 'in ten minutes with a pencil and a piece of wood'.",
+        "cs": "Jonas viděl, jak dělníci vyřešili chybu slavného architekta. Dev obdivuje kuchyni, ne lidi plnící cizí návrhy."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "did the job without having made the decision to do so?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Marta helped 'without ever being asked whether I would like to'.",
+        "cs": "Marta: nikdo se jí neptal, zda chce. Jonasovi práci jen doporučili."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "appreciated the solitude that the job offered?",
+      "answer": "E",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Aisha 'had the streets to myself' and 'never since had so much time to think'.",
+        "cs": "Aisha měla ulice jen pro sebe a klid na přemýšlení."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "did the job against their family's wishes?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Clara's parents 'had wanted me to spend the summer revising'.",
+        "cs": "Clařini rodiče chtěli, aby se v létě učila ('revising' = opakovat na zkoušku)."
+      }
+    }
+  ]
+}

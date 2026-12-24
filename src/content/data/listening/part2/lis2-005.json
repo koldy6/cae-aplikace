@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-005",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: the secret life of moss",
+  "topic": "botany",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a botanist called Dr Helen Marsh giving a talk about moss."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you. I've been asked to talk about moss, and I can see that some of you are already looking at the door. I felt the same way once. I went to university to study orchids, like everyone else."
+    },
+    {
+      "speaker": "A",
+      "text": "Then I got lost on a field trip. I sat down on a wall to wait, and I had nothing with me but a hand lens. I looked at the wall. And I'm still looking, really."
+    },
+    {
+      "speaker": "A",
+      "text": "Moss is about four hundred and fifty million years old, which makes it older than the dinosaurs, and a good deal older than flowers. It has no roots. It takes its water straight from the air, through its leaves."
+    },
+    {
+      "speaker": "A",
+      "text": "That's why it's so useful to us. If the air is dirty, moss can't avoid it. So in several cities, scientists collect moss from trees in order to measure pollution. It's cheaper than any machine."
+    },
+    {
+      "speaker": "A",
+      "text": "It's also extraordinarily tough. When the weather's dry, it doesn't die. It simply stops. You can keep a piece of moss in an envelope for years. I had one in a drawer for nineteen years. Add a few drops of water and within minutes it's green again."
+    },
+    {
+      "speaker": "A",
+      "text": "People have always found uses for it. In Scandinavia, it was pushed into the gaps between logs to keep houses warm. And during the First World War, when cotton ran out, sphagnum moss was used for bandages. It can hold about twenty times its own weight in liquid."
+    },
+    {
+      "speaker": "A",
+      "text": "My own research is on roofs. A roof covered in moss stays cooler in summer, and it slows down the rain, so the drains don't overflow. The difficulty isn't the weight, as people often suppose. It's the birds. They pull it up to look for insects."
+    },
+    {
+      "speaker": "A",
+      "text": "Gardeners, I'm afraid, still regard it as an enemy. They write to me every spring and ask how to get it out of the lawn. I tell them that in Japan there are temple gardens made entirely of moss, and that people wait for months to get a ticket."
+    },
+    {
+      "speaker": "A",
+      "text": "One temple asks visitors to copy out a text by hand before they go in. The idea is to make them slow down. I think that's marvellous. You can't look at moss in a hurry."
+    },
+    {
+      "speaker": "A",
+      "text": "If you'd like to begin, you don't need to buy much. Forget the expensive microscope. A simple hand lens costs less than a pizza. And go out in winter, not in spring, because that's when moss is at its best and there are no leaves in the way."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, please don't collect it. Take a photograph instead. Some of the cushions you see on old walls have been growing for longer than you've been alive. Thank you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Helen originally intended to study",
+      "after": ".",
+      "answers": [
+        "orchids"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I went to university to study orchids.'",
+        "cs": "Původně chtěla studovat orchideje, mech objevila náhodou."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Helen became interested in moss while she was sitting on a",
+      "after": ".",
+      "answers": [
+        "wall"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I sat down on a wall to wait... I looked at the wall.'",
+        "cs": "Zabloudila, sedla si na zeď a prohlížela ji lupou."
+      }
+    },
+    {
+      "n": 3,
+      "before": "In some cities, moss is used for measuring",
+      "after": ".",
+      "answers": [
+        "pollution",
+        "air pollution"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "'Scientists collect moss from trees in order to measure pollution.'",
+        "cs": "V nahrávce je 'measure pollution', v zadání 'measuring'; doplňuje se podstatné jméno."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Helen kept a piece of moss in a drawer for",
+      "after": "years.",
+      "answers": [
+        "19",
+        "nineteen"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'I had one in a drawer for nineteen years.'",
+        "cs": "Pozor na poslech 'nineteen' a 'ninety': rozhoduje přízvuk na konci slova."
+      }
+    },
+    {
+      "n": 5,
+      "before": "During the First World War, moss was used to make",
+      "after": ".",
+      "answers": [
+        "bandages"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Moss replaced cotton: it 'was used for bandages'. Keeping houses warm is the Scandinavian example.",
+        "cs": "'Bandages' = obvazy. Izolace domů patří ke Skandinávii, ne k válce."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Moss on roofs is often damaged by",
+      "after": ".",
+      "answers": [
+        "birds",
+        "the birds"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The difficulty isn't the weight... It's the birds.'",
+        "cs": "'Isn't the weight' odmítá první nápad, problémem jsou ptáci."
+      }
+    },
+    {
+      "n": 7,
+      "before": "At one Japanese temple, visitors have to copy a",
+      "after": "before entering the garden.",
+      "answers": [
+        "text"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The temple 'asks visitors to copy out a text by hand before they go in'.",
+        "cs": "Opisují text, aby zpomalili. Lístek ('ticket') je jen k rezervaci."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Helen recommends looking for moss in",
+      "after": ".",
+      "answers": [
+        "winter"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Go out in winter, not in spring.'",
+        "cs": "'Not in spring' je past; správně je zima, kdy nepřekáží listí."
+      }
+    }
+  ]
+}

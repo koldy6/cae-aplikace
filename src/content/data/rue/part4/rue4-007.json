@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "rue4-007",
+  "paper": "rue",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Transformations: plans, promises and problems",
+  "topic": "mixed grammar",
+  "difficulty": 2,
+  "reviewed": true,
+  "items": [
+    {
+      "n": 1,
+      "sentence1": "You can borrow my car, but you must fill it up afterwards.",
+      "keyWord": "LONG",
+      "before": "You can borrow my car",
+      "after": "it up afterwards.",
+      "parts": [
+        {
+          "accepted": [
+            "as long as",
+            "so long as"
+          ]
+        },
+        {
+          "accepted": [
+            "you fill"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "as long as you fill",
+        "so long as you fill"
+      ],
+      "type": "conditional",
+      "explanation": {
+        "en": "Part 1: 'as long as' introduces a condition. Part 2: the present simple 'you fill' is used, although the meaning is future.",
+        "cs": "Část 1: 'as long as' = pod podmínkou, že. Část 2: v podmínce je přítomný čas, ne 'will'."
+      }
+    },
+    {
+      "n": 2,
+      "sentence1": "People think that the painting was stolen during the war.",
+      "keyWord": "THOUGHT",
+      "before": "The painting",
+      "after": "stolen during the war.",
+      "parts": [
+        {
+          "accepted": [
+            "is thought"
+          ]
+        },
+        {
+          "accepted": [
+            "to have been"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "is thought to have been"
+      ],
+      "type": "passive",
+      "explanation": {
+        "en": "Part 1: 'is thought' is the passive reporting structure. Part 2: the perfect passive infinitive 'to have been' shows that the theft happened earlier.",
+        "cs": "Část 1: 'is thought' (trpný rod). Část 2: 'to have been stolen' – minulý infinitiv, protože krádež byla dřív."
+      }
+    },
+    {
+      "n": 3,
+      "sentence1": "I regret not learning to drive when I was younger.",
+      "keyWord": "WISH",
+      "before": "I",
+      "after": "to drive when I was younger.",
+      "parts": [
+        {
+          "accepted": [
+            "wish i had",
+            "wish that i had"
+          ]
+        },
+        {
+          "accepted": [
+            "learned",
+            "learnt"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "wish I had learned",
+        "wish I had learnt",
+        "wish that I had learned",
+        "wish that I had learnt"
+      ],
+      "type": "wish-regret",
+      "explanation": {
+        "en": "Part 1: 'wish' + past perfect expresses regret about the past. Part 2: the past participle 'learned / learnt'.",
+        "cs": "Část 1: 'wish' + předminulý čas = lítost nad minulostí. Část 2: příčestí 'learned / learnt'."
+      }
+    },
+    {
+      "n": 4,
+      "sentence1": "They had to postpone the concert because the singer was ill.",
+      "keyWord": "PUT",
+      "before": "The concert had",
+      "after": "because the singer was ill.",
+      "parts": [
+        {
+          "accepted": [
+            "to be"
+          ]
+        },
+        {
+          "accepted": [
+            "put off",
+            "put back"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "to be put off",
+        "to be put back"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "Part 1: the passive infinitive 'to be' is needed because 'the concert' is now the subject. Part 2: 'put off' means 'postpone'.",
+        "cs": "Část 1: trpný infinitiv 'to be'. Část 2: 'put off' = odložit."
+      }
+    },
+    {
+      "n": 5,
+      "sentence1": "The train left just after we had reached the platform.",
+      "keyWord": "SOONER",
+      "before": "No",
+      "after": "the platform than the train left.",
+      "parts": [
+        {
+          "accepted": [
+            "sooner had"
+          ]
+        },
+        {
+          "accepted": [
+            "we reached"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "sooner had we reached"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "en": "Part 1: after 'No sooner' the subject and 'had' change places. Part 2: 'we reached' follows, with the past participle after 'had'. Notice that the second clause begins with 'than', not 'when'.",
+        "cs": "Část 1: po 'No sooner' je inverze ('had' před podmětem). Část 2: podmět a příčestí 'we reached'. Druhá věta začíná 'than', ne 'when'."
+      }
+    },
+    {
+      "n": 6,
+      "sentence1": "We couldn't sit in the garden because of the heavy rain.",
+      "keyWord": "PREVENTED",
+      "before": "The heavy rain",
+      "after": "in the garden.",
+      "parts": [
+        {
+          "accepted": [
+            "prevented us"
+          ]
+        },
+        {
+          "accepted": [
+            "sitting",
+            "from sitting"
+          ]
+        }
+      ],
+      "fullAnswers": [
+        "prevented us from sitting",
+        "prevented us sitting"
+      ],
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "Part 1: 'prevent' needs an object, 'us'. Part 2: it is followed by '(from) + -ing'.",
+        "cs": "Část 1: 'prevent sb'. Část 2: '(from) doing' – ne infinitiv."
+      }
+    }
+  ]
+}

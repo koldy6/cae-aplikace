@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-003",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Who owns the past?",
+  "topic": "returning museum objects",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "Amara Cole, art historian",
+      "text": "The argument that famous objects are safer in the great museums of Europe has always struck me as convenient rather than true. Several of those museums have lost pieces to theft, fire and simple carelessness, while many countries that were once considered unfit to look after their own heritage now have galleries of the highest standard. Where an object was taken by force, it should go home, and the legal difficulties, though real, are too often used as an excuse for doing nothing. Will visitors to London or Paris be poorer for it? I doubt it. Most of what these institutions own has never been out of the basement, and a few empty cases would soon be filled. As for digital copies, they are a wonderful tool for researchers, but nobody has ever wept in front of a scan. To offer a community a copy of its own sacred statue, while keeping the original, is not a compromise but an insult."
+    },
+    {
+      "id": "B",
+      "heading": "Henrik Vass, former museum director",
+      "text": "I spent thirty years in museums and I have changed my mind about a good deal. I no longer believe that we were the only people capable of protecting these things; my colleagues in Lagos and Athens could teach us a lesson or two. But I still think something precious would be lost if every object returned to its birthplace. In a great museum, a child can walk from Egypt to Japan in ten minutes and discover how much human beings have in common. That experience cannot be had anywhere else, and visitors would undoubtedly miss it. Each claim must therefore be judged on its own facts, slowly and by lawyers, since the history of ownership is rarely as simple as campaigners suggest. In the meantime, we should make far more use of modern technology. I have seen copies so perfect that the experts in the room had to ask which was which, and I see no reason why a community should not be content with one."
+    },
+    {
+      "id": "C",
+      "heading": "Sofia Marques, journalist",
+      "text": "What strikes me, having reported on a dozen of these disputes, is how rarely the law is the real obstacle. Governments that can agree on fishing rights and nuclear weapons could agree on a few hundred bronzes by the end of the month if they wished to. They do not wish to, and complexity makes a respectable curtain to hide behind. I have more sympathy with curators who worry about conditions. It is not fashionable to say so, but I have visited one national museum where the roof leaked onto the display cases, and I would not want anything irreplaceable sent there yet. Museums that give objects back, meanwhile, find that the public hardly notices; the one in my own city returned its most famous mask, and attendance went up. In its place there is now an excellent replica, made with laser scanning. People photograph it just as happily. It tells them the story, and the story was always the point."
+    },
+    {
+      "id": "D",
+      "heading": "Daniel Osei, community leader",
+      "text": "When the drum came back to our town after a hundred and twenty years, old men who had never seen it knew at once how it should be played. I mention this because people who talk about replicas have, I think, never stood in a crowd like that one. An object made by a machine last year does not carry the hands of our grandparents. We keep the drum in a new building with a controlled climate, and the specialists who came to inspect it admitted that it was better than the room it had left. I do not say that everything must be returned tomorrow. In our case, there were three families with a claim, two governments and a great many documents, and it was right that it took time; a hurried decision would have started a quarrel that lasted for generations. I hope that visitors to the museum in Europe miss our drum. I hope they miss it enough to come and hear it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer takes a different view from the others on whether museums in the countries of origin can look after returned objects?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C has 'more sympathy with curators who worry about conditions' and describes a leaking roof. A mentions 'galleries of the highest standard', B's colleagues 'could teach us a lesson or two', and D's building was 'better than the room it had left'.",
+        "cs": "Jen C má obavy o podmínky ('the roof leaked'). A, B i D tvrdí, že země původu se o předměty postarat umí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares Amara Cole's opinion of legal arguments against returning objects?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A says the difficulties are 'used as an excuse for doing nothing'; C says 'complexity makes a respectable curtain to hide behind'. B and D both think that a careful legal process is right.",
+        "cs": "'Excuse' u A odpovídá 'curtain to hide behind' u C. B a D naopak pomalé posouzení obhajují."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with Sofia Marques about the effect on visitors of returning objects?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C says the public 'hardly notices'. B believes visitors 'would undoubtedly miss' the experience. A agrees with C ('I doubt it'), and D only hopes that visitors miss the drum.",
+        "cs": "C: veřejnost si toho skoro nevšimne. B: návštěvníkům by to nepochybně chybělo. D jen 'doufá', netvrdí to."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer has the same opinion as Amara Cole about the value of copies?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A calls offering a copy 'an insult'; D says a machine-made object 'does not carry the hands of our grandparents'. B would be content with a perfect copy, and C calls the replica 'excellent'.",
+        "cs": "A i D kopie odmítají jako náhradu originálu. B a C je považují za dostačující."
+      }
+    }
+  ]
+}

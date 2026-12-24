@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "g-14",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Hedging and formal style",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "V eseji, reportu a proposalu se názory zjemňují a vyjadřují neosobně.",
+  "points": [
+    {
+      "ruleCs": "Zjemnění tvrzení: 'tend to, appear to, be likely to, may well'.",
+      "examples": [
+        "Young people tend to read less.",
+        "This may well lead to higher costs."
+      ]
+    },
+    {
+      "ruleCs": "Neosobní vazby.",
+      "examples": [
+        "It is widely believed that...",
+        "It could be argued that...",
+        "There is little doubt that..."
+      ]
+    },
+    {
+      "ruleCs": "Doporučení bez rozkazu: 'recommend' + '-ing' nebo 'that' + základní tvar slovesa.",
+      "examples": [
+        "I would recommend extending the opening hours.",
+        "I suggest that the college provide more bins."
+      ]
+    },
+    {
+      "ruleCs": "Nominalizace: podstatné jméno místo slovesa.",
+      "examples": [
+        "The rapid growth of tourism has led to a rise in prices."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I recommend to extend the hours.",
+      "right": "I recommend extending the hours."
+    },
+    {
+      "wrong": "It is a lot of people who think...",
+      "right": "It is widely believed that..."
+    },
+    {
+      "wrong": "The kids get really bored. (v reportu)",
+      "right": "Participants tend to lose interest."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Přeformulujte formálně: Everybody knows that smoking is bad.",
+      "answer": "It is widely recognised that smoking is harmful.",
+      "whyCs": "Neosobní trpný rod + přesnější slovo."
+    },
+    {
+      "question": "I suggest that he ___ (see) a specialist.",
+      "answer": "see / should see",
+      "whyCs": "Po 'suggest that' základní tvar bez '-s'."
+    },
+    {
+      "question": "Prices rose quickly. = There was a ___ in prices.",
+      "answer": "rapid rise",
+      "whyCs": "Nominalizace: sloveso + příslovce = přídavné + podstatné jméno."
+    },
+    {
+      "question": "This ___ well be the reason.",
+      "answer": "may / might / could",
+      "whyCs": "'May well' = dost možná."
+    }
+  ]
+}

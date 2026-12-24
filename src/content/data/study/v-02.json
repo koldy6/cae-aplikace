@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "v-02",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Phrasal verbs 2: work and problems",
+  "topic": "phrasal verbs",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "carry out",
+      "cs": "provést",
+      "example": "The tests were carried out in May."
+    },
+    {
+      "en": "put off",
+      "cs": "odložit; odradit",
+      "example": "Don't put off until tomorrow what you can do today."
+    },
+    {
+      "en": "call off",
+      "cs": "zrušit",
+      "example": "The strike was called off at the last minute."
+    },
+    {
+      "en": "turn down",
+      "cs": "odmítnout",
+      "example": "She turned down a well-paid job."
+    },
+    {
+      "en": "take on",
+      "cs": "přijmout, vzít na sebe",
+      "example": "He has taken on too much work."
+    },
+    {
+      "en": "come up with",
+      "cs": "vymyslet, přijít s",
+      "example": "We need to come up with a better plan."
+    },
+    {
+      "en": "come up against",
+      "cs": "narazit na (překážku)",
+      "example": "The project came up against strong opposition."
+    },
+    {
+      "en": "sort out",
+      "cs": "vyřešit, uspořádat",
+      "example": "I'll sort out the tickets."
+    },
+    {
+      "en": "deal with",
+      "cs": "zabývat se, řešit",
+      "example": "Who deals with complaints?"
+    },
+    {
+      "en": "draw up",
+      "cs": "sepsat, vypracovat",
+      "example": "They drew up a list of candidates."
+    },
+    {
+      "en": "bring about",
+      "cs": "způsobit",
+      "example": "The internet has brought about huge changes."
+    },
+    {
+      "en": "cut back on",
+      "cs": "omezit",
+      "example": "The company is cutting back on travel."
+    },
+    {
+      "en": "break down",
+      "cs": "porouchat se; ztroskotat",
+      "example": "The talks broke down after a week."
+    },
+    {
+      "en": "bear out",
+      "cs": "potvrdit",
+      "example": "The figures bear out her theory."
+    },
+    {
+      "en": "look into",
+      "cs": "prošetřit",
+      "example": "The police are looking into the matter."
+    },
+    {
+      "en": "fall through",
+      "cs": "nevyjít, ztroskotat",
+      "example": "Our holiday plans fell through."
+    },
+    {
+      "en": "do without",
+      "cs": "obejít se bez",
+      "example": "I can't do without my phone."
+    },
+    {
+      "en": "boil down to",
+      "cs": "zredukovat se na",
+      "example": "It all boils down to money."
+    }
+  ]
+}

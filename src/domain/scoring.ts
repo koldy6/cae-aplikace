@@ -24,7 +24,7 @@ const hasPhrase = (full: string, phrase: string) => ` ${norm(full)} `.includes(`
  * 1 = key word kept unchanged and at least one part has an accepted variant; else 0.
  */
 export function kwtScore(given: string, item: KwtItem): Marks {
-  const g = norm(given);
+  const g = norm(given.replace(/,/g, ' ')); // commas are optional in the answer
   if (g === '' || kwtWordCount(g) > 6 || !hasPhrase(g, item.keyWord)) return 0;
   if (item.fullAnswers.some((f) => norm(f) === g)) return 2;
   return item.parts.some((p) => p.accepted.some((a) => hasPhrase(g, a))) ? 1 : 0;

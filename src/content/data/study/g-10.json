@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "g-10",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Comparisons at C1 level",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Na C1 nestačí 'bigger than'. Stupňujte rozdíl, používejte násobky a dvojí komparativ.",
+  "points": [
+    {
+      "ruleCs": "Velký rozdíl: 'far, much, considerably, by far'; malý: 'slightly, marginally'.",
+      "examples": [
+        "The new model is considerably cheaper.",
+        "It is by far the best option."
+      ]
+    },
+    {
+      "ruleCs": "'Nowhere near as, not nearly as, just as, twice as ... as'.",
+      "examples": [
+        "It is nowhere near as difficult as I expected.",
+        "This room is twice as big as mine."
+      ]
+    },
+    {
+      "ruleCs": "'The more ..., the more ...'",
+      "examples": [
+        "The longer we wait, the harder it gets."
+      ]
+    },
+    {
+      "ruleCs": "'Not so much X as Y' a 'would sooner / rather ... than'.",
+      "examples": [
+        "He is not so much lazy as shy.",
+        "I would rather walk than take the bus."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It is much more easier.",
+      "right": "It is much easier."
+    },
+    {
+      "wrong": "He is twice older than me.",
+      "right": "He is twice as old as me."
+    },
+    {
+      "wrong": "The more you practise, you get better.",
+      "right": "The more you practise, the better you get."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "This exam was nowhere ___ as hard as the last one.",
+      "answer": "near",
+      "whyCs": "'Nowhere near as' = zdaleka ne tak."
+    },
+    {
+      "question": "The sooner we start, ___.",
+      "answer": "the sooner we will finish",
+      "whyCs": "Druhá část také začíná 'the' + komparativ."
+    },
+    {
+      "question": "She earns three times as ___ as I do.",
+      "answer": "much",
+      "whyCs": "Násobek + 'as much as'."
+    },
+    {
+      "question": "It was ___ far the worst film of the year.",
+      "answer": "by",
+      "whyCs": "'By far' + superlativ."
+    }
+  ]
+}

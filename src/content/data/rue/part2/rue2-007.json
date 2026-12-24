@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-007",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A language of whistles",
+  "topic": "unusual languages",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On the island of La Gomera, people used to communicate across deep valleys [[1]] whistling. Silbo Gomero, as the language is known, is not a code but a whistled version of Spanish, in [[2]] vowels and consonants are replaced by changes in pitch. [[3]] skilled whistler can be heard up to four kilometres away, which made the system invaluable at a time [[4]] the island had neither good roads nor telephones.\n\nBy the 1980s, however, Silbo had almost died [[5]], as families moved away and modern technology arrived. [[6]] it not been for a group of determined parents, it would probably have disappeared altogether. They campaigned for it to [[7]] taught in schools, and every child on the island now has lessons. Some teenagers complain that it is of little practical use; others take great pride [[8]] being able to hold a conversation that visitors cannot follow.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'By' + -ing explains how something is done.",
+        "cs": "'By' + '-ing' vyjadřuje způsob: pískáním."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "en": "'In which' refers to 'a whistled version of Spanish'. After a preposition, 'that' is not possible.",
+        "cs": "Po předložce 'in' může být jen 'which', nikdy 'that'."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "a",
+        "any",
+        "each",
+        "every"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "en": "A singular countable noun needs a determiner; 'a skilled whistler' means whistlers in general.",
+        "cs": "Počitatelné podstatné jméno v jednotném čísle nemůže stát bez členu."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "when"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "en": "'At a time when' introduces a clause about a period.",
+        "cs": "'At a time when' = v době, kdy."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Die out' means to disappear completely, used of languages, species and customs.",
+        "cs": "'Die out' = vymřít, zaniknout (jazyk, druh, zvyk)."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "had"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "en": "'Had it not been for' is the inverted form of 'If it had not been for'.",
+        "cs": "Inverze ve 3. kondicionálu: 'Had it not been for' = kdyby nebylo."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "be"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "en": "The passive infinitive is 'to be taught'.",
+        "cs": "Trpný infinitiv: 'to be' + příčestí minulé."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "en": "'Take pride in' + noun or -ing is a fixed pattern.",
+        "cs": "'Take pride in' = být hrdý na. Pozor: 'be proud of', ale 'pride in'."
+      }
+    }
+  ]
+}

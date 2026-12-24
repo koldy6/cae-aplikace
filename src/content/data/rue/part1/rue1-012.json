@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-012",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Reading the unreadable",
+  "topic": "archaeology and technology",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "When Vesuvius erupted in AD 79, it buried a library of papyrus scrolls, turning them into lumps of carbon. For centuries, any [[1]] to unroll them ended in disaster, as the fragile layers crumbled [[2]] dust. Now, however, scientists are managing to read the texts without so [[3]] as touching them. High-resolution scans are fed into a computer, which has been trained to [[4]] between ink and blank papyrus: no easy [[5]], given that both are now black.\n\nThe first complete word to come to [[6]] was 'purple', and longer passages have since followed, including philosophical reflections on pleasure. [[7]] much remains to be done, experts are optimistic. Should the technique [[8]] successful, hundreds more scrolls could at last give up their secrets.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "experiment",
+        "B": "trial",
+        "C": "test",
+        "D": "attempt"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "'Attempt' is followed by 'to' + infinitive. The others are not used with an infinitive in this way.",
+        "cs": "'Attempt to do' = pokus něco udělat. 'Trial' ani 'experiment' se s infinitivem takto nepojí."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "into",
+        "B": "by",
+        "C": "with",
+        "D": "from"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "'Crumble into dust' expresses the result of the change, like 'turn into'.",
+        "cs": "'Into' vyjadřuje výsledek proměny: rozpadnout se v prach (podobně 'turn into')."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "far",
+        "B": "much",
+        "C": "long",
+        "D": "well"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Without so much as' + -ing means 'without even'. 'As far as' and 'as long as' do not fit after 'without so'.",
+        "cs": "'Without so much as touching' = aniž by se jich vůbec dotkli. Pevné spojení."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "recognise",
+        "B": "identify",
+        "C": "distinguish",
+        "D": "define"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "'Distinguish between' A and B means to see the difference. 'Recognise' and 'identify' take a direct object.",
+        "cs": "'Distinguish between A and B' = rozlišit. 'Recognise' a 'identify' nemají předložku 'between'."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "task",
+        "B": "duty",
+        "C": "labour",
+        "D": "occupation"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "en": "'No easy task' is a common expression meaning 'difficult to do'. A 'duty' is a moral or legal obligation.",
+        "cs": "'No easy task' = nelehký úkol. 'Duty' = povinnost, 'occupation' = zaměstnání."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "sight",
+        "B": "surface",
+        "C": "scene",
+        "D": "light"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'Come to light' means to become known. 'Sight' would need 'come into sight'.",
+        "cs": "'Come to light' = vyjít najevo. U 'sight' by bylo 'come into sight'."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "Despite",
+        "B": "While",
+        "C": "Yet",
+        "D": "Nevertheless"
+      },
+      "answer": "B",
+      "type": "linking",
+      "explanation": {
+        "en": "'While' here means 'although' and joins two clauses. 'Despite' needs a noun or -ing form after it.",
+        "cs": "'While' zde = ačkoli a spojuje dvě věty. 'Despite' by muselo mít za sebou jméno nebo '-ing'."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "result",
+        "B": "turn",
+        "C": "prove",
+        "D": "show"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'Prove' + adjective means 'turn out to be'. 'Should the technique prove' is an inverted conditional.",
+        "cs": "'Prove successful' = ukázat se jako úspěšný. 'Should the technique...' = pokud by (inverze místo 'if')."
+      }
+    }
+  ]
+}

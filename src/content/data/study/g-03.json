@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "g-03",
+  "paper": "study",
+  "kind": "grammar",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Wishes, regrets and unreal past",
+  "topic": "grammar",
+  "reviewed": true,
+  "introCs": "Po 'wish, if only, would rather, it is time' používá angličtina minulý čas, i když mluvíme o přítomnosti nebo budoucnosti.",
+  "points": [
+    {
+      "ruleCs": "Přání o přítomnosti: 'wish' + minulý čas.",
+      "examples": [
+        "I wish I had more time.",
+        "If only it were warmer."
+      ]
+    },
+    {
+      "ruleCs": "Lítost nad minulostí: 'wish' + předminulý čas.",
+      "examples": [
+        "I wish I had told her the truth."
+      ]
+    },
+    {
+      "ruleCs": "Stížnost na chování druhých: 'wish' + 'would'. Nepoužívá se o sobě.",
+      "examples": [
+        "I wish you would stop shouting."
+      ]
+    },
+    {
+      "ruleCs": "'Would rather' + jiná osoba a 'it is (high) time' + minulý čas.",
+      "examples": [
+        "I would rather you did not smoke here.",
+        "It is high time we left."
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I wish I would be taller.",
+      "right": "I wish I were taller."
+    },
+    {
+      "wrong": "I would rather you do not tell him.",
+      "right": "I would rather you did not tell him."
+    },
+    {
+      "wrong": "It is time we go.",
+      "right": "It is time we went."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "I wish I ___ (can) speak Spanish.",
+      "answer": "could",
+      "whyCs": "Přání o přítomnosti: minulý tvar 'could'."
+    },
+    {
+      "question": "I regret selling my car. = I wish I ___ my car.",
+      "answer": "had not sold",
+      "whyCs": "Lítost nad minulostí: předminulý čas."
+    },
+    {
+      "question": "I'd rather you ___ (come) tomorrow.",
+      "answer": "came",
+      "whyCs": "Jiná osoba po 'would rather': minulý čas."
+    },
+    {
+      "question": "It is high time you ___ (get) a job.",
+      "answer": "got",
+      "whyCs": "Minulý tvar, význam je přítomný."
+    }
+  ]
+}

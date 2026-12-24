@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "v-08",
+  "paper": "study",
+  "kind": "vocab",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Technology and media",
+  "topic": "technology and media",
+  "reviewed": true,
+  "words": [
+    {
+      "en": "cutting-edge",
+      "cs": "špičkový, nejmodernější",
+      "example": "The lab uses cutting-edge technology."
+    },
+    {
+      "en": "obsolete",
+      "cs": "zastaralý",
+      "example": "Fax machines are almost obsolete."
+    },
+    {
+      "en": "to keep up with",
+      "cs": "držet krok s",
+      "example": "It's hard to keep up with technology."
+    },
+    {
+      "en": "artificial intelligence",
+      "cs": "umělá inteligence",
+      "example": "Artificial intelligence is changing medicine."
+    },
+    {
+      "en": "data breach",
+      "cs": "únik dat",
+      "example": "The company admitted a data breach."
+    },
+    {
+      "en": "privacy",
+      "cs": "soukromí",
+      "example": "People worry about their privacy online."
+    },
+    {
+      "en": "user-friendly",
+      "cs": "uživatelsky přívětivý",
+      "example": "The app is not very user-friendly."
+    },
+    {
+      "en": "breakthrough",
+      "cs": "průlom",
+      "example": "It was a breakthrough in cancer research."
+    },
+    {
+      "en": "to go viral",
+      "cs": "rozšířit se virálně",
+      "example": "The video went viral overnight."
+    },
+    {
+      "en": "biased",
+      "cs": "zaujatý",
+      "example": "The article was clearly biased."
+    },
+    {
+      "en": "reliable source",
+      "cs": "spolehlivý zdroj",
+      "example": "Always check a reliable source."
+    },
+    {
+      "en": "misleading",
+      "cs": "zavádějící",
+      "example": "The headline was misleading."
+    },
+    {
+      "en": "coverage",
+      "cs": "zpravodajství, pokrytí",
+      "example": "The media coverage was poor."
+    },
+    {
+      "en": "screen time",
+      "cs": "čas u obrazovky",
+      "example": "Parents try to limit screen time."
+    },
+    {
+      "en": "to be glued to",
+      "cs": "být přilepený k",
+      "example": "He's glued to his phone."
+    },
+    {
+      "en": "a double-edged sword",
+      "cs": "dvousečná zbraň",
+      "example": "Social media is a double-edged sword."
+    }
+  ]
+}

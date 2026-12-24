@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-013",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A friend who wants to study abroad",
+  "topic": "studying abroad",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "email",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou have received this email from an English-speaking friend.\n\nWrite your email in reply. You should give your opinion on your friend's plan, describe what might be difficult, and suggest how your friend could prepare.\n\nWrite your email.",
+  "inputText": "Hi!\n\nBig news: I've been offered a place on a one-year course in your country! I'm thrilled, but my parents think I'll be lonely and my teachers say it'll delay my degree. You know me, and you know the place. Should I go? And if I do, what should I be doing now to get ready?\n\nLove,\nSam",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Oslovení a reakce na novinku: Hi Sam, What fantastic news!\n- 1. odstavec: tvůj názor (If I were you, I'd jump at the chance) a proč.\n- 2. odstavec: co může být těžké - jazyk, první týdny, úřady; upřímně, ale povzbudivě.\n- 3. odstavec: konkrétní příprava (kurz češtiny, ubytování včas, kontakt na studenty).\n- Závěr: nabídka pomoci, neformální rozloučení.\n- Styl: neformální, stažené tvary, frázová slovesa (settle in, get by, look into)."
+}

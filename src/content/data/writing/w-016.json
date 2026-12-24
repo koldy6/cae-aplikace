@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-016",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A place to eat with a difference",
+  "topic": "restaurants and food",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "review",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this announcement on an English-language website for visitors to your area.\n\nWrite a review of the restaurant or cafe that you have chosen. You should describe what makes it unusual, comment on the food and the service, and say what kind of visitor would enjoy it.\n\nWrite your review.",
+  "inputText": "REVIEWS WANTED: Unusual places to eat\n\nIs there a restaurant or cafe near you that is not like any other? We want honest reviews that help visitors to decide whether it is the right place for them.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek, který zaujme, a první věta s vtahujícím detailem.\n- 1. odstavec: co je na místě neobvyklé (prostředí, koncept, příběh).\n- 2. odstavec: jídlo a obsluha - konkrétně, i jedna výhrada (my only reservation is...).\n- Závěr: komu doporučuješ a komu ne (If you are looking for..., this is not the place for you).\n- Styl: živý, pestrá přídavná jména (mouth-watering, cosy, overpriced), oslovení čtenáře."
+}

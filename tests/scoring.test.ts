@@ -42,6 +42,7 @@ const item: KwtItem = {
 
 describe('kwtScore', () => {
   it('2 when both parts are right, with case/space/apostrophe variation', () => {
+    expect(kwtScore('provided, the forecast does not', item)).toBe(2); // commas are optional
     expect(kwtScore('provided the forecast does not', item)).toBe(2);
     expect(kwtScore('  Provided  THAT the forecast does not ', item)).toBe(2);
     expect(kwtScore('provided the forecast doesn’t', item)).toBe(2);

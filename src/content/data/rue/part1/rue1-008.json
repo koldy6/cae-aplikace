@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-008",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Lost and sometimes found",
+  "topic": "lost property",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every year, hundreds of thousands of objects are left behind on public transport in large cities. Umbrellas and phones [[1]] for most of them, but staff in lost property offices have also had to [[2]] with false teeth, wedding dresses and, on one occasion, a stuffed bear. Each item is labelled and stored for three months in the [[3]] that its owner will come forward. Surprisingly, only about one in five ever does. Some people simply [[4]] that their belongings have gone for good; others are too embarrassed to ask.\n\nThe job [[5]] for patience and a certain amount of detective work. A name inside a book or an old receipt may be enough to [[6]] down the owner, and employees say that nothing [[7]] the look on someone's face when they are reunited with a treasured possession. What is not claimed is usually sold at auction, with the [[8]] going to charity.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "amount",
+        "B": "add",
+        "C": "account",
+        "D": "sum"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "'Account for' means to make up a particular part of a total. 'Amount' takes 'to', not 'for'.",
+        "cs": "'Account for' = tvořit (podíl). 'Amount' se pojí s 'to' ('amount to')."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "deal",
+        "B": "handle",
+        "C": "face",
+        "D": "tackle"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "Only 'deal' is followed by 'with'. 'Handle', 'face' and 'tackle' take a direct object.",
+        "cs": "Jen 'deal' potřebuje 'with'. 'Handle', 'face' i 'tackle' mají předmět přímo, bez předložky."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "wish",
+        "B": "aim",
+        "C": "desire",
+        "D": "hope"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "en": "'In the hope that' + clause is a fixed phrase. 'Aim' would need 'with the aim of'.",
+        "cs": "'In the hope that' = v naději, že. U 'aim' by bylo 'with the aim of'."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "convince",
+        "B": "assume",
+        "C": "rely",
+        "D": "regard"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "en": "'Assume' can be followed directly by a that-clause. 'Convince' needs a person first, and 'rely' needs 'on'.",
+        "cs": "Po 'assume' může následovat přímo 'that'. 'Convince' potřebuje osobu ('convince sb that'), 'rely' předložku 'on'."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "calls",
+        "B": "demands",
+        "C": "requires",
+        "D": "needs"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "en": "'Call for' means to require. The other three verbs have the same meaning but take no preposition.",
+        "cs": "'Call for' = vyžadovat. Ostatní slovesa znamenají totéž, ale jsou bez předložky 'for'."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "seek",
+        "B": "track",
+        "C": "search",
+        "D": "look"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "en": "'Track down' means to find somebody after a long search. 'Search' and 'look' would need 'for'.",
+        "cs": "'Track down' = vypátrat. 'Search' a 'look' by potřebovaly 'for' a s 'down' tento význam nemají."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "wins",
+        "B": "defeats",
+        "C": "beats",
+        "D": "passes"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'Nothing beats ...' means nothing is better than something. 'Defeat' and 'win' are used for contests only.",
+        "cs": "'Nothing beats' = nic se nevyrovná. 'Defeat' a 'win' se používají pro soutěž nebo boj."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "fees",
+        "B": "incomes",
+        "C": "rewards",
+        "D": "proceeds"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'Proceeds' is the money raised by a sale or event, often given to charity. A 'reward' is given to a person who helps.",
+        "cs": "'Proceeds' = výtěžek z prodeje či akce. 'Reward' je odměna pro nálezce, 'fee' poplatek."
+      }
+    }
+  ]
+}

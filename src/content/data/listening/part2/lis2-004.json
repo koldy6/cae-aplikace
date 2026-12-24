@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-004",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: designing games for museums",
+  "topic": "museums and game design",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a designer called Ben Okoro giving a talk about the games he makes for museums."
+    },
+    {
+      "speaker": "B",
+      "text": "Hello, everyone. My name's Ben, and I design games for museums. I should say at once that I used to hate museums. My school took us every year, and all I remember is being told not to touch anything."
+    },
+    {
+      "speaker": "B",
+      "text": "I studied psychology, not design. I was interested in why people give up. Why does a child spend three hours on a difficult computer game and three minutes on a difficult page of mathematics?"
+    },
+    {
+      "speaker": "B",
+      "text": "The answer, in one word, is feedback. A game tells you immediately whether you were right. A museum label never does."
+    },
+    {
+      "speaker": "B",
+      "text": "My first job was for a small museum of transport. They wanted an app. Everybody wants an app. I persuaded them to try something much simpler, a pack of cards. Each card had a question that you could only answer by looking very closely at an object."
+    },
+    {
+      "speaker": "B",
+      "text": "They printed five hundred packs, and they were gone in a month. The museum shop now sells them, and they make more money than the postcards."
+    },
+    {
+      "speaker": "B",
+      "text": "What surprised us was who was using them. We'd designed them for children aged eight to twelve. But when we watched the visitors, we saw that most of the people playing were grandparents. They'd borrowed the cards from the children and wouldn't give them back."
+    },
+    {
+      "speaker": "B",
+      "text": "Not everything has worked. I once designed a treasure hunt for a museum of glass. I'd forgotten that excited children run. Nothing was broken, but I've never seen security guards look so pale."
+    },
+    {
+      "speaker": "B",
+      "text": "My favourite project is at a museum of the sea. Visitors are given a passenger's name when they arrive, a real person who sailed to America in 1912. As they go round, they learn a little more about that person's life. Only at the exit do they discover whether he or she survived."
+    },
+    {
+      "speaker": "B",
+      "text": "People cry. Grown men have cried. And they remember. We telephoned some visitors after six months. Most could still tell us the name of their passenger, but hardly any could tell us the name of the ship."
+    },
+    {
+      "speaker": "B",
+      "text": "If you want to try this yourselves, my advice is to begin with one object. Don't try to explain the whole of history. Ask yourself what you would want to know if you could speak to it."
+    },
+    {
+      "speaker": "B",
+      "text": "And test your idea early. I used to spend twelve weeks, no, more like fourteen weeks, making something beautiful before I showed it to anyone. Now I draw it on paper and take it to a school on the second day."
+    },
+    {
+      "speaker": "B",
+      "text": "Children are wonderful critics. They don't say that something is interesting. They just walk away. Thank you very much."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "At university, Ben studied",
+      "after": ".",
+      "answers": [
+        "psychology"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I studied psychology, not design.'",
+        "cs": "'Not design' je past: ten studoval až praxí."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Ben believes that games hold our attention because they give us",
+      "after": ".",
+      "answers": [
+        "feedback",
+        "immediate feedback"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The answer, in one word, is feedback.'",
+        "cs": "'In one word' přímo ohlašuje odpověď."
+      }
+    },
+    {
+      "n": 3,
+      "before": "For the museum of transport, Ben made a pack of",
+      "after": ".",
+      "answers": [
+        "cards"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The museum wanted an app, but he persuaded them to try 'a pack of cards'.",
+        "cs": "Muzeum chtělo aplikaci, on prosadil kartičky. Pohlednice ('postcards') jsou jen srovnání."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Ben was surprised that the game was popular with",
+      "after": ".",
+      "answers": [
+        "grandparents"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "It was designed for children, but 'most of the people playing were grandparents'.",
+        "cs": "Hra byla pro děti, ale hráli ji hlavně prarodiče. Odpověď uvádí 'What surprised us'."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Ben admits that a treasure hunt was a bad idea in a museum of",
+      "after": ".",
+      "answers": [
+        "glass"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I once designed a treasure hunt for a museum of glass', where running children were a danger.",
+        "cs": "Muzeum skla a běhající děti: proto strážní zbledli."
+      }
+    },
+    {
+      "n": 6,
+      "before": "At the museum of the sea, each visitor is given the",
+      "after": "of a real passenger.",
+      "answers": [
+        "name"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Visitors are given a passenger's name when they arrive.'",
+        "cs": "Návštěvník dostane jméno skutečného pasažéra. Jméno lodi si naopak nikdo nepamatuje."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Ben advises beginners to start with a single",
+      "after": ".",
+      "answers": [
+        "object"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "'Begin with one object.' The gap needs a singular noun after 'a single'.",
+        "cs": "'A single' vyžaduje jednotné číslo. V nahrávce zazní 'one object'."
+      }
+    },
+    {
+      "n": 8,
+      "before": "In the past, Ben spent about",
+      "after": "weeks on a design before showing it to people.",
+      "answers": [
+        "14",
+        "fourteen"
+      ],
+      "type": "self-correction",
+      "explanation": {
+        "en": "He corrects himself: 'twelve weeks, no, more like fourteen weeks'.",
+        "cs": "Oprava: 'no, more like fourteen'. Správné je až druhé číslo."
+      }
+    }
+  ]
+}
