@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q025",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "25. Mixed forms 1",
+ "topic": "mixed forms 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "There has been a sharp [[1]] in the number of accidents.\n\nHe spoke so [[2]] that nobody heard him.\n\nI'm [[3]] about which job to take; I can't decide.\n\nYou need [[4]] help with this.\n\nShe [[5]] the importance of sleep.\n\nThe [[6]] of his goal took ten years.\n\nThey live in a [[7]] situated farmhouse.\n\nThe [[8]] at the airport was very strict.\n\nWhat a [[9]] surprise!\n\nThe hotel is [[10]] located near the station.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "REDUCE",
+   "answers": [
+    "reduction"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'reduce - reduction' = snížení."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "QUIET",
+   "answers": [
+    "quietly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'quietly' = tiše."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "CERTAIN",
+   "answers": [
+    "uncertain"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'uncertain' = nejistý."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "PROFESSION",
+   "answers": [
+    "professional"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'professional' = odborný."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "EMPHASIS",
+   "answers": [
+    "emphasised",
+    "emphasized"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'emphasis - emphasise' = zdůraznit."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "ACHIEVE",
+   "answers": [
+    "achievement"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'achievement' = dosažení."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "REMOTE",
+   "answers": [
+    "remotely"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "Příslovce před příčestím."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "SECURE",
+   "answers": [
+    "security"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'secure - security' = bezpečnost."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "WONDER",
+   "answers": [
+    "wonderful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'wonderful' = nádherný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "CONVENIENT",
+   "answers": [
+    "conveniently"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'conveniently' = výhodně."
+   }
+  }
+ ]
+}

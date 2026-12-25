@@ -1,0 +1,280 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q009",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "9. Verb patterns 1",
+ "topic": "verb patterns 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Could you close the window, please?",
+   "keyWord": "MIND",
+   "before": "Would",
+   "after": "the window?",
+   "parts": [
+    {
+     "accepted": [
+      "you mind"
+     ]
+    },
+    {
+     "accepted": [
+      "closing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you mind closing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'would you mind + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I can't wait to see you again.",
+   "keyWord": "FORWARD",
+   "before": "I'm looking",
+   "after": "you again.",
+   "parts": [
+    {
+     "accepted": [
+      "forward to"
+     ]
+    },
+    {
+     "accepted": [
+      "seeing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "forward to seeing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'look forward to + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I don't normally get up so early.",
+   "keyWord": "USED",
+   "before": "I'm",
+   "after": "up so early.",
+   "parts": [
+    {
+     "accepted": [
+      "not used"
+     ]
+    },
+    {
+     "accepted": [
+      "to getting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not used to getting"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be used to + -ing' = být zvyklý."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "There's no point in repairing the TV.",
+   "keyWord": "WORTH",
+   "before": "The TV",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "worth repairing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not worth repairing",
+    "isn't worth repairing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be worth + -ing' = stát za to."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "We couldn't go out because of the storm.",
+   "keyWord": "PREVENTED",
+   "before": "The storm",
+   "after": "out.",
+   "parts": [
+    {
+     "accepted": [
+      "prevented us"
+     ]
+    },
+    {
+     "accepted": [
+      "from going",
+      "going"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "prevented us from going",
+    "prevented us going"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'prevent sb from + -ing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He finally succeeded in opening the box.",
+   "keyWord": "MANAGED",
+   "before": "He finally",
+   "after": "the box.",
+   "parts": [
+    {
+     "accepted": [
+      "managed to"
+     ]
+    },
+    {
+     "accepted": [
+      "open"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "managed to open"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'manage to do'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "It's better not to drive in the city centre.",
+   "keyWord": "AVOID",
+   "before": "It's better",
+   "after": "in the city centre.",
+   "parts": [
+    {
+     "accepted": [
+      "to avoid"
+     ]
+    },
+    {
+     "accepted": [
+      "driving"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to avoid driving"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'avoid + -ing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "It's pointless to argue with him.",
+   "keyWord": "USE",
+   "before": "It's",
+   "after": "with him.",
+   "parts": [
+    {
+     "accepted": [
+      "no use"
+     ]
+    },
+    {
+     "accepted": [
+      "arguing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no use arguing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it's no use + -ing'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I had to laugh when I saw him.",
+   "keyWord": "HELP",
+   "before": "I",
+   "after": "when I saw him.",
+   "parts": [
+    {
+     "accepted": [
+      "could not help",
+      "couldn't help"
+     ]
+    },
+    {
+     "accepted": [
+      "laughing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "could not help laughing",
+    "couldn't help laughing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'can't help + -ing'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She doesn't eat meat any more.",
+   "keyWord": "STOPPED",
+   "before": "She has",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "stopped eating"
+     ]
+    },
+    {
+     "accepted": [
+      "meat"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "stopped eating meat"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'stop + -ing' = přestat."
+   }
+  }
+ ]
+}

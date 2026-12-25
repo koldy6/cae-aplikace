@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q032",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "32. Mixed forms 8",
+ "topic": "mixed forms 8",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She has shown great [[1]] to the team.\n\nThe [[2]] of doctors is getting worse.\n\nHe's always been [[3]].\n\nThe deal was done in complete [[4]].\n\nIt's a [[5]] mistake.\n\nMany people [[6]] lost their jobs.\n\nThe [[7]] of the heat surprised us.\n\nA [[8]] smell came from the kitchen.\n\nYou must [[9]] yourself with the rules.\n\nHe's [[10]] dependent on his parents.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "COMMIT",
+   "answers": [
+    "commitment"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'commitment' = oddanost."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "SHORT",
+   "answers": [
+    "shortage"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'shortage' = nedostatek."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "ART",
+   "answers": [
+    "artistic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'artistic' = umělecky nadaný."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "SECRET",
+   "answers": [
+    "secrecy"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'secret - secrecy' = utajení."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "REGRET",
+   "answers": [
+    "regrettable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "Zdvojené 't': 'regrettable' = politováníhodný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "FORTUNE",
+   "answers": [
+    "unfortunately"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unfortunately' = bohužel."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "INTENSE",
+   "answers": [
+    "intensity"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'intensity' = intenzita."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "LOVE",
+   "answers": [
+    "lovely"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'lovely' = krásný (přídavné jméno)."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "FAMILIAR",
+   "answers": [
+    "familiarise",
+    "familiarize"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'familiarise yourself with' = seznámit se s."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "FINANCE",
+   "answers": [
+    "financially"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'financially' = finančně."
+   }
+  }
+ ]
+}

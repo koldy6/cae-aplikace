@@ -1,0 +1,291 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q039",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "39. Verb patterns 4",
+ "topic": "verb patterns 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I can't easily remember names.",
+   "keyWord": "DIFFICULT",
+   "before": "I",
+   "after": "names.",
+   "parts": [
+    {
+     "accepted": [
+      "find it"
+     ]
+    },
+    {
+     "accepted": [
+      "difficult to remember"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "find it difficult to remember"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'find it difficult to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He wants to be a doctor, not a lawyer.",
+   "keyWord": "RATHER",
+   "before": "He",
+   "after": "a doctor than a lawyer.",
+   "parts": [
+    {
+     "accepted": [
+      "would rather",
+      "'d rather"
+     ]
+    },
+    {
+     "accepted": [
+      "be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would rather be",
+    "'d rather be"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'would rather' + infinitiv bez 'to'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "We had a good time at the party.",
+   "keyWord": "ENJOYED",
+   "before": "We",
+   "after": "the party.",
+   "parts": [
+    {
+     "accepted": [
+      "really enjoyed",
+      "all enjoyed"
+     ]
+    },
+    {
+     "accepted": [
+      "ourselves at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "really enjoyed ourselves at",
+    "all enjoyed ourselves at"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'enjoy yourself' = bavit se."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She can sing very well.",
+   "keyWord": "GOOD",
+   "before": "She",
+   "after": "singing.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is really"
+     ]
+    },
+    {
+     "accepted": [
+      "good at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very good at",
+    "is really good at"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'good at + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I'd be happy if you could help me.",
+   "keyWord": "APPRECIATE",
+   "before": "I",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "would appreciate",
+      "'d appreciate"
+     ]
+    },
+    {
+     "accepted": [
+      "your helping",
+      "it if you helped",
+      "you helping"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would appreciate your helping",
+    "would appreciate it if you helped",
+    "would appreciate you helping",
+    "'d appreciate your helping",
+    "'d appreciate you helping"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'appreciate sb doing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He didn't stop talking.",
+   "keyWord": "CARRIED",
+   "before": "He",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "just carried",
+      "simply carried"
+     ]
+    },
+    {
+     "accepted": [
+      "on talking"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "just carried on talking",
+    "simply carried on talking"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'carry on + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You must promise not to tell him.",
+   "keyWord": "LET",
+   "before": "You must promise",
+   "after": "him know.",
+   "parts": [
+    {
+     "accepted": [
+      "not"
+     ]
+    },
+    {
+     "accepted": [
+      "to let"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not to let"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'let sb know' = dát vědět."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I couldn't open the door, although I did my best.",
+   "keyWord": "TRIED",
+   "before": "I couldn't open the door, however",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "hard"
+     ]
+    },
+    {
+     "accepted": [
+      "I tried"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "hard I tried"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'however hard I tried'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "What do you want to do tonight?",
+   "keyWord": "LIKE",
+   "before": "What do you",
+   "after": "tonight?",
+   "parts": [
+    {
+     "accepted": [
+      "feel"
+     ]
+    },
+    {
+     "accepted": [
+      "like doing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "feel like doing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'feel like + -ing'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I plan to paint the kitchen this weekend.",
+   "keyWord": "GOING",
+   "before": "I",
+   "after": "the kitchen this weekend.",
+   "parts": [
+    {
+     "accepted": [
+      "am going",
+      "'m going"
+     ]
+    },
+    {
+     "accepted": [
+      "to paint"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "am going to paint",
+    "'m going to paint"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be going to' = plán."
+   }
+  }
+ ]
+}

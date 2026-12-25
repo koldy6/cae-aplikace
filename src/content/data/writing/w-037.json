@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-037",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "An international evening",
+  "topic": "culture",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "proposal",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYour town has invited residents to send in proposals for an event that would bring people of different nationalities together.\n\nIn your proposal, you should describe the event, explain how local organisations could be involved, and say why it would have a lasting effect.\n\nWrite your proposal.",
+  "inputText": "The town will support one event with 2,000 euros. Priority will be given to ideas which involve schools, clubs or local businesses, and which do more than offer one evening of entertainment.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel návrhu (The aim of this proposal is to...).\n- Podnadpisy podle zadání: popis akce, zapojení organizací, trvalý účinek.\n- Závěr s doporučením a hlavním přínosem.\n- Styl: formální a přesvědčivý.\n- Jazyk: bring together, get involved in, break down barriers, a one-off event."
+}

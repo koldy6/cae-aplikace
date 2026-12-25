@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-020",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Looking after older people",
+  "topic": "society and generations",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has watched a documentary about the lives of older people. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which aspect should be given priority, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "What do older people need most?\n\nOpinions expressed:\n'My grandmother does not need a nurse, she needs a visitor.'\n'Without the bus I would be a prisoner in my own house.'\n'Good care at home costs less than a hospital bed.'",
+  "points": [
+    "company",
+    "transport",
+    "care at home"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; rozhodni, na čem závisí ty ostatní potřeby.\n- Jazyk: live independently, suffer from loneliness, place a burden on, a sense of belonging."
+}

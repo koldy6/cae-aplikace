@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q047",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "47. Weather and nature",
+ "topic": "weather and nature",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "We couldn't climb the hill because of the wind.",
+   "keyWord": "PREVENTED",
+   "before": "The wind",
+   "after": "the hill.",
+   "parts": [
+    {
+     "accepted": [
+      "prevented us"
+     ]
+    },
+    {
+     "accepted": [
+      "from climbing",
+      "climbing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "prevented us from climbing",
+    "prevented us climbing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'prevent sb from + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "It was so cold that the lake froze.",
+   "keyWord": "SUCH",
+   "before": "It was",
+   "after": "that the lake froze.",
+   "parts": [
+    {
+     "accepted": [
+      "such cold",
+      "such a"
+     ]
+    },
+    {
+     "accepted": [
+      "weather",
+      "cold day"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "such cold weather",
+    "such a cold day"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'such' + přídavné + podstatné jméno."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "They sailed although the sea was rough.",
+   "keyWord": "SPITE",
+   "before": "They sailed in",
+   "after": "sea.",
+   "parts": [
+    {
+     "accepted": [
+      "spite of"
+     ]
+    },
+    {
+     "accepted": [
+      "the rough"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "spite of the rough"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'in spite of' + podstatné jméno."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "These birds may soon disappear.",
+   "keyWord": "DANGER",
+   "before": "These birds",
+   "after": "out.",
+   "parts": [
+    {
+     "accepted": [
+      "are in"
+     ]
+    },
+    {
+     "accepted": [
+      "danger of dying"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are in danger of dying"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in danger of + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "They are destroying the forest.",
+   "keyWord": "CUT",
+   "before": "The trees",
+   "after": "down.",
+   "parts": [
+    {
+     "accepted": [
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "being cut"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are being cut"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "Průběhový trpný rod."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Last winter was colder than this one.",
+   "keyWord": "NOT",
+   "before": "This winter",
+   "after": "the last one.",
+   "parts": [
+    {
+     "accepted": [
+      "is not as",
+      "isn't as"
+     ]
+    },
+    {
+     "accepted": [
+      "cold as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not as cold as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not as ... as'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I think it's going to rain.",
+   "keyWord": "LOOKS",
+   "before": "It",
+   "after": "rain.",
+   "parts": [
+    {
+     "accepted": [
+      "looks like",
+      "looks as"
+     ]
+    },
+    {
+     "accepted": [
+      "if it will",
+      "if it's going to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "looks as if it will"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it looks like rain'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The storm flattened dozens of houses.",
+   "keyWord": "DESTROYED",
+   "before": "Dozens of houses",
+   "after": "the storm.",
+   "parts": [
+    {
+     "accepted": [
+      "were"
+     ]
+    },
+    {
+     "accepted": [
+      "destroyed by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "were destroyed by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Trpný rod + původce."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "It might snow, so take your boots.",
+   "keyWord": "CASE",
+   "before": "Take your boots",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "in"
+     ]
+    },
+    {
+     "accepted": [
+      "case it snows"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in case it snows"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'in case' = pro případ, že."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "This is the hottest summer we've had.",
+   "keyWord": "NEVER",
+   "before": "We",
+   "after": "hotter summer.",
+   "parts": [
+    {
+     "accepted": [
+      "have never",
+      "'ve never"
+     ]
+    },
+    {
+     "accepted": [
+      "had a"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have never had a",
+    "'ve never had a"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Předpřítomný čas + komparativ."
+   }
+  }
+ ]
+}

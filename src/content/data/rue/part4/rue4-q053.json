@@ -1,0 +1,287 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q053",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "53. Mixed transformations 4",
+ "topic": "mixed transformations 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He takes pride in his garden.",
+   "keyWord": "PROUD",
+   "before": "He",
+   "after": "his garden.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is so",
+      "is really",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "proud of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very proud of",
+    "is so proud of",
+    "is really proud of",
+    "is proud of"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'proud of' = pyšný na."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Both players have the same number of points.",
+   "keyWord": "EQUAL",
+   "before": "The two players have",
+   "after": "of points.",
+   "parts": [
+    {
+     "accepted": [
+      "an"
+     ]
+    },
+    {
+     "accepted": [
+      "equal number"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "an equal number"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'an equal number of' = stejný počet."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He refused to help and it made me angry.",
+   "keyWord": "REFUSAL",
+   "before": "",
+   "after": "help made me angry.",
+   "parts": [
+    {
+     "accepted": [
+      "His"
+     ]
+    },
+    {
+     "accepted": [
+      "refusal to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "His refusal to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'refusal to do' = odmítnutí."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "If I'm not wrong, we've met before.",
+   "keyWord": "MISTAKEN",
+   "before": "We've met before,",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "unless I",
+      "unless"
+     ]
+    },
+    {
+     "accepted": [
+      "am mistaken",
+      "I'm mistaken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "unless I am mistaken",
+    "unless I'm mistaken"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'unless I'm mistaken' = jestli se nemýlím."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He should have phoned me yesterday, but he didn't.",
+   "keyWord": "SUPPOSED",
+   "before": "He",
+   "after": "me yesterday, but he didn't.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "supposed to phone",
+      "supposed to call"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was supposed to phone",
+    "was supposed to call"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'was supposed to' = měl (ale neudělal)."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "She doesn't live here now.",
+   "keyWord": "LONGER",
+   "before": "She",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "longer lives"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no longer lives"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'no longer' = už ne."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "He only lived because the doctors acted quickly.",
+   "keyWord": "FOR",
+   "before": "If it hadn't",
+   "after": "doctors, he would have died.",
+   "parts": [
+    {
+     "accepted": [
+      "been"
+     ]
+    },
+    {
+     "accepted": [
+      "for the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "been for the"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'if it hadn't been for' = nebýt."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "They are building a new school here.",
+   "keyWord": "COURSE",
+   "before": "A new school is in",
+   "after": "built here.",
+   "parts": [
+    {
+     "accepted": [
+      "the course"
+     ]
+    },
+    {
+     "accepted": [
+      "of being"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the course of being"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'in the course of being done' = právě se dělá."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Nobody thinks the accident was your fault.",
+   "keyWord": "BLAME",
+   "before": "Nobody",
+   "after": "the accident.",
+   "parts": [
+    {
+     "accepted": [
+      "is going to",
+      "would"
+     ]
+    },
+    {
+     "accepted": [
+      "blame you for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is going to blame you for",
+    "would blame you for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'blame sb for' = vinit koho z."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I suddenly realised that I was alone.",
+   "keyWord": "STRUCK",
+   "before": "It suddenly",
+   "after": "I was alone.",
+   "parts": [
+    {
+     "accepted": [
+      "struck me"
+     ]
+    },
+    {
+     "accepted": [
+      "that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "struck me that"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it strikes me that' = dojde mi, že."
+   }
+  }
+ ]
+}

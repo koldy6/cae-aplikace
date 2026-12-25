@@ -1,0 +1,280 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q048",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "48. Crime and law",
+ "topic": "crime and law",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "They said he had stolen the car.",
+   "keyWord": "ACCUSED",
+   "before": "He",
+   "after": "the car.",
+   "parts": [
+    {
+     "accepted": [
+      "was accused"
+     ]
+    },
+    {
+     "accepted": [
+      "of stealing",
+      "of having stolen"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was accused of stealing",
+    "was accused of having stolen"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'accuse sb of + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "The judge sent him to prison for two years.",
+   "keyWord": "SENTENCED",
+   "before": "He",
+   "after": "in prison.",
+   "parts": [
+    {
+     "accepted": [
+      "was sentenced"
+     ]
+    },
+    {
+     "accepted": [
+      "to two years"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was sentenced to two years"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'sentence sb to' = odsoudit k."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The thief escaped with the diamonds.",
+   "keyWord": "AWAY",
+   "before": "The thief",
+   "after": "the diamonds.",
+   "parts": [
+    {
+     "accepted": [
+      "got"
+     ]
+    },
+    {
+     "accepted": [
+      "away with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "got away with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get away with' = utéct s."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Thieves entered our house last night.",
+   "keyWord": "BROKEN",
+   "before": "Our house",
+   "after": "last night.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "broken into"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was broken into"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'break into' = vloupat se do."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "You are not allowed to do that by law.",
+   "keyWord": "AGAINST",
+   "before": "It's",
+   "after": "do that.",
+   "parts": [
+    {
+     "accepted": [
+      "against the"
+     ]
+    },
+    {
+     "accepted": [
+      "law to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "against the law to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'against the law' = protizákonné."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "'Yes, I stole it,' she said.",
+   "keyWord": "ADMITTED",
+   "before": "She",
+   "after": "it.",
+   "parts": [
+    {
+     "accepted": [
+      "admitted stealing",
+      "admitted having",
+      "admitted to"
+     ]
+    },
+    {
+     "accepted": [
+      "stolen",
+      "stealing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "admitted having stolen",
+    "admitted to stealing"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'admit + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Someone noticed him near the bank.",
+   "keyWord": "SEEN",
+   "before": "He",
+   "after": "the bank.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "seen near"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was seen near"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "They couldn't prove that he was there.",
+   "keyWord": "EVIDENCE",
+   "before": "There",
+   "after": "he was there.",
+   "parts": [
+    {
+     "accepted": [
+      "was no"
+     ]
+    },
+    {
+     "accepted": [
+      "evidence that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was no evidence that"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'evidence that' = důkaz, že."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The police only gave him a warning.",
+   "keyWord": "LET",
+   "before": "The police",
+   "after": "a warning.",
+   "parts": [
+    {
+     "accepted": [
+      "let him"
+     ]
+    },
+    {
+     "accepted": [
+      "off with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "let him off with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'let sb off with' = nechat vyváznout s."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I'm sure the butler did it.",
+   "keyWord": "MUST",
+   "before": "The butler",
+   "after": "it.",
+   "parts": [
+    {
+     "accepted": [
+      "must have"
+     ]
+    },
+    {
+     "accepted": [
+      "done"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must have done"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'must have done' = určitě."
+   }
+  }
+ ]
+}

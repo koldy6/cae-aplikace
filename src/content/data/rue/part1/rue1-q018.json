@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q018",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "18. Phrasal verbs with take",
+ "topic": "phrasal verbs with take",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I was completely taken [[1]] by his lies.\n\nA German firm has taken [[2]] the factory.\n\nI didn't take [[3]] him at first, but now we're friends.\n\nHer career has really taken [[4]] this year.\n\nI take [[5]] what I said; you were right.\n\nThis wardrobe takes [[6]] too much space.\n\nHe's brilliant at taking [[7]] politicians; everybody laughs.\n\nThe journalist took [[8]] every word she said.\n\nDon't take it [[9]] on me just because you're tired!\n\nThe talk was too long for me to take everything [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "up",
+    "B": "in",
+    "C": "over",
+    "D": "on"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'be taken in' = nechat se napálit."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "off",
+    "B": "over",
+    "C": "in",
+    "D": "up"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take over' = převzít."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "on",
+    "B": "for",
+    "C": "up",
+    "D": "to"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take to sb' = oblíbit si."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "off",
+    "B": "up",
+    "C": "out",
+    "D": "on"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take off' = prudce vzlétnout, rozjet se."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "off",
+    "B": "back",
+    "C": "down",
+    "D": "away"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take back' = vzít zpět."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "up",
+    "B": "in",
+    "C": "on",
+    "D": "over"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take up space' = zabírat místo."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "up",
+    "B": "after",
+    "C": "in",
+    "D": "off"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take off' = napodobovat, parodovat."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "off",
+    "B": "over",
+    "C": "down",
+    "D": "up"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take down' = zapsat si."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "off",
+    "B": "away",
+    "C": "up",
+    "D": "out"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take it out on sb' = vybít si zlost na."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "in",
+    "B": "up",
+    "C": "on",
+    "D": "to"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take in' = vstřebat, pochopit."
+   }
+  }
+ ]
+}

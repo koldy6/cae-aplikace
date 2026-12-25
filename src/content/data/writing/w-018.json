@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-018",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Technology in the classroom",
+  "topic": "education and technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has listened to a lecture on the use of technology in schools. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which benefit is more important for pupils, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "What are the benefits of technology in the classroom?\n\nOpinions expressed:\n'My pupils learn at their own speed now.'\n'It prepares them for jobs that do not exist yet.'\n'A shy child will write online what he would never say aloud.'",
+  "points": [
+    "individual learning",
+    "skills for future jobs",
+    "participation"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; uveď i jedno riziko, ale zůstaň u otázky přínosu.\n- Jazyk: at their own pace, equip somebody with, take an active part in, rather than."
+}

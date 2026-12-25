@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q040",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "40. At work",
+ "topic": "at work",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Who is responsible for this office?",
+   "keyWord": "CHARGE",
+   "before": "Who",
+   "after": "this office?",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "in charge of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is in charge of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be in charge of' = vést."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He said he was leaving his job.",
+   "keyWord": "RESIGN",
+   "before": "He announced",
+   "after": "from his job.",
+   "parts": [
+    {
+     "accepted": [
+      "his decision"
+     ]
+    },
+    {
+     "accepted": [
+      "to resign"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "his decision to resign"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'decision to do'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "They said I could have the job.",
+   "keyWord": "OFFERED",
+   "before": "I",
+   "after": "job.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "offered the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was offered the"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Osoba jako podmět trpného rodu."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I haven't done all the work I should have done.",
+   "keyWord": "BEHIND",
+   "before": "I've",
+   "after": "my work.",
+   "parts": [
+    {
+     "accepted": [
+      "fallen",
+      "got"
+     ]
+    },
+    {
+     "accepted": [
+      "behind with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "fallen behind with",
+    "got behind with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fall behind with' = zpozdit se s."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "She was late because there was a strike.",
+   "keyWord": "DUE",
+   "before": "Her late arrival",
+   "after": "a strike.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "due to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was due to"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'be due to' = být způsoben."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You should try to get that job.",
+   "keyWord": "APPLY",
+   "before": "Why",
+   "after": "that job?",
+   "parts": [
+    {
+     "accepted": [
+      "don't you",
+      "do not you"
+     ]
+    },
+    {
+     "accepted": [
+      "apply for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "don't you apply for",
+    "do not you apply for"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'apply for' = ucházet se o."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "We don't have enough staff.",
+   "keyWord": "SHORT",
+   "before": "We",
+   "after": "staff.",
+   "parts": [
+    {
+     "accepted": [
+      "are very",
+      "are rather",
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "short of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are very short of",
+    "are rather short of",
+    "are short of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be short of' = mít nedostatek."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The boss cancelled the meeting.",
+   "keyWord": "OFF",
+   "before": "The meeting",
+   "after": "by the boss.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "called off"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was called off"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'call off' = zrušit."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She has never worked with children.",
+   "keyWord": "EXPERIENCE",
+   "before": "She has",
+   "after": "with children.",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "experience of working",
+      "experience working"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no experience of working",
+    "no experience working"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'experience of + -ing'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "They made her head of department.",
+   "keyWord": "PROMOTED",
+   "before": "She",
+   "after": "head of department.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "promoted to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was promoted to"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be promoted to' = být povýšen na."
+   }
+  }
+ ]
+}

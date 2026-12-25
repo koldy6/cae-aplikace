@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-006",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who changed the way they shop",
+  "topic": "shopping and money",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "It was my kitchen cupboard, actually. I opened it to put away a packet of rice, and there were six packets of rice in there. Six! I live alone. I sat down on the floor and laughed. I'd been shopping like somebody expecting a siege."
+        },
+        {
+          "speaker": "A",
+          "text": "So now I write a list, and I stick to it. It takes me ten minutes on a Friday, and the funny thing is that I look forward to it. What I save in time is ridiculous. I used to be in there for an hour, wandering about."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "My daughter came home from school and asked me who had made her T-shirt. I said I'd no idea. She said, well, how old do you think they were? She was nine. I've never forgotten it."
+        },
+        {
+          "speaker": "B",
+          "text": "I buy second-hand now, nearly everything. I thought it would be a sacrifice, and I can't tell you how wrong I was. I've got a coat from the 1960s that strangers stop me about. I'd never have dressed like this if I'd stayed in the shopping centre. I'd still be in grey."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "The factory closed in March, and for about a month I went on as if nothing had happened. Then I sat down with the bank statement. It was like reading about a stranger. Coffee, taxis, coffee. I cut everything that I couldn't remember enjoying."
+        },
+        {
+          "speaker": "A",
+          "text": "I've got a job again, a good one, but I haven't gone back to the old ways. I'm not mean, I hope. I've just stopped being afraid of the post. I used to leave envelopes unopened. Now I sleep."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "There were four shops in our street, and then there were two. I was buying everything on the internet, like everyone else, and complaining that the street was dead. My wife said, well, who do you think killed it?"
+        },
+        {
+          "speaker": "B",
+          "text": "So I go to the butcher and the hardware shop, and I pay a bit more, I know I do. But the man in the hardware shop asked me about my hip last week. When I was in hospital, he brought my wife a lamp. I've lived here for twenty years, and I've only just met the people."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "My flatmate bet me that I couldn't go a month without buying anything except food. I can't resist a bet. The first week was agony. I went into a bookshop just to smell it."
+        },
+        {
+          "speaker": "A",
+          "text": "I won, and I didn't stop. What happened was that I started mending things. I'd never held a needle in my life. I've repaired a chair, two pairs of jeans and a toaster, and I shouldn't have done the toaster by myself, but it works. I'm quite unbearable about it. I show it to visitors."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What made each speaker change the way they shop?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "losing a job",
+      "B": "a challenge from somebody",
+      "C": "a question from a child",
+      "D": "moving to a smaller home",
+      "E": "finding that they had too much of something",
+      "F": "a comment by a partner",
+      "G": "reading an article",
+      "H": "an argument with a shop assistant"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What benefit does each speaker mention?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "worrying less about money",
+      "B": "helping the environment",
+      "C": "saving time",
+      "D": "developing a more personal style",
+      "E": "getting to know local people",
+      "F": "having more space at home",
+      "G": "learning practical skills",
+      "H": "eating more healthily"
+    }
+  },
+  "answers1": [
+    "E",
+    "C",
+    "A",
+    "F",
+    "B"
+  ],
+  "answers2": [
+    "C",
+    "D",
+    "A",
+    "E",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "She found six packets of rice in her cupboard although she lives alone.",
+      "cs": "Našla ve skříni šest balíčků rýže."
+    },
+    {
+      "en": "His nine-year-old daughter asked who had made her T-shirt.",
+      "cs": "Podnětem byla otázka devítileté dcery."
+    },
+    {
+      "en": "'The factory closed in March', so the speaker lost a job and had to look at the spending.",
+      "cs": "Továrna zavřela a mluvčí přišel/přišla o práci."
+    },
+    {
+      "en": "His wife asked: 'Who do you think killed it?'",
+      "cs": "Manželka mu připomněla, kdo ulici zabil. Nejde o dítě (ne C)."
+    },
+    {
+      "en": "The flatmate 'bet me that I couldn't go a month' without buying anything.",
+      "cs": "Spolubydlící se vsadil: výzva."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'What I save in time is ridiculous.'",
+      "cs": "Ušetří spoustu času (dřív hodinu bloudila obchodem)."
+    },
+    {
+      "en": "He has a coat that 'strangers stop me about' and would otherwise 'still be in grey'.",
+      "cs": "Našel si vlastní styl. O životním prostředí nemluví, proto ne B."
+    },
+    {
+      "en": "The speaker has 'stopped being afraid of the post' and now sleeps.",
+      "cs": "Už se nebojí obálek s účty: méně starostí o peníze."
+    },
+    {
+      "en": "'I've only just met the people', after twenty years in the street.",
+      "cs": "Konečně poznal lidi ze své ulice."
+    },
+    {
+      "en": "The speaker has learned to mend chairs, jeans and a toaster.",
+      "cs": "Naučil(a) se opravovat věci."
+    }
+  ]
+}

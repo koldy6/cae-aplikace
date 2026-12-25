@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q029",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "29. Verb patterns 3",
+ "topic": "verb patterns 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Have you ever thought about moving abroad?",
+   "keyWord": "CONSIDERED",
+   "before": "Have",
+   "after": "abroad?",
+   "parts": [
+    {
+     "accepted": [
+      "you ever"
+     ]
+    },
+    {
+     "accepted": [
+      "considered moving"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you ever considered moving"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'consider + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She wants to find a new flat.",
+   "keyWord": "LOOKING",
+   "before": "She",
+   "after": "a new flat.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "looking to find",
+      "looking for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is looking to find",
+    "is looking for"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'look to do / look for'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He didn't notice the mistake.",
+   "keyWord": "FAILED",
+   "before": "He",
+   "after": "the mistake.",
+   "parts": [
+    {
+     "accepted": [
+      "failed to"
+     ]
+    },
+    {
+     "accepted": [
+      "notice"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "failed to notice"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'fail to do' = ne-."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She's usually late.",
+   "keyWord": "TENDS",
+   "before": "She",
+   "after": "late.",
+   "parts": [
+    {
+     "accepted": [
+      "tends to"
+     ]
+    },
+    {
+     "accepted": [
+      "be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "tends to be"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'tend to do' = mívat sklon."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "The car is too expensive for me.",
+   "keyWord": "AFFORD",
+   "before": "I",
+   "after": "the car.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot",
+      "can't",
+      "can not"
+     ]
+    },
+    {
+     "accepted": [
+      "afford to buy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot afford to buy",
+    "can't afford to buy",
+    "can not afford to buy"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'afford to do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He didn't really want to help us.",
+   "keyWord": "RELUCTANT",
+   "before": "He",
+   "after": "us.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "reluctant to help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was reluctant to help"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'reluctant to do' = neochotný."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You shouldn't spend so much time watching TV.",
+   "keyWord": "WASTE",
+   "before": "You shouldn't",
+   "after": "TV.",
+   "parts": [
+    {
+     "accepted": [
+      "waste so"
+     ]
+    },
+    {
+     "accepted": [
+      "much time watching"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "waste so much time watching"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'waste time + -ing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "My neighbour is always complaining.",
+   "keyWord": "KEEPS",
+   "before": "My neighbour",
+   "after": "all the time.",
+   "parts": [
+    {
+     "accepted": [
+      "keeps on"
+     ]
+    },
+    {
+     "accepted": [
+      "complaining"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "keeps on complaining"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'keep on + -ing'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I think he has forgotten us.",
+   "keyWord": "SEEMS",
+   "before": "He",
+   "after": "us.",
+   "parts": [
+    {
+     "accepted": [
+      "seems to"
+     ]
+    },
+    {
+     "accepted": [
+      "have forgotten"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "seems to have forgotten"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'seem to have done'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I don't mind working on Sunday.",
+   "keyWord": "WILLING",
+   "before": "I",
+   "after": "on Sunday.",
+   "parts": [
+    {
+     "accepted": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "accepted": [
+      "willing to work"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "am willing to work",
+    "'m willing to work"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be willing to do'."
+   }
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q056",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "56. Mixed transformations 7",
+ "topic": "mixed transformations 7",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I would recommend this film to anyone.",
+   "keyWord": "SEEING",
+   "before": "This film",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "worth seeing",
+      "well worth seeing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is worth seeing",
+    "is well worth seeing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be worth + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "They couldn't agree about the price.",
+   "keyWord": "AGREEMENT",
+   "before": "They couldn't",
+   "after": "the price.",
+   "parts": [
+    {
+     "accepted": [
+      "reach an",
+      "come to an"
+     ]
+    },
+    {
+     "accepted": [
+      "agreement on",
+      "agreement about",
+      "agreement over"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "reach an agreement on",
+    "reach an agreement about",
+    "reach an agreement over",
+    "come to an agreement on",
+    "come to an agreement about",
+    "come to an agreement over"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'reach an agreement on'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I don't like modern art.",
+   "keyWord": "TASTE",
+   "before": "Modern art isn't",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "really",
+      "exactly",
+      "quite"
+     ]
+    },
+    {
+     "accepted": [
+      "to my taste"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "really to my taste",
+    "exactly to my taste",
+    "quite to my taste"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'to sb's taste' = podle čího vkusu."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I hate being told what to do.",
+   "keyWord": "STAND",
+   "before": "I",
+   "after": "told what to do.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot",
+      "can't",
+      "can not"
+     ]
+    },
+    {
+     "accepted": [
+      "stand being"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot stand being",
+    "can't stand being",
+    "can not stand being"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'can't stand + -ing' = nesnášet."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I think he's innocent.",
+   "keyWord": "FAR",
+   "before": "He's innocent, as",
+   "after": "concerned.",
+   "parts": [
+    {
+     "accepted": [
+      "far as"
+     ]
+    },
+    {
+     "accepted": [
+      "I am",
+      "I'm"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "far as I am",
+    "far as I'm"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as far as I'm concerned' = pokud jde o mě."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "She described the plan very carefully.",
+   "keyWord": "DETAIL",
+   "before": "She described",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "the plan"
+     ]
+    },
+    {
+     "accepted": [
+      "in detail",
+      "in great detail"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the plan in detail",
+    "the plan in great detail"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in detail' = podrobně."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "There was more than enough time when we arrived.",
+   "keyWord": "SPARE",
+   "before": "We arrived with",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "plenty of time",
+      "lots of time"
+     ]
+    },
+    {
+     "accepted": [
+      "to spare"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "plenty of time to spare",
+    "lots of time to spare"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'time to spare' = čas nazbyt."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "There will be a meeting on Monday.",
+   "keyWord": "HELD",
+   "before": "A meeting",
+   "after": "on Monday.",
+   "parts": [
+    {
+     "accepted": [
+      "will",
+      "is going to"
+     ]
+    },
+    {
+     "accepted": [
+      "be held"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will be held",
+    "is going to be held"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'hold a meeting' = konat schůzi."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I thought you were your sister.",
+   "keyWord": "MIXED",
+   "before": "I",
+   "after": "your sister.",
+   "parts": [
+    {
+     "accepted": [
+      "mixed you"
+     ]
+    },
+    {
+     "accepted": [
+      "up with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "mixed you up with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'mix sb up with' = splést si s."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "It never entered my head that she was ill.",
+   "keyWord": "CROSSED",
+   "before": "It never",
+   "after": "that she was ill.",
+   "parts": [
+    {
+     "accepted": [
+      "even"
+     ]
+    },
+    {
+     "accepted": [
+      "crossed my mind"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "even crossed my mind"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'cross your mind' = napadnout."
+   }
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-006",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who names colours",
+  "topic": "design and language",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Delia Marsh, who invents names for paint colours."
+    },
+    {
+      "speaker": "B",
+      "text": "Delia, you must be the only person I've met who's paid to call something \"Quiet Thursday\". How did it start?"
+    },
+    {
+      "speaker": "A",
+      "text": "By accident. I was working in the office of a paint company, answering letters. One day the managers were arguing about a grey that wouldn't sell. It was called \"Grey 14\". I said, not very politely, that nobody wants to live in \"Grey 14\"."
+    },
+    {
+      "speaker": "A",
+      "text": "They told me to do better, and by the end of the week I had. Same paint, same tin. Sales went up by a third."
+    },
+    {
+      "speaker": "B",
+      "text": "So it's a trick, isn't it? You're selling words."
+    },
+    {
+      "speaker": "A",
+      "text": "I hear that a lot, and I've stopped being offended. But think about it. You stand in a shop with two hundred whites in front of you. They're all perfectly nice. You need a way in. A name gives you something to talk about on the way home. I don't think that's a trick."
+    },
+    {
+      "speaker": "A",
+      "text": "I think it's a handle on a door."
+    },
+    {
+      "speaker": "B",
+      "text": "Take me through a day."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, I never start with the word. I paint a large piece of card and put it in my kitchen, and I live with it for a week. I see it at breakfast, and I see it when I'm tired. Colours have moods, and they change after dark."
+    },
+    {
+      "speaker": "A",
+      "text": "I had a yellow once that was charming until six in the evening, and then it looked ill. If I'd named it at noon, I'd have made an awful mistake."
+    },
+    {
+      "speaker": "B",
+      "text": "Are there words that you avoid?"
+    },
+    {
+      "speaker": "A",
+      "text": "Food is dangerous. Everybody wants to call a brown after chocolate, and then the customers can't stop thinking about cake. And I never use the names of real people any more. I named a green after my aunt. She was thrilled, until she read in a magazine that it was \"perfect for cellars\"."
+    },
+    {
+      "speaker": "B",
+      "text": "Do names travel? I imagine they don't always work abroad."
+    },
+    {
+      "speaker": "A",
+      "text": "They hardly ever do. I used to send a list to the translators and hope for the best. Then somebody pointed out that \"Quiet Thursday\" in one country had come out as something like \"Silent Funeral\". So now I don't send the names at all."
+    },
+    {
+      "speaker": "A",
+      "text": "I send a story about the colour, half a page, and the translators find their own words. The Japanese ones are far better than mine, and I've told them so."
+    },
+    {
+      "speaker": "B",
+      "text": "There's software now that can produce a thousand names in a second."
+    },
+    {
+      "speaker": "A",
+      "text": "There is, and my company has tried it. I was curious, I must say, rather than frightened. Some of them were funny. One pink was called \"Angry Ham\". But what struck me was that they all had the same temperature, if you know what I mean. They were names for no one in particular."
+    },
+    {
+      "speaker": "A",
+      "text": "When I name a colour, I've got somebody in mind, a person in a certain kitchen on a wet morning. I'm not saying that a machine will never do that. I'm saying that it has never been in a kitchen."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did Delia get her present job?",
+      "options": {
+        "A": "She applied for it after studying design.",
+        "B": "She criticised an existing colour name.",
+        "C": "She wrote a letter to a paint company.",
+        "D": "She increased sales in a shop."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "She said 'that nobody wants to live in \"Grey 14\"' and was told to do better.",
+        "cs": "Kritizovala název 'Grey 14' a dostala za úkol vymyslet lepší. Dopisy jen vyřizovala v kanceláři."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How does Delia respond to the suggestion that names are a trick?",
+      "options": {
+        "A": "She admits that it is partly true.",
+        "B": "She is offended by it.",
+        "C": "She believes that names help people to choose.",
+        "D": "She thinks that customers enjoy being tricked."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "With two hundred whites, 'you need a way in'. She calls a name 'a handle on a door'.",
+        "cs": "Název pomáhá se zorientovat a vybrat: 'a handle on a door'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does she keep a colour in her kitchen for a week?",
+      "options": {
+        "A": "to see how it changes in different conditions",
+        "B": "to check whether the paint is of good quality",
+        "C": "to ask her family for their opinion",
+        "D": "to find out whether it suits her furniture"
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'Colours have moods, and they change after dark.'",
+        "cs": "Barva se mění podle světla a denní doby."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does Delia say about naming a colour after her aunt?",
+      "options": {
+        "A": "Her aunt was never told about it.",
+        "B": "Her aunt did not like the colour.",
+        "C": "The colour was a commercial failure.",
+        "D": "It led to an embarrassing comment."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "Her aunt was thrilled until a magazine said that the green was 'perfect for cellars'.",
+        "cs": "Tetu to těšilo, než si přečetla, že se zelená hodí do sklepa."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What has she changed about her work with translators?",
+      "options": {
+        "A": "She checks each translation herself.",
+        "B": "She gives them a description instead of the name.",
+        "C": "She uses only names that are easy to translate.",
+        "D": "She learns a few words of their language."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'I send a story about the colour, half a page, and the translators find their own words.'",
+        "cs": "Místo názvu posílá půlstránkový příběh o barvě."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Delia think is missing from the names produced by software?",
+      "options": {
+        "A": "humour",
+        "B": "variety of vocabulary",
+        "C": "an idea of the person who will use the colour",
+        "D": "respect for tradition"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They were names for no one in particular.' She always has 'somebody in mind'. Some of them were funny (not A).",
+        "cs": "Chybí představa konkrétního člověka. Vtipné některé byly, proto ne A."
+      }
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q003",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "3. Reported speech 1",
+ "topic": "reported speech 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'I didn't take the money,' said Tom.",
+   "keyWord": "DENIED",
+   "before": "Tom",
+   "after": "the money.",
+   "parts": [
+    {
+     "accepted": [
+      "denied taking",
+      "denied having",
+      "denied that"
+     ]
+    },
+    {
+     "accepted": [
+      "taken",
+      "he had taken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "denied having taken",
+    "denied that he had taken"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'deny + -ing' = popřít."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "'Let's go to the cinema,' said Ann.",
+   "keyWord": "SUGGESTED",
+   "before": "Ann",
+   "after": "to the cinema.",
+   "parts": [
+    {
+     "accepted": [
+      "suggested going",
+      "suggested that"
+     ]
+    },
+    {
+     "accepted": [
+      "we go",
+      "we should go"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "suggested that we go",
+    "suggested that we should go"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'suggest + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "'You broke my phone!' she said to him.",
+   "keyWord": "ACCUSED",
+   "before": "She",
+   "after": "her phone.",
+   "parts": [
+    {
+     "accepted": [
+      "accused him"
+     ]
+    },
+    {
+     "accepted": [
+      "of breaking",
+      "of having broken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "accused him of breaking",
+    "accused him of having broken"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'accuse sb of + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "'I'm sorry I'm late,' he said.",
+   "keyWord": "APOLOGISED",
+   "before": "He",
+   "after": "late.",
+   "parts": [
+    {
+     "accepted": [
+      "apologised for"
+     ]
+    },
+    {
+     "accepted": [
+      "being"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "apologised for being"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'apologise for + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "'Don't swim in the river,' he told us.",
+   "keyWord": "WARNED",
+   "before": "He",
+   "after": "in the river.",
+   "parts": [
+    {
+     "accepted": [
+      "warned us"
+     ]
+    },
+    {
+     "accepted": [
+      "not to swim"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "warned us not to swim"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'warn sb not to do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "'Don't forget to lock the door,' she told me.",
+   "keyWord": "REMINDED",
+   "before": "She",
+   "after": "the door.",
+   "parts": [
+    {
+     "accepted": [
+      "reminded me"
+     ]
+    },
+    {
+     "accepted": [
+      "to lock"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "reminded me to lock"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'remind sb to do'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "'Are you coming to the party?' he asked me.",
+   "keyWord": "WHETHER",
+   "before": "He asked me",
+   "after": "to the party.",
+   "parts": [
+    {
+     "accepted": [
+      "whether I"
+     ]
+    },
+    {
+     "accepted": [
+      "was coming",
+      "was going"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "whether I was coming",
+    "whether I was going"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Nepřímá otázka má oznamovací slovosled."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "'I won't help you,' she said.",
+   "keyWord": "REFUSED",
+   "before": "She",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "refused to"
+     ]
+    },
+    {
+     "accepted": [
+      "help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "refused to help"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'refuse to do' = odmítnout."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "'I really must pay for dinner,' he said.",
+   "keyWord": "INSISTED",
+   "before": "He",
+   "after": "for dinner.",
+   "parts": [
+    {
+     "accepted": [
+      "insisted on"
+     ]
+    },
+    {
+     "accepted": [
+      "paying"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "insisted on paying"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'insist on + -ing' = trvat na."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "'Where do you live?' she asked him.",
+   "keyWord": "LIVED",
+   "before": "She asked him",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "where"
+     ]
+    },
+    {
+     "accepted": [
+      "he lived"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "where he lived"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "V nepřímé otázce není 'did'."
+   }
+  }
+ ]
+}

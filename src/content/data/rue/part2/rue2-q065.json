@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q065",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "65. Quick mix 1",
+ "topic": "quick mix 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She's been ill, [[1]] she?\n\n[[2]] do I.\n\nHe speaks [[3]] quietly that nobody hears him.\n\nI wish you [[4]] here with me now.\n\nThe film was all [[5]] love.\n\n[[6]] if it rains, we'll go.\n\nShe ran as fast [[7]] she could.\n\nHe got the job thanks [[8]] his uncle.\n\nThis is where I [[9]] to live.\n\nThere's a letter [[10]] you.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "hasn't"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Dovětek k 'has been'."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "Neither",
+    "Nor"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'neither do I' = já také ne."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "so"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'so ... that' = tak, že."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "were",
+    "lived"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'wish' + minulý čas = přání o přítomnosti."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "about"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'be about' = být o."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "Even"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'even if' = i kdyby."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'as fast as she could' = co nejrychleji."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "to"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'thanks to' = díky."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "used"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'used to' = dříve."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "for"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'for' = pro."
+   }
+  }
+ ]
+}

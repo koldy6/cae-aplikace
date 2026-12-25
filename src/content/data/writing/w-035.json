@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-035",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Declining an invitation",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "email",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou have received this email from the organiser of a conference.\n\nWrite your email in reply. You should thank the organiser, explain why you cannot accept, and recommend another person and say why he or she would be suitable.\n\nWrite your email.",
+  "inputText": "We were very impressed by the talk that you gave in Vienna last year, and we would be delighted if you would open our conference on 14 May. The subject is \"Learning outside the classroom\". We would, of course, cover your travel expenses. Could you let us know by the end of the month?",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Oslovení a důvod dopisu v první větě.\n- Hlavní část: každému požadavku ze zadání věnuj vlastní odstavec (poděkování, důvod odmítnutí, doporučení jiné osoby).\n- Závěr: co má čtenář udělat dál, a odpovídající rozloučení.\n- Styl: formální a srdečný.\n- Jazyk: I was honoured to receive, owing to a prior commitment, I would like to suggest, I have no doubt that."
+}

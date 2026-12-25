@@ -1,0 +1,295 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q082",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "82. Mixed transformations 22",
+ "topic": "mixed transformations 22",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Let's stop working for ten minutes.",
+   "keyWord": "BREAK",
+   "before": "Let's",
+   "after": "ten minutes.",
+   "parts": [
+    {
+     "accepted": [
+      "have a",
+      "take a"
+     ]
+    },
+    {
+     "accepted": [
+      "break for",
+      "break of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have a break for",
+    "have a break of",
+    "take a break for",
+    "take a break of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have/take a break' = dát si pauzu."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She learned to read when she was four.",
+   "keyWord": "AGE",
+   "before": "She learned to read",
+   "after": "four.",
+   "parts": [
+    {
+     "accepted": [
+      "at"
+     ]
+    },
+    {
+     "accepted": [
+      "the age of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "at the age of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at the age of' = ve věku."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She knows everything about bees.",
+   "keyWord": "EXPERT",
+   "before": "She",
+   "after": "bees.",
+   "parts": [
+    {
+     "accepted": [
+      "is an",
+      "is a real"
+     ]
+    },
+    {
+     "accepted": [
+      "expert on",
+      "expert in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is an expert on",
+    "is an expert in",
+    "is a real expert on",
+    "is a real expert in"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'an expert on/in' = odborník na."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "There's a smell of fish in this kitchen.",
+   "keyWord": "SMELLS",
+   "before": "This",
+   "after": "fish.",
+   "parts": [
+    {
+     "accepted": [
+      "kitchen"
+     ]
+    },
+    {
+     "accepted": [
+      "smells of",
+      "smells like"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "kitchen smells of",
+    "kitchen smells like"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'smell of' = být cítit čím."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "What is the length of this river?",
+   "keyWord": "LONG",
+   "before": "How",
+   "after": "river?",
+   "parts": [
+    {
+     "accepted": [
+      "long is"
+     ]
+    },
+    {
+     "accepted": [
+      "this"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "long is this"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'length' → 'how long'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "His coat was red.",
+   "keyWord": "WEARING",
+   "before": "He",
+   "after": "coat.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "wearing a red"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was wearing a red"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'wear' = mít na sobě."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I was invited to their wedding.",
+   "keyWord": "INVITATION",
+   "before": "I received",
+   "after": "their wedding.",
+   "parts": [
+    {
+     "accepted": [
+      "an"
+     ]
+    },
+    {
+     "accepted": [
+      "invitation to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "an invitation to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'invitation to' = pozvánka na."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "It's dangerous to swim here.",
+   "keyWord": "SAFE",
+   "before": "It isn't",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "really",
+      "very",
+      "at all"
+     ]
+    },
+    {
+     "accepted": [
+      "safe to swim"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "really safe to swim",
+    "very safe to swim",
+    "at all safe to swim"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Opak: 'dangerous - safe'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He can't stop playing that game.",
+   "keyWord": "ADDICTED",
+   "before": "He",
+   "after": "playing that game.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "addicted to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is addicted to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'addicted to + -ing' = závislý na."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She has taught me a lot.",
+   "keyWord": "DEAL",
+   "before": "I have",
+   "after": "from her.",
+   "parts": [
+    {
+     "accepted": [
+      "learned a",
+      "learnt a"
+     ]
+    },
+    {
+     "accepted": [
+      "great deal",
+      "good deal"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "learned a great deal",
+    "learned a good deal",
+    "learnt a great deal",
+    "learnt a good deal"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a great deal' = spousta."
+   }
+  }
+ ]
+}

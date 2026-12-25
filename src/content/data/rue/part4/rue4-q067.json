@@ -1,0 +1,311 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q067",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "67. Mixed transformations 18",
+ "topic": "mixed transformations 18",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'What is the way to the station?' he asked me.",
+   "keyWord": "HOW",
+   "before": "He asked me",
+   "after": "to the station.",
+   "parts": [
+    {
+     "accepted": [
+      "how to",
+      "how he"
+     ]
+    },
+    {
+     "accepted": [
+      "get",
+      "could get"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "how to get",
+    "how he could get"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'ask how to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Most of the students voted for the plan.",
+   "keyWord": "MAJORITY",
+   "before": "The",
+   "after": "students voted for the plan.",
+   "parts": [
+    {
+     "accepted": [
+      "vast majority",
+      "great majority"
+     ]
+    },
+    {
+     "accepted": [
+      "of the",
+      "of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "vast majority of the",
+    "vast majority of",
+    "great majority of the",
+    "great majority of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'the vast majority of' = drtivá většina."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She left and didn't say goodbye.",
+   "keyWord": "WITHOUT",
+   "before": "She left",
+   "after": "goodbye.",
+   "parts": [
+    {
+     "accepted": [
+      "without saying",
+      "without even"
+     ]
+    },
+    {
+     "accepted": [
+      "saying"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "without even saying"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'without + -ing' = aniž by."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He feels bad about what he did.",
+   "keyWord": "ASHAMED",
+   "before": "He",
+   "after": "he did.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is really",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "ashamed of what"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very ashamed of what",
+    "is really ashamed of what",
+    "is ashamed of what"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'ashamed of' = stydět se za."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "There's nothing I haven't told you.",
+   "keyWord": "EVERYTHING",
+   "before": "I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have"
+     ]
+    },
+    {
+     "accepted": [
+      "told you everything"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have told you everything"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'tell sb everything'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "First Anna drove, then I drove, then Anna drove again.",
+   "keyWord": "TURNS",
+   "before": "Anna and I",
+   "after": "the car.",
+   "parts": [
+    {
+     "accepted": [
+      "took"
+     ]
+    },
+    {
+     "accepted": [
+      "turns driving",
+      "turns to drive",
+      "it in turns to drive"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took turns driving",
+    "took turns to drive",
+    "took it in turns to drive"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'take turns + -ing' = střídat se."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I'm really excited about seeing the show.",
+   "keyWord": "WAIT",
+   "before": "I",
+   "after": "the show.",
+   "parts": [
+    {
+     "accepted": [
+      "just can't",
+      "just can not",
+      "just cannot",
+      "can't",
+      "can not",
+      "cannot"
+     ]
+    },
+    {
+     "accepted": [
+      "wait to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "just can't wait to see",
+    "just can not wait to see",
+    "just cannot wait to see",
+    "can't wait to see",
+    "can not wait to see",
+    "cannot wait to see"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'can't wait to do' = nemoct se dočkat."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I had never worked in a shop before.",
+   "keyWord": "PREVIOUS",
+   "before": "I",
+   "after": "of working in a shop.",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "no previous experience"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had no previous experience"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'previous experience of' = předchozí zkušenost s."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "It isn't as cold today as yesterday.",
+   "keyWord": "WARM",
+   "before": "Yesterday",
+   "after": "today.",
+   "parts": [
+    {
+     "accepted": [
+      "was not as",
+      "wasn't as",
+      "was not so",
+      "wasn't so"
+     ]
+    },
+    {
+     "accepted": [
+      "warm as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was not as warm as",
+    "wasn't as warm as",
+    "was not so warm as",
+    "wasn't so warm as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not as ... as'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I didn't know the man who helped me.",
+   "keyWord": "STRANGER",
+   "before": "The man who helped me",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "was a"
+     ]
+    },
+    {
+     "accepted": [
+      "complete stranger to",
+      "total stranger to",
+      "stranger to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was a complete stranger to",
+    "was a total stranger to",
+    "was a stranger to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a stranger to sb' = pro koho cizí."
+   }
+  }
+ ]
+}

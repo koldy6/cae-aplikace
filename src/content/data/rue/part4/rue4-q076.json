@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q076",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "76. Fixed phrases 5",
+ "topic": "fixed phrases 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He left and didn't speak to anyone.",
+   "keyWord": "WORD",
+   "before": "He left without",
+   "after": "anyone.",
+   "parts": [
+    {
+     "accepted": [
+      "saying"
+     ]
+    },
+    {
+     "accepted": [
+      "a word to",
+      "a single word to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "saying a word to",
+    "saying a single word to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'without saying a word' = beze slova."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "You promised to help me, so do it.",
+   "keyWord": "KEEP",
+   "before": "You must",
+   "after": "help me.",
+   "parts": [
+    {
+     "accepted": [
+      "keep your"
+     ]
+    },
+    {
+     "accepted": [
+      "promise to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "keep your promise to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'keep a promise' = dodržet slib."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She knows the whole poem from memory.",
+   "keyWord": "HEART",
+   "before": "She knows the whole",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "poem"
+     ]
+    },
+    {
+     "accepted": [
+      "by heart"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "poem by heart"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'know by heart' = umět nazpaměť."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He got very angry with his brother.",
+   "keyWord": "TEMPER",
+   "before": "He",
+   "after": "his brother.",
+   "parts": [
+    {
+     "accepted": [
+      "lost"
+     ]
+    },
+    {
+     "accepted": [
+      "his temper with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "lost his temper with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'lose your temper' = rozčílit se."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He moved to the coast to improve his health.",
+   "keyWord": "SAKE",
+   "before": "He moved to the coast",
+   "after": "health.",
+   "parts": [
+    {
+     "accepted": [
+      "for"
+     ]
+    },
+    {
+     "accepted": [
+      "the sake of his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "for the sake of his"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'for the sake of' = kvůli."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I don't understand it, but maybe you can explain it.",
+   "keyWord": "LIGHT",
+   "before": "Can you",
+   "after": "this problem?",
+   "parts": [
+    {
+     "accepted": [
+      "shed",
+      "throw"
+     ]
+    },
+    {
+     "accepted": [
+      "any light on",
+      "some light on",
+      "light on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "shed any light on",
+    "shed some light on",
+    "shed light on",
+    "throw any light on",
+    "throw some light on",
+    "throw light on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'shed light on' = objasnit."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "His Spanish is improving slowly.",
+   "keyWord": "PROGRESS",
+   "before": "He is",
+   "after": "his Spanish.",
+   "parts": [
+    {
+     "accepted": [
+      "making slow",
+      "making some"
+     ]
+    },
+    {
+     "accepted": [
+      "progress in",
+      "progress with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "making slow progress in",
+    "making slow progress with",
+    "making some progress in",
+    "making some progress with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make progress in/with' = dělat pokroky."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "His grandmother influenced him greatly.",
+   "keyWord": "INFLUENCE",
+   "before": "His grandmother",
+   "after": "him.",
+   "parts": [
+    {
+     "accepted": [
+      "had a great",
+      "had a big",
+      "was a great",
+      "was a big"
+     ]
+    },
+    {
+     "accepted": [
+      "influence on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had a great influence on",
+    "had a big influence on",
+    "was a great influence on",
+    "was a big influence on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have an influence on'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Learning a language is a slow process.",
+   "keyWord": "STEP",
+   "before": "You learn a language",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "one step"
+     ]
+    },
+    {
+     "accepted": [
+      "at a time"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "one step at a time"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'one step at a time' = krok za krokem."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Please write down my new address.",
+   "keyWord": "NOTE",
+   "before": "Please",
+   "after": "my new address.",
+   "parts": [
+    {
+     "accepted": [
+      "make a",
+      "take"
+     ]
+    },
+    {
+     "accepted": [
+      "note of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "make a note of",
+    "take note of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make a note of' = poznamenat si."
+   }
+  }
+ ]
+}

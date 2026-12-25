@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q061",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "61. Success at work",
+ "topic": "success at work",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She was [[1]] to head of department.\n\nHe [[2]] the respect of his staff.\n\nOur team works well [[3]] pressure.\n\nI had to [[4]] in for a sick colleague.\n\nThey [[5]] me the job straight away.\n\nHe's [[6]] what it takes to be a leader.\n\nThe job [[7]] travelling a lot.\n\nShe's on [[8]] leave until May.\n\nHe was [[9]] down for the job because he had no experience.\n\nI'm [[10]] to my ears in paperwork.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "increased",
+    "B": "raised",
+    "C": "lifted",
+    "D": "promoted"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'be promoted to' = být povýšen."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "grew",
+    "B": "made",
+    "C": "earned",
+    "D": "paid"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'earn respect' = získat si respekt."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "in",
+    "B": "below",
+    "C": "under",
+    "D": "on"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'work under pressure' = pracovat pod tlakem."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "put",
+    "B": "cover",
+    "C": "set",
+    "D": "fill"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fill in for' = zastoupit."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "suggested",
+    "B": "offered",
+    "C": "proposed",
+    "D": "recommended"
+   },
+   "answer": "B",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'offer sb sth'; ostatní slovesa takto dva předměty nemají."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "made",
+    "B": "done",
+    "C": "had",
+    "D": "got"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have got what it takes' = mít na to."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "requires",
+    "B": "involves",
+    "C": "consists",
+    "D": "contains"
+   },
+   "answer": "B",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'involve + -ing' = obnášet."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "maternity",
+    "B": "mother",
+    "C": "pregnant",
+    "D": "birth"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'maternity leave' = mateřská dovolená."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "turned",
+    "B": "taken",
+    "C": "put",
+    "D": "sent"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'turn down' = odmítnout."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "on",
+    "B": "over",
+    "C": "up",
+    "D": "down"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'up to your ears in' = až po uši v."
+   }
+  }
+ ]
+}

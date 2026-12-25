@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q019",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "19. Fixed phrases 2",
+ "topic": "fixed phrases 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Can you give me [[1]] hand with this?\n\nI'd like to have a word [[2]] you.\n\nFrom time [[3]] time, she sends me a postcard.\n\nAll [[4]] a sudden, the lights went out.\n\nIt goes [[5]] saying that you're invited.\n\nLittle [[6]] little, he got better.\n\nTo [[7]] matters worse, it started to rain.\n\nAs a [[8]] of fact, I agree with you.\n\nHe takes everything [[9]] granted.\n\nOnce [[10]] a time, there was a king.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "a"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'give sb a hand' = pomoct."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have a word with' = promluvit si s."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'from time to time' = občas."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'all of a sudden' = najednou."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "without"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it goes without saying' = to se rozumí."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "by"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'little by little' = postupně."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "make"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'to make matters worse' = a aby toho nebylo málo."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "matter"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'as a matter of fact' = vlastně, ve skutečnosti."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take for granted' = brát jako samozřejmost."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "upon"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'once upon a time' = bylo nebylo."
+   }
+  }
+ ]
+}

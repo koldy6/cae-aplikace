@@ -1,0 +1,286 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q043",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "43. Family and friends",
+ "topic": "family and friends",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "My sister and I have a good relationship.",
+   "keyWord": "ON",
+   "before": "I",
+   "after": "my sister.",
+   "parts": [
+    {
+     "accepted": [
+      "get"
+     ]
+    },
+    {
+     "accepted": [
+      "on well with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "get on well with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get on with' = vycházet s."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "They gave the baby his grandfather's name.",
+   "keyWord": "NAMED",
+   "before": "The baby",
+   "after": "his grandfather.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "named after"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was named after"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'name after' = pojmenovat po."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "It's hard to see any difference between the twins.",
+   "keyWord": "ALIKE",
+   "before": "The twins",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "look"
+     ]
+    },
+    {
+     "accepted": [
+      "very alike",
+      "exactly alike",
+      "so alike"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "look very alike",
+    "look exactly alike",
+    "look so alike"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'look alike' = být si podobný."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Her aunt took care of her as a child.",
+   "keyWord": "BROUGHT",
+   "before": "She",
+   "after": "her aunt.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "brought up by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was brought up by"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'bring up' = vychovat."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I met Jan ten years ago.",
+   "keyWord": "SINCE",
+   "before": "It's",
+   "after": "Jan.",
+   "parts": [
+    {
+     "accepted": [
+      "ten years"
+     ]
+    },
+    {
+     "accepted": [
+      "since I met"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "ten years since I met"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'it's ten years since' + minulý čas."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You can always trust her to help.",
+   "keyWord": "RELY",
+   "before": "You can always",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "rely on"
+     ]
+    },
+    {
+     "accepted": [
+      "her help",
+      "her to help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "rely on her help",
+    "rely on her to help"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'rely on sb to do'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Tom and Eva haven't spoken for a month.",
+   "keyWord": "OTHER",
+   "before": "It's a month since Tom and Eva",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "last spoke"
+     ]
+    },
+    {
+     "accepted": [
+      "to each other"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "last spoke to each other"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'speak to each other' = mluvit spolu."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "We went swimming every Sunday, but we don't now.",
+   "keyWord": "USED",
+   "before": "We",
+   "after": "swimming every Sunday.",
+   "parts": [
+    {
+     "accepted": [
+      "used to"
+     ]
+    },
+    {
+     "accepted": [
+      "go"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "used to go"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'used to' = dříve míval ve zvyku."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I still write to my old friends.",
+   "keyWord": "TOUCH",
+   "before": "I",
+   "after": "my old friends.",
+   "parts": [
+    {
+     "accepted": [
+      "have kept",
+      "have stayed",
+      "still keep"
+     ]
+    },
+    {
+     "accepted": [
+      "in touch with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have kept in touch with",
+    "have stayed in touch with",
+    "still keep in touch with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'keep in touch with' = být v kontaktu s."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "They have decided to get married.",
+   "keyWord": "ENGAGED",
+   "before": "They have",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "just",
+      "recently"
+     ]
+    },
+    {
+     "accepted": [
+      "got engaged"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "just got engaged",
+    "recently got engaged"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'get engaged' = zasnoubit se."
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q027",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "27. Family stories",
+ "topic": "family stories",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "My grandparents have been married [[1]] fifty years.\n\nI have [[2]] idea where he is.\n\nShe's the [[3]] who taught me to swim.\n\nHe looks [[4]] his uncle.\n\nWhen I was a child, we [[5]] often visit them at weekends.\n\nThey named the baby [[6]] his grandfather.\n\nIt was [[7]] telling lies that upset him most.\n\nMy sister and I have very little [[8]] common.\n\nThey got divorced, but they are [[9]] good friends.\n\nEvery now and [[10]], we all have dinner together.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "for"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'for' + délka doby."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "no"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have no idea' = nemít ponětí."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "one"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'the one who' = ta, která."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "like"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'look like' = vypadat jako."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "would"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'would' = opakovaný děj v minulosti."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "after"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'name after' = pojmenovat po."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "her"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "Přivlastňovací zájmeno + '-ing'."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have in common' = mít společného."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "still"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'still' = stále."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "then",
+    "again"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'every now and then' = tu a tam."
+   }
+  }
+ ]
+}

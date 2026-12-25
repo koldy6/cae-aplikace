@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q074",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "74. Giving a speech",
+ "topic": "giving a speech",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Many people are [[1]] of speaking in public.\n\n[[2]] is the key.\n\nKnow the first sentence [[3]].\n\nSpeak [[4]] and look at people.\n\nDon't worry about the [[5]] mistake.\n\nUse humour, but [[6]].\n\nAvoid [[7]] lists of numbers.\n\nToo many slides are [[8]].\n\nA strong [[9]] is what people remember.\n\nAfterwards, enjoy the [[10]]!",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "FRIGHT",
+   "answers": [
+    "frightened"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'frightened of' = vystrašený z."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "PREPARE",
+   "answers": [
+    "Preparation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'preparation' = příprava."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "PERFECT",
+   "answers": [
+    "perfectly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'perfectly' = dokonale."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "SLOW",
+   "answers": [
+    "slowly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'slowly' = pomalu."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "OCCASION",
+   "answers": [
+    "occasional"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'occasional' = občasný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "CARE",
+   "answers": [
+    "carefully"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'carefully' = opatrně."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "END",
+   "answers": [
+    "endless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'endless' = nekonečný."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "DISTRACT",
+   "answers": [
+    "distracting"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'distracting' = rušivý."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "CONCLUDE",
+   "answers": [
+    "conclusion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'conclusion' = závěr."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "APPLAUD",
+   "answers": [
+    "applause"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'applaud - applause' = potlesk."
+   }
+  }
+ ]
+}

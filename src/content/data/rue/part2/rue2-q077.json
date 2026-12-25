@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q077",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "77. The art of doubt",
+ "topic": "the art of doubt",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "It is [[1]] uncommon for people to change their minds.\n\nThere is [[2]] doubt that he is guilty.\n\n[[3]] it happens, I know him well.\n\nHe appears [[4]] have forgotten us.\n\nIt would [[5]] a mistake to ignore this.\n\n[[6]] what extent do you agree?\n\nShe has every reason [[7]] be proud.\n\nHe's [[8]] too young to drive.\n\nI doubt [[9]] he'll come.\n\nIt remains to [[10]] seen who will win.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "not"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'not uncommon' = docela běžné."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "no"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'there is no doubt that' = není pochyb."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "As"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'as it happens' = shodou okolností."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'appear to have done' = zdá se, že."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "be"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'it would be' = bylo by."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "To"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'to what extent' = do jaké míry."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'every reason to' = plné právo."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "far"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'far too' = až příliš."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "whether",
+    "if"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'doubt whether' = pochybovat, že."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "be"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'it remains to be seen' = to se teprve uvidí."
+   }
+  }
+ ]
+}

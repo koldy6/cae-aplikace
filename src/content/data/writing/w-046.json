@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-046",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "An app that is worth having",
+  "topic": "technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "review",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this announcement in an international magazine for students.\n\nIn your review, you should describe what the app does, evaluate how well it works, and explain whether it is worth the money.\n\nWrite your review.",
+  "inputText": "Reviews wanted: apps for learning\n\nWhich app has really helped you to learn something, and which one only promised to? Send us a review of one app. The best reviews will appear in our autumn issue.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod, který čtenáře vtáhne.\n- Hlavní část: co aplikace dělá, jak funguje, poměr cena a výkon; popis drž krátký, hodnocení musí převažovat.\n- Závěr: komu to doporučuješ a proč.\n- Styl: živý, ale věcný.\n- Jazyk: user-friendly, live up to the promise, keep you hooked, be let down by."
+}

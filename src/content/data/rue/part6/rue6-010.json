@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-010",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A four-day week",
+  "topic": "work and society",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Two years ago we closed our design studio on Fridays without cutting anybody's pay. I expected to lose money, and I was prepared to, because I was tired. What happened is that meetings shrank from an hour to twenty minutes, and at the end of the year we had finished as many projects as before. People came back on Mondays looking as if they had been somewhere. The gain in health was visible: days lost to illness fell by half. I am often invited to tell other companies that they should do the same, and I always disappoint my hosts. We sell ideas. A hospital sells hours, and so does a bus company, and nurses cannot care for the same number of patients in less time by holding shorter meetings. I would be sorry to see the thing turned into a law."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Reports on the four-day week tend to be written by firms which chose to try it, and firms which choose to try it are generally well run. It is not surprising that their output did not fall. In the less perfect companies that I inspect, the work of the fifth day does not disappear; it is squeezed into the other four, and I have met employees who no longer take a lunch break and lie awake on Thursday nights. That is a strange kind of holiday. If we really believe that people work too much, and I do, then the answer is a legal limit on hours which applies to everybody, cleaners as well as designers. To leave the matter to the kindness of employers is to give another privilege to those who already have the pleasant jobs."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "My grandfather worked six days a week, and he was told that the economy would collapse if he were given his Saturdays. It did not. Every reduction in working time has been greeted with the same warnings, and every time people have found a way of doing as much in fewer hours. I see no reason why this should be the exception, and the trials so far bear me out. Nor do I accept that it is only for offices: factories and even clinics have managed it by organising shifts more cleverly. But they would never have tried unless they had been pushed. Free Saturdays were not a present from kind employers; they were won by law, and so will free Fridays be. As a doctor, I look forward to it. I have yet to meet a patient who was made ill by a day in the garden."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I joined a company with a four-day week because of the four-day week, and I left it after eighteen months for the same reason. The days had become so dense that there was no time to talk, to learn anything or simply to stare at the wall, which is when I have my better ideas. On Fridays I slept. The figures, it is true, were excellent: the firm produced just as much as before, and the management were invited to conferences. I do not say that it cannot suit others, in particular parents of small children. That is exactly why I should prefer it to remain a matter between a company and its staff. There are people who would like five short days, and people who would like three long ones, and no parliament can know which of them I am."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from the others about whether the good results reported by four-day companies prove anything?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B says that the good results come from well-run firms which chose to try it. A, C and D all report that output did not fall.",
+        "cs": "B výsledkům nevěří, protože pokusy dělají jen dobře vedené firmy. A, C i D píšou, že výkon neklesl."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's view of the effect of a shorter week on employees' well-being?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B describes people without lunch breaks who cannot sleep. D says that the days were too 'dense' and that on Fridays 'I slept'. A and C see health benefits.",
+        "cs": "B i D popisují přetížení. A a C vidí přínos pro zdraví."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares C's opinion about the role of the law in reducing working time?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C: free Fridays will be 'won by law'. B wants 'a legal limit on hours which applies to everybody'. A and D are against a law.",
+        "cs": "C i B chtějí změnu zákonem. A a D jsou proti."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer disagrees with A about whether a shorter week is possible in services such as health care?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A thinks that it cannot work in a hospital. C says that 'even clinics have managed it' by organising shifts better.",
+        "cs": "A: v nemocnici to nejde. C: zvládly to 'even clinics' díky lepším směnám."
+      }
+    }
+  ]
+}

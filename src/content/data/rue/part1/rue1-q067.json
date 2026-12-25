@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q067",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "67. Truth and lies",
+ "topic": "truth and lies",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She told a white [[1]] to avoid hurting him.\n\nTo [[2]] the truth, I didn't enjoy it.\n\nHe [[3]] to tell the whole truth in court.\n\nThere's a [[4]] of truth in what he says.\n\nHis story doesn't [[5]] up.\n\nShe saw [[6]] his lies at once.\n\nHe's lying through his [[7]].\n\nThe evidence [[8]] that he was there.\n\nI'll give you the [[9]] of the doubt.\n\nLet me [[10]] it clear: I had nothing to do with it.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "truth",
+    "B": "story",
+    "C": "lie",
+    "D": "trick"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a white lie' = milosrdná lež."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "say",
+    "B": "speak",
+    "C": "talk",
+    "D": "tell"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'to tell the truth' = popravdě řečeno."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "cursed",
+    "B": "swore",
+    "C": "confirmed",
+    "D": "ensured"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'swear to' = přísahat."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "seed",
+    "B": "drop",
+    "C": "crumb",
+    "D": "grain"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a grain of truth' = zrnko pravdy."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "add",
+    "B": "count",
+    "C": "sum",
+    "D": "put"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'not add up' = nedávat smysl."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "through",
+    "B": "over",
+    "C": "across",
+    "D": "past"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'see through' = prokouknout."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "teeth",
+    "B": "mouth",
+    "C": "lips",
+    "D": "nose"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'lie through your teeth' = lhát, až se práší."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "provides",
+    "B": "approves",
+    "C": "improves",
+    "D": "proves"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'prove' = dokázat."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "advantage",
+    "B": "benefit",
+    "C": "profit",
+    "D": "favour"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'give sb the benefit of the doubt' = věřit, dokud se neprokáže opak."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "do",
+    "B": "put",
+    "C": "make",
+    "D": "have"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make it clear' = ujasnit."
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q023",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "23. Food and cooking",
+ "topic": "food and cooking",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You can't make an omelette [[1]] breaking eggs.\n\nThe cake was [[2]] sweet for my taste.\n\nShe taught [[3]] to cook from videos.\n\nI'm not very keen [[4]] fish.\n\nThis soup could do [[5]] a bit more salt.\n\nWould you mind [[6]] I opened the window?\n\nWe've run out [[7]] butter.\n\nIt tastes [[8]] chicken, but it's made from beans.\n\nHe eats [[9]] but chips; it's so unhealthy.\n\nThe restaurant is [[10]] worth a visit.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "without"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "Přísloví: kde se kácí les, tam létají třísky."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "too"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'too' = příliš."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "herself"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'teach yourself' = naučit se sám."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'keen on' = mít rád."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'could do with' = potřeboval by."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "if"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'would you mind if' + minulý čas."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'run out of' = dojít."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "like"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'taste like' = chutnat jako."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "nothing"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'nothing but' = nic než."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "well"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'well worth' = rozhodně stojí za."
+   }
+  }
+ ]
+}

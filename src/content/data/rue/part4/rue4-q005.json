@@ -1,0 +1,283 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q005",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "5. Comparisons 1",
+ "topic": "comparisons 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "My brother is taller than me.",
+   "keyWord": "AS",
+   "before": "I'm",
+   "after": "my brother.",
+   "parts": [
+    {
+     "accepted": [
+      "not as",
+      "not so"
+     ]
+    },
+    {
+     "accepted": [
+      "tall as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not as tall as",
+    "not so tall as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not as ... as' = ne tak ... jak."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "No other film I've seen is nearly as good as this.",
+   "keyWord": "FAR",
+   "before": "This is",
+   "after": "film I've seen.",
+   "parts": [
+    {
+     "accepted": [
+      "by far"
+     ]
+    },
+    {
+     "accepted": [
+      "the best"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "by far the best"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'by far' + superlativ."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "My room is half the size of yours.",
+   "keyWord": "TWICE",
+   "before": "Your room is",
+   "after": "mine.",
+   "parts": [
+    {
+     "accepted": [
+      "twice as",
+      "twice the"
+     ]
+    },
+    {
+     "accepted": [
+      "big as",
+      "size of",
+      "large as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "twice as big as",
+    "twice the size of",
+    "twice as large as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'twice as big as' = dvakrát větší než."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "If you practise a lot, you'll play better.",
+   "keyWord": "MORE",
+   "before": "The",
+   "after": "better you'll play.",
+   "parts": [
+    {
+     "accepted": [
+      "more you practise"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "more you practise the"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the more ... the better' = čím víc, tím líp."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "The book is much better than the film.",
+   "keyWord": "NOWHERE",
+   "before": "The film is",
+   "after": "as the book.",
+   "parts": [
+    {
+     "accepted": [
+      "nowhere near"
+     ]
+    },
+    {
+     "accepted": [
+      "as good"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "nowhere near as good"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'nowhere near as' = zdaleka ne tak."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I like tea more than coffee.",
+   "keyWord": "PREFER",
+   "before": "I",
+   "after": "coffee.",
+   "parts": [
+    {
+     "accepted": [
+      "prefer tea"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "prefer tea to"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'prefer A to B'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I'd prefer to walk than take a taxi.",
+   "keyWord": "RATHER",
+   "before": "I'd",
+   "after": "take a taxi.",
+   "parts": [
+    {
+     "accepted": [
+      "rather walk"
+     ]
+    },
+    {
+     "accepted": [
+      "than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "rather walk than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'would rather do than do'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The blue jacket is more expensive than the red one.",
+   "keyWord": "LESS",
+   "before": "The red jacket is",
+   "after": "the blue one.",
+   "parts": [
+    {
+     "accepted": [
+      "less expensive"
+     ]
+    },
+    {
+     "accepted": [
+      "than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "less expensive than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'less ... than' = méně ... než."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Tom and Ben are equally tall.",
+   "keyWord": "SAME",
+   "before": "Tom is",
+   "after": "Ben.",
+   "parts": [
+    {
+     "accepted": [
+      "the same"
+     ]
+    },
+    {
+     "accepted": [
+      "height as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the same height as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the same height as' = stejně vysoký jako."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I've never seen a more beautiful place.",
+   "keyWord": "MOST",
+   "before": "This is the",
+   "after": "have ever seen.",
+   "parts": [
+    {
+     "accepted": [
+      "most beautiful place"
+     ]
+    },
+    {
+     "accepted": [
+      "I",
+      "that I"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "most beautiful place I",
+    "most beautiful place that I"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ + předpřítomný čas."
+   }
+  }
+ ]
+}

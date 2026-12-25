@@ -1,0 +1,278 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q020",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "20. Phrasal verbs 2",
+ "topic": "phrasal verbs 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I was disappointed by my friends.",
+   "keyWord": "DOWN",
+   "before": "I",
+   "after": "my friends.",
+   "parts": [
+    {
+     "accepted": [
+      "was let"
+     ]
+    },
+    {
+     "accepted": [
+      "down by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was let down by"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'let sb down' = zklamat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "We discovered his secret by accident.",
+   "keyWord": "FOUND",
+   "before": "We",
+   "after": "secret by accident.",
+   "parts": [
+    {
+     "accepted": [
+      "found out"
+     ]
+    },
+    {
+     "accepted": [
+      "his",
+      "about his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "found out his",
+    "found out about his"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'find out' = zjistit."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I couldn't understand what he was saying.",
+   "keyWord": "MAKE",
+   "before": "I couldn't",
+   "after": "was saying.",
+   "parts": [
+    {
+     "accepted": [
+      "make out"
+     ]
+    },
+    {
+     "accepted": [
+      "what he"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "make out what he"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'make out' = rozeznat."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I have a good relationship with my boss.",
+   "keyWord": "GET",
+   "before": "I",
+   "after": "my boss.",
+   "parts": [
+    {
+     "accepted": [
+      "get on",
+      "get along"
+     ]
+    },
+    {
+     "accepted": [
+      "well with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "get on well with",
+    "get along well with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get on well with'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "They argued and are no longer friends.",
+   "keyWord": "FELL",
+   "before": "They",
+   "after": "other.",
+   "parts": [
+    {
+     "accepted": [
+      "fell out"
+     ]
+    },
+    {
+     "accepted": [
+      "with each"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "fell out with each"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fall out with' = pohádat se."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "They cancelled the concert because of the rain.",
+   "keyWord": "CALLED",
+   "before": "The concert",
+   "after": "because of the rain.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "called off"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was called off"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'call off' = zrušit."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The film wasn't as good as I had hoped.",
+   "keyWord": "LIVE",
+   "before": "The film did",
+   "after": "my expectations.",
+   "parts": [
+    {
+     "accepted": [
+      "not live"
+     ]
+    },
+    {
+     "accepted": [
+      "up to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not live up to"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'live up to' = splnit (očekávání)."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Tom thought of a brilliant plan.",
+   "keyWord": "CAME",
+   "before": "Tom",
+   "after": "a brilliant plan.",
+   "parts": [
+    {
+     "accepted": [
+      "came up"
+     ]
+    },
+    {
+     "accepted": [
+      "with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "came up with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'come up with' = vymyslet."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "My grandparents raised me.",
+   "keyWord": "BROUGHT",
+   "before": "I",
+   "after": "my grandparents.",
+   "parts": [
+    {
+     "accepted": [
+      "was brought"
+     ]
+    },
+    {
+     "accepted": [
+      "up by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was brought up by"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'bring up' = vychovat."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I must do the work I missed.",
+   "keyWord": "CATCH",
+   "before": "I must",
+   "after": "the work I missed.",
+   "parts": [
+    {
+     "accepted": [
+      "catch up"
+     ]
+    },
+    {
+     "accepted": [
+      "on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "catch up on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'catch up on' = dohnat."
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q079",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "79. Accidents and emergencies",
+ "topic": "accidents and emergencies",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The driver [[1]] control of the car.\n\nThe house was [[2]] while we were away.\n\nFire [[3]] arrived within minutes.\n\nThe building was [[4]] because of a gas leak.\n\nHe was knocked [[5]] by the blow.\n\nShe [[6]] a broken arm in the fall.\n\nA bus [[7]] with a parked lorry this morning.\n\nThe police were [[8]] the scene immediately.\n\nThe lorry [[9]] to avoid the dog.\n\nNobody was [[10]] hurt.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "missed",
+    "B": "lost",
+    "C": "dropped",
+    "D": "failed"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'lose control of' = ztratit kontrolu nad."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "stolen",
+    "B": "smuggled",
+    "C": "burgled",
+    "D": "thieved"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'burgle a house' = vykrást dům; 'steal' věci."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "fighters",
+    "B": "battlers",
+    "C": "warriors",
+    "D": "soldiers"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'firefighter' = hasič."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "evacuated",
+    "B": "evaporated",
+    "C": "evaluated",
+    "D": "evoked"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'evacuate' = evakuovat."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "unaware",
+    "B": "unconscious",
+    "C": "uncertain",
+    "D": "sleeping"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'knocked unconscious' = omráčený do bezvědomí."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "hurt",
+    "B": "injured",
+    "C": "suffered",
+    "D": "pained"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'suffer an injury' = utrpět zranění."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "hit",
+    "B": "struck",
+    "C": "knocked",
+    "D": "collided"
+   },
+   "answer": "D",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'collide with' = srazit se s; 'hit / strike' jsou bez předložky."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "on",
+    "B": "in",
+    "C": "at",
+    "D": "by"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on the scene' = na místě."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "sweated",
+    "B": "swept",
+    "C": "swore",
+    "D": "swerved"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'swerve' = prudce uhnout."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "solemnly",
+    "B": "seriously",
+    "C": "strongly",
+    "D": "hugely"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'seriously hurt' = vážně zraněný."
+   }
+  }
+ ]
+}

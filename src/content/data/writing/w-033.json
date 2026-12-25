@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-033",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Advice for a friend in a new flat",
+  "topic": "home and relationships",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "email",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou have received this email from an English-speaking friend.\n\nWrite your email in reply. You should react to the news, give your opinion on what your friend should say to the flatmate, and describe a similar experience.\n\nWrite your email.",
+  "inputText": "Hi,\n\nI finally moved in! The flat is lovely, but my flatmate never washes up, and last night there were nine people in the kitchen at midnight. I hate arguments. Do I say something or do I just buy earplugs? Has anything like this ever happened to you?\n\nLove,\nRobin",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Oslovení a důvod dopisu v první větě.\n- Hlavní část: každému požadavku ze zadání věnuj vlastní odstavec (reakce na novinku, rada, vlastní zkušenost).\n- Závěr: co má čtenář udělat dál, a odpovídající rozloučení.\n- Styl: neformální, stažené tvary, humor.\n- Jazyk: put up with, clear the air, If I were you, I ended up -ing, let me know how it goes."
+}

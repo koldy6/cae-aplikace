@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q045",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "45. Adverbs 3",
+ "topic": "adverbs 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The plan failed [[1]].\n\n[[2]], the fire station burnt down.\n\nShe sings [[3]].\n\nHe reads [[4]], usually before bed.\n\n[[5]], I'd prefer the blue one.\n\nThe two events are [[6]] linked.\n\nHe was [[7]] accused of theft.\n\nI [[8]] advise you to stay.\n\nShe was [[9]] upset.\n\nYou can pay [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "MISERY",
+   "answers": [
+    "miserably"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'misery - miserable - miserably' = žalostně."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "IRONY",
+   "answers": [
+    "Ironically"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'ironically' = ironií osudu."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "BEAUTY",
+   "answers": [
+    "beautifully"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'beautiful - beautifully' = krásně."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "REGULAR",
+   "answers": [
+    "regularly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'regularly' = pravidelně."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "PERSON",
+   "answers": [
+    "Personally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'personally' = osobně."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "DIRECT",
+   "answers": [
+    "directly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'directly' = přímo."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "WRONG",
+   "answers": [
+    "wrongly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'wrongly' = neprávem."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "STRONG",
+   "answers": [
+    "strongly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'strongly advise' = důrazně doporučit."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "VISIBLE",
+   "answers": [
+    "visibly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'visible - visibly' = viditelně."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "ELECTRONIC",
+   "answers": [
+    "electronically"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'-ic' + '-ally'."
+   }
+  }
+ ]
+}

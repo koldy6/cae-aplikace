@@ -1,7 +1,8 @@
 import { listeningSets, setsFor, studyTopics } from '../content/loader';
 import { loadVoices, browserEnv, rankVoices } from '../media/tts';
-import { daysToExam, isDrillSet, lastScore } from '../domain/drill';
+import { daysToExam, isDrillSet, isQuick, lastScore } from '../domain/drill';
 import { backupReminder, backupSection } from '../storage/backup';
+import type { ContentSet } from '../content/types';
 import type { Store } from '../storage/store';
 import { labelBadge } from '../ui/components';
 import { h } from '../ui/h';
@@ -71,7 +72,7 @@ export function partScreen(store: Store, partStr: string, paper: 'rue' | 'listen
       title: 'Nenalezeno',
       content: h('div', { class: 'stack' }, h('h1', {}, 'Tato část zatím není připravena'), h('a', { href: '#/' }, 'Zpět na části')),
     };
-  const items = sets.map((s) => {
+  const item = (s: (typeof sets)[number]): HTMLElement => {
     const score = lastScore(store.get().sessions, s.id);
     return h(
       'li',
@@ -80,14 +81,19 @@ export function partScreen(store: Store, partStr: string, paper: 'rue' | 'listen
       labelBadge(s.label),
       h('span', { class: 'set-item__score' }, score ? `Poslední skóre: ${score}` : 'Zatím nezkoušeno'),
     );
-  });
+  };
+  const quick = paper === 'rue' ? sets.filter((s) => isQuick(s as ContentSet)) : [];
+  const exam = sets.filter((s) => !quick.includes(s));
   return {
     title: `${paper === 'listening' ? 'Listening ' : ''}Part ${part}`,
     content: h(
       'div',
       { class: 'stack' },
       h('h1', { lang: 'en' }, `${paper === 'listening' ? 'Listening ' : ''}Part ${part} – ${(paper === 'listening' ? LISTENING_PARTS : PARTS)[part] ?? ''}`),
-      h('ul', { class: 'set-list' }, items),
+      quick.length ? h('h2', {}, `Souvislé texty jako u zkoušky (${exam.length})`) : null,
+      h('ul', { class: 'set-list' }, exam.map(item)),
+      quick.length ? h('h2', {}, `Rychlá cvičení po 10 větách (${quick.length})`) : null,
+      quick.length ? h('ul', { class: 'set-list' }, quick.map(item)) : null,
       h('a', { href: '#/' }, 'Zpět na části'),
     ),
   };

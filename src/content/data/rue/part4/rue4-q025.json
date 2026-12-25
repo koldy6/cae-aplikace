@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q025",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "25. Conditionals 3",
+ "topic": "conditionals 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "What would you do if you lost your job?",
+   "keyWord": "SUPPOSING",
+   "before": "",
+   "after": "your job, what would you do?",
+   "parts": [
+    {
+     "accepted": [
+      "Supposing you"
+     ]
+    },
+    {
+     "accepted": [
+      "lost",
+      "were to lose"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Supposing you lost",
+    "Supposing you were to lose"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'supposing' = řekněme, že."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "If you hadn't helped, we'd have given up.",
+   "keyWord": "WITHOUT",
+   "before": "We'd have given up",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "without your"
+     ]
+    },
+    {
+     "accepted": [
+      "help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "without your help"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'without' + podstatné jméno místo podmínky."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Perhaps he'd come if you asked him.",
+   "keyWord": "MIGHT",
+   "before": "If you asked him,",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "he"
+     ]
+    },
+    {
+     "accepted": [
+      "might come"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "he might come"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'might' = možná by."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I can't buy it because I haven't got enough money.",
+   "keyWord": "WOULD",
+   "before": "If I had enough money,",
+   "after": "it.",
+   "parts": [
+    {
+     "accepted": [
+      "I"
+     ]
+    },
+    {
+     "accepted": [
+      "would buy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I would buy"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Druhý kondicionál."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I don't mind what you do if you are happy.",
+   "keyWord": "LONG",
+   "before": "I don't mind what you do as",
+   "after": "happy.",
+   "parts": [
+    {
+     "accepted": [
+      "long as"
+     ]
+    },
+    {
+     "accepted": [
+      "you are",
+      "you're"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "long as you are",
+    "long as you're"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'as long as' = jen když."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I'm sorry I was rude; I was tired.",
+   "keyWord": "HAVE",
+   "before": "If I hadn't been tired, I",
+   "after": "rude.",
+   "parts": [
+    {
+     "accepted": [
+      "would not",
+      "wouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "have been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not have been",
+    "wouldn't have been"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You didn't get the job because your German isn't good enough.",
+   "keyWord": "SPEAK",
+   "before": "You might have got the job if",
+   "after": "German.",
+   "parts": [
+    {
+     "accepted": [
+      "you"
+     ]
+    },
+    {
+     "accepted": [
+      "could speak"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you could speak"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Smíšená podmínka."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You should take my advice.",
+   "keyWord": "IF",
+   "before": "It would be better",
+   "after": "my advice.",
+   "parts": [
+    {
+     "accepted": [
+      "if you"
+     ]
+    },
+    {
+     "accepted": [
+      "took",
+      "followed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "if you took",
+    "if you followed"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'it would be better if' + minulý čas."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "We can go out when the rain is over.",
+   "keyWord": "STOPS",
+   "before": "We can't go out",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "until"
+     ]
+    },
+    {
+     "accepted": [
+      "the rain stops",
+      "it stops raining"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "until the rain stops",
+    "until it stops raining"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Po 'until' přítomný čas."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You should have told her.",
+   "keyWord": "WISER",
+   "before": "It",
+   "after": "to tell her.",
+   "parts": [
+    {
+     "accepted": [
+      "would have"
+     ]
+    },
+    {
+     "accepted": [
+      "been wiser"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would have been wiser"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'it would have been wiser to' = bylo by moudřejší."
+   }
+  }
+ ]
+}

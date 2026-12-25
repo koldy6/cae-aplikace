@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q049",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "49. Risk and danger",
+ "topic": "risk and danger",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You [[1]] the risk of losing everything.\n\nDon't [[2]] your luck!\n\nThey [[3]] escaped being hit by a falling tree.\n\nHis life is [[4]] stake.\n\nShe [[5]] her life at risk to save the child.\n\nThe passengers were never [[6]] danger.\n\nBetter [[7]] than sorry.\n\nThe climbers were rescued [[8]] and sound.\n\nLet's [[9]] on the side of caution.\n\nThey ignored the warning at their own [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "make",
+    "B": "run",
+    "C": "hold",
+    "D": "go"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'run the risk of' = riskovat."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "pull",
+    "B": "press",
+    "C": "push",
+    "D": "knock"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'push your luck' = pokoušet štěstí."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "closely",
+    "B": "narrowly",
+    "C": "thinly",
+    "D": "slightly"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'narrowly escape' = o vlásek uniknout."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "in",
+    "B": "on",
+    "C": "under",
+    "D": "at"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at stake' = v sázce."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "gave",
+    "B": "made",
+    "C": "took",
+    "D": "put"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'put at risk' = vystavit riziku."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "in",
+    "B": "at",
+    "C": "on",
+    "D": "under"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in danger' = v nebezpečí."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "safe",
+    "B": "sure",
+    "C": "secure",
+    "D": "careful"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'better safe than sorry' = jistota je jistota."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "safe",
+    "B": "sure",
+    "C": "secure",
+    "D": "whole"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'safe and sound' = živý a zdravý."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "fail",
+    "B": "err",
+    "C": "stand",
+    "D": "fall"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'err on the side of caution' = raději být opatrný."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "danger",
+    "B": "fault",
+    "C": "risk",
+    "D": "hand"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at your own risk' = na vlastní nebezpečí."
+   }
+  }
+ ]
+}

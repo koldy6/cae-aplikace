@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q046",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "46. City and transport",
+ "topic": "city and transport",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I didn't catch the bus because I got up late.",
+   "keyWord": "MISSED",
+   "before": "If I had got up earlier, I",
+   "after": "the bus.",
+   "parts": [
+    {
+     "accepted": [
+      "would not",
+      "wouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "have missed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not have missed",
+    "wouldn't have missed"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "The traffic was so bad that we couldn't move.",
+   "keyWord": "STUCK",
+   "before": "We",
+   "after": "traffic.",
+   "parts": [
+    {
+     "accepted": [
+      "got",
+      "were"
+     ]
+    },
+    {
+     "accepted": [
+      "stuck in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "got stuck in",
+    "were stuck in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be stuck in traffic'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You can walk from here to the station.",
+   "keyWord": "DISTANCE",
+   "before": "The station is",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "within"
+     ]
+    },
+    {
+     "accepted": [
+      "walking distance of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "within walking distance of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'within walking distance of'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "The train was late because of snow.",
+   "keyWord": "DELAYED",
+   "before": "The train",
+   "after": "snow.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "delayed by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was delayed by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Trpný rod + původce děje."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I'd rather go by bike.",
+   "keyWord": "PREFER",
+   "before": "I'd",
+   "after": "by bike.",
+   "parts": [
+    {
+     "accepted": [
+      "prefer to"
+     ]
+    },
+    {
+     "accepted": [
+      "go",
+      "travel"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "prefer to go",
+    "prefer to travel"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'would prefer to do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "The bus was full, so we couldn't get on.",
+   "keyWord": "ROOM",
+   "before": "There",
+   "after": "us on the bus.",
+   "parts": [
+    {
+     "accepted": [
+      "was no"
+     ]
+    },
+    {
+     "accepted": [
+      "room for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was no room for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'room for' = místo pro."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "There were so many people that we left.",
+   "keyWord": "CROWDED",
+   "before": "It was",
+   "after": "we left.",
+   "parts": [
+    {
+     "accepted": [
+      "so"
+     ]
+    },
+    {
+     "accepted": [
+      "crowded that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "so crowded that"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'so ... that' = tak, že."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The tram is quicker than the bus.",
+   "keyWord": "LONGER",
+   "before": "The bus",
+   "after": "the tram.",
+   "parts": [
+    {
+     "accepted": [
+      "takes"
+     ]
+    },
+    {
+     "accepted": [
+      "longer than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "takes longer than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'take longer than' = trvat déle než."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You need an hour to get there.",
+   "keyWord": "TAKES",
+   "before": "It",
+   "after": "get there.",
+   "parts": [
+    {
+     "accepted": [
+      "takes an",
+      "takes you"
+     ]
+    },
+    {
+     "accepted": [
+      "hour to",
+      "an hour to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "takes an hour to",
+    "takes you an hour to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it takes time to do'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You can't drive a car in the centre.",
+   "keyWord": "BANNED",
+   "before": "Cars",
+   "after": "the centre.",
+   "parts": [
+    {
+     "accepted": [
+      "are",
+      "have been"
+     ]
+    },
+    {
+     "accepted": [
+      "banned from",
+      "banned in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are banned from",
+    "are banned in",
+    "have been banned from",
+    "have been banned in"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'ban from' = zakázat kde."
+   }
+  }
+ ]
+}

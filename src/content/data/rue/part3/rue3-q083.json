@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q083",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "83. Mixed forms 19",
+ "topic": "mixed forms 19",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] arrived late.\n\n[[2]] disagree on this.\n\nHe's [[3]] and never walks under ladders.\n\nWe need [[4]] updated information.\n\nThe team lacks [[5]] players.\n\nHer [[6]] was refreshing.\n\nThe [[7]] manager will help you.\n\nIt was [[8]] short.\n\nThe flat needs [[9]].\n\nHer health has [[10]] since then.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "DELIVER",
+   "answers": [
+    "delivery"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'delivery' = doručení."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "SCIENCE",
+   "answers": [
+    "Scientists"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'scientist' = vědec."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "SUPERSTITION",
+   "answers": [
+    "superstitious"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'superstitious' = pověrčivý."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "CONSTANT",
+   "answers": [
+    "constantly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'constantly' = neustále."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "EXPERIENCE",
+   "answers": [
+    "experienced"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'experienced' = zkušený."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "FRANK",
+   "answers": [
+    "frankness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'frankness' = otevřenost."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "ASSIST",
+   "answers": [
+    "assistant"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'assistant' = zástupce, asistent."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "TRAGEDY",
+   "answers": [
+    "tragically"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'tragically' = tragicky."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "DECORATE",
+   "answers": [
+    "decorating"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'need + -ing' = potřebovat vymalovat."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "WORSE",
+   "answers": [
+    "worsened"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'worsen' = zhoršit se."
+   }
+  }
+ ]
+}

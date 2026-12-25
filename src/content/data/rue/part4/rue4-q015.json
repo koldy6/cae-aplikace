@@ -1,0 +1,276 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q015",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "15. Passive 2",
+ "topic": "passive 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Somebody saw him leaving the bank.",
+   "keyWord": "SEEN",
+   "before": "He",
+   "after": "the bank.",
+   "parts": [
+    {
+     "accepted": [
+      "was seen"
+     ]
+    },
+    {
+     "accepted": [
+      "leaving"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was seen leaving"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be seen + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "They say she was a great dancer.",
+   "keyWord": "HAVE",
+   "before": "She is",
+   "after": "a great dancer.",
+   "parts": [
+    {
+     "accepted": [
+      "said to"
+     ]
+    },
+    {
+     "accepted": [
+      "have been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "said to have been"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'is said to have been'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "According to reports, two people were hurt.",
+   "keyWord": "REPORTED",
+   "before": "Two people",
+   "after": "been hurt.",
+   "parts": [
+    {
+     "accepted": [
+      "are reported"
+     ]
+    },
+    {
+     "accepted": [
+      "to have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are reported to have"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be reported to have done'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "People expect that prices will rise.",
+   "keyWord": "EXPECTED",
+   "before": "Prices",
+   "after": "rise.",
+   "parts": [
+    {
+     "accepted": [
+      "are expected"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are expected to"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be expected to' = očekává se."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Everyone knows that he is honest.",
+   "keyWord": "KNOWN",
+   "before": "He",
+   "after": "honest.",
+   "parts": [
+    {
+     "accepted": [
+      "is known"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is known to be"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be known to be'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You need to clean these windows.",
+   "keyWord": "CLEANED",
+   "before": "These windows",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "need"
+     ]
+    },
+    {
+     "accepted": [
+      "to be cleaned"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "need to be cleaned"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'need to be done'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Snow covered the whole village.",
+   "keyWord": "BY",
+   "before": "The whole village",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "was covered"
+     ]
+    },
+    {
+     "accepted": [
+      "by snow"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was covered by snow"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Původce děje 'by'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "We can't do anything about it.",
+   "keyWord": "DONE",
+   "before": "Nothing",
+   "after": "about it.",
+   "parts": [
+    {
+     "accepted": [
+      "can"
+     ]
+    },
+    {
+     "accepted": [
+      "be done"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "can be done"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Modální sloveso + trpný rod."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "They gave me the chance to work in Spain.",
+   "keyWord": "OFFERED",
+   "before": "I",
+   "after": "to work in Spain.",
+   "parts": [
+    {
+     "accepted": [
+      "was offered"
+     ]
+    },
+    {
+     "accepted": [
+      "the chance",
+      "a chance"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was offered the chance",
+    "was offered a chance"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Osoba jako podmět trpného rodu."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "People believe this well brings good luck.",
+   "keyWord": "SUPPOSED",
+   "before": "This well",
+   "after": "good luck.",
+   "parts": [
+    {
+     "accepted": [
+      "is supposed"
+     ]
+    },
+    {
+     "accepted": [
+      "to bring"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is supposed to bring"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be supposed to' = údajně."
+   }
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q042",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "42. Money",
+ "topic": "money",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "We don't have enough money to go abroad.",
+   "keyWord": "AFFORD",
+   "before": "We",
+   "after": "go abroad.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot",
+      "can't",
+      "can not"
+     ]
+    },
+    {
+     "accepted": [
+      "afford to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot afford to",
+    "can't afford to",
+    "can not afford to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'afford to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I borrowed ten euros from you and must pay it back.",
+   "keyWord": "OWE",
+   "before": "I",
+   "after": "euros.",
+   "parts": [
+    {
+     "accepted": [
+      "still"
+     ]
+    },
+    {
+     "accepted": [
+      "owe you ten"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "still owe you ten"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'owe sb sth' = dlužit."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "How expensive was your phone?",
+   "keyWord": "COST",
+   "before": "How much",
+   "after": "?",
+   "parts": [
+    {
+     "accepted": [
+      "did"
+     ]
+    },
+    {
+     "accepted": [
+      "your phone cost"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did your phone cost"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "Otázka s 'did' + 'cost'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I borrowed the money from my sister.",
+   "keyWord": "LENT",
+   "before": "My sister",
+   "after": "money.",
+   "parts": [
+    {
+     "accepted": [
+      "lent me"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "lent me the"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'lend' = půjčit komu, 'borrow' = půjčit si."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "You shouldn't buy that; it's no good.",
+   "keyWord": "WASTE",
+   "before": "Buying that would",
+   "after": "money.",
+   "parts": [
+    {
+     "accepted": [
+      "be"
+     ]
+    },
+    {
+     "accepted": [
+      "a waste of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "be a waste of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a waste of money'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "His salary isn't big enough for him.",
+   "keyWord": "LIVE",
+   "before": "He",
+   "after": "his salary.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot live",
+      "can't live",
+      "can not live"
+     ]
+    },
+    {
+     "accepted": [
+      "on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot live on",
+    "can't live on",
+    "can not live on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'live on' = žít z."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She's putting money aside because she wants a car.",
+   "keyWord": "SAVING",
+   "before": "She's",
+   "after": "a car.",
+   "parts": [
+    {
+     "accepted": [
+      "saving up"
+     ]
+    },
+    {
+     "accepted": [
+      "for",
+      "to buy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "saving up for",
+    "saving up to buy"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'save up for' = šetřit na."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "My rent is 400 euros and yours is 800.",
+   "keyWord": "TWICE",
+   "before": "You pay",
+   "after": "I do.",
+   "parts": [
+    {
+     "accepted": [
+      "twice as"
+     ]
+    },
+    {
+     "accepted": [
+      "much as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "twice as much as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'twice as much as'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You don't have to pay to go in.",
+   "keyWord": "FREE",
+   "before": "You can go in",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "free of"
+     ]
+    },
+    {
+     "accepted": [
+      "charge"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "free of charge"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'free of charge' = zdarma."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He owes the bank a lot of money.",
+   "keyWord": "DEBT",
+   "before": "He",
+   "after": "the bank.",
+   "parts": [
+    {
+     "accepted": [
+      "is heavily",
+      "is deeply",
+      "is badly"
+     ]
+    },
+    {
+     "accepted": [
+      "in debt to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is heavily in debt to",
+    "is deeply in debt to",
+    "is badly in debt to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be in debt to' = dlužit."
+   }
+  }
+ ]
+}

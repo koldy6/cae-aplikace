@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-032",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A complaint about a course",
+  "topic": "education and consumer rights",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "letter",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou took a two-week English course abroad, and it did not match the description below.\n\nWrite a letter to the director of the school. You should explain what was different from the description, say how this affected you, and suggest what the school should do.\n\nWrite your letter.",
+  "inputText": "From the school's website:\n\nSmall groups of no more than eight students. Experienced teachers. Daily activities in the afternoon. Accommodation with a friendly local family, ten minutes from the school.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Oslovení a důvod dopisu v první větě.\n- Hlavní část: každému požadavku ze zadání věnuj vlastní odstavec (v čem se kurz lišil, jaký to mělo dopad, co požaduješ).\n- Závěr: co má čtenář udělat dál, a odpovídající rozloučení.\n- Styl: formální, zdvořilý, věcný; bez urážek.\n- Jazyk: I am writing to express my dissatisfaction with, contrary to what was stated, I was led to believe that, I would therefore expect."
+}

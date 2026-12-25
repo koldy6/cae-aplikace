@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-007",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The future of zoos",
+  "topic": "animals and ethics",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Nobody who has watched a tiger walk up and down the same ten metres can be entirely comfortable in a zoo, and I am not. Nevertheless I should be sorry to see them close. There are species, among them a horse and an antelope, which would no longer exist had a few zoos not bred them and returned them to the wild, and that achievement outweighs a good deal of discomfort. I have less patience with the claim that zoos educate. I have spent many hours beside the cages listening to visitors, and what they chiefly learn is where the ice cream is sold. It follows that we do not need hundreds of zoos. A small number of large parks, each specialising in animals which suit its climate and paid for by the state, could do the serious work, and could do it without having to sell a single toy penguin."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Zoos like to speak of the animals they have saved, and the same three or four names always appear. Behind them stand thousands of creatures of no particular rarity, which are kept because the public likes to look at them. Very few will ever be released, and those that are seldom live long. The money would achieve far more if it were spent on protecting forests. I grew up near a zoo and I do not deny its power: it was there, and not from any book, that I first understood what an animal was, and I have met many biologists who say the same. But a child of today can follow a wolf pack live on a screen. We should therefore stop building new enclosures, let the present inhabitants grow old in peace, and allow the zoos to empty by themselves."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I have worked in zoos all my life, so I may be forgiven for defending them. Conditions have been transformed. The bare cages that people remember from their childhood have gone, and most of our animals live longer than their wild relatives and show few signs of distress. The breeding programmes are slow and undramatic, but there are frogs, birds and wild cattle which owe their survival to them. Above all, a zoo is a place where a family from a tower block can stand three metres from a rhinoceros. I see their faces every day, and I know that some of those children will vote differently because of it. No film can replace that. What would help us is not fewer zoos but more visitors, since it is their tickets which pay for everything else, and I make no apology for the toy penguins."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "The debate about zoos is usually conducted by people who love animals and by people who love zoos, and the two groups rarely listen to each other. As an economist I would ask what we are paying for. If it is the rescue of rare species, then the record is better than the critics allow, but it is the work of perhaps thirty institutions, and the remaining hundreds live off their reputation. If it is education, I know of no reliable study which shows that visitors leave knowing more than when they arrived. That leaves entertainment, for which it is hard to justify shutting up an intelligent animal, however modern the enclosure; elephants and apes, in particular, suffer in ways that are well documented. The thirty should be given public money. The others should be given a date by which to close."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from the others about how successful zoos are at saving rare species?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B says that few animals are released and that they 'seldom live long'. A, C and D all accept that breeding programmes have worked.",
+        "cs": "B úspěch zpochybňuje ('seldom live long'). A, C i D uznávají, že záchrana druhů funguje."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion about what visitors learn in zoos?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A thinks that visitors learn 'where the ice cream is sold', and D knows of no study showing that they learn anything.",
+        "cs": "A i D pochybují, že se návštěvníci něco naučí. B a C vidí silný vliv na děti."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with C about whether animals are content in a modern zoo?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C says that they 'show few signs of distress'. D says that elephants and apes suffer 'however modern the enclosure'.",
+        "cs": "C: 'few signs of distress'. D: trpí i v moderním výběhu ('however modern the enclosure')."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares D's view of how the best zoos should be funded?",
+      "answer": "A",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A wants a few parks 'paid for by the state', and D wants to give thirty zoos 'public money'. C relies on tickets.",
+        "cs": "A: 'paid for by the state', D: 'public money'. C spoléhá na vstupné."
+      }
+    }
+  ]
+}

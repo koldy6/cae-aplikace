@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q002",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "2. Nouns 2",
+ "topic": "nouns 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I was touched by her [[1]].\n\nWhat is the [[2]] of the bridge?\n\nHe was chosen for his [[3]] and speed.\n\nThe [[4]] of the game is growing.\n\nShe answered with complete [[5]].\n\nMoney can't buy [[6]].\n\nThe [[7]] of the lake is over ninety metres.\n\nThere is a [[8]] that it will snow.\n\nThey live in [[9]], with no running water.\n\nHe has the [[10]] to make people laugh.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "KIND",
+   "answers": [
+    "kindness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'kindness' = laskavost."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "LONG",
+   "answers": [
+    "length"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'long - length' = délka."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "STRONG",
+   "answers": [
+    "strength"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'strong - strength' = síla."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "POPULAR",
+   "answers": [
+    "popularity"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'popularity' = obliba."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "HONEST",
+   "answers": [
+    "honesty"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'honest - honesty' = upřímnost."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "HAPPY",
+   "answers": [
+    "happiness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'y' se mění na 'i': 'happiness' = štěstí."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "DEEP",
+   "answers": [
+    "depth"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'deep - depth' = hloubka."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "POSSIBLE",
+   "answers": [
+    "possibility"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'possibility' = možnost."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "POOR",
+   "answers": [
+    "poverty"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'poor - poverty' = chudoba."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "ABLE",
+   "answers": [
+    "ability"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'able - ability' = schopnost."
+   }
+  }
+ ]
+}

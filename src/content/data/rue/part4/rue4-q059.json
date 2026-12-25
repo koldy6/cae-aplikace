@@ -1,0 +1,299 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q059",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "59. Mixed transformations 10",
+ "topic": "mixed transformations 10",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She answered all the questions correctly.",
+   "keyWord": "SINGLE",
+   "before": "She didn't",
+   "after": "wrong.",
+   "parts": [
+    {
+     "accepted": [
+      "get a"
+     ]
+    },
+    {
+     "accepted": [
+      "single question",
+      "single answer"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "get a single question",
+    "get a single answer"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not a single' = ani jeden."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Although he knew the truth, he said nothing.",
+   "keyWord": "FACT",
+   "before": "He said nothing",
+   "after": "he knew the truth.",
+   "parts": [
+    {
+     "accepted": [
+      "despite the",
+      "in spite of the"
+     ]
+    },
+    {
+     "accepted": [
+      "fact that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "despite the fact that",
+    "in spite of the fact that"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'despite the fact that' = přestože."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "My advice is to book early.",
+   "keyWord": "RECOMMEND",
+   "before": "I",
+   "after": "early.",
+   "parts": [
+    {
+     "accepted": [
+      "would",
+      "strongly",
+      "'d"
+     ]
+    },
+    {
+     "accepted": [
+      "recommend booking",
+      "recommend that you book",
+      "recommend you book"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would recommend booking",
+    "would recommend that you book",
+    "would recommend you book",
+    "strongly recommend booking",
+    "strongly recommend that you book",
+    "strongly recommend you book",
+    "'d recommend booking",
+    "'d recommend that you book",
+    "'d recommend you book"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'recommend + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I'll be home at six or a little earlier.",
+   "keyWord": "BY",
+   "before": "I'll be home",
+   "after": "latest.",
+   "parts": [
+    {
+     "accepted": [
+      "by six"
+     ]
+    },
+    {
+     "accepted": [
+      "at the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "by six at the"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'at the latest' = nejpozději."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "The driver was nearly killed.",
+   "keyWord": "ESCAPE",
+   "before": "The driver",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "had a"
+     ]
+    },
+    {
+     "accepted": [
+      "narrow escape",
+      "lucky escape"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had a narrow escape",
+    "had a lucky escape"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have a narrow escape' = o vlásek uniknout."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "The most important thing is that you're safe.",
+   "keyWord": "MATTERS",
+   "before": "All",
+   "after": "you're safe.",
+   "parts": [
+    {
+     "accepted": [
+      "that matters"
+     ]
+    },
+    {
+     "accepted": [
+      "is that",
+      "is"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "that matters is that",
+    "that matters is"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'all that matters is' = záleží jen na tom."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "'Don't touch the wire!' the man said to us.",
+   "keyWord": "TOLD",
+   "before": "The man",
+   "after": "the wire.",
+   "parts": [
+    {
+     "accepted": [
+      "told us"
+     ]
+    },
+    {
+     "accepted": [
+      "not to touch"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "told us not to touch"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'tell sb not to do'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "It looks as if the rain isn't going to stop.",
+   "keyWord": "SIGNS",
+   "before": "The rain shows",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "signs of stopping"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no signs of stopping"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'show no signs of + -ing'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I was very sad that the show was cancelled.",
+   "keyWord": "DISAPPOINTMENT",
+   "before": "To",
+   "after": ", the show was cancelled.",
+   "parts": [
+    {
+     "accepted": [
+      "my"
+     ]
+    },
+    {
+     "accepted": [
+      "great disappointment"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "my great disappointment"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'to my disappointment' = k mému zklamání."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "When you've learned to swim, you never forget.",
+   "keyWord": "ONCE",
+   "before": "You never forget how to swim",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "once you have",
+      "once you've"
+     ]
+    },
+    {
+     "accepted": [
+      "learned",
+      "learnt"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "once you have learned",
+    "once you have learnt",
+    "once you've learned",
+    "once you've learnt"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'once' = jakmile."
+   }
+  }
+ ]
+}

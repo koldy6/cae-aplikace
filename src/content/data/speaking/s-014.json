@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-014",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Taking risks",
+  "topic": "risk and decisions",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "Are you a careful person?",
+      "Do you enjoy trying food that you have never had before?",
+      "What was the last important decision you made?",
+      "Do you prefer routine or variety?",
+      "Is there a sport that you would be afraid to try?",
+      "Who do you ask for advice?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people taking a risk. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A man of about sixty is standing at the edge of a high diving board. Several teenagers are watching from the water.",
+      "A young woman is putting up the sign of her own small shop. There are unopened boxes all over the pavement.",
+      "Two walkers are looking at a wooden bridge over a river. One of them has already put a foot on it, and the other is holding a map."
+    ],
+    "question": "Why might the people have decided to take this risk, and what could go wrong?",
+    "partnerQuestion": "Which of these risks would you be willing to take?"
+  },
+  "part3": {
+    "question": "Why do people take risks?",
+    "options": [
+      "to earn money",
+      "to impress others",
+      "to feel excitement",
+      "to learn something new",
+      "to help somebody"
+    ],
+    "decisionQuestion": "Which of these is the best reason for taking a risk?"
+  },
+  "part4": {
+    "questions": [
+      "Are young people more willing to take risks than older people?",
+      "Do parents today protect their children too much?",
+      "Should people who do dangerous sports pay for their own rescue?",
+      "Is it sometimes riskier to change nothing?",
+      "What can we learn from our mistakes?",
+      "Do you think that successful people are lucky or brave?"
+    ]
+  },
+  "tipsCs": "Srovnání: Both situations show..., but while the first..., the second...\nSpekulace: She might well be... / They could have just... / I get the impression that...\nOdpověz i na otázku, nejen na popis: nech si na ni aspoň polovinu minuty.\nPart 3: What about...? / That is a good point, and I would add that... / Shall we move on to...?\nPart 4: It depends on... / I would go as far as to say that... / That said, ..."
+}

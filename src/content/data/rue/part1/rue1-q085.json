@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q085",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "85. Free time",
+ "topic": "free time",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "What do you do in your [[1]] time?\n\nI'm not in the [[2]] for dancing.\n\nWe went [[3]] in the mountains.\n\nShe [[4]] a gym in January.\n\nHe has been [[5]] stamps since childhood.\n\nI'd like to [[6]] my hand at pottery.\n\nLet's [[7]] for a stroll.\n\nThe book was so good that I couldn't [[8]] it down.\n\nWe [[9]] a great time at the festival.\n\nShe plays the guitar [[10]] ear.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "spare",
+    "B": "loose",
+    "C": "blank",
+    "D": "empty"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'spare time' = volný čas."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "feeling",
+    "B": "temper",
+    "C": "sense",
+    "D": "mood"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in the mood for' = mít náladu na."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "camp",
+    "B": "camped",
+    "C": "campsite",
+    "D": "camping"
+   },
+   "answer": "D",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'go camping' = jet kempovat."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "united",
+    "B": "participated",
+    "C": "joined",
+    "D": "connected"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'join a gym' = začít chodit do fitka."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "assembling",
+    "B": "collecting",
+    "C": "picking",
+    "D": "harvesting"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'collect stamps' = sbírat známky."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "taste",
+    "B": "prove",
+    "C": "try",
+    "D": "test"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'try your hand at' = zkusit si."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "make",
+    "B": "do",
+    "C": "take",
+    "D": "go"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'go for a stroll' = jít se projít."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "put",
+    "B": "lay",
+    "C": "set",
+    "D": "take"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'can't put a book down' = nemoci se odtrhnout."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "made",
+    "B": "did",
+    "C": "had",
+    "D": "spent"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'have a great time' = dobře se bavit."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "by",
+    "B": "from",
+    "C": "with",
+    "D": "on"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'play by ear' = hrát podle sluchu."
+   }
+  }
+ ]
+}

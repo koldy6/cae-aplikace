@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q055",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "55. Business",
+ "topic": "business",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The company [[1]] a new product last month.\n\nWe need to [[2]] our sales this year.\n\nThey [[3]] a contract worth two million euros.\n\nThe firm made a huge [[4]] last year.\n\nHe's the managing [[5]] of a small bank.\n\nThey have a [[6]] on the sale of salt.\n\nThe shop is going out of [[7]].\n\nDemand for the phone [[8]] supply.\n\nWe offer a money-back [[9]].\n\nThe two companies [[10]] to form an airline.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "launched",
+    "B": "threw",
+    "C": "lifted",
+    "D": "sailed"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'launch a product' = uvést výrobek na trh."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "boast",
+    "B": "boot",
+    "C": "boost",
+    "D": "bust"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'boost' = zvýšit, podpořit; 'boast' = chlubit se."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "wrote",
+    "B": "marked",
+    "C": "signed",
+    "D": "drew"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'sign a contract' = podepsat smlouvu."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "benefit",
+    "B": "profit",
+    "C": "advantage",
+    "D": "interest"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'make a profit' = dosáhnout zisku."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "leader",
+    "B": "chief",
+    "C": "head",
+    "D": "director"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'managing director' = výkonný ředitel."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "unity",
+    "B": "monopoly",
+    "C": "singularity",
+    "D": "oneness"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'monopoly on' = monopol na."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "trade",
+    "B": "business",
+    "C": "work",
+    "D": "commerce"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'go out of business' = zkrachovat, skončit."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "exceeded",
+    "B": "overtook",
+    "C": "surrounded",
+    "D": "overcame"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'demand exceeds supply' = poptávka převyšuje nabídku."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "promise",
+    "B": "security",
+    "C": "guarantee",
+    "D": "assurance"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'money-back guarantee' = záruka vrácení peněz."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "mixed",
+    "B": "melted",
+    "C": "married",
+    "D": "merged"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'merge' = sloučit se."
+   }
+  }
+ ]
+}

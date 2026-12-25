@@ -223,6 +223,9 @@ For `content.test.ts` (T04): ARCHITECTURE §5.5 checks "official Cambridge quest
 - `kind: grammar`: Czech intro and rules, English examples, wrong/right pairs, quiz with a hidden answer and a Czech reason.
 - `kind: vocab`: English, Czech, one English example per word. Read-only: no scoring, not counted in progress or weak areas.
 
+## Quick sets (Parts 1–4, ids `rue<part>-qNNN`)
+Ten separate sentences instead of one text; the number of questions (10) is what makes a set "quick" (`isQuick`). Only the Czech explanation is required. The mini mock never uses them, because the exam has continuous texts.
+
 ## 8. Reviewer checklist (per set)
 - Format matches SPEC §4 and §7 (counts, options, word limits).
 - Exactly one defensible key; alternatives listed for open answers.

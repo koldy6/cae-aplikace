@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q058",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "58. Mixed forms 12",
+ "topic": "mixed forms 12",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] is quick and safe.\n\nThere was a [[2]] change in her.\n\nShe [[3]] improved over the year.\n\nAll [[4]] have the right to vote.\n\nHe's a [[5]] of mine on my mother's side.\n\nI felt great [[6]] when it was over.\n\nCan you [[7]] it?\n\nThe answer is [[8]] no.\n\nThey built a [[9]] bridge.\n\nWe [[10]] laughed at his jokes.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "PROCEED",
+   "answers": [
+    "procedure"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'proceed - procedure' = postup, zákrok."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "NOTICE",
+   "answers": [
+    "noticeable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'noticeable' = znatelný."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "STEADY",
+   "answers": [
+    "steadily"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'steady - steadily' = stabilně."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "CITY",
+   "answers": [
+    "citizens"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'citizen' = občan."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "RELATION",
+   "answers": [
+    "relative"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'relative' = příbuzný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "RELIEVE",
+   "answers": [
+    "relief"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'relieve - relief' = úleva."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "PROOF",
+   "answers": [
+    "prove"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'proof - prove' = dokázat."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "OBVIOUS",
+   "answers": [
+    "obviously"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'obviously' = zjevně."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "WOOD",
+   "answers": [
+    "wooden"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'wooden' = dřevěný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "HEART",
+   "answers": [
+    "heartily"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'heartily' = od srdce."
+   }
+  }
+ ]
+}

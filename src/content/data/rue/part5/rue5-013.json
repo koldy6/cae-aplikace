@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-013",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The committee of birds",
+  "topic": "nature and science",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For most of the last century, anyone who wanted to know why a flock of birds all turned at the same moment was told that they had a leader. It was a satisfying answer. Armies had leaders, and orchestras, and it stood to reason that ten thousand starlings could not wheel across a winter sky like a single sheet of silk unless one of them was giving the orders. Some respectable people went further and proposed that the birds were reading one another's thoughts. The only difficulty was that nobody could find the leader, and that whenever somebody thought they had, it was at the back a second later.\n\nThe solution came from people who knew nothing about birds. In the 1980s a computer programmer who was trying to make animated films grew tired of drawing each animal separately. He gave his creatures three simple instructions: stay close to your neighbours, do not bump into them, and go roughly the way they are going. Then he pressed a key. What appeared on the screen, to his own astonishment, was a flock. It split around obstacles and joined up again. It looked alive. Nowhere in the program was there a line which said \"make a flock\".\n\nBiologists were impressed, but not convinced, and rightly so. That a thing can be done in a certain way does not mean that it is done that way. It took another twenty years, and a group of Italian physicists with cameras on the roof of a museum, to settle the matter. By photographing the starlings from several sides at once they were able to work out the position of every bird in the sky, and they made a discovery which no one had predicted. A starling does not pay attention to all the birds within a certain distance. It pays attention to the nearest six or seven, however far away they are. That is why the flock does not fall to pieces when a hawk flies through it.\n\nI first heard all this from an engineer named Ruth Adeyemi, who has no interest in starlings whatsoever, or so she claims. She designs small robots that search collapsed buildings. For years she had tried to control them from a central computer, and for years they had worked beautifully until the signal was lost behind a wall, whereupon all thirty would stop dead. \"I'd built an army,\" she says. \"One bullet and it was finished.\" Her present robots know very little. Each of them watches a handful of others and follows four rules. No single robot has any idea what the group is doing, and when she took me to see them in an old factory she switched off five of them at random, with some relish, to show me that the rest hardly noticed.\n\nIt would be easy at this point to draw a lesson about human beings, and a good many authors have not resisted. There are books for managers which promise that a company can be run like a flock. Ruth has been sent several, and she finds them alarming. Birds, she points out, agree about what they want, which is not to be eaten. Take away that agreement and three simple rules will give you not a flock but a traffic jam, or a panic. She might have added, though she did not, that nobody asks the birds on the edge how they feel about the arrangement. It is on the edge that the hawk does its shopping.\n\nStill, I notice that I look up more than I used to. On the last evening of January I stood with a dozen strangers on a railway bridge and watched them come in to roost, a stain, a scarf, a slow explosion. A small boy asked his mother which one was the boss. \"None of them,\" she said. He considered this for a while, with evident disapproval. \"Then who do they tell,\" he asked, \"when it goes wrong?\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does the writer suggest about the theory that flocks have a leader?",
+      "options": {
+        "A": "It was invented by the army.",
+        "B": "It was believed because it fitted what people knew.",
+        "C": "It was disproved as soon as it was suggested.",
+        "D": "It was only accepted by people without education."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It was a satisfying answer. Armies had leaders, and orchestras.' People judged by what they knew.",
+        "cs": "Teorie 'uspokojovala', protože lidé znali vůdce z armád a orchestrů."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What surprised the programmer about his flock?",
+      "options": {
+        "A": "It produced behaviour that he had not directly programmed.",
+        "B": "It needed more rules than he had expected.",
+        "C": "It moved faster than real birds.",
+        "D": "It could not deal with obstacles."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'Nowhere in the program was there a line which said \"make a flock\".'",
+        "cs": "V programu žádný příkaz k vytvoření hejna nebyl; chování vzniklo samo ze tří pravidel."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does the writer say that biologists were 'rightly' not convinced?",
+      "options": {
+        "A": "The programmer had made a mistake.",
+        "B": "The film was not realistic.",
+        "C": "A working model does not prove what happens in nature.",
+        "D": "They had already found a better explanation."
+      },
+      "answer": "C",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "'That a thing can be done in a certain way does not mean that it is done that way.'",
+        "cs": "Že něco takto fungovat 'může', neznamená, že to tak v přírodě opravdu 'je'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does Ruth mean by 'I'd built an army'?",
+      "options": {
+        "A": "Her robots were strong and aggressive.",
+        "B": "Her robots were intended for soldiers.",
+        "C": "She had built too many robots.",
+        "D": "Her robots depended entirely on one centre of control."
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "When the signal from the central computer was lost, all thirty robots stopped.",
+        "cs": "Armáda = všichni závisí na jednom velení; po ztrátě signálu se zastavilo všech třicet robotů."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why does Ruth disapprove of the books for managers?",
+      "options": {
+        "A": "They contain mistakes about birds.",
+        "B": "They ignore the need for a shared aim.",
+        "C": "They copy her ideas without permission.",
+        "D": "They are too difficult to understand."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "Birds 'agree about what they want'. Without that agreement the rules lead to 'a traffic jam, or a panic'.",
+        "cs": "Ptáci mají společný cíl (nebýt sežráni). Bez něj pravidla vedou k zácpě nebo panice."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the boy's final question suggest?",
+      "options": {
+        "A": "A system without a leader leaves nobody responsible.",
+        "B": "Children understand nature better than adults.",
+        "C": "The birds are in danger.",
+        "D": "His mother has given him a wrong answer."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "'Who do they tell when it goes wrong?' points to a weakness of the leaderless system.",
+        "cs": "Otázka míří na slabinu: bez šéfa není nikdo odpovědný, když se něco pokazí."
+      }
+    }
+  ]
+}

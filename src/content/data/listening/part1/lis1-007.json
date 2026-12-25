@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-007",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a museum job, a neighbour, a new sport",
+  "topic": "work, neighbours and sport",
+  "difficulty": 3,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two people who work in a museum, Olga and Sam, talking about school visits. Olga speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I had thirty ten-year-olds this morning, and one of them asked me whether I was part of the exhibition."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a compliment, surely. I had teenagers. They don't ask you anything. They look at you as if you were a vending machine that's taken their money."
+        },
+        {
+          "speaker": "A",
+          "text": "You see, I don't mind that. They're listening, they'd just die rather than show it. I got a letter from one last year, months afterwards. She's studying archaeology."
+        },
+        {
+          "speaker": "B",
+          "text": "I wish somebody would write to me. What I'd like to change is the length. Two hours! Nobody can look at pots for two hours. I can't."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I couldn't agree more. Forty minutes, one room, and then let them loose. I've said so at every meeting since I came."
+        },
+        {
+          "speaker": "B",
+          "text": "And?"
+        },
+        {
+          "speaker": "A",
+          "text": "And we've got a new brochure. With two hours in it."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does Olga think about teenagers' behaviour?",
+          "options": {
+            "A": "It hides real interest.",
+            "B": "It has become worse.",
+            "C": "It is the fault of their teachers."
+          },
+          "answer": "A",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'They're listening, they'd just die rather than show it.'",
+            "cs": "Olga si myslí, že teenageři poslouchají, jen to nechtějí dát najevo."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What do they agree about?",
+          "options": {
+            "A": "Younger children are easier to teach.",
+            "B": "The visits should be shorter.",
+            "C": "The brochure should be redesigned."
+          },
+          "answer": "B",
+          "type": "speaker-agreement",
+          "explanation": {
+            "en": "Sam says that nobody can look at pots for two hours, and Olga 'couldn't agree more'.",
+            "cs": "'I couldn't agree more' = naprosto souhlasím: návštěvy mají být kratší."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man talking to a friend about his neighbour. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "You remember the chap upstairs, with the trumpet?"
+        },
+        {
+          "speaker": "A",
+          "text": "The one you were going to report?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd written the letter. It was rather a good letter. And then I met him on the stairs with his arm in a sling, and I found myself carrying his shopping. He's eighty-three. He used to play in a dance band on ships."
+        },
+        {
+          "speaker": "A",
+          "text": "So the letter's in the bin."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, he can't play at the moment, can he? And here's the ridiculous thing. It's too quiet. I lie there at ten o'clock, waiting for that awful tune he always gets wrong in the same place."
+        },
+        {
+          "speaker": "A",
+          "text": "You'll be asking for lessons next."
+        },
+        {
+          "speaker": "B",
+          "text": "As a matter of fact, I start on Thursday. He says it'll keep him from getting bored until the arm's better. I haven't told my wife. I thought that you might break it to her."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "How does the man feel now about the sound of the trumpet?",
+          "options": {
+            "A": "He is relieved that it has stopped.",
+            "B": "He is afraid that it will start again.",
+            "C": "He misses it."
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "He says: 'It's too quiet. I lie there at ten o'clock, waiting for that awful tune.'",
+            "cs": "Je mu příliš ticho a na písničku čeká: chybí mu."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the man want his friend to do?",
+          "options": {
+            "A": "tell his wife about his plan",
+            "B": "help him to write a letter",
+            "C": "teach him to play an instrument"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I haven't told my wife. I thought that you might break it to her.' 'Break it to somebody' means to tell them difficult news.",
+            "cs": "'Break it to sb' = šetrně sdělit. Přítel to má říct jeho ženě."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a sports journalist talking to a woman who has started playing walking football. The journalist speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Walking football. So it's football, but you're not allowed to run."
+        },
+        {
+          "speaker": "A",
+          "text": "One foot on the ground at all times. You laugh. Everybody laughs, and then they try it. It's much harder than running, because you can't get out of trouble with speed. You've got to think."
+        },
+        {
+          "speaker": "B",
+          "text": "And who plays?"
+        },
+        {
+          "speaker": "A",
+          "text": "When I joined, it was men who'd had a heart operation. They were sent by their doctors, poor things. Now we've got a waiting list, and half of them are women who were never allowed to play at school. I was one of those. I'd been told that it was bad for my ankles."
+        },
+        {
+          "speaker": "B",
+          "text": "Is there a danger that it becomes too serious? There's talk of a world cup."
+        },
+        {
+          "speaker": "A",
+          "text": "I've heard that, and I hope I'm ill that week. We've got a referee, and we've got biscuits. Once you start weighing the biscuits, it's over. Let somebody else have the cup."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "According to the woman, what makes the game difficult?",
+          "options": {
+            "A": "the large number of rules",
+            "B": "the need to plan ahead",
+            "C": "the physical effort"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'You can't get out of trouble with speed. You've got to think.'",
+            "cs": "Rychlost nepomůže, je třeba přemýšlet."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What is her attitude to the idea of a world cup?",
+          "options": {
+            "A": "She would be proud to take part.",
+            "B": "She thinks that it would attract more women.",
+            "C": "She fears that it would spoil the atmosphere."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "She hopes to be 'ill that week' and says that once they become too serious 'it's over'.",
+            "cs": "Mistrovství by zničilo pohodu: 'Once you start weighing the biscuits, it's over.'"
+          }
+        }
+      ]
+    }
+  ]
+}

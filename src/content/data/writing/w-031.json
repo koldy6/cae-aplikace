@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-031",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Applying for a summer job abroad",
+  "topic": "work and travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "letter",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this advertisement on an international jobs website. You decide to apply.\n\nIn your letter, you should explain why the job interests you, describe your relevant experience, and say how you would deal with an unhappy guest.\n\nWrite your letter.",
+  "inputText": "Summer staff wanted\n\nOur family hotel on the coast of Ireland is looking for friendly people to work at the reception desk from June to September. Good English is essential. Experience is welcome, but the right attitude matters more. Tell us about yourself, and tell us what you would do if a guest was not satisfied.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Oslovení a důvod dopisu v první větě.\n- Hlavní část: každému požadavku ze zadání věnuj vlastní odstavec (zájem, zkušenosti, nespokojený host).\n- Závěr: co má čtenář udělat dál, a odpovídající rozloučení.\n- Styl: formální, sebejistý, ale ne chlubivý.\n- Jazyk: I am writing to apply for, I have gained experience in, I would first of all, I look forward to hearing from you."
+}

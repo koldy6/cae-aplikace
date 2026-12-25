@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-007",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The teacher I remember",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Ines, surgeon",
+      "text": "Mrs Duarte taught biology, and she was not kind. She returned my first drawing of a heart with the words \"This patient is dead\" across it in red ink. I went home and wept, and then I drew it eleven times. I have heard it said that children need praise in order to grow. I needed somebody who thought that I was capable of better, and who was rude enough to say so. She came to my graduation, uninvited, in a terrible hat, and shook my hand without a word. I have her drawing pinned up in my office, and my students assume that it is some kind of joke. I do sometimes wonder about the others in that class, the ones who went home and wept and never picked up the pencil again. Nobody asks them to write about their teachers."
+    },
+    {
+      "id": "B",
+      "heading": "Karol, comedian",
+      "text": "Mr Wrona was the worst teacher in the school, and I owe him everything. He had been given a class of thirty boys and a subject, geography, in which he had no interest, and he had long ago stopped pretending. So he told stories. Rivers were an excuse for a story about his uncle; deserts were an excuse for the same uncle. We learned nothing about rainfall, and I failed the examination. But I sat there every Tuesday and noticed what he did: how he waited, how he dropped his voice so that we would lean forward, how he never laughed first. It was years before I understood that I had been taking notes. I went back to thank him once. He did not remember me in the least, and he told me a story about his uncle."
+    },
+    {
+      "id": "C",
+      "heading": "Freya, carpenter",
+      "text": "I was supposed to be bad at mathematics. It said so on my reports, and I had grown quite comfortable with it. Then in my last year we had a young man called Mr Lind, who had been an engineer and had clearly never been told how lessons are supposed to be given. He took us outside and asked us to find out how high the church was without going up it. It took us three weeks. I still use what we worked out that spring, practically every day, when I cut a staircase. He left after a year, because of some disagreement with the head, and I heard that he was selling insurance. That makes me angrier than almost anything I can think of. One good year is a great deal, I know, but think how many of us he might have had."
+    },
+    {
+      "id": "D",
+      "heading": "Daniel, translator",
+      "text": "What I remember about Miss Okafor is that she apologised. She had accused me of copying an essay, in front of everyone, because it was too good, and on the following day, in front of everyone, she said that she had been wrong. I was thirteen. I had never heard an adult say such a thing, and I believe that it did more for me than all the French that she taught me, though she taught me a lot. She lent me novels from her own shelves with her pencil marks in the margins, and I read the marks as closely as the text. We still write to each other, on paper, twice a year. She corrects my letters. I pretend to mind."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "learned a professional skill from a teacher who was not trying to teach it?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Karol noticed how Mr Wrona told stories: 'how he waited, how he dropped his voice'.",
+        "cs": "Karol se od učitele zeměpisu naučil vyprávět, aniž by to bylo cílem."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "regrets that a teacher did not stay in the profession?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Mr Lind left and sold insurance, which makes Freya 'angrier than almost anything'.",
+        "cs": "Freya se zlobí, že pan Lind ze školy odešel (prodává pojištění)."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "was impressed by an adult admitting a mistake?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Miss Okafor 'said that she had been wrong', and Daniel 'had never heard an adult say such a thing'.",
+        "cs": "Slečna Okafor veřejně přiznala chybu a Daniel to ještě nikdy nezažil."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "considers the possible negative effects of a teacher's methods on other pupils?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Ines wonders about 'the ones who went home and wept and never picked up the pencil again'.",
+        "cs": "Ines myslí na spolužáky, které tvrdá kritika odradila."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "did not succeed in the subject that the teacher taught?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Karol says 'I failed the examination' in geography. Freya was thought to be bad at mathematics but learned a lot.",
+        "cs": "Karol u zkoušky ze zeměpisu propadl. Pozor na Freyu: ta se naopak zlepšila."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "is still in regular contact with the teacher?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Daniel and Miss Okafor write to each other 'twice a year'.",
+        "cs": "Daniel si s učitelkou píše dvakrát ročně."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "responded to harsh criticism by working harder?",
+      "answer": "A",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "After 'This patient is dead', Ines drew the heart eleven times.",
+        "cs": "Po tvrdé poznámce nakreslila Ines srdce jedenáctkrát."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "had accepted a low opinion of their own ability?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Freya was 'supposed to be bad at mathematics' and 'had grown quite comfortable with it'.",
+        "cs": "Freya se smířila s tím, že na matematiku nemá ('quite comfortable with it')."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "found that the teacher had completely forgotten them?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Mr Wrona 'did not remember me in the least'.",
+        "cs": "'He did not remember me in the least.'"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "mentions regularly using knowledge gained through a practical task?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Freya uses what they worked out about the church 'practically every day'.",
+        "cs": "Freya využívá znalost z měření kostela téměř denně při výrobě schodů."
+      }
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q055",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "55. Mixed transformations 6",
+ "topic": "mixed transformations 6",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She has won three times without a break.",
+   "keyWord": "ROW",
+   "before": "She has won three",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "times"
+     ]
+    },
+    {
+     "accepted": [
+      "in a row"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "times in a row"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in a row' = za sebou."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Tom and I aren't members of the same family.",
+   "keyWord": "RELATED",
+   "before": "I'm",
+   "after": "Tom.",
+   "parts": [
+    {
+     "accepted": [
+      "not"
+     ]
+    },
+    {
+     "accepted": [
+      "related to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not related to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'related to' = příbuzný s."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "They've moved the exam to next week.",
+   "keyWord": "POSTPONED",
+   "before": "The exam",
+   "after": "next week.",
+   "parts": [
+    {
+     "accepted": [
+      "has been"
+     ]
+    },
+    {
+     "accepted": [
+      "postponed until",
+      "postponed to",
+      "postponed till"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has been postponed until",
+    "has been postponed to",
+    "has been postponed till"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'postpone until' = odložit na."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You helped me, which was very nice.",
+   "keyWord": "KIND",
+   "before": "It was",
+   "after": "help me.",
+   "parts": [
+    {
+     "accepted": [
+      "very kind of",
+      "so kind of",
+      "kind of"
+     ]
+    },
+    {
+     "accepted": [
+      "you to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "very kind of you to",
+    "so kind of you to",
+    "kind of you to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it's kind of you to' = je od vás milé."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Most people believe he is poor, but he isn't.",
+   "keyWord": "CONTRARY",
+   "before": "He isn't poor,",
+   "after": "people believe.",
+   "parts": [
+    {
+     "accepted": [
+      "contrary to"
+     ]
+    },
+    {
+     "accepted": [
+      "what most"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "contrary to what most"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'contrary to' = na rozdíl od."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Don't forget to check the date.",
+   "keyWord": "SURE",
+   "before": "",
+   "after": "check the date.",
+   "parts": [
+    {
+     "accepted": [
+      "Be sure",
+      "Make sure"
+     ]
+    },
+    {
+     "accepted": [
+      "to",
+      "you",
+      "that you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Be sure to",
+    "Be sure you",
+    "Be sure that you",
+    "Make sure to",
+    "Make sure you",
+    "Make sure that you"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'make sure (that) you' = ujisti se."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "If the weather's good, we may go.",
+   "keyWord": "DEPENDS",
+   "before": "Whether",
+   "after": "the weather.",
+   "parts": [
+    {
+     "accepted": [
+      "we go"
+     ]
+    },
+    {
+     "accepted": [
+      "depends on",
+      "depends upon"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "we go depends on",
+    "we go depends upon"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'depend on' = záviset na."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She was wearing green clothes.",
+   "keyWord": "DRESSED",
+   "before": "She",
+   "after": "green.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "dressed in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was dressed in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be dressed in' = být oblečen do."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Understanding his accent isn't easy.",
+   "keyWord": "HARD",
+   "before": "I find",
+   "after": "understand his accent.",
+   "parts": [
+    {
+     "accepted": [
+      "it"
+     ]
+    },
+    {
+     "accepted": [
+      "hard to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "it hard to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'find it hard to do'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The firefighters extinguished the fire quickly.",
+   "keyWord": "PUT",
+   "before": "The fire",
+   "after": "quickly.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "put out"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was put out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put out' = uhasit."
+   }
+  }
+ ]
+}

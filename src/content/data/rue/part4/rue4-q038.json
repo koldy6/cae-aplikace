@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q038",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "38. Phrasal verbs 3",
+ "topic": "phrasal verbs 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "The police are investigating the crime.",
+   "keyWord": "LOOKING",
+   "before": "The police",
+   "after": "the crime.",
+   "parts": [
+    {
+     "accepted": [
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "looking into"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are looking into"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look into' = vyšetřovat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He didn't come to the meeting.",
+   "keyWord": "SHOW",
+   "before": "He",
+   "after": "for the meeting.",
+   "parts": [
+    {
+     "accepted": [
+      "did not show",
+      "didn't show"
+     ]
+    },
+    {
+     "accepted": [
+      "up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not show up",
+    "didn't show up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'show up' = objevit se."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Please continue your work.",
+   "keyWord": "CARRY",
+   "before": "Please",
+   "after": "your work.",
+   "parts": [
+    {
+     "accepted": [
+      "carry on"
+     ]
+    },
+    {
+     "accepted": [
+      "with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "carry on with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'carry on with' = pokračovat v."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She started playing golf last year.",
+   "keyWord": "TOOK",
+   "before": "She",
+   "after": "last year.",
+   "parts": [
+    {
+     "accepted": [
+      "took up"
+     ]
+    },
+    {
+     "accepted": [
+      "golf",
+      "playing golf"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took up golf",
+    "took up playing golf"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take up' = začít s."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "You should throw away those old shoes.",
+   "keyWord": "RID",
+   "before": "You should",
+   "after": "old shoes.",
+   "parts": [
+    {
+     "accepted": [
+      "get rid"
+     ]
+    },
+    {
+     "accepted": [
+      "of those"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "get rid of those"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get rid of' = zbavit se."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "She told him that he was wrong.",
+   "keyWord": "POINTED",
+   "before": "She",
+   "after": "that he was wrong.",
+   "parts": [
+    {
+     "accepted": [
+      "pointed out"
+     ]
+    },
+    {
+     "accepted": [
+      "to him"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "pointed out to him"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'point out to sb' = upozornit."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "In the end, it was a wonderful day.",
+   "keyWord": "TURNED",
+   "before": "It",
+   "after": "a wonderful day.",
+   "parts": [
+    {
+     "accepted": [
+      "turned out"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "turned out to be"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'turn out to be' = ukázat se."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She recovered from the flu quickly.",
+   "keyWord": "GOT",
+   "before": "She soon",
+   "after": "flu.",
+   "parts": [
+    {
+     "accepted": [
+      "got over"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "got over the"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get over' = dostat se z."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You're walking too fast for me.",
+   "keyWord": "KEEP",
+   "before": "I",
+   "after": "you.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot keep",
+      "can't keep",
+      "can not keep"
+     ]
+    },
+    {
+     "accepted": [
+      "up with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot keep up with",
+    "can't keep up with",
+    "can not keep up with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'keep up with' = stačit komu."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She invented the whole story.",
+   "keyWord": "MADE",
+   "before": "She",
+   "after": "story.",
+   "parts": [
+    {
+     "accepted": [
+      "made up"
+     ]
+    },
+    {
+     "accepted": [
+      "the whole"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made up the whole"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'make up' = vymyslet si."
+   }
+  }
+ ]
+}

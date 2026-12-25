@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q012",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "12. Feelings",
+ "topic": "feelings",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She [[1]] into tears when she heard the news.\n\nI'm really [[2]] forward to the concert.\n\nHe [[3]] his temper and shouted at us.\n\nI was [[4]] to tears by his stories.\n\nShe is terrified [[5]] spiders.\n\nIt never [[6]] my mind that he was lying.\n\nYou could [[7]] at a glance that he was upset.\n\nI [[8]] help feeling sorry for him.\n\nHe was [[9]] the moon about his new job.\n\nHer comments [[10]] his feelings.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "broke",
+    "B": "fell",
+    "C": "burst",
+    "D": "blew"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'burst into tears' = propuknout v pláč."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "looking",
+    "B": "seeing",
+    "C": "waiting",
+    "D": "hoping"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look forward to' = těšit se na."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "missed",
+    "B": "dropped",
+    "C": "broke",
+    "D": "lost"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'lose your temper' = rozzlobit se."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "tired",
+    "B": "bored",
+    "C": "fed",
+    "D": "sick"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'bored to tears' = unuděný k smrti."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "for",
+    "B": "on",
+    "C": "of",
+    "D": "at"
+   },
+   "answer": "C",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'terrified of' = vyděšený z."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "crossed",
+    "B": "passed",
+    "C": "reached",
+    "D": "went"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'cross sb's mind' = přijít na mysl."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "say",
+    "B": "watch",
+    "C": "look",
+    "D": "see"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'see at a glance' = vidět na první pohled."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "mustn't",
+    "B": "don't",
+    "C": "needn't",
+    "D": "can't"
+   },
+   "answer": "D",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'can't help + -ing' = nemoci si pomoct."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "on",
+    "B": "over",
+    "C": "above",
+    "D": "beyond"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'over the moon' = v sedmém nebi."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "injured",
+    "B": "harmed",
+    "C": "hurt",
+    "D": "broke"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'hurt sb's feelings' = ranit city."
+   }
+  }
+ ]
+}

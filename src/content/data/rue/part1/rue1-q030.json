@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q030",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "30. Strong adverb collocations",
+ "topic": "strong adverb collocations",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I [[1]] advise you to see a lawyer.\n\nShe is [[2]] qualified for the job.\n\nWe [[3]] regret any inconvenience.\n\nIt's [[4]] unlikely that he will come.\n\nHe was [[5]] injured in the crash.\n\nThe two cases are [[6]] linked.\n\nSmoking is [[7]] forbidden here.\n\nI'm [[8]] aware of the risks.\n\nHe is [[9]] disappointed with the result.\n\nThe town was [[10]] bombed during the war.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "deeply",
+    "B": "fully",
+    "C": "heavily",
+    "D": "strongly"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'strongly advise' = důrazně doporučit."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "strongly",
+    "B": "highly",
+    "C": "deeply",
+    "D": "fully"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'highly qualified' = vysoce kvalifikovaný."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "highly",
+    "B": "strongly",
+    "C": "heavily",
+    "D": "deeply"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'deeply regret' = hluboce litovat."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "deeply",
+    "B": "highly",
+    "C": "heavily",
+    "D": "strongly"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'highly unlikely' = vysoce nepravděpodobné."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "hardly",
+    "B": "highly",
+    "C": "seriously",
+    "D": "strictly"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'seriously injured' = těžce zraněný."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "tightly",
+    "B": "nearly",
+    "C": "shortly",
+    "D": "closely"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'closely linked' = úzce propojené."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "strongly",
+    "B": "deeply",
+    "C": "strictly",
+    "D": "highly"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'strictly forbidden' = přísně zakázáno."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "fully",
+    "B": "highly",
+    "C": "strongly",
+    "D": "heavily"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'fully aware' = plně si vědom."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "bitterly",
+    "B": "sharply",
+    "C": "heavily",
+    "D": "sourly"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'bitterly disappointed' = trpce zklamaný."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "strongly",
+    "B": "heavily",
+    "C": "highly",
+    "D": "hugely"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'heavily bombed' = těžce bombardovaný."
+   }
+  }
+ ]
+}

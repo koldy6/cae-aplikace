@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-036",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A quiet room at college",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "proposal",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nThe head of your college has some money to spend on improving student life and has asked students for proposals.\n\nWrite a proposal suggesting that an unused classroom should become a quiet room. You should explain why it is needed, describe how it should be furnished and run, and say how students would benefit.\n\nWrite your proposal.",
+  "inputText": "Message from the head:\n\nWe have a small budget and one empty classroom on the second floor. I am open to ideas. Please remember that nobody on the staff will have time to supervise the room.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel návrhu (The aim of this proposal is to...).\n- Podnadpisy podle zadání: proč je místnost potřeba, vybavení a provoz bez dozoru, přínosy.\n- Závěr s doporučením a hlavním přínosem.\n- Styl: polo-formální až formální.\n- Jazyk: be in need of, unwind, I would suggest that the room be, at minimal cost."
+}

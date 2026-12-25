@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q012",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "12. Linking 1",
+ "topic": "linking 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Although it was raining, they went out.",
+   "keyWord": "SPITE",
+   "before": "They went out in",
+   "after": "rain.",
+   "parts": [
+    {
+     "accepted": [
+      "spite of"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "spite of the"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'in spite of' + podstatné jméno."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He was ill, but he went to work.",
+   "keyWord": "DESPITE",
+   "before": "He went to work",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "despite being"
+     ]
+    },
+    {
+     "accepted": [
+      "ill"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "despite being ill"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'despite + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She got up early because she wanted to see the sunrise.",
+   "keyWord": "ORDER",
+   "before": "She got up early",
+   "after": "the sunrise.",
+   "parts": [
+    {
+     "accepted": [
+      "in order"
+     ]
+    },
+    {
+     "accepted": [
+      "to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in order to see"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'in order to' = aby."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I wrote it down because I didn't want to forget it.",
+   "keyWord": "SO",
+   "before": "I wrote it down",
+   "after": "forget it.",
+   "parts": [
+    {
+     "accepted": [
+      "so as"
+     ]
+    },
+    {
+     "accepted": [
+      "not to",
+      "so that I would not",
+      "so that I wouldn't"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "so as not to"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'so as not to' = aby ne."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He's rich, but he isn't happy.",
+   "keyWord": "EVEN",
+   "before": "He isn't happy,",
+   "after": "rich.",
+   "parts": [
+    {
+     "accepted": [
+      "even though"
+     ]
+    },
+    {
+     "accepted": [
+      "he is",
+      "he's"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "even though he is",
+    "even though he's"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'even though' = i když."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "The match was cancelled as it was raining heavily.",
+   "keyWord": "BECAUSE",
+   "before": "The match was cancelled",
+   "after": "rain.",
+   "parts": [
+    {
+     "accepted": [
+      "because of"
+     ]
+    },
+    {
+     "accepted": [
+      "the heavy",
+      "heavy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "because of the heavy",
+    "because of heavy"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'because of' + podstatné jméno."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The roads were icy, so there were several accidents.",
+   "keyWord": "RESULT",
+   "before": "There were several accidents",
+   "after": "icy roads.",
+   "parts": [
+    {
+     "accepted": [
+      "as a result"
+     ]
+    },
+    {
+     "accepted": [
+      "of the",
+      "of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as a result of the",
+    "as a result of"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as a result of' = v důsledku."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She speaks both French and Greek.",
+   "keyWord": "WELL",
+   "before": "She speaks French",
+   "after": "Greek.",
+   "parts": [
+    {
+     "accepted": [
+      "as"
+     ]
+    },
+    {
+     "accepted": [
+      "well as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as well as"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as well as' = i, a také."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'll call you immediately after I arrive.",
+   "keyWord": "SOON",
+   "before": "I'll call you",
+   "after": "arrive.",
+   "parts": [
+    {
+     "accepted": [
+      "as soon"
+     ]
+    },
+    {
+     "accepted": [
+      "as I"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as soon as I"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as soon as' + přítomný čas."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She didn't take the bus; she walked.",
+   "keyWord": "INSTEAD",
+   "before": "She walked",
+   "after": "the bus.",
+   "parts": [
+    {
+     "accepted": [
+      "instead of"
+     ]
+    },
+    {
+     "accepted": [
+      "taking"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "instead of taking"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'instead of + -ing' = místo."
+   }
+  }
+ ]
+}

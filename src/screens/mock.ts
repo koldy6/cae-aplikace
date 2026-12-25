@@ -1,5 +1,5 @@
 import { listeningSets, setsFor } from '../content/loader';
-import { isDrillSet, type Embedded } from '../domain/drill';
+import { isDrillSet, isQuick, type Embedded } from '../domain/drill';
 import { announceAt, budgetOverride, budgetSeconds, buildMock, clock, partBreakdown, questionCount, remainingSeconds, selectMock, shouldAutoSubmit, type MockItem } from '../domain/mock';
 import { partName } from '../domain/progress';
 import type { Session, Store } from '../storage/store';
@@ -16,7 +16,7 @@ export function mockScreen(store: Store): ReturnType<Route['render']> {
   const hasListening = listeningSets(1).length > 0;
   const attempted = new Set(store.get().attempts.map((a) => a.setId));
   const seed = Date.now();
-  const pools = { rue: (p: number) => setsFor('rue', p).filter(isDrillSet), listening: (p: number) => listeningSets(p) };
+  const pools = { rue: (p: number) => setsFor('rue', p).filter(isDrillSet).filter((s) => !isQuick(s)), listening: (p: number) => listeningSets(p) };
   let items: MockItem[] = [];
   const total = (): number => override ?? budgetSeconds(items);
 

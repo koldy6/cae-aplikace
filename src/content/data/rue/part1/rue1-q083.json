@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q083",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "83. Making a point",
+ "topic": "making a point",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "There is no [[1]] that the plan has failed.\n\nIn my [[2]], the price is too high.\n\nThe benefits [[3]] the risks.\n\nAs [[4]] as I'm concerned, the matter is closed.\n\nThis [[5]] the question of who will pay.\n\nShe [[6]] a strong case for change.\n\nBy and [[7]], people are honest.\n\nLet's [[8]] it: we're lost.\n\nThat's [[9]] the point.\n\nIt [[10]] to reason that tired people make mistakes.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "refusing",
+    "B": "denying",
+    "C": "rejecting",
+    "D": "declining"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'there is no denying that' = nelze popřít."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "sight",
+    "B": "look",
+    "C": "view",
+    "D": "eye"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in my view' = podle mého názoru."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "outweigh",
+    "B": "overlook",
+    "C": "outlive",
+    "D": "overtake"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'outweigh' = převážit."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "long",
+    "B": "far",
+    "C": "much",
+    "D": "soon"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'as far as I'm concerned' = pokud jde o mě."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "rises",
+    "B": "arises",
+    "C": "raises",
+    "D": "arouses"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'raise a question' = vyvolat otázku."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "did",
+    "B": "said",
+    "C": "told",
+    "D": "made"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'make a case for' = dobře obhájit."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "big",
+    "B": "wide",
+    "C": "long",
+    "D": "large"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by and large' = celkem vzato."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "see",
+    "B": "head",
+    "C": "look",
+    "D": "face"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'let's face it' = přiznejme si."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "besides",
+    "B": "aside",
+    "C": "beside",
+    "D": "next"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'beside the point' = nepodstatné."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "stands",
+    "B": "sits",
+    "C": "lies",
+    "D": "goes"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it stands to reason' = dá rozum."
+   }
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q037",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "37. Nominalisation 2",
+ "topic": "nominalisation 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "When we arrived, we were given a drink.",
+   "keyWord": "ARRIVAL",
+   "before": "On",
+   "after": "given a drink.",
+   "parts": [
+    {
+     "accepted": [
+      "arrival we"
+     ]
+    },
+    {
+     "accepted": [
+      "were"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "arrival we were"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'on arrival' = po příjezdu."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She knows a lot about wine.",
+   "keyWord": "KNOWLEDGE",
+   "before": "She has a",
+   "after": "wine.",
+   "parts": [
+    {
+     "accepted": [
+      "good knowledge",
+      "great knowledge",
+      "wide knowledge"
+     ]
+    },
+    {
+     "accepted": [
+      "of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "good knowledge of",
+    "great knowledge of",
+    "wide knowledge of"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a good knowledge of'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He complained about the noise.",
+   "keyWord": "COMPLAINT",
+   "before": "He",
+   "after": "the noise.",
+   "parts": [
+    {
+     "accepted": [
+      "made"
+     ]
+    },
+    {
+     "accepted": [
+      "a complaint about"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a complaint about"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make a complaint about'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She contributed a lot to the project.",
+   "keyWord": "CONTRIBUTION",
+   "before": "She",
+   "after": "the project.",
+   "parts": [
+    {
+     "accepted": [
+      "made a great",
+      "made a big",
+      "made a major"
+     ]
+    },
+    {
+     "accepted": [
+      "contribution to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a great contribution to",
+    "made a big contribution to",
+    "made a major contribution to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make a contribution to'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He has completely recovered.",
+   "keyWord": "RECOVERY",
+   "before": "He has",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "made a"
+     ]
+    },
+    {
+     "accepted": [
+      "full recovery",
+      "complete recovery"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a full recovery",
+    "made a complete recovery"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make a full recovery'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He said sorry to her for being rude.",
+   "keyWord": "APOLOGY",
+   "before": "He",
+   "after": "for being rude.",
+   "parts": [
+    {
+     "accepted": [
+      "made"
+     ]
+    },
+    {
+     "accepted": [
+      "an apology to her"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made an apology to her"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make an apology to sb'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She impressed the judges very much.",
+   "keyWord": "IMPRESSION",
+   "before": "She",
+   "after": "the judges.",
+   "parts": [
+    {
+     "accepted": [
+      "made a great",
+      "made a big",
+      "made a good"
+     ]
+    },
+    {
+     "accepted": [
+      "impression on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a great impression on",
+    "made a big impression on",
+    "made a good impression on"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make an impression on'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The timetable has changed.",
+   "keyWord": "CHANGE",
+   "before": "There has",
+   "after": "the timetable.",
+   "parts": [
+    {
+     "accepted": [
+      "been a"
+     ]
+    },
+    {
+     "accepted": [
+      "change in",
+      "change to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "been a change in",
+    "been a change to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a change in'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He usually sings in the bath.",
+   "keyWord": "HABIT",
+   "before": "He",
+   "after": "in the bath.",
+   "parts": [
+    {
+     "accepted": [
+      "is in the",
+      "has a"
+     ]
+    },
+    {
+     "accepted": [
+      "habit of singing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is in the habit of singing",
+    "has a habit of singing"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'be in the habit of + -ing'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She looks a lot like her mother.",
+   "keyWord": "RESEMBLANCE",
+   "before": "She",
+   "after": "her mother.",
+   "parts": [
+    {
+     "accepted": [
+      "bears a strong",
+      "has a strong"
+     ]
+    },
+    {
+     "accepted": [
+      "resemblance to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "bears a strong resemblance to",
+    "has a strong resemblance to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'bear a resemblance to'."
+   }
+  }
+ ]
+}

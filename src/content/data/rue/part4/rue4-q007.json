@@ -1,0 +1,278 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q007",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "7. Inversion 1",
+ "topic": "inversion 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "It was the first time I had seen such a big dog.",
+   "keyWord": "NEVER",
+   "before": "",
+   "after": "such a big dog.",
+   "parts": [
+    {
+     "accepted": [
+      "Never had"
+     ]
+    },
+    {
+     "accepted": [
+      "I seen"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Never had I seen"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "Po 'never' na začátku je inverze."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "As soon as he sat down, the phone rang.",
+   "keyWord": "SOONER",
+   "before": "No",
+   "after": "down than the phone rang.",
+   "parts": [
+    {
+     "accepted": [
+      "sooner had"
+     ]
+    },
+    {
+     "accepted": [
+      "he sat"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "sooner had he sat"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'no sooner had ... than'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He is rich and also very kind.",
+   "keyWord": "ONLY",
+   "before": "Not",
+   "after": "rich, but he is also very kind.",
+   "parts": [
+    {
+     "accepted": [
+      "only is"
+     ]
+    },
+    {
+     "accepted": [
+      "he"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "only is he"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'not only' + inverze."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You must not open this door for any reason.",
+   "keyWord": "NO",
+   "before": "On",
+   "after": "you open this door.",
+   "parts": [
+    {
+     "accepted": [
+      "no account"
+     ]
+    },
+    {
+     "accepted": [
+      "must",
+      "should"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no account must",
+    "no account should"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'on no account' + inverze."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I realised my mistake only when I got home.",
+   "keyWord": "UNTIL",
+   "before": "Not",
+   "after": "I realise my mistake.",
+   "parts": [
+    {
+     "accepted": [
+      "until I got home"
+     ]
+    },
+    {
+     "accepted": [
+      "did"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "until I got home did"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "Inverze je až v hlavní větě."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "The film had only just started when the lights went out.",
+   "keyWord": "HARDLY",
+   "before": "",
+   "after": "when the lights went out.",
+   "parts": [
+    {
+     "accepted": [
+      "Hardly had"
+     ]
+    },
+    {
+     "accepted": [
+      "the film started"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Hardly had the film started"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'hardly had ... when'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She didn't know that he was watching her.",
+   "keyWord": "LITTLE",
+   "before": "",
+   "after": "that he was watching her.",
+   "parts": [
+    {
+     "accepted": [
+      "Little did"
+     ]
+    },
+    {
+     "accepted": [
+      "she know"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Little did she know"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'little did she know' = netušila."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You must never touch this switch.",
+   "keyWord": "CIRCUMSTANCES",
+   "before": "Under no",
+   "after": "touch this switch.",
+   "parts": [
+    {
+     "accepted": [
+      "circumstances must",
+      "circumstances should"
+     ]
+    },
+    {
+     "accepted": [
+      "you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "circumstances must you",
+    "circumstances should you"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'under no circumstances' + inverze."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "We don't often eat meat.",
+   "keyWord": "RARELY",
+   "before": "",
+   "after": "meat.",
+   "parts": [
+    {
+     "accepted": [
+      "Rarely do"
+     ]
+    },
+    {
+     "accepted": [
+      "we eat"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Rarely do we eat"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'rarely' + inverze."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The noise was so loud that we couldn't talk.",
+   "keyWord": "SUCH",
+   "before": "",
+   "after": "that we couldn't talk.",
+   "parts": [
+    {
+     "accepted": [
+      "Such was"
+     ]
+    },
+    {
+     "accepted": [
+      "the noise"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Such was the noise"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'such was ... that'."
+   }
+  }
+ ]
+}

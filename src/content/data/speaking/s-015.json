@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-015",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Things we keep",
+  "topic": "possessions and memory",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "Do you own anything that is very old?",
+      "Do you like shopping?",
+      "What was your favourite toy when you were a child?",
+      "Do you find it easy to throw things away?",
+      "What was the last present that you gave somebody?",
+      "Do you take a lot of photographs?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people with objects that are important to them. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "An old man is repairing a radio at a kitchen table. There are tiny parts everywhere, and he is smiling.",
+      "A girl is sitting on a removal van between boxes. She is holding a goldfish bowl on her knees.",
+      "A woman is standing in an attic with an open suitcase in front of her. She is reading a letter."
+    ],
+    "question": "Why might these objects be important to the people, and what might they be thinking about?",
+    "partnerQuestion": "Which of these objects would be the most difficult to replace?"
+  },
+  "part3": {
+    "question": "Why do people keep things that they no longer need?",
+    "options": [
+      "memories",
+      "money",
+      "habit",
+      "respect for family",
+      "fear of needing them later"
+    ],
+    "decisionQuestion": "Which of these is the worst reason for keeping something?"
+  },
+  "part4": {
+    "questions": [
+      "Do we own too many things?",
+      "Is it better to repair things or to replace them?",
+      "Will people in the future still have printed photographs and letters?",
+      "Why do some people like to own expensive brands?",
+      "Would you rather receive an object or an experience as a present?",
+      "Should museums give objects back to the countries that they came from?"
+    ]
+  },
+  "tipsCs": "Srovnání: Both situations show..., but while the first..., the second...\nSpekulace: She might well be... / They could have just... / I get the impression that...\nOdpověz i na otázku, nejen na popis: nech si na ni aspoň polovinu minuty.\nPart 3: What about...? / That is a good point, and I would add that... / Shall we move on to...?\nPart 4: It depends on... / I would go as far as to say that... / That said, ..."
+}

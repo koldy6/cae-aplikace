@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q021",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "21. Environment",
+ "topic": "environment",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "[[1]] is the biggest problem in the city.\n\nMany animals are in danger of [[2]].\n\nWe must find [[3]] friendly solutions.\n\nThe [[4]] of the rainforest continues.\n\nOil is not a [[5]] source of energy.\n\nThe [[6]] of water is a real worry.\n\nFarmers complained about the [[7]] of the soil.\n\nRecycling reduces the amount of [[8]] waste.\n\nThe [[9]] of the species depends on us.\n\nThe river is [[10]] to fish.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "POLLUTE",
+   "answers": [
+    "Pollution"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'pollution' = znečištění."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "EXTINCT",
+   "answers": [
+    "extinction"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'extinction' = vyhynutí."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "ENVIRONMENT",
+   "answers": [
+    "environmentally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'environmentally friendly' = šetrný k přírodě."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "DESTROY",
+   "answers": [
+    "destruction"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'destroy - destruction' = ničení."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "RENEW",
+   "answers": [
+    "renewable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'renewable' = obnovitelný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "SCARCE",
+   "answers": [
+    "scarcity"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'scarcity' = nedostatek."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "DRY",
+   "answers": [
+    "dryness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'dryness' = suchost."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "HOUSE",
+   "answers": [
+    "household"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'household waste' = domovní odpad."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "SURVIVE",
+   "answers": [
+    "survival"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'survival' = přežití."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "POISON",
+   "answers": [
+    "poisonous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'poisonous' = jedovatý."
+   }
+  }
+ ]
+}

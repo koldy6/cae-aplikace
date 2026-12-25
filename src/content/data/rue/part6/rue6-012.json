@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-012",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning by heart",
+  "topic": "learning",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "At school I was made to learn forty poems by heart, and I hated every one of them. I am now seventy, and they are the only part of my education that I use daily. They come to me in queues and at the dentist's. My grandchildren, who can find any poem in the world within four seconds, do not own a single one. I am aware that this sounds like the complaint of every old man since the Greeks, but there is a practical point as well. An actor will tell you that memory is like a muscle, and I am convinced that those hours made it easier for me to learn everything else that I have had to learn since. Children will object, naturally. They object to vegetables too, and one does not ask their permission."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "The belief that learning poems strengthens the memory in general is as old as it is mistaken. More than a century of experiments has shown that what improves when we learn poems is our ability to learn poems. That is not an argument against doing so. Words which one knows by heart can be a comfort for life, as people who have been through prisons and hospitals have testified, and one understands a text quite differently once it lives in one's own mouth. But the effect depends on affection. A verse forced into a child for a mark on Friday is gone by Monday, and it often takes the love of poetry with it. Let pupils choose what they wish to learn, or let them choose not to."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I teach chemistry, and I am regularly told that there is no need for my pupils to memorise anything, since they can look it up. You cannot look up what you do not know exists. A mind with nothing in it has nothing to think with; the pupil who has the basic facts at her fingertips is free to be creative, while her neighbour is still searching for the page. So I insist, and I do not ask whether they would like to. Whether the training makes them any better at remembering other things I rather doubt, and I have seen no proof of it. Nor can I promise that the periodic table will console them on their deathbeds. It is simply a tool, and one learns to carry one's tools."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "For homework last month my daughter had to learn the names of two hundred rivers. She did it in tears, she received top marks, and when I asked her a fortnight later she could remember eleven. I am an engineer, and I solve problems all day long; I have not used a memorised fact, as far as I am aware, since my final examinations. What I use is the ability to find information quickly and to judge whether it is to be trusted, and that is what schools neglect while they are busy with rivers. I make one exception. My grandmother knew hundreds of songs, and in her last illness, when she had forgotten our names, she could still sing them. But nobody had ever given her a mark for it. She had learned them because she wanted to."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from B on whether learning texts by heart improves the memory in general?",
+      "answer": "A",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B calls this belief 'mistaken'. A is 'convinced' that it made it easier to learn everything else. C doubts it, like B.",
+        "cs": "B: 'mistaken'. A věří, že si paměť vycvičil. C o tom pochybuje stejně jako B."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares D's opinion about learning by heart under pressure at school?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D's daughter remembered eleven of two hundred rivers. B says that a forced verse 'is gone by Monday'. A and C think that pupils need not be asked.",
+        "cs": "D i B tvrdí, že vynucené učení rychle zmizí. A a C se žáků neptají."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with D about the usefulness of memorised facts for creative thinking or solving problems?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "D has 'not used a memorised fact' at work. C says that a pupil who knows the facts 'is free to be creative'.",
+        "cs": "D fakta zpaměti nepotřebuje. C: kdo je zná, 'is free to be creative'."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer, unlike the others, does not suggest that things learned by heart can be a comfort in difficult times?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C cannot promise that the periodic table 'will console them on their deathbeds'. A, B and D all give examples of such comfort.",
+        "cs": "C útěchu neslibuje. A (u zubaře), B (vězení, nemocnice) i D (babička) ji zmiňují."
+      }
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q021",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "21. Fixed phrases 2",
+ "topic": "fixed phrases 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Don't tell anybody about our plan.",
+   "keyWord": "KEEP",
+   "before": "Please",
+   "after": "secret.",
+   "parts": [
+    {
+     "accepted": [
+      "keep our"
+     ]
+    },
+    {
+     "accepted": [
+      "plan a"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "keep our plan a"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'keep sth a secret' = tajit."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "We haven't got much time.",
+   "keyWord": "SHORT",
+   "before": "We",
+   "after": "time.",
+   "parts": [
+    {
+     "accepted": [
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "short of",
+      "running short of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are short of",
+    "are running short of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be short of' = mít málo."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You should cook tonight, not me.",
+   "keyWord": "TURN",
+   "before": "It's",
+   "after": "tonight.",
+   "parts": [
+    {
+     "accepted": [
+      "your"
+     ]
+    },
+    {
+     "accepted": [
+      "turn to cook"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "your turn to cook"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it's your turn to' = jsi na řadě."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "We arrived just before the film started.",
+   "keyWord": "TIME",
+   "before": "We arrived just",
+   "after": "the film.",
+   "parts": [
+    {
+     "accepted": [
+      "in time"
+     ]
+    },
+    {
+     "accepted": [
+      "for",
+      "to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in time for",
+    "in time to see"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in time for' = včas na."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I don't feel like dancing.",
+   "keyWord": "MOOD",
+   "before": "I'm",
+   "after": "dancing.",
+   "parts": [
+    {
+     "accepted": [
+      "not in"
+     ]
+    },
+    {
+     "accepted": [
+      "the mood for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not in the mood for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be in the mood for'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You are to blame for this mess.",
+   "keyWord": "FAULT",
+   "before": "This mess",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "your fault"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is your fault"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be sb's fault' = být čí vina."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I don't mind if we go today or tomorrow.",
+   "keyWord": "DIFFERENCE",
+   "before": "It",
+   "after": "me if we go today or tomorrow.",
+   "parts": [
+    {
+     "accepted": [
+      "makes no",
+      "does not make any",
+      "doesn't make any"
+     ]
+    },
+    {
+     "accepted": [
+      "difference to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "makes no difference to",
+    "does not make any difference to",
+    "doesn't make any difference to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make no difference to' = být jedno."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I think that he is wrong.",
+   "keyWord": "VIEW",
+   "before": "In",
+   "after": "wrong.",
+   "parts": [
+    {
+     "accepted": [
+      "my view"
+     ]
+    },
+    {
+     "accepted": [
+      "he is",
+      "he's"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "my view he is",
+    "my view he's"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in my view' = podle mě."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'd like to speak to you for a moment.",
+   "keyWord": "WORD",
+   "before": "Can I",
+   "after": "you for a moment?",
+   "parts": [
+    {
+     "accepted": [
+      "have a"
+     ]
+    },
+    {
+     "accepted": [
+      "word with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have a word with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have a word with' = promluvit si s."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She is responsible for the kitchen.",
+   "keyWord": "CHARGE",
+   "before": "She",
+   "after": "the kitchen.",
+   "parts": [
+    {
+     "accepted": [
+      "is in"
+     ]
+    },
+    {
+     "accepted": [
+      "charge of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is in charge of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be in charge of' = mít na starosti."
+   }
+  }
+ ]
+}

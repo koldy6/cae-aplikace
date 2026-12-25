@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q050",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "50. Comparisons 3",
+ "topic": "comparisons 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The sooner you start, [[1]] sooner you'll finish.\n\nIt's getting colder [[2]] colder.\n\nHe's a [[3]] better cook than me.\n\nThere's no one [[4]] I trust as much as you.\n\nThis one is the [[5]] expensive of all, so I'll take it.\n\nShe earns three [[6]] as much as I do.\n\nIt's not quite [[7]] cold as yesterday.\n\nThe test was [[8]] easier than the last one, which had been easy too.\n\nYou're just [[9]] bad as he is.\n\nI'd rather have tea [[10]] coffee.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "the"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the ... the' s komparativem."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "and"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'colder and colder' = čím dál chladněji."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "far",
+    "much"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'far better' = mnohem lepší."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "else"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'no one else' = nikdo jiný."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "least"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the least' = nejméně."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "times"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'three times as much as' = třikrát tolik co."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "as",
+    "so"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not quite as ... as' = ne tak docela."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "even"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'even easier' = ještě lehčí."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'just as ... as' = stejně tak."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'would rather A than B' = raději A než B."
+   }
+  }
+ ]
+}

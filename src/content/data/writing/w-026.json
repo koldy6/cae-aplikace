@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-026",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Healthy eating at school",
+  "topic": "food and health",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has taken part in a survey about school meals. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which change should be introduced first, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can school meals be improved?\n\nOpinions expressed:\n'Nobody eats a salad that looks tired.'\n'We learned to cook soup, and now we eat it.'\n'If there is a machine with chocolate, the chocolate will win.'",
+  "points": [
+    "better quality ingredients",
+    "cooking lessons",
+    "a ban on unhealthy snacks"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; zdůvodni pořadí: proč má tahle změna přijít první.\n- Jazyk: a balanced diet, be tempted by, get into the habit of, in the first place."
+}

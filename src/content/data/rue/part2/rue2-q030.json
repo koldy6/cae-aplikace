@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q030",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "30. Shopping",
+ "topic": "shopping",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "How [[1]] did you pay for that coat?\n\nThese shoes are [[2]] small for me.\n\nI'd like to try this jacket [[3]].\n\nThe shop has [[4]] bread nor milk.\n\nBuy two and get [[5]] free.\n\nI can't afford [[6]] buy a new car.\n\nThe more expensive [[7]] are over there.\n\nIt isn't [[8]] repairing; buy a new one.\n\nHe spent all his money [[9]] a guitar.\n\nThey sell everything [[10]] pins to pianos.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "much"
+   ],
+   "type": "quantifier",
+   "explanation": {
+    "cs": "'how much' = kolik (cena)."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "too"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'too small' = příliš malé."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'try on' = vyzkoušet si."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "neither"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'neither ... nor' = ani ... ani."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "one"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'get one free' = jeden zdarma."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'afford to' = dovolit si."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "ones"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'ones' zastupuje podstatné jméno v množném čísle."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "worth"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'worth + -ing' = stojí za to."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'spend on' = utratit za."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "from"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'from ... to' = od ... po."
+   }
+  }
+ ]
+}

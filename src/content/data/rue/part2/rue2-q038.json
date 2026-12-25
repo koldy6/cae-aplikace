@@ -1,0 +1,119 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q038",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "38. Rules and advice",
+ "topic": "rules and advice",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You [[1]] never leave a fire burning.\n\nIt's forbidden [[2]] feed the animals.\n\nIf I [[3]] you, I'd see a doctor.\n\nYou ought [[4]] apologise.\n\n[[5]] happens, stay calm.\n\n[[6]] case of fire, use the stairs.\n\nIt's no [[7]] asking him; he won't listen.\n\nYou'd better [[8]] be late again.\n\nKeep [[9]] from the edge!\n\nDogs must be kept [[10]] a lead.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "must",
+    "should",
+    "shall"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Zákaz či rada + 'never'."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'forbidden to' = zakázáno."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "were",
+    "was"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'if I were you' = být tebou."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'ought to' = měl bys."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "Whatever"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'whatever happens' = ať se stane cokoli."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "In"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in case of' = v případě."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "good",
+    "use"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it's no good + -ing' = nemá smysl."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "not"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'had better not' = raději bys neměl."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "away"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'keep away from' = držet se dál od."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on a lead' = na vodítku."
+   }
+  }
+ ]
+}

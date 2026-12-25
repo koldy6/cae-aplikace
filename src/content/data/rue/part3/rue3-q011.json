@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q011",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "11. Work",
+ "topic": "work",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She was given a lot of [[1]] in her first year.\n\nThe [[2]] have promised to improve conditions.\n\n[[3]] is rising because factories are closing.\n\nHe's highly [[4]] for the post.\n\nPunctuality is an absolute [[5]] in this job.\n\nHer [[6]] to director surprised no one.\n\nThey work in [[7]] with a German firm.\n\nStaff are paid [[8]], on the last Friday.\n\nWe need to improve our [[9]].\n\nThe job involves a great deal of [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "RESPONSIBLE",
+   "answers": [
+    "responsibility"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'responsibility' = zodpovědnost."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "MANAGE",
+   "answers": [
+    "management"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'management' = vedení."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "EMPLOY",
+   "answers": [
+    "Unemployment"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unemployment' = nezaměstnanost."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "QUALIFY",
+   "answers": [
+    "qualified"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'qualified' = kvalifikovaný."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "NECESSARY",
+   "answers": [
+    "necessity"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'necessary - necessity' = nutnost."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "PROMOTE",
+   "answers": [
+    "promotion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'promotion' = povýšení."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "COOPERATE",
+   "answers": [
+    "cooperation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'cooperation' = spolupráce."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "MONTH",
+   "answers": [
+    "monthly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'monthly' = měsíčně."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "EFFICIENT",
+   "answers": [
+    "efficiency"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'efficient - efficiency' = efektivita."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "PAPER",
+   "answers": [
+    "paperwork"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'paperwork' = papírování."
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-008",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last lamplighter",
+  "topic": "traditional jobs",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When I tell people that my uncle spent his working life lighting street lamps by hand, they usually ask me how old he is. The answer, which is sixty-three, disappoints them. They were hoping for somebody in a tall hat. In fact there are still a few European cities where gas lamps burn, and in one of them, until the spring of last year, my uncle Pavel walked the same four miles every evening with a pole over his shoulder and a reel of spare parts in his pocket.\n\nHe had not planned it. He trained as an electrician, a fact which his colleagues never allowed him to forget, and took the job for a single winter because it was close to his flat. That was in 1984. \"I thought I would leave when the weather improved,\" he says, \"and then the weather improved, and it was so pleasant that I couldn't see why I should.\" He is a man who distrusts big words, and I have learned to listen for what he leaves out.\n\nThe work was less romantic than visitors imagined. Half of it took place in daylight and consisted of scrubbing soot from glass with cold water. The lamps leaked, froze and were struck by delivery vans. Tourists photographed him constantly, and a few of them asked him to stand on the other side of the lamp, where the light was better. He obliged, provided it did not make him late. Being late mattered. Along his route there were people who set their evening by him: a baker who put his shutters down, a child who would not go to bed until the lamp outside her window had been lit. She is a doctor now, and still waves.\n\nIt was that sort of thing that he found hard to explain to the young man from the council. The young man had a tablet computer and excellent manners. He had calculated that the whole network could be switched on in a second by a small device in each lamp, that the gas flame would be kept, and that nobody would see the slightest difference. My uncle agreed with every figure. He even pointed out two savings that the young man had missed. \"He was right,\" he told me afterwards. \"That's what was so annoying.\"\n\nI had expected him to fight. There was, after all, a petition, signed by nine thousand people, and a famous actor offered to speak on television. My uncle asked them politely to stop. He had noticed, he said, that very few of the nine thousand had ever wished him good evening. They were in love with the idea of a lamplighter, and he could hardly blame them for that, but he was not an idea, and his knees hurt. If the city wanted to keep somebody in a costume to please the visitors, it was welcome to do so, but it should advertise for an actor.\n\nSo in April he lit the lamps for the last time. The council had arranged a small ceremony, which he attended, and a brass band, which he had begged them not to. What he had not foreseen was the street itself. At every door along the four miles somebody was standing: not the nine thousand, but forty or fifty people whom he actually knew. Nobody made a speech. As he reached each lamp they simply switched off the lights in their own houses, so that for a moment there was nothing in the street but his.\n\nI have asked him whether he misses it. He says that he sleeps better and that his knees are improving. But I had dinner with him in November, and at twenty to five he stopped in the middle of a sentence and looked at the window. The lamps came on, all of them, in a second. \"There,\" he said, and he checked his watch. \"Two minutes early.\" He went back to his soup, and it took me some time to realise that he was smiling.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does the writer mention people's reaction in the first paragraph?",
+      "options": {
+        "A": "to show that the job is wrongly thought to belong to the distant past",
+        "B": "to complain that nobody respects manual workers",
+        "C": "to explain why his uncle dislikes talking about his job",
+        "D": "to suggest that his uncle looks older than he is"
+      },
+      "answer": "A",
+      "type": "gist",
+      "explanation": {
+        "en": "People expect 'somebody in a tall hat' and are disappointed that the uncle is only sixty-three. They imagine the job as something historical.",
+        "cs": "Lidé čekají 'somebody in a tall hat' a věk 63 let je zklame: představují si dávnou minulost."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the second paragraph suggest about how Pavel felt about his job?",
+      "options": {
+        "A": "He regretted wasting his training.",
+        "B": "He enjoyed it more than he openly says.",
+        "C": "He was too lazy to look for another one.",
+        "D": "He stayed only because the job was well paid."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "He 'distrusts big words', and the writer listens 'for what he leaves out'. His dry remark about the weather hides real affection.",
+        "cs": "Strýc nemá rád velká slova a synovec poslouchá, co 'vynechá'. Za suchým vtipem je náklonnost k práci."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why was it important to Pavel to be on time?",
+      "options": {
+        "A": "He was paid by the hour.",
+        "B": "The council checked his work.",
+        "C": "Local people relied on his routine.",
+        "D": "Tourists were waiting to take pictures."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "There were people 'who set their evening by him', such as the baker and the child.",
+        "cs": "'Set their evening by him' = řídili se podle něj. Turisté ho spíš zdržovali."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What annoyed Pavel about the young man's plan?",
+      "options": {
+        "A": "It was based on wrong calculations.",
+        "B": "It would spoil the look of the street.",
+        "C": "It was presented in an impolite way.",
+        "D": "It was impossible to argue against."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'He was right. That's what was so annoying.' Pavel agreed with every figure.",
+        "cs": "'He was right. That's what was so annoying.' Čísla seděla, mladík měl výborné způsoby a plamen měl zůstat."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What was Pavel's opinion of the people who signed the petition?",
+      "options": {
+        "A": "They cared about an image rather than a person.",
+        "B": "They should have acted much earlier.",
+        "C": "They were being used by a famous actor.",
+        "D": "They wanted to save money for the city."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They were in love with the idea of a lamplighter', but few of them 'had ever wished him good evening'.",
+        "cs": "Milovali 'představu' lampáře, ale málokdo z nich ho kdy pozdravil."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does Pavel say 'There' in the last paragraph?",
+      "options": {
+        "A": "He wants to show the writer something new in the street.",
+        "B": "He is pointing out where he used to work.",
+        "C": "He is following the moment that used to be his task.",
+        "D": "He is angry that the lamps are never on time."
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "He stopped in mid-sentence just before the lamps came on and checked his watch. He still lives by the lighting of the lamps, and he smiles.",
+        "cs": "Těsně předem zmlkne a podívá se na hodinky: okamžik rozsvícení stále prožívá. Usmívá se, takže nejde o vztek."
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q019",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "19. Phrasal verbs with put",
+ "topic": "phrasal verbs with put",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "His strange manner put me [[1]].\n\nCould you put me [[2]] for the night?\n\nShe puts her success [[3]] to hard work.\n\nIt took hours to put [[4]] the fire.\n\nPut your toys [[5]] before dinner.\n\nHe's good at putting his ideas [[6]].\n\nCould you put me [[7]] to the sales department?\n\nThey're putting [[8]] a new block of flats.\n\nShe has put [[9]] an interesting proposal.\n\nI've put [[10]] three kilos since Christmas.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "out",
+    "B": "down",
+    "C": "off",
+    "D": "by"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put sb off' = odradit."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "on",
+    "B": "up",
+    "C": "in",
+    "D": "by"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put sb up' = ubytovat."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "down",
+    "B": "up",
+    "C": "in",
+    "D": "across"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put sth down to' = přičítat čemu."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "off",
+    "B": "down",
+    "C": "out",
+    "D": "away"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put out' = uhasit."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "off",
+    "B": "over",
+    "C": "away",
+    "D": "across"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put away' = uklidit."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "up",
+    "B": "out",
+    "C": "on",
+    "D": "across"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put across' = srozumitelně podat."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "through",
+    "B": "over",
+    "C": "across",
+    "D": "up"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put through to' = spojit (telefonicky)."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "on",
+    "B": "up",
+    "C": "off",
+    "D": "by"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put up' = postavit."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "forward",
+    "B": "along",
+    "C": "through",
+    "D": "over"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put forward' = předložit návrh."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "up",
+    "B": "on",
+    "C": "over",
+    "D": "in"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put on weight' = přibrat."
+   }
+  }
+ ]
+}

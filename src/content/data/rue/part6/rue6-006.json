@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-006",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Phones at school",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Since our local secondary school began locking pupils' phones away at the start of the day, the change in the playground has been obvious to anyone walking past. Teenagers who used to stand in silent rows are playing football and, one teacher told me with delight, quarrelling face to face. I do not believe the claims that examination results will soar; the evidence for that is thin, and a bored child without a phone can look out of the window. But concentration was never the best argument. What matters is that for seven hours a day nobody can film you, and shy children in particular seem to breathe more easily. Parents grumbled at first that they could not reach their sons and daughters. They have since remembered that schools have offices, and that offices have telephones. I would only add that such a rule should be made by each school for itself. A law passed in the capital cannot know what a village school needs."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "A ban on phones in schools is popular with everybody except those whom it affects, which should make us suspicious. The children at whom it is aimed will spend their working lives with these devices in their pockets, and learning to leave them there is a skill like any other. It cannot be taught by taking the object away. I accept that lessons go better without constant interruptions, and studies in several countries have shown improved marks, above all among weaker pupils. Yet the same result can be achieved by teachers who are trusted to decide when a phone is useful. As for the parents, their anxiety should not be mocked: for a family with a sick child or a long bus journey, being able to make contact at once is no luxury. If there must be rules, let them at least be the same everywhere, so that a child who changes schools does not have to start again."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "The most convincing case for removing phones from schools is also the simplest one. Pupils learn more. Where bans have been introduced and properly enforced, results have risen, and they have risen most among those who were struggling. This alone would justify a national law, and I cannot see why a child's chances should depend on whether the local head teacher has the courage to face angry families. Those families, incidentally, have little to complain about: we all grew up without being able to ring home between lessons, and an urgent message can still be passed on. I am less persuaded by the romantic picture of playgrounds full of conversation. Children who are cruel to each other do not need a camera for it, and loneliness existed long before the internet. Self-control, finally, is an excellent thing, but we do not teach children to resist sweets by placing a bowl of them on every desk."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I taught for thirty years and was in favour of a ban until my own school introduced one. The first weeks were peaceful. Then the second phones appeared, the old ones being handed in at the door while the new ones stayed in the sock, and I found myself searching bags instead of explaining fractions. Test results, as far as I could tell, did not move at all. What did improve, I admit, was break time: it was louder and friendlier, and several pupils told me privately that they were relieved. My conclusion is that rules help only where pupils have had a hand in making them. That is why a single regulation for the whole country would be a mistake. It is also why I would rather spend an hour a week discussing with fourteen-year-olds how to manage their own attention. They will need to do so for the rest of their lives, and nobody will be standing at the door with a box."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares B's opinion about the effect of phone bans on pupils' marks?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B says that studies 'have shown improved marks'; C says 'results have risen'. A finds the evidence 'thin', and D saw no change.",
+        "cs": "B i C píšou, že se výsledky zlepšily. A považuje důkazy za slabé ('thin') a D žádnou změnu neviděl(a)."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer has a different view from D on whether a ban improves the way pupils treat one another?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "D found break time 'louder and friendlier'. C is 'less persuaded by the romantic picture of playgrounds full of conversation'. A agrees with D.",
+        "cs": "D: přestávky byly 'friendlier'. C tomu nevěří ('less persuaded'). A souhlasí s D."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with A about how seriously parents' wish to contact their children should be taken?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A says that parents soon remembered the school office. B says that 'their anxiety should not be mocked'. C agrees with A.",
+        "cs": "A obavy rodičů odbývá, B je bere vážně ('should not be mocked'). C souhlasí s A."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares B's belief that schools should help pupils learn to control their own use of phones?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D would 'rather spend an hour a week discussing' with pupils 'how to manage their own attention'. C rejects the idea with the image of the sweets.",
+        "cs": "D chce žáky učit 'manage their own attention'. C tuto myšlenku odmítá (příklad se sladkostmi)."
+      }
+    }
+  ]
+}

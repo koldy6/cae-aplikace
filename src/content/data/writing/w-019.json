@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-019",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Encouraging people to read",
+  "topic": "reading and culture",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has taken part in a debate about how to encourage young people to read more. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which method is likely to have a more lasting effect, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can young people be encouraged to read more?\n\nOpinions expressed:\n'Let them choose the books themselves.'\n'Children read when they see their parents reading.'\n'Every village should have a library that is open in the evening.'",
+  "points": [
+    "free choice of books at school",
+    "example set by families",
+    "better libraries"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; zdůrazni slovo *lasting*: co vydrží i po škole.\n- Jazyk: develop a taste for, follow somebody's example, have access to, for pleasure."
+}

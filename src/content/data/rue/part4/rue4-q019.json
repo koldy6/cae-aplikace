@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q019",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "19. Verb patterns 2",
+ "topic": "verb patterns 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She managed to pass her driving test.",
+   "keyWord": "SUCCEEDED",
+   "before": "She",
+   "after": "her driving test.",
+   "parts": [
+    {
+     "accepted": [
+      "succeeded in"
+     ]
+    },
+    {
+     "accepted": [
+      "passing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "succeeded in passing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'succeed in + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I'm sorry, I hurt you by accident.",
+   "keyWord": "MEAN",
+   "before": "I'm sorry, I",
+   "after": "hurt you.",
+   "parts": [
+    {
+     "accepted": [
+      "did not mean",
+      "didn't mean"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not mean to",
+    "didn't mean to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'mean to do' = mít v úmyslu."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She isn't used to living alone.",
+   "keyWord": "ACCUSTOMED",
+   "before": "She",
+   "after": "living alone.",
+   "parts": [
+    {
+     "accepted": [
+      "is not accustomed",
+      "isn't accustomed"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not accustomed to",
+    "isn't accustomed to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be accustomed to + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "It was hard for us to find the hotel.",
+   "keyWord": "TROUBLE",
+   "before": "We",
+   "after": "the hotel.",
+   "parts": [
+    {
+     "accepted": [
+      "had trouble",
+      "had some trouble"
+     ]
+    },
+    {
+     "accepted": [
+      "finding"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had trouble finding",
+    "had some trouble finding"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'have trouble + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Don't forget to post the letter.",
+   "keyWord": "REMEMBER",
+   "before": "You",
+   "after": "the letter.",
+   "parts": [
+    {
+     "accepted": [
+      "must remember",
+      "should remember"
+     ]
+    },
+    {
+     "accepted": [
+      "to post"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must remember to post",
+    "should remember to post"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'remember to do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Do you mind if I open the window?",
+   "keyWord": "OBJECT",
+   "before": "Do you",
+   "after": "the window?",
+   "parts": [
+    {
+     "accepted": [
+      "object to"
+     ]
+    },
+    {
+     "accepted": [
+      "my opening",
+      "me opening"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "object to my opening",
+    "object to me opening"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'object to + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "He could never hurt anyone.",
+   "keyWord": "CAPABLE",
+   "before": "He isn't",
+   "after": "anyone.",
+   "parts": [
+    {
+     "accepted": [
+      "capable of"
+     ]
+    },
+    {
+     "accepted": [
+      "hurting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "capable of hurting"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'capable of + -ing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I don't really like cooking.",
+   "keyWord": "KEEN",
+   "before": "I'm",
+   "after": "cooking.",
+   "parts": [
+    {
+     "accepted": [
+      "not very keen",
+      "not keen",
+      "not really keen"
+     ]
+    },
+    {
+     "accepted": [
+      "on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not very keen on",
+    "not keen on",
+    "not really keen on"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'keen on + -ing'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I needed two hours to finish the test.",
+   "keyWord": "TOOK",
+   "before": "It",
+   "after": "to finish the test.",
+   "parts": [
+    {
+     "accepted": [
+      "took me"
+     ]
+    },
+    {
+     "accepted": [
+      "two hours"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took me two hours"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it takes sb time to do'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "It took us all day to clean the house.",
+   "keyWord": "SPENT",
+   "before": "We",
+   "after": "the house.",
+   "parts": [
+    {
+     "accepted": [
+      "spent all day"
+     ]
+    },
+    {
+     "accepted": [
+      "cleaning"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "spent all day cleaning"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'spend time + -ing'."
+   }
+  }
+ ]
+}

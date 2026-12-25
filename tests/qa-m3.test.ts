@@ -34,7 +34,7 @@ describe('QA M3: Listening content', () => {
     for (const s of all) {
       expect(s.label, s.id).toBe('ai-generated');
       for (const q of listeningQuestions(s)) {
-        expect(q.explanation.en.length, `${s.id} #${q.n}`).toBeGreaterThan(10);
+        expect(q.explanation.en?.length ?? 0, `${s.id} #${q.n}`).toBeGreaterThan(10);
         expect(q.explanation.cs.length, `${s.id} #${q.n}`).toBeGreaterThan(10);
       }
     }

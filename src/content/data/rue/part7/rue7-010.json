@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-010",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The clock in the market square",
+  "topic": "community project",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For twenty-six years the clock on our market hall showed ten past four. Visitors photographed it. Couples arranged to meet at ten past four, as a joke, and one of the pubs changed its name. I do not think it had crossed anybody's mind that it might be mended.\n\n[[1]]\n\nHer name was Ingrid, she was fourteen, and she had come to live with her aunt over the bakery. The council, to its credit, did not laugh. It wrote back that a repair had been considered in 2003 and would cost thirty thousand euros, and it thanked her for her interest.\n\n[[2]]\n\nThe first person she asked was my neighbour Joost, who had repaired church organs until his eyes let him down. He told her that he knew nothing about clocks. He also told her, and this was his mistake, that the principle could not be so very different.\n\n[[3]]\n\nWhat they found up there, under a thick layer of pigeon, was a machine in remarkably good health. It had been made in 1887 by people who expected it to last. One wheel was cracked, a cable had rusted through, and somebody had left a sandwich, or what had once been a sandwich, on the frame.\n\n[[4]]\n\nWord had got about by now. The baker sent up rolls. The man from the garage made the new cable and would not take any money for it, and a retired teacher of mathematics worked out how long the pendulum ought to be and was seen running across the square with a tape measure.\n\n[[5]]\n\nI was in the square on the morning when it was started again. There must have been two hundred of us, all looking up, and hardly anybody spoke. The hand trembled, and it moved to eleven minutes past four, and a sound went through the crowd that I had not heard there before.\n\n[[6]]\n\nThe pub has kept its name. Ingrid is studying engineering in Delft now, and Joost winds the clock on Sundays, a hundred and forty turns. It loses about a minute a week. He could correct that, he says, but he thinks that a town ought to have something to complain about.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "The wheel was the real problem. Nobody makes such things any longer, and a museum to which they wrote replied with regret. In the end the technical college in the next town cut one out of bronze as an examination piece, and the student who did it got the highest mark in his year."
+    },
+    {
+      "id": "B",
+      "text": "She did not regard this as an answer. A figure like that, she said, was what you got when you asked a firm. She wanted to know what it would cost if you asked the people who lived here."
+    },
+    {
+      "id": "C",
+      "text": "So it was that on a wet Saturday in November the two of them climbed the ladder inside the tower, she in front with a torch and he behind her, complaining, with a bag of tools that had not been opened for ten years."
+    },
+    {
+      "id": "D",
+      "text": "Digital clocks, it is true, are more accurate. The one at the railway station is corrected by radio signal every night, and I have never seen anyone look at it with affection."
+    },
+    {
+      "id": "E",
+      "text": "That took a newcomer. In the spring of 2016 the council received a letter, written by hand on squared paper, which asked politely what was wrong with the clock and whether anybody had looked."
+    },
+    {
+      "id": "F",
+      "text": "Then somebody laughed, and everyone began to talk at once, including people who, to my certain knowledge, had not exchanged a word since the argument about the car park. It was past noon before the square was empty."
+    },
+    {
+      "id": "G",
+      "text": "Even the council gave way. It could not pay, it explained, but it could lend a scaffold, and it would be glad to have its name on the plaque. Joost said something about the plaque that I shall not repeat."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'That took a newcomer' refers to the idea of mending the clock. 'Her name was Ingrid' after the gap identifies the writer of the letter.",
+        "cs": "'That' = myšlenka hodiny opravit. 'Her name' za mezerou představuje autorku dopisu."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She did not regard this as an answer' refers to the council's letter, and 'a figure like that' to thirty thousand euros. 'The first person she asked' follows.",
+        "cs": "'This' = odpověď radnice, 'a figure like that' = 30 000 eur. Pak začne oslovovat místní."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The two of them' are Ingrid and Joost. 'Up there' after the gap refers to the tower.",
+        "cs": "'The two of them' = Ingrid a Joost. 'Up there' za mezerou = ve věži."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'The wheel was the real problem' picks up the cracked wheel. The museum and the college explain why 'word had got about'.",
+        "cs": "'The wheel' navazuje na prasklé kolo. Dopisy a škola vysvětlují, že se zpráva rozšířila."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Even the council gave way' adds the last and least likely helper to the list of people who helped.",
+        "cs": "'Even the council' uzavírá výčet pomocníků: přidala se dokonce i radnice."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "F",
+      "type": "chronology",
+      "explanation": {
+        "en": "'Then somebody laughed' follows the sound that went through the silent crowd. D compares digital clocks, but no paragraph around a gap leads to it.",
+        "cs": "'Then somebody laughed' následuje po tichu v davu. D o digitálních hodinách je navíc."
+      }
+    }
+  ]
+}

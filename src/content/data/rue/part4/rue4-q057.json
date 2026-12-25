@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q057",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "57. Mixed transformations 8",
+ "topic": "mixed transformations 8",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "It's not easy to say which of the two hotels is better.",
+   "keyWord": "CHOOSE",
+   "before": "There's little",
+   "after": "the two hotels.",
+   "parts": [
+    {
+     "accepted": [
+      "to"
+     ]
+    },
+    {
+     "accepted": [
+      "choose between"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to choose between"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'little to choose between' = skoro žádný rozdíl."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I've used all the sugar.",
+   "keyWord": "LEFT",
+   "before": "There",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is no",
+      "isn't any",
+      "is not any"
+     ]
+    },
+    {
+     "accepted": [
+      "sugar left"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is no sugar left",
+    "isn't any sugar left",
+    "is not any sugar left"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'there is no ... left' = nezbylo."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I'd never lie to you.",
+   "keyWord": "DREAM",
+   "before": "I",
+   "after": "lying to you.",
+   "parts": [
+    {
+     "accepted": [
+      "would not",
+      "wouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "dream of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not dream of",
+    "wouldn't dream of"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'wouldn't dream of + -ing' = ani by mě nenapadlo."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He's trying hard to learn the names.",
+   "keyWord": "MAKING",
+   "before": "He",
+   "after": "to learn the names.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "making an effort",
+      "making every effort",
+      "making a real effort"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is making an effort",
+    "is making every effort",
+    "is making a real effort"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'make an effort to' = snažit se."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "My teacher finally got angry with me.",
+   "keyWord": "PATIENCE",
+   "before": "My teacher finally",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "lost"
+     ]
+    },
+    {
+     "accepted": [
+      "patience with",
+      "her patience with",
+      "his patience with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "lost patience with",
+    "lost her patience with",
+    "lost his patience with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'lose patience with' = ztratit trpělivost s."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Breakfast is part of the price.",
+   "keyWord": "INCLUDED",
+   "before": "Breakfast",
+   "after": "price.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "included in the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is included in the"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be included in' = být v ceně."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I don't know this area very well.",
+   "keyWord": "FAMILIAR",
+   "before": "I'm",
+   "after": "this area.",
+   "parts": [
+    {
+     "accepted": [
+      "not very",
+      "not really",
+      "not"
+     ]
+    },
+    {
+     "accepted": [
+      "familiar with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not very familiar with",
+    "not really familiar with",
+    "not familiar with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'familiar with' = obeznámený s."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The hotel was better than we had thought it would be.",
+   "keyWord": "EXPECTATIONS",
+   "before": "The hotel",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "exceeded",
+      "went beyond"
+     ]
+    },
+    {
+     "accepted": [
+      "our expectations",
+      "all our expectations"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "exceeded our expectations",
+    "exceeded all our expectations",
+    "went beyond our expectations",
+    "went beyond all our expectations"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'exceed expectations' = předčit očekávání."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She couldn't come because she was ill.",
+   "keyWord": "UNABLE",
+   "before": "She",
+   "after": "because she was ill.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "unable to come"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was unable to come"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be unable to' = nemoci."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "It looked as if nobody knew the answer.",
+   "keyWord": "SEEMED",
+   "before": "Nobody",
+   "after": "the answer.",
+   "parts": [
+    {
+     "accepted": [
+      "seemed to"
+     ]
+    },
+    {
+     "accepted": [
+      "know"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "seemed to know"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'seem to do' = zdát se."
+   }
+  }
+ ]
+}

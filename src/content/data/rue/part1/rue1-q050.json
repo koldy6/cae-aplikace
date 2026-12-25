@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q050",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "50. Discussion and argument",
+ "topic": "discussion and argument",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I see your [[1]], but I don't agree.\n\nThey [[2]] a heated argument about politics.\n\nLet's agree to [[3]].\n\nHe always has to have the last [[4]].\n\nShe [[5]] strong views on education.\n\nIt [[6]] without saying that safety comes first.\n\nThere's no [[7]] in arguing with him.\n\nTo a certain [[8]], I agree with you.\n\nAs a matter of [[9]], I've never met him.\n\nI [[10]] to differ.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "mark",
+    "B": "spot",
+    "C": "point",
+    "D": "reason"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'I see your point' = chápu, co myslíš."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "did",
+    "B": "took",
+    "C": "set",
+    "D": "had"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'have a heated argument' = prudce se pohádat."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "argue",
+    "B": "refuse",
+    "C": "differ",
+    "D": "oppose"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'agree to differ' = shodnout se na tom, že se neshodneme."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "sentence",
+    "B": "speech",
+    "C": "word",
+    "D": "voice"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have the last word' = mít poslední slovo."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "keeps",
+    "B": "holds",
+    "C": "owns",
+    "D": "carries"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'hold views' = zastávat názory."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "goes",
+    "B": "comes",
+    "C": "runs",
+    "D": "gets"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it goes without saying' = to se rozumí samo sebou."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "reason",
+    "B": "purpose",
+    "C": "cause",
+    "D": "point"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'there's no point in + -ing' = nemá smysl."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "extent",
+    "B": "amount",
+    "C": "size",
+    "D": "length"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'to a certain extent' = do jisté míry."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "truth",
+    "B": "fact",
+    "C": "event",
+    "D": "reality"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'as a matter of fact' = ve skutečnosti."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "ask",
+    "B": "pray",
+    "C": "demand",
+    "D": "beg"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'I beg to differ' = dovolím si nesouhlasit."
+   }
+  }
+ ]
+}

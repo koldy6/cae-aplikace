@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-047",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A book for a long journey",
+  "topic": "reading",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "review",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this announcement on a travel website.\n\nIn your review, you should give an idea of the story without revealing the ending, explain why the book is suitable for a long journey, and mention one weakness.\n\nWrite your review.",
+  "inputText": "What do you read on a long journey?\n\nWe are looking for reviews of books that make ten hours on a train feel like two.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod, který čtenáře vtáhne.\n- Hlavní část: náznak děje, vhodnost na cestu, jedna slabina; popis drž krátký, hodnocení musí převažovat.\n- Závěr: komu to doporučuješ a proč.\n- Styl: osobní a čtivý.\n- Jazyk: a real page-turner, be set in, be hard to put down, my only reservation is."
+}

@@ -1,0 +1,118 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q055",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "55. House and home",
+ "topic": "house and home",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The kitchen is in need [[1]] painting.\n\nWe [[2]] the roof repaired last week.\n\nThey moved [[3]] a bigger house.\n\nThe bedroom is [[4]] the first floor.\n\nThere used to [[5]] a shop on the corner.\n\nSomebody's [[6]] the door.\n\nThe table is made [[7]] oak.\n\nMy room is next [[8]] the bathroom.\n\nWho does this umbrella belong [[9]]?\n\nWe're having people [[10]] for dinner.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in need of' = potřebující."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "had",
+    "got"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'have sth done' = nechat si udělat."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "into",
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'move into' = nastěhovat se do."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'on the first floor' = v prvním patře."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "be"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'there used to be' = kdysi býval."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "at"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'at the door' = u dveří."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'made of' = vyrobený z (materiál patrný)."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'next to' = vedle."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "Předložka na konci otázky."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "over",
+    "round"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'have people round' = mít hosty."
+   }
+  }
+ ]
+}

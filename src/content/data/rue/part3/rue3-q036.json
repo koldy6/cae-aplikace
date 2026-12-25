@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q036",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "36. Law and order",
+ "topic": "law and order",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He pleaded his [[1]] in court.\n\nThe [[2]] lasted a year.\n\nShe was found [[3]] of theft.\n\n[[4]] should be punished.\n\nThe [[5]] was not strong enough.\n\nCarrying a knife is [[6]] in many places.\n\n[[7]] is a serious crime.\n\nHe was the only [[8]] to the crash.\n\nShe fought for [[9]] all her life.\n\nThe [[10]] was too hard.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "INNOCENT",
+   "answers": [
+    "innocence"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'innocent - innocence' = nevina."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "INVESTIGATE",
+   "answers": [
+    "investigation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'investigation' = vyšetřování."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "GUILT",
+   "answers": [
+    "guilty"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'guilt - guilty' = vinný."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "CRIME",
+   "answers": [
+    "Criminals"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'criminal' = zločinec."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "EVIDENT",
+   "answers": [
+    "evidence"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'evidence' = důkazy."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "LAW",
+   "answers": [
+    "unlawful"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unlawful' = nezákonný."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "THIEF",
+   "answers": [
+    "Theft"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'thief' = zloděj, 'theft' = krádež."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "WITNESS",
+   "answers": [
+    "eyewitness"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'eyewitness' = očitý svědek."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "JUST",
+   "answers": [
+    "justice"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'justice' = spravedlnost."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "PUNISH",
+   "answers": [
+    "punishment"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'punishment' = trest."
+   }
+  }
+ ]
+}

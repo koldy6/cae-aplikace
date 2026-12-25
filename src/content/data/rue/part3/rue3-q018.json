@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q018",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "18. Negative prefixes 2",
+ "topic": "negative prefixes 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The house was completely [[1]], like nothing I'd ever seen.\n\nHis handwriting is [[2]]; I can't read a word.\n\nIt's [[3]] to profit from other people's pain.\n\nHer reasons were completely [[4]].\n\nThe witness was [[5]] and kept changing her story.\n\nThere is a great deal of social [[6]] in the country.\n\nThe food was so bad that it was [[7]].\n\nShe has a strong [[8]] of spiders.\n\nHe was sent home for [[9]] the rules.\n\nWe apologise for any [[10]] caused.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "USUAL",
+   "answers": [
+    "unusual"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unusual' = neobvyklý."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "LEGIBLE",
+   "answers": [
+    "illegible"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'illegible' = nečitelný."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "MORAL",
+   "answers": [
+    "immoral"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'immoral' = nemorální."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "LOGIC",
+   "answers": [
+    "illogical"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'logical - illogical' = nelogický."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "RELY",
+   "answers": [
+    "unreliable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unreliable' = nespolehlivý."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "EQUAL",
+   "answers": [
+    "inequality"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'inequality' = nerovnost."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "EAT",
+   "answers": [
+    "uneatable",
+    "inedible"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'uneatable' = nejedlý (nedá se jíst)."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "LIKE",
+   "answers": [
+    "dislike"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'dislike of' = odpor k."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "OBEY",
+   "answers": [
+    "disobeying"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'disobey' = neuposlechnout."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "CONVENIENT",
+   "answers": [
+    "inconvenience"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'inconvenience' = nepříjemnost, obtíž."
+   }
+  }
+ ]
+}

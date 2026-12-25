@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q016",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "16. Relative words 2",
+ "topic": "relative words 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "That's the hotel in [[1]] we stayed.\n\nThe people [[2]] live next door are very noisy.\n\nHe's the only one [[3]] understands me.\n\nTell me [[4]] you want for your birthday.\n\nThe girl to [[5]] he was talking is my cousin.\n\nThere are days [[6]] I don't feel like getting up.\n\nHe was late again, [[7]] made his boss angry.\n\n[[8]] you do, don't open that box!\n\nThe writer [[9]] books you love is coming to our town.\n\nIs there a shop [[10]] I can buy stamps?",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "which"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Po předložce 'which', ne 'that'."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "who",
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'who' = kteří."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "who",
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'the only one who' = jediný, kdo."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "what"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'what' = co."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "whom"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Po předložce 'whom'."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "when"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'days when' = dny, kdy."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "which"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'which' = což."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "Whatever"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'whatever' = ať děláš cokoli."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "whose"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'whose' = jehož."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "where"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'where' = kde."
+   }
+  }
+ ]
+}

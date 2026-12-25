@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q012",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "12. Health",
+ "topic": "health",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He is making a slow [[1]] after the operation.\n\nThe [[2]] lasted six weeks.\n\nFast food is generally [[3]].\n\nThe wound was extremely [[4]].\n\nDon't worry, the injection is completely [[5]]; you won't feel a thing.\n\nA good diet can prevent [[6]].\n\nI have an [[7]] to cats.\n\nThe doctor gave her a [[8]] for antibiotics.\n\nHe has lost a lot of [[9]].\n\nShe suffers from [[10]] and spends whole nights reading.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "RECOVER",
+   "answers": [
+    "recovery"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'recover - recovery' = zotavení."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "TREAT",
+   "answers": [
+    "treatment"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'treatment' = léčba."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "HEALTH",
+   "answers": [
+    "unhealthy"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unhealthy' = nezdravý."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "PAIN",
+   "answers": [
+    "painful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'painful' = bolestivý."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "PAIN",
+   "answers": [
+    "painless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'painless' = bezbolestný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "ILL",
+   "answers": [
+    "illness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'illness' = nemoc."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "ALLERGIC",
+   "answers": [
+    "allergy"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'allergic - allergy' = alergie."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "PRESCRIBE",
+   "answers": [
+    "prescription"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'prescribe - prescription' = recept."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "WEIGH",
+   "answers": [
+    "weight"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'weigh - weight' = váha."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "SLEEP",
+   "answers": [
+    "sleeplessness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'sleepless - sleeplessness' = nespavost."
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q069",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "69. Harder mix 2",
+ "topic": "harder mix 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "[[1]] that as it may, we still have to pay.\n\nThe house is [[2]] dire need of repair.\n\nHe can't even walk, [[3]] alone run.\n\nHe was [[4]] but forgotten by the time he died.\n\nWe'll go ahead with [[5]] without your help.\n\n[[6]] of the cost, we must act.\n\nThere's more to life [[7]] work.\n\n[[8]] from being angry, she was delighted.\n\nThe plan is good in [[9]] far as it saves money.\n\nHe left the room, never [[10]] return.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "Be"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be that as it may' = ať je to jakkoli."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in dire need of' = v naléhavé potřebě."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "let"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'let alone' = natož."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "all"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'all but' = téměř."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "or"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'with or without' = s ... nebo bez."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "Regardless"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'regardless of' = bez ohledu na."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'there's more to ... than' = je víc než jen."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "Far"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'far from + -ing' = vůbec ne, naopak."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "so"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'in so far as' = pokud, v tom smyslu."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'never to return' = aby se už nikdy nevrátil."
+   }
+  }
+ ]
+}

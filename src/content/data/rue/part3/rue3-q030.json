@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q030",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "30. Mixed forms 6",
+ "topic": "mixed forms 6",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The town has a [[1]] centre and two chemists.\n\nHe's in his late [[2]].\n\nThe [[3]] was sent to the manager.\n\nShe was [[4]] when she said goodbye.\n\nWe sell [[5]] toys from local wood.\n\nThe [[6]] of the school dates from 1602.\n\nHis words were [[7]] to me; I didn't understand a thing.\n\nShe looked at me [[8]], as if I were a thief.\n\nThey were [[9]] to find a solution.\n\nThe [[10]] of the newspaper has resigned.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "MEDICINE",
+   "answers": [
+    "medical"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'medical' = lékařský."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "ADOLESCENT",
+   "answers": [
+    "adolescence"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'adolescence' = dospívání."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "COMPLAIN",
+   "answers": [
+    "complaint"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'complain - complaint' = stížnost."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "TEAR",
+   "answers": [
+    "tearful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'tearful' = uplakaný."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "HAND",
+   "answers": [
+    "handmade"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'handmade' = ručně vyrobený."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "FOUND",
+   "answers": [
+    "foundation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'foundation' = založení."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "MEAN",
+   "answers": [
+    "meaningless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'meaningless' = bezvýznamný."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "SUSPECT",
+   "answers": [
+    "suspiciously"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'suspicious - suspiciously' = podezíravě."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "ABLE",
+   "answers": [
+    "unable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unable' = neschopný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "EDIT",
+   "answers": [
+    "editor"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'editor' = redaktor."
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q007",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "7. Fixed phrases 1",
+ "topic": "fixed phrases 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "In spite [[1]] the cold, they went swimming.\n\nMake sure you [[2]] the traffic into account.\n\n[[3]] far as I know, he still lives in Leeds.\n\nIt's [[4]] to you whether you accept.\n\nWe're looking forward [[5]] seeing you.\n\nShe can't tell one bird [[6]] another.\n\nOn the [[7]] hand it's cheap; on the other it's far away.\n\nHe did his [[8]] to help us.\n\nSooner [[9]] later, you'll have to tell her.\n\n[[10]] the time we arrived, the food had gone.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in spite of' = navzdory."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "take"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take into account' = vzít v úvahu."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "As"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'as far as I know' = pokud vím."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "up"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it's up to you' = je to na tobě."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'look forward to + -ing' = těšit se na."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "from"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'tell A from B' = rozeznat."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "one"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on the one hand' = na jedné straně."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "best"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'do your best' = snažit se."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "or"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'sooner or later' = dříve či později."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "By"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'by the time' = než, v době, kdy už."
+   }
+  }
+ ]
+}

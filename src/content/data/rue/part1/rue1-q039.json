@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q039",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "39. Choosing the exact word",
+ "topic": "choosing the exact word",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] clapped at the end of the play.\n\nCould I [[2]] your pen for a moment?\n\nBread prices [[3]] by ten per cent.\n\nPlease [[4]] me to call her.\n\nThe journey [[5]] six hours.\n\nThere's a great [[6]] of the lake from here.\n\nIt's a very [[7]] subject for her; don't mention it.\n\nThe meeting has been [[8]] until next Tuesday.\n\nI [[9]] that he is lying, because he can't look me in the eye.\n\nShe has a good [[10]] of humour.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "spectators",
+    "B": "audience",
+    "C": "viewers",
+    "D": "witnesses"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'audience' = diváci v divadle; 'spectators' na sportu."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "lend",
+    "B": "loan",
+    "C": "owe",
+    "D": "borrow"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'borrow' = půjčit si; 'lend' = půjčit komu."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "raised",
+    "B": "lifted",
+    "C": "rose",
+    "D": "aroused"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'rise' = stoupnout (bez předmětu); 'raise' = zvýšit co."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "remember",
+    "B": "memorise",
+    "C": "remind",
+    "D": "recall"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'remind sb to do' = připomenout."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "spent",
+    "B": "lasted",
+    "C": "delayed",
+    "D": "passed"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'last' = trvat."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "view",
+    "B": "sight",
+    "C": "scenery",
+    "D": "look"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'a view of' = výhled na."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "sensitive",
+    "B": "sensible",
+    "C": "sensational",
+    "D": "senseless"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'sensitive' = citlivý; 'sensible' = rozumný."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "preceded",
+    "B": "removed",
+    "C": "postponed",
+    "D": "cancelled"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'postpone until' = odložit na."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "doubt",
+    "B": "wonder",
+    "C": "ask",
+    "D": "suspect"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'suspect' = tušit; 'doubt' = pochybovat."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "sense",
+    "B": "feeling",
+    "C": "sensation",
+    "D": "emotion"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'sense of humour' = smysl pro humor."
+   }
+  }
+ ]
+}

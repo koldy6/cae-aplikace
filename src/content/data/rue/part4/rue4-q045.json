@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q045",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "45. Health",
+ "topic": "health",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'Drink more water,' the nurse said to him.",
+   "keyWord": "ADVISED",
+   "before": "The nurse",
+   "after": "more water.",
+   "parts": [
+    {
+     "accepted": [
+      "advised him"
+     ]
+    },
+    {
+     "accepted": [
+      "to drink"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "advised him to drink"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'advise sb to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I should eat fewer sweets.",
+   "keyWord": "CUT",
+   "before": "I should",
+   "after": "sweets.",
+   "parts": [
+    {
+     "accepted": [
+      "cut down"
+     ]
+    },
+    {
+     "accepted": [
+      "on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cut down on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'cut down on' = omezit."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I felt much worse yesterday.",
+   "keyWord": "NEARLY",
+   "before": "I don't feel",
+   "after": "did yesterday.",
+   "parts": [
+    {
+     "accepted": [
+      "nearly as"
+     ]
+    },
+    {
+     "accepted": [
+      "bad as I"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "nearly as bad as I"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not nearly as ... as'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You should stay in bed.",
+   "keyWord": "BETTER",
+   "before": "You",
+   "after": "in bed.",
+   "parts": [
+    {
+     "accepted": [
+      "had better",
+      "'d better"
+     ]
+    },
+    {
+     "accepted": [
+      "stay"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had better stay",
+    "'d better stay"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'had better' + infinitiv bez 'to'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He no longer drinks coffee.",
+   "keyWord": "GIVEN",
+   "before": "He",
+   "after": "coffee.",
+   "parts": [
+    {
+     "accepted": [
+      "has given"
+     ]
+    },
+    {
+     "accepted": [
+      "up drinking",
+      "up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has given up drinking",
+    "has given up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'give up' = přestat s."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "She's completely well after her illness.",
+   "keyWord": "RECOVERED",
+   "before": "She",
+   "after": "her illness.",
+   "parts": [
+    {
+     "accepted": [
+      "has fully",
+      "has completely",
+      "has"
+     ]
+    },
+    {
+     "accepted": [
+      "recovered from"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has fully recovered from",
+    "has completely recovered from",
+    "has recovered from"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'recover from' = zotavit se z."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She has had headaches for months.",
+   "keyWord": "SUFFERING",
+   "before": "She has",
+   "after": "headaches for months.",
+   "parts": [
+    {
+     "accepted": [
+      "been"
+     ]
+    },
+    {
+     "accepted": [
+      "suffering from"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "been suffering from"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'suffer from' = trpět čím."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The doctors removed his tooth.",
+   "keyWord": "OUT",
+   "before": "He had",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "his tooth"
+     ]
+    },
+    {
+     "accepted": [
+      "taken out"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "his tooth taken out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'have sth taken out'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'm not very fit at the moment.",
+   "keyWord": "SHAPE",
+   "before": "I'm",
+   "after": "at the moment.",
+   "parts": [
+    {
+     "accepted": [
+      "rather",
+      "a bit",
+      "really"
+     ]
+    },
+    {
+     "accepted": [
+      "out of shape"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "rather out of shape",
+    "a bit out of shape",
+    "really out of shape"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of shape' = bez kondice."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "A holiday would be beneficial for you.",
+   "keyWord": "GOOD",
+   "before": "A holiday would",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "do"
+     ]
+    },
+    {
+     "accepted": [
+      "you good",
+      "you a lot of good"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "do you good",
+    "do you a lot of good"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'do sb good' = prospět."
+   }
+  }
+ ]
+}

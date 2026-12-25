@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q032",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "32. Prepositions after adjectives",
+ "topic": "prepositions after adjectives",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I'm not very keen [[1]] horror films.\n\nHe is totally incapable [[2]] telling a lie.\n\nShe's [[3]] for her short stories.\n\nThe town is rich [[4]] history.\n\nThis area is prone [[5]] flooding.\n\nI'm fed up [[6]] your excuses.\n\nAre you familiar [[7]] this program?\n\nThe film is suitable [[8]] all ages.\n\nShe is very critical [[9]] the government.\n\nHe is addicted [[10]] video games.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "for",
+    "B": "on",
+    "C": "at",
+    "D": "of"
+   },
+   "answer": "B",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'keen on' = nadšený do."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "to",
+    "B": "for",
+    "C": "in",
+    "D": "of"
+   },
+   "answer": "D",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'incapable of + -ing' = neschopný."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "familiar",
+    "B": "favourite",
+    "C": "famous",
+    "D": "common"
+   },
+   "answer": "C",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'famous for' = proslulý čím."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "of",
+    "B": "with",
+    "C": "in",
+    "D": "by"
+   },
+   "answer": "C",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'rich in' = bohatý na."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "for",
+    "B": "to",
+    "C": "of",
+    "D": "with"
+   },
+   "answer": "B",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'prone to' = náchylný k."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "of",
+    "B": "with",
+    "C": "from",
+    "D": "by"
+   },
+   "answer": "B",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'fed up with' = otrávený z."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "of",
+    "B": "to",
+    "C": "about",
+    "D": "with"
+   },
+   "answer": "D",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'familiar with' = obeznámený s; 'familiar to sb' = komu známý."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "for",
+    "B": "to",
+    "C": "of",
+    "D": "with"
+   },
+   "answer": "A",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'suitable for' = vhodný pro."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "of",
+    "B": "on",
+    "C": "to",
+    "D": "against"
+   },
+   "answer": "A",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'critical of' = kritický k."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "on",
+    "B": "of",
+    "C": "to",
+    "D": "with"
+   },
+   "answer": "C",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'addicted to' = závislý na."
+   }
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q083",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "83. Mixed transformations 23",
+ "topic": "mixed transformations 23",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She and her sister have a strong friendship.",
+   "keyWord": "CLOSE",
+   "before": "She",
+   "after": "her sister.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is really",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "close to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very close to",
+    "is really close to",
+    "is close to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'close to' = blízký komu."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "The doctors made him well again.",
+   "keyWord": "CURED",
+   "before": "He",
+   "after": "the doctors.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "cured by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was cured by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Trpný rod + původce."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "By the time I got there, everyone had gone.",
+   "keyWord": "ARRIVED",
+   "before": "Everyone had gone",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "by the time",
+      "before",
+      "when"
+     ]
+    },
+    {
+     "accepted": [
+      "I arrived"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "by the time I arrived",
+    "before I arrived",
+    "when I arrived"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'by the time' = než."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Fewer people read newspapers now.",
+   "keyWord": "DECREASE",
+   "before": "There has been a",
+   "after": "the number of people reading newspapers.",
+   "parts": [
+    {
+     "accepted": [
+      "big",
+      "sharp",
+      "steady"
+     ]
+    },
+    {
+     "accepted": [
+      "decrease in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "big decrease in",
+    "sharp decrease in",
+    "steady decrease in"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a decrease in' = pokles čeho."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "The medicine didn't work.",
+   "keyWord": "EFFECT",
+   "before": "The medicine",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "no effect",
+      "no effect on me"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had no effect",
+    "had no effect on me"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have no effect' = nezabrat."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Nobody was listening to the speaker.",
+   "keyWord": "ATTENTION",
+   "before": "Nobody",
+   "after": "the speaker.",
+   "parts": [
+    {
+     "accepted": [
+      "was paying",
+      "paid"
+     ]
+    },
+    {
+     "accepted": [
+      "attention to",
+      "any attention to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was paying attention to",
+    "was paying any attention to",
+    "paid attention to",
+    "paid any attention to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'pay attention to' = dávat pozor na."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Someone has already booked this table.",
+   "keyWord": "RESERVED",
+   "before": "This table",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "has"
+     ]
+    },
+    {
+     "accepted": [
+      "already been reserved"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has already been reserved"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Předpřítomný trpný rod."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "'Why are you in tears?' he asked her.",
+   "keyWord": "CRYING",
+   "before": "He asked her",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "why"
+     ]
+    },
+    {
+     "accepted": [
+      "she was crying"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "why she was crying"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Nepřímá otázka: oznamovací slovosled."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "My feet are as big as yours.",
+   "keyWord": "SIZE",
+   "before": "My feet are",
+   "after": "yours.",
+   "parts": [
+    {
+     "accepted": [
+      "the same"
+     ]
+    },
+    {
+     "accepted": [
+      "size as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the same size as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the same size as' = stejně velký jako."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The rain didn't prevent us from playing.",
+   "keyWord": "STOP",
+   "before": "The rain",
+   "after": "playing.",
+   "parts": [
+    {
+     "accepted": [
+      "did not",
+      "didn't"
+     ]
+    },
+    {
+     "accepted": [
+      "stop us from",
+      "stop us"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not stop us from",
+    "did not stop us",
+    "didn't stop us from",
+    "didn't stop us"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'stop sb (from) + -ing'."
+   }
+  }
+ ]
+}

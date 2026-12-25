@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-007",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people talking about a teacher or trainer they once had",
+  "topic": "learning and influence",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "She taught me to drive, and I was forty-four. I'd failed with two instructors before her. Both of them used to grab the wheel. She put her hands under her legs and sat on them. The whole lesson! She said, I'm not going to save you, so you'd better look where you're going."
+        },
+        {
+          "speaker": "A",
+          "text": "I've never been so frightened, and I passed first time. What I took away from it wasn't really about cars. I've got two teenagers, and there are days when I have to sit on my hands."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "He was the coach of our swimming team, and he couldn't swim. It came out after two years. Somebody's little brother fell in, and he just stood there. We were so angry. We felt that we'd been made fools of."
+        },
+        {
+          "speaker": "B",
+          "text": "And then I thought, but we won everything. He'd read every book there was. He watched us as nobody had ever watched us. I run a kitchen now, and I employ people who know more than I do. It doesn't bother me at all."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "I had a piano teacher who fell asleep. I'm not joking. He was very old, and the room was warm. I was ten, and I soon worked out that if I played softly and without mistakes, he'd stay asleep, and I could play whatever I liked."
+        },
+        {
+          "speaker": "A",
+          "text": "So I played beautifully, out of pure laziness. I make my living at it now. When people ask me who my greatest teacher was, I say his name, and it isn't a joke. He gave me an hour a week in which nobody wanted anything from me. I try to find that hour still."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "Our history teacher gave me the lowest mark in the class for an essay I was proud of. At the bottom he'd written: this is what I think. What do you think? I was furious. I'd listened to him so carefully. I'd given him back every word."
+        },
+        {
+          "speaker": "B",
+          "text": "It took me about ten years to see what he meant. I work for a newspaper these days, and I've got a boss with very strong opinions. I argue with her about once a week. I don't always win, but I've never handed her own words back to her."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "She was teaching us first aid, at work, just one afternoon. Most of us were there for the sandwiches. She put a plastic doll on the table and said, this is somebody you love, and she's not breathing. And nobody laughed."
+        },
+        {
+          "speaker": "A",
+          "text": "I used it eight months later, on a platform, on a man I'd never seen before. I don't remember thinking. My hands did it. I wrote to her, and she wrote back that she'd been about to give up teaching. So I tell people things now. If somebody's helped me, I say so."
+        },
+        {
+          "speaker": "A",
+          "text": "You never know what they're about to give up."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What was unusual about each teacher or trainer?",
+    "type": "experience-event",
+    "options": {
+      "A": "He or she refused to help during lessons.",
+      "B": "He or she only taught the speaker for a few hours.",
+      "C": "He or she was younger than the students.",
+      "D": "He or she lacked a basic skill.",
+      "E": "He or she never gave any homework.",
+      "F": "He or she criticised a student for agreeing with him.",
+      "G": "He or she did not stay awake.",
+      "H": "He or she came from another country."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What did each speaker learn from the experience?",
+    "type": "gist",
+    "options": {
+      "A": "the need to express their own opinion",
+      "B": "the value of time without pressure",
+      "C": "the importance of being punctual",
+      "D": "the need to let others make their own mistakes",
+      "E": "not to judge people by their clothes",
+      "F": "the importance of thanking people",
+      "G": "that a leader need not be the best at everything",
+      "H": "that hard work is always rewarded"
+    }
+  },
+  "answers1": [
+    "A",
+    "D",
+    "G",
+    "F",
+    "B"
+  ],
+  "answers2": [
+    "D",
+    "G",
+    "B",
+    "A",
+    "F"
+  ],
+  "explanations1": [
+    {
+      "en": "The instructor sat on her hands: 'I'm not going to save you.'",
+      "cs": "Instruktorka si sedla na ruce a odmítla zasahovat."
+    },
+    {
+      "en": "The swimming coach 'couldn't swim'.",
+      "cs": "Trenér plavání neuměl plavat."
+    },
+    {
+      "en": "The piano teacher 'fell asleep'.",
+      "cs": "Učitel klavíru při hodinách usínal."
+    },
+    {
+      "en": "The pupil gave back 'every word' and got the lowest mark.",
+      "cs": "Žák zopakoval učitelovy názory a dostal nejhorší známku."
+    },
+    {
+      "en": "It was 'just one afternoon' of first aid.",
+      "cs": "Šlo o jediné odpoledne kurzu první pomoci."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "With two teenagers, 'there are days when I have to sit on my hands'.",
+      "cs": "U dospívajících dětí se musí držet a nechat je chybovat."
+    },
+    {
+      "en": "He employs people who 'know more than I do', and it does not bother him.",
+      "cs": "Šéf nemusí umět všechno nejlíp."
+    },
+    {
+      "en": "The teacher gave the speaker 'an hour a week in which nobody wanted anything from me'.",
+      "cs": "Cenná byla hodina, kdy po něm/ní nikdo nic nechtěl."
+    },
+    {
+      "en": "The speaker argues with the boss and has 'never handed her own words back to her'.",
+      "cs": "Naučil(a) se říkat vlastní názor."
+    },
+    {
+      "en": "'If somebody's helped me, I say so.'",
+      "cs": "Naučil(a) se lidem děkovat."
+    }
+  ]
+}

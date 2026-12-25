@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q075",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "75. A small museum",
+ "topic": "a small museum",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "It is run [[1]] by volunteers.\n\nThe [[2]] was a retired teacher.\n\nShe was a [[3]] collector of toys.\n\nSome of them are very [[4]].\n\nOthers are [[5]] but charming.\n\nThe rooms are [[6]] by date.\n\nThere are [[7]] in four languages.\n\nThe guides are extremely [[8]].\n\nThe museum depends on the [[9]] of visitors.\n\nIts future is, [[10]], uncertain.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "ENTIRE",
+   "answers": [
+    "entirely"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'entirely' = zcela."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "FOUND",
+   "answers": [
+    "founder"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'founder' = zakladatel."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "PASSION",
+   "answers": [
+    "passionate"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'passionate' = vášnivý."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "VALUE",
+   "answers": [
+    "valuable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'valuable' = cenný."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "WORTH",
+   "answers": [
+    "worthless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'worthless' = bezcenný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "ARRANGE",
+   "answers": [
+    "arranged"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'arrange' = uspořádat."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "EXPLAIN",
+   "answers": [
+    "explanations"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'explanation' = vysvětlení."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "HELP",
+   "answers": [
+    "helpful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'helpful' = ochotný."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "GENEROUS",
+   "answers": [
+    "generosity"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'generosity' = štědrost."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "SAD",
+   "answers": [
+    "sadly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'sadly' = bohužel."
+   }
+  }
+ ]
+}

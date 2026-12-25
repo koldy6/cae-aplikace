@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-029",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Volunteering and young people",
+  "topic": "volunteering",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has listened to a radio programme about young volunteers. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which reason for volunteering is more important, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "Why should young people do voluntary work?\n\nOpinions expressed:\n'I learned more there than in two years of evening classes.'\n'I had no idea how some people in my own street lived.'\n'It looks good in a job application, let us be honest.'",
+  "points": [
+    "new skills",
+    "understanding of other people",
+    "better chances of finding a job"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; můžeš přiznat praktické důvody a přesto dát přednost jinému.\n- Jazyk: give up one's free time, broaden one's horizons, make a difference, stand somebody in good stead."
+}

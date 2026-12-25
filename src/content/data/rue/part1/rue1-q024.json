@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q024",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "24. Phrasal verbs with set, hold and keep",
+ "topic": "phrasal verbs with set, hold and keep",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She set [[1]] her own business at twenty.\n\nThe bad weather set us [[2]] by a week.\n\nRain has set [[3]], so we'd better stay at home.\n\nHe set [[4]] to prove that they were wrong.\n\nSorry I'm late. I was held [[5]] at work.\n\nHold [[6]] a minute; I'll get a pen.\n\nHe was holding something [[7]]; I could see it in his eyes.\n\nKeep it [[8]]! You're doing great.\n\nThe sign says 'Keep [[9]] the grass'.\n\nShe kept [[10]] interrupting me.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "up",
+    "B": "off",
+    "C": "in",
+    "D": "down"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set up' = založit."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "off",
+    "B": "back",
+    "C": "out",
+    "D": "up"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set sb back' = zdržet."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "up",
+    "B": "off",
+    "C": "out",
+    "D": "in"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set in' = usadit se (o počasí)."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "in",
+    "B": "up",
+    "C": "down",
+    "D": "out"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set out to do' = dát si za cíl."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "off",
+    "B": "on",
+    "C": "up",
+    "D": "out"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'hold up' = zdržet."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "up",
+    "B": "off",
+    "C": "on",
+    "D": "out"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'hold on' = počkat."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "back",
+    "B": "up",
+    "C": "on",
+    "D": "over"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'hold back' = zatajovat."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "on",
+    "B": "up",
+    "C": "off",
+    "D": "over"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'keep it up' = jen tak dál."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "up",
+    "B": "on",
+    "C": "off",
+    "D": "down"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'keep off' = nevstupovat na."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "on",
+    "B": "up",
+    "C": "off",
+    "D": "out"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'keep on doing' = pořád něco dělat."
+   }
+  }
+ ]
+}

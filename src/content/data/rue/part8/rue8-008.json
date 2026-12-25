@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-008",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four small museums",
+  "topic": "reviews",
+  "difficulty": 3,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The Museum of Locks",
+      "text": "It occupies the ground floor of a former bank, and you have to pick a lock to get in; a member of staff will help you if there is a queue. What follows is a history of mistrust in four rooms, from wooden bolts to the electronic card that let you down in your last hotel. The labels are a delight, dry and short, and written by someone who has evidently been burgled. My one complaint is that almost everything of value is behind glass. In a museum about opening things this is a curious decision, and by the third room my fingers were itching. Children, who are given a box of old padlocks and left in peace, have by far the best of it. Go early. It is popular with school parties, and the rooms echo."
+    },
+    {
+      "id": "B",
+      "heading": "The House of Rain",
+      "text": "I had expected very little of a museum about the weather, and for the first ten minutes I got it: a film, a map, a row of buttons that did not light up. Then I went down a staircase into the dark. I shall not say what happens there, since the surprise is half of it, but I came out twenty minutes later with wet hair and had to sit down. It is the work of an artist, not a scientist, and visitors who want facts may feel that they have been cheated. There is a leaflet for them. The price is outrageous. I paid it a second time before I left, which tells you all that you need to know, and then I discovered that the ticket would have been valid all day if I had only asked."
+    },
+    {
+      "id": "C",
+      "heading": "The Sewing Room",
+      "text": "There are nine hundred sewing machines here, and their owner, Mr Petridis, would like to tell you about each of them. You cannot go round by yourself. I admit that my heart sank when I learned this, and it sank further when he locked the door. Two and a half hours later I had missed my train and did not care. He has the gift of making an object speak: this one paid for a daughter's studies, and that one crossed the sea in a pram. Nothing is labelled, and nothing is written down, and this troubles me, because he is eighty-one. When he goes, it will be a room full of old machines. The town has been offered the collection as a present and is said to be thinking about it."
+    },
+    {
+      "id": "D",
+      "heading": "The Paper Mill",
+      "text": "The mill stopped working in 1974 and was started again, by enthusiasts, in 2009, so that what you visit is less a museum than a factory with a cafe. The noise is tremendous. You put on an apron, plunge your arms into a tub of grey porridge and pull out, with luck, a sheet of paper, which is posted to you when it has dried. Mine arrived after a fortnight and has a thumbprint in the corner. The exhibition upstairs is frankly dull, and could be cut by half without anybody noticing. But the money from the workshops has already paid for a new roof, and next year the mill will produce all the paper for the region's schools. I can think of several famous museums which might usefully come here and take notes."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "criticises the museum for not allowing visitors to touch enough of the exhibits?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'Almost everything of value is behind glass', which is 'a curious decision' in a museum about opening things.",
+        "cs": "Kritik(čka) vytýká, že skoro vše je za sklem ('my fingers were itching')."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "spent more money than was necessary?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The reviewer paid twice and then found that the ticket 'would have been valid all day'.",
+        "cs": "Zaplatil(a) dvakrát, i když lístek platil celý den."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "is worried about what will happen to the museum in the future?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Nothing is written down, and Mr Petridis is eighty-one: 'When he goes, it will be a room full of old machines.'",
+        "cs": "Nic není zapsáno a majiteli je 81 let; bez něj sbírka ztratí smysl."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "suggests that larger institutions could learn from this one?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'Several famous museums might usefully come here and take notes.'",
+        "cs": "'Come here and take notes' = slavná muzea by se tu mohla učit."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "was not looking forward to an aspect of the visit but changed their mind?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'My heart sank' because of the compulsory tour, but later the reviewer 'had missed my train and did not care'.",
+        "cs": "Povinná prohlídka nejdřív odradila ('my heart sank'), nakonec nadchla. U B nejde o konkrétní část návštěvy, ale o celkově nízká očekávání."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "avoids giving details in order not to spoil the experience?",
+      "answer": "B",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "'I shall not say what happens there, since the surprise is half of it.'",
+        "cs": "Nechce prozradit překvapení."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "praises the style of the written information?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'The labels are a delight, dry and short.'",
+        "cs": "Popisky jsou 'a delight'. V C naopak žádné popisky nejsou."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "received something from the museum after the visit?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The sheet of paper 'arrived after a fortnight'.",
+        "cs": "List papíru přišel poštou po dvou týdnech."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "warns that some visitors may be disappointed by the lack of factual content?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'Visitors who want facts may feel that they have been cheated.'",
+        "cs": "Kdo chce fakta, může se cítit ošizený."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "thinks that one part of the museum is too long?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "The exhibition upstairs 'could be cut by half without anybody noticing'.",
+        "cs": "Výstava nahoře by mohla být poloviční."
+      }
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q022",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "22. Fixed phrases 3",
+ "topic": "fixed phrases 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I wasn't surprised that he failed.",
+   "keyWord": "SURPRISE",
+   "before": "It",
+   "after": "that he failed.",
+   "parts": [
+    {
+     "accepted": [
+      "came as",
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "no surprise to me",
+      "no surprise"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "came as no surprise to me",
+    "came as no surprise",
+    "was no surprise to me",
+    "was no surprise"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'come as no surprise'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "If you do that, you might lose your job.",
+   "keyWord": "RISK",
+   "before": "If you do that, you",
+   "after": "your job.",
+   "parts": [
+    {
+     "accepted": [
+      "run"
+     ]
+    },
+    {
+     "accepted": [
+      "the risk of losing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "run the risk of losing"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'run the risk of + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "There were a hundred people there, perhaps more.",
+   "keyWord": "LEAST",
+   "before": "There were",
+   "after": "people there.",
+   "parts": [
+    {
+     "accepted": [
+      "at"
+     ]
+    },
+    {
+     "accepted": [
+      "least a hundred",
+      "least one hundred"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "at least a hundred",
+    "at least one hundred"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at least' = nejméně."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "My sister and I are very different.",
+   "keyWord": "COMMON",
+   "before": "My sister and I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have nothing",
+      "have very little",
+      "have little"
+     ]
+    },
+    {
+     "accepted": [
+      "in common"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have nothing in common",
+    "have very little in common",
+    "have little in common"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have nothing in common'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I don't know where she lives.",
+   "keyWord": "IDEA",
+   "before": "I",
+   "after": "where she lives.",
+   "parts": [
+    {
+     "accepted": [
+      "have"
+     ]
+    },
+    {
+     "accepted": [
+      "no idea"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have no idea"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have no idea' = nemít tušení."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I'm not interested in politics.",
+   "keyWord": "INTEREST",
+   "before": "Politics is",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "of"
+     ]
+    },
+    {
+     "accepted": [
+      "no interest to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "of no interest to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be of no interest to' = nezajímat."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The nurse looked after my father.",
+   "keyWord": "CARE",
+   "before": "The nurse",
+   "after": "my father.",
+   "parts": [
+    {
+     "accepted": [
+      "took"
+     ]
+    },
+    {
+     "accepted": [
+      "good care of",
+      "care of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took good care of",
+    "took care of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take care of' = starat se o."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The concert will be held in the park.",
+   "keyWord": "PLACE",
+   "before": "The concert will",
+   "after": "the park.",
+   "parts": [
+    {
+     "accepted": [
+      "take"
+     ]
+    },
+    {
+     "accepted": [
+      "place in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "take place in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take place' = konat se."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Most people support the new plan.",
+   "keyWord": "FAVOUR",
+   "before": "Most people are",
+   "after": "the new plan.",
+   "parts": [
+    {
+     "accepted": [
+      "in"
+     ]
+    },
+    {
+     "accepted": [
+      "favour of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in favour of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in favour of' = pro."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He had to sell the car.",
+   "keyWord": "CHOICE",
+   "before": "He had",
+   "after": "sell the car.",
+   "parts": [
+    {
+     "accepted": [
+      "no choice"
+     ]
+    },
+    {
+     "accepted": [
+      "but to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no choice but to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have no choice but to'."
+   }
+  }
+ ]
+}

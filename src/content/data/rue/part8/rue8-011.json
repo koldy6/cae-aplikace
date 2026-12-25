@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-011",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning a language late",
+  "topic": "language learning",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Peter, 58: Finnish",
+      "text": "I fell in love with a language before I had understood a word of it. I heard it on a ferry, and it sounded like water going over stones. My friends asked what it was for. I found the question irritating, and still do; nobody asks what a trumpet is for. I have been learning for six years, on my own, from books, and I am told that I speak like a newspaper from the 1950s. I went to Helsinki at last in the spring. I had prepared a beautiful sentence for the taxi driver, and he answered in English. It happened eleven times that week. On the last day an old lady at a bus stop asked me something about the number fourteen, and I told her, and she thanked me and got on. I cried a little, to be honest."
+    },
+    {
+      "id": "B",
+      "heading": "Rosa, 64: German",
+      "text": "My grandson was born in Leipzig, and when he was two he looked at me and said something, quite a long thing, and I had no idea what it was. I joined a class on the Monday. I was the oldest by thirty years, and I had left school at fifteen, so I was terrified. I need not have been. The young ones were clever, but they had never heard of homework, and I did mine at the kitchen table every evening as if somebody were going to hit me. The grammar is a punishment. I say what I need to say, with the wrong endings, and I wave my arms. He corrects me now; he is five, and very strict. My advice is to learn from a child. They have time, and they never pretend to have understood."
+    },
+    {
+      "id": "C",
+      "heading": "Anders, 47: Arabic",
+      "text": "My firm paid for it, forty lessons, because of a contract that was never signed. By the time it fell through I had learned the alphabet, and I was annoyed at the idea of stopping there, as if one had bought a ticket and not got on the train. I should say that I am no good at it. I have reached the level at which one can admire how much there is that one does not know. But I play chess on Thursdays with a man from Aleppo who is learning Swedish, and between his mistakes and mine we get along splendidly. I had imagined that a new language would let me talk to more people. In fact it has mainly taught me to be quiet and listen, which according to my wife no course had managed before."
+    },
+    {
+      "id": "D",
+      "heading": "Mei, 52: Spanish",
+      "text": "I teach languages, so I had no excuse. I had been telling adults for twenty years that it was never too late, and one day a student asked me when I had last been a beginner. I signed up that week, under my maiden name, so that the teacher would not find out what I did. It was a shock. I had quite forgotten how stupid one feels, and how tired one is after an hour. I had been in the habit of speaking faster when a class was slow, and I sat there and hated a perfectly nice woman for doing the same. I have changed almost everything about my lessons since. My Spanish is coming along, thank you. She did find out in the end; I had corrected her handout without thinking."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "was motivated by failing to understand a member of the family?",
+      "answer": "B",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Rosa's grandson said something, 'and I had no idea what it was'.",
+        "cs": "Rosa nerozuměla vnukovi."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "dislikes being asked about the practical value of learning the language?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'My friends asked what it was for. I found the question irritating.'",
+        "cs": "Petera dráždí otázka, k čemu to je."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "kept their profession secret?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Mei signed up under her maiden name 'so that the teacher would not find out what I did'.",
+        "cs": "Mei se přihlásila pod dívčím jménem, aby se nevědělo, že je učitelka."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "continued although the original reason for learning no longer existed?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "The contract 'was never signed', but Anders was 'annoyed at the idea of stopping there'.",
+        "cs": "Smlouva padla, ale Anders pokračoval."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "was moved by an ordinary conversation?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "After speaking to the old lady at the bus stop, Peter 'cried a little'.",
+        "cs": "Petera dojal obyčejný rozhovor na zastávce."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "worked harder than younger classmates?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The young ones 'had never heard of homework', and Rosa did hers every evening.",
+        "cs": "Mladší úkoly nedělali, Rosa každý večer ano."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "has improved the way they do their job as a result?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Mei has 'changed almost everything about my lessons since'.",
+        "cs": "Mei díky zkušenosti změnila své vlastní hodiny."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "has gained a skill that is not strictly about language?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The course taught Anders 'to be quiet and listen'.",
+        "cs": "Anders se naučil mlčet a naslouchat."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "uses language that sounds old-fashioned?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Peter is told that he speaks 'like a newspaper from the 1950s'.",
+        "cs": "Peter mluví 'like a newspaper from the 1950s'."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "recommends practising with someone much younger?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'My advice is to learn from a child.'",
+        "cs": "Rosa radí učit se od dítěte."
+      }
+    }
+  ]
+}

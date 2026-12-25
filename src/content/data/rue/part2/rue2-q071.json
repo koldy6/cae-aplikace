@@ -1,0 +1,121 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q071",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "71. Harder mix 4",
+ "topic": "harder mix 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "[[1]] is his fame that he can't walk down the street.\n\n[[2]] did we realise what was about to happen.\n\n[[3]] after the meeting did I learn the truth.\n\n[[4]] had we left when it began to rain.\n\n[[5]] violent was the storm that dozens of trees fell.\n\n[[6]] have I been so happy.\n\n[[7]] did she apologise for it afterwards.\n\nNot a single word [[8]] he say all evening.\n\nIn no other country [[9]] this allowed.\n\nUnder the bed [[10]] a large black dog.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "Such"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'such is ... that' = tak velká je."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "Little"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'little did we realise' = vůbec jsme netušili."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "Only"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'only after' + inverze."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "Hardly",
+    "Scarcely",
+    "Barely"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'hardly ... when' = sotva ... když."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "So"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'so' + přídavné + inverze."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "Seldom",
+    "Rarely",
+    "Never"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "Inverze po záporném příslovci."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "Nor"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'nor' + inverze = ani."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "did"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'not a single' + inverze."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "is"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'in no other' + inverze."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "lay",
+    "was",
+    "sat"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "Inverze po určení místa."
+   }
+  }
+ ]
+}

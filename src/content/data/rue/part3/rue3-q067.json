@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q067",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "67. The power of music",
+ "topic": "the power of music",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Music has a strong [[1]] effect on us.\n\nIt can bring back [[2]] from years ago.\n\nSome doctors use it to treat [[3]].\n\nSlow music lowers our [[4]] rate.\n\nIt helps people to sleep more [[5]].\n\n[[6]] in a group teaches children to listen.\n\nLearning an instrument takes [[7]].\n\nRegular practice is [[8]] if you want to improve.\n\nIn the long run, it's a very [[9]] hobby.\n\nAbove all, it gives us [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "EMOTION",
+   "answers": [
+    "emotional"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'emotional' = citový."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "MEMORISE",
+   "answers": [
+    "memories"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'memory' = vzpomínka."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "DEPRESS",
+   "answers": [
+    "depression"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'depression' = deprese."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "BREATHE",
+   "answers": [
+    "breathing"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'breathing' = dýchání."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "PEACE",
+   "answers": [
+    "peacefully"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'peacefully' = klidně."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "PLAY",
+   "answers": [
+    "Playing"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "Podstatné jméno slovesné."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "PATIENT",
+   "answers": [
+    "patience"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'patience' = trpělivost."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "AVOID",
+   "answers": [
+    "unavoidable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unavoidable' = nevyhnutelný."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "REWARD",
+   "answers": [
+    "rewarding"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'rewarding' = přinášející uspokojení."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "PLEASE",
+   "answers": [
+    "pleasure"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'please - pleasure' = potěšení."
+   }
+  }
+ ]
+}

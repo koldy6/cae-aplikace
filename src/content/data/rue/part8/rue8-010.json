@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-010",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Night workers",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Baker",
+      "text": "My alarm goes off at a quarter to one, and people always say that I must be used to it by now. Nobody gets used to it. After nineteen years I still sit on the edge of the bed and ask myself what I have done. Then I open the door of the bakery, and the warmth comes out, and I forget. For three hours I am alone with the dough and the radio, and I would not share those hours with anyone. My daughter has a degree in economics and has asked to take over the business. I should be flattered, and I am, but I have told her to work somewhere with daylight for five years first. I have not been to the theatre since 2009. I fell asleep, and I am told that I snored."
+    },
+    {
+      "id": "B",
+      "heading": "Nurse",
+      "text": "The hospital at night is a different building. By day it belongs to the doctors; after midnight it belongs to us. There are fewer machines bleeping and fewer people in a hurry, and patients say things at three in the morning that they would never say at three in the afternoon. I have heard confessions, recipes and a proposal of marriage. I chose nights when my children were small, because it meant that somebody was always at home, and I stayed when that reason had disappeared. It cannot be good for me. I have read the studies, and I could recite them to you. What I object to is the word \"quiet\". Never say it on a ward. The moment that somebody remarks what a quiet night it is, every bell in the corridor goes off."
+    },
+    {
+      "id": "C",
+      "heading": "Taxi driver",
+      "text": "I did not choose the night. The day shifts go to those who have been with the firm longest, and I had been there a week. I was afraid at first, and I told my wife that I wasn't. Now I would say that I have met more kindness between midnight and five than in the whole of my previous career, which was in insurance. A drunk man once insisted on paying me twice, and came to the office the next day to make sure that I had kept it. What wears you out is not the passengers but the waiting. You sit outside the station for an hour with nothing to do but think. I have learned Italian in that car. I have not been to Italy, but if I ever do go I shall be able to discuss engines there with great confidence."
+    },
+    {
+      "id": "D",
+      "heading": "Street cleaner",
+      "text": "We go out at four, when the last party has gone home and the first bus has not yet left, and for an hour and a half the city is ours. I have seen a fox on the steps of the parliament. People do not look at us, on the whole; you put on an orange jacket and you vanish. That used to make me furious. These days I rather enjoy it, for you would not believe what is said in front of a man who is not there. We are paid badly, and I would like that to be printed. But I have never lain awake wondering whether my work was of any use. By seven the pavements are clean, and by eight they are dirty again, and there is something about that which my friends in offices find depressing, and which I find rather restful."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "has used the time at work to study something?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The taxi driver has 'learned Italian in that car'.",
+        "cs": "Taxikář se při čekání naučil italsky."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "has come to like being ignored?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Being invisible 'used to make me furious. These days I rather enjoy it.'",
+        "cs": "Neviditelnost dříve vadila, dnes ji má rád(a)."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "has never found it easy to get up for work?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'Nobody gets used to it. After nineteen years I still sit on the edge of the bed.'",
+        "cs": "Pekař(ka) si na vstávání nezvykl(a) ani po devatenácti letech."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "says that people are more open with them at night?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Patients 'say things at three in the morning that they would never say at three in the afternoon'.",
+        "cs": "Pacienti jsou v noci sdílnější."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "works at night because of a lack of experience with the company at the time?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Day shifts go to those who have been with the firm longest, and the driver 'had been there a week'.",
+        "cs": "Denní směny dostávají služebně starší; taxikář byl ve firmě týden."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "has no doubt about the usefulness of the job?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'I have never lain awake wondering whether my work was of any use.'",
+        "cs": "O užitečnosti své práce nikdy nepochyboval(a)."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "has advised a family member to gain other experience first?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The baker told the daughter 'to work somewhere with daylight for five years first'.",
+        "cs": "Dcera má nejdřív pět let pracovat někde za denního světla."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "originally chose to work at night for the sake of their family?",
+      "answer": "B",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "The nurse chose nights 'when my children were small, because somebody was always at home'.",
+        "cs": "Zdravotní sestra si noční vybrala kvůli malým dětem."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "hid their true feelings about the job at first?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'I was afraid at first, and I told my wife that I wasn't.'",
+        "cs": "Taxikář se bál, ale ženě to zapřel."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "mentions a superstition connected with the job?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Nobody should say 'quiet' on a ward, or every bell will ring.",
+        "cs": "Slovo 'quiet' se na oddělení nesmí vyslovit: pověra."
+      }
+    }
+  ]
+}

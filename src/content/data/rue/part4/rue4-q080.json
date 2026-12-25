@@ -1,0 +1,303 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q080",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "80. Nominalisation 3",
+ "topic": "nominalisation 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "You can use the pool if you stay at the hotel.",
+   "keyWord": "ACCESS",
+   "before": "Hotel guests",
+   "after": "the pool.",
+   "parts": [
+    {
+     "accepted": [
+      "have free",
+      "have full",
+      "have"
+     ]
+    },
+    {
+     "accepted": [
+      "access to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have free access to",
+    "have full access to",
+    "have access to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'have access to' = mít přístup k."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She became interested in stars as a child.",
+   "keyWord": "INTEREST",
+   "before": "She developed",
+   "after": "as a child.",
+   "parts": [
+    {
+     "accepted": [
+      "an"
+     ]
+    },
+    {
+     "accepted": [
+      "interest in stars"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "an interest in stars"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'an interest in' = zájem o."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Lots of people want to buy electric bikes.",
+   "keyWord": "DEMAND",
+   "before": "Electric bikes are",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "in",
+      "very much"
+     ]
+    },
+    {
+     "accepted": [
+      "great demand",
+      "high demand",
+      "in demand"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in great demand",
+    "in high demand",
+    "very much in demand"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'in demand' = žádaný."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Nobody knows how to solve this problem.",
+   "keyWord": "SOLUTION",
+   "before": "Nobody has",
+   "after": "this problem.",
+   "parts": [
+    {
+     "accepted": [
+      "found a",
+      "a"
+     ]
+    },
+    {
+     "accepted": [
+      "solution to",
+      "solution for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "found a solution to",
+    "found a solution for",
+    "a solution to",
+    "a solution for"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a solution to' = řešení čeho."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He took the car and didn't ask his mother.",
+   "keyWord": "PERMISSION",
+   "before": "He took the car without",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "his"
+     ]
+    },
+    {
+     "accepted": [
+      "mother's permission"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "his mother's permission"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'without sb's permission' = bez svolení."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You should try to be nicer to her.",
+   "keyWord": "EFFORT",
+   "before": "You should",
+   "after": "be nicer to her.",
+   "parts": [
+    {
+     "accepted": [
+      "make an",
+      "make more"
+     ]
+    },
+    {
+     "accepted": [
+      "effort to",
+      "of an effort to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "make an effort to",
+    "make an of an effort to",
+    "make more effort to",
+    "make more of an effort to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make an effort to'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You don't have to shout.",
+   "keyWord": "NEED",
+   "before": "There",
+   "after": "shout.",
+   "parts": [
+    {
+     "accepted": [
+      "is no",
+      "'s no"
+     ]
+    },
+    {
+     "accepted": [
+      "need to",
+      "need for you to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is no need to",
+    "is no need for you to",
+    "'s no need to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'there's no need to' = není třeba."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She said yes at once.",
+   "keyWord": "HESITATION",
+   "before": "She said yes",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "without"
+     ]
+    },
+    {
+     "accepted": [
+      "any hesitation",
+      "a moment's hesitation"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "without any hesitation",
+    "without a moment's hesitation"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'without hesitation' = bez váhání."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You can have either soup or salad.",
+   "keyWord": "CHOICE",
+   "before": "You have",
+   "after": "soup and salad.",
+   "parts": [
+    {
+     "accepted": [
+      "a"
+     ]
+    },
+    {
+     "accepted": [
+      "choice between"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a choice between"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a choice between A and B'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The concert was very successful.",
+   "keyWord": "SUCCESS",
+   "before": "The concert",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "a great success",
+      "a big success",
+      "a huge success"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was a great success",
+    "was a big success",
+    "was a huge success"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'be a success' = mít úspěch."
+   }
+  }
+ ]
+}

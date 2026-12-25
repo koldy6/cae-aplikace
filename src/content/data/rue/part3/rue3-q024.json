@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q024",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "24. Arts",
+ "topic": "arts",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] begins at eight.\n\nShe's a well-known [[2]].\n\nThe [[3]] is open until June.\n\nIt's a very [[4]] piece of music.\n\nHis paintings are [[5]]; no money could buy them.\n\nThe [[6]] of her first book made her famous.\n\nHis [[7]] talent was clear from an early age.\n\nThe [[8]] took hundreds of pictures of the model.\n\nThe play was a complete [[9]]; it closed after a week.\n\nThe story is [[10]] and makes you laugh.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "PERFORM",
+   "answers": [
+    "performance"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'performance' = představení."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "NOVEL",
+   "answers": [
+    "novelist"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'novelist' = romanopisec."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "EXHIBIT",
+   "answers": [
+    "exhibition"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'exhibition' = výstava."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "ORIGIN",
+   "answers": [
+    "original"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'original' = původní, originální."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "PRICE",
+   "answers": [
+    "priceless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'priceless' = nedocenitelný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "PUBLISH",
+   "answers": [
+    "publication"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'publication' = vydání."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "ARTIST",
+   "answers": [
+    "artistic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'artistic' = umělecký."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "PHOTO",
+   "answers": [
+    "photographer"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'photographer' = fotograf."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "FAIL",
+   "answers": [
+    "failure"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'failure' = neúspěch."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "AMUSE",
+   "answers": [
+    "amusing"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'amusing' = zábavný."
+   }
+  }
+ ]
+}

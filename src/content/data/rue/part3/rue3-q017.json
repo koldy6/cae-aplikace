@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q017",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "17. Adverbs 2",
+ "topic": "adverbs 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She was [[1]] exhausted.\n\nHe [[2]] opened the box, trying not to break anything.\n\nThe work was done [[3]], so it's full of mistakes.\n\n[[4]], he passed the test without studying.\n\nThe room was [[5]] decorated in soft colours.\n\n[[6]], after a long search, we found it.\n\nThe factory was [[7]] independent.\n\nShe smiled [[8]] at the good news.\n\nThey live [[9]] on his pension.\n\nHe [[10]] refused to answer.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "COMPLETE",
+   "answers": [
+    "completely"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'completely' = úplně."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "CARE",
+   "answers": [
+    "carefully"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'carefully' = opatrně."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "CARE",
+   "answers": [
+    "carelessly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'carelessly' = ledabyle."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "SURPRISE",
+   "answers": [
+    "Surprisingly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'surprisingly' = překvapivě."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "TASTE",
+   "answers": [
+    "tastefully"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'tastefully' = vkusně."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "EVENT",
+   "answers": [
+    "Eventually"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'eventually' = nakonec."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "FINANCE",
+   "answers": [
+    "financially"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'financially' = finančně."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "HAPPY",
+   "answers": [
+    "happily"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'y' se mění na 'i': 'happily'."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "COMFORT",
+   "answers": [
+    "comfortably"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'comfortably' = pohodlně."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "REPEAT",
+   "answers": [
+    "repeatedly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'repeated - repeatedly' = opakovaně."
+   }
+  }
+ ]
+}

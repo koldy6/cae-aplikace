@@ -1,0 +1,295 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q027",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "27. Modals and certainty",
+ "topic": "modals and certainty",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He probably won't come.",
+   "keyWord": "CHANCE",
+   "before": "There's not",
+   "after": "coming.",
+   "parts": [
+    {
+     "accepted": [
+      "much"
+     ]
+    },
+    {
+     "accepted": [
+      "chance of him",
+      "chance of his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "much chance of him",
+    "much chance of his"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'much chance of'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I'm sure she'll win.",
+   "keyWord": "DOUBT",
+   "before": "There",
+   "after": "she'll win.",
+   "parts": [
+    {
+     "accepted": [
+      "is no",
+      "'s no"
+     ]
+    },
+    {
+     "accepted": [
+      "doubt that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is no doubt that",
+    "'s no doubt that"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'there's no doubt that'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "They probably won't find it.",
+   "keyWord": "UNLIKELY",
+   "before": "They",
+   "after": "it.",
+   "parts": [
+    {
+     "accepted": [
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "unlikely to find"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are unlikely to find"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be unlikely to'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "It's quite possible that he'll be late.",
+   "keyWord": "WELL",
+   "before": "He",
+   "after": "late.",
+   "parts": [
+    {
+     "accepted": [
+      "may",
+      "might",
+      "could"
+     ]
+    },
+    {
+     "accepted": [
+      "well be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "may well be",
+    "might well be",
+    "could well be"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'may well' = dost možná."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I'm sure he will like it.",
+   "keyWord": "CERTAIN",
+   "before": "He",
+   "after": "it.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "certain to like"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is certain to like"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be certain to do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "There's no way he did it alone.",
+   "keyWord": "POSSIBLY",
+   "before": "He",
+   "after": "it alone.",
+   "parts": [
+    {
+     "accepted": [
+      "could not",
+      "couldn't",
+      "cannot",
+      "can't",
+      "can not"
+     ]
+    },
+    {
+     "accepted": [
+      "possibly have done"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "could not possibly have done",
+    "couldn't possibly have done",
+    "cannot possibly have done",
+    "can't possibly have done",
+    "can not possibly have done"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'can't possibly have done'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Perhaps she has already left.",
+   "keyWord": "MAY",
+   "before": "She",
+   "after": "left.",
+   "parts": [
+    {
+     "accepted": [
+      "may already",
+      "may have"
+     ]
+    },
+    {
+     "accepted": [
+      "have",
+      "already"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "may already have",
+    "may have already"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'may have done' = možná."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You should have been here at eight!",
+   "keyWord": "MEANT",
+   "before": "You",
+   "after": "here at eight.",
+   "parts": [
+    {
+     "accepted": [
+      "were"
+     ]
+    },
+    {
+     "accepted": [
+      "meant to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "were meant to be"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be meant to' = mít."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You can't park here.",
+   "keyWord": "PERMITTED",
+   "before": "You",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "are not",
+      "aren't"
+     ]
+    },
+    {
+     "accepted": [
+      "permitted to park"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are not permitted to park",
+    "aren't permitted to park"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be permitted to' = smět."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He refused to answer my question.",
+   "keyWord": "WOULD",
+   "before": "He",
+   "after": "my question.",
+   "parts": [
+    {
+     "accepted": [
+      "would not"
+     ]
+    },
+    {
+     "accepted": [
+      "answer"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not answer"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'would not' = odmítal."
+   }
+  }
+ ]
+}

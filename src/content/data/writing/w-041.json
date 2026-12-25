@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-041",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Work experience at a company",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "report",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou have just finished a month of work experience at an international company. The organisers have asked you to write a report.\n\nIn your report, you should describe what you did, evaluate how useful the experience was, and recommend improvements for future participants.\n\nWrite your report.",
+  "inputText": "Please include:\n- your main duties\n- what you learned and what you did not learn\n- advice for us and for the company",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel zprávy a odkud máš informace (This report is based on...).\n- Podnadpisy podle zadání: náplň práce, přínos, doporučení.\n- Závěr: doporučení, která vyplývají z popsaných problémů.\n- Styl: formální a neosobní, ale s konkrétními příklady.\n- Jazyk: be responsible for, gain an insight into, fall short of, It is recommended that."
+}

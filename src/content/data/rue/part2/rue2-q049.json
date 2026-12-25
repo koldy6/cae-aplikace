@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q049",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "49. Fixed phrases 3",
+ "topic": "fixed phrases 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He's old enough to look after [[1]].\n\n[[2]] second thoughts, I'll stay here.\n\nLet's keep [[3]] touch.\n\nHe broke it [[4]] purpose; it was no accident.\n\nFor [[5]] time being, I'm living with friends.\n\nLast but [[6]] least, I'd like to thank my wife.\n\n[[7]] late than never.\n\nIt's [[8]] of the question; you're not going.\n\nWould you [[9]] closing the door?\n\nI'm afraid [[10]] has been a mistake.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "himself"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'look after yourself' = postarat se o sebe."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "On"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on second thoughts' = když si to rozmyslím."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'keep in touch' = zůstat v kontaktu."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on purpose' = schválně."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "the"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'for the time being' = prozatím."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "not"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'last but not least' = v neposlední řadě."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "Better"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "Přísloví: lépe pozdě než nikdy."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "out"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of the question' = nepřichází v úvahu."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "mind"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'would you mind + -ing' = vadilo by ti."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "there"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'there has been' = došlo k."
+   }
+  }
+ ]
+}

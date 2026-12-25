@@ -1,0 +1,293 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q034",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "34. Comparisons 3",
+ "topic": "comparisons 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He isn't nearly as rich as his uncle.",
+   "keyWord": "CLOSE",
+   "before": "He",
+   "after": "as rich as his uncle.",
+   "parts": [
+    {
+     "accepted": [
+      "is not anywhere",
+      "isn't anywhere"
+     ]
+    },
+    {
+     "accepted": [
+      "close to being",
+      "close to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not anywhere close to being",
+    "is not anywhere close to",
+    "isn't anywhere close to being",
+    "isn't anywhere close to"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not anywhere close to' = zdaleka ne."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "No one in the class swims as well as Eva.",
+   "keyWord": "BETTER",
+   "before": "Eva swims",
+   "after": "in the class.",
+   "parts": [
+    {
+     "accepted": [
+      "better than"
+     ]
+    },
+    {
+     "accepted": [
+      "anyone else",
+      "anybody else"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "better than anyone else",
+    "better than anybody else"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'better than anyone else'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "There's not much difference in height between Tom and Ben, but Tom is taller.",
+   "keyWord": "SLIGHTLY",
+   "before": "Tom is",
+   "after": "Ben.",
+   "parts": [
+    {
+     "accepted": [
+      "slightly taller"
+     ]
+    },
+    {
+     "accepted": [
+      "than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "slightly taller than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'slightly taller' = o něco vyšší."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "There weren't as many people as last year.",
+   "keyWord": "FEWER",
+   "before": "There were",
+   "after": "last year.",
+   "parts": [
+    {
+     "accepted": [
+      "fewer people"
+     ]
+    },
+    {
+     "accepted": [
+      "than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "fewer people than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'fewer' + počitatelné."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I have fewer books than you.",
+   "keyWord": "MANY",
+   "before": "I don't have",
+   "after": "do.",
+   "parts": [
+    {
+     "accepted": [
+      "as many books",
+      "so many books"
+     ]
+    },
+    {
+     "accepted": [
+      "as you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as many books as you",
+    "so many books as you"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not as many ... as'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I didn't expect it to cost so much.",
+   "keyWord": "LESS",
+   "before": "I expected it",
+   "after": "it did.",
+   "parts": [
+    {
+     "accepted": [
+      "to cost"
+     ]
+    },
+    {
+     "accepted": [
+      "less than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to cost less than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'less than' = méně než."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "There's not much difference between the two plans.",
+   "keyWord": "SIMILAR",
+   "before": "The two plans",
+   "after": "other.",
+   "parts": [
+    {
+     "accepted": [
+      "are very similar",
+      "are quite similar"
+     ]
+    },
+    {
+     "accepted": [
+      "to each"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are very similar to each",
+    "are quite similar to each"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'similar to' = podobný."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Our garden is 90 square metres and yours is 30.",
+   "keyWord": "TIMES",
+   "before": "Our garden is",
+   "after": "yours.",
+   "parts": [
+    {
+     "accepted": [
+      "three times"
+     ]
+    },
+    {
+     "accepted": [
+      "as big as",
+      "the size of",
+      "as large as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "three times as big as",
+    "three times the size of",
+    "three times as large as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'three times as big as' = třikrát větší než."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You should do it as quickly as you can.",
+   "keyWord": "SOONER",
+   "before": "The",
+   "after": "better.",
+   "parts": [
+    {
+     "accepted": [
+      "sooner you"
+     ]
+    },
+    {
+     "accepted": [
+      "do it the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "sooner you do it the"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the sooner ... the better'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I've never taken such an easy test.",
+   "keyWord": "EASIEST",
+   "before": "It was",
+   "after": "ever taken.",
+   "parts": [
+    {
+     "accepted": [
+      "the easiest test"
+     ]
+    },
+    {
+     "accepted": [
+      "I've",
+      "I have",
+      "that I have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the easiest test I've",
+    "the easiest test I have",
+    "the easiest test that I have"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ + předpřítomný čas."
+   }
+  }
+ ]
+}

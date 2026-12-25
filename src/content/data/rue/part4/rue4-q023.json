@@ -1,0 +1,287 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q023",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "23. Linking 2",
+ "topic": "linking 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "My brother is good at sport but I'm not.",
+   "keyWord": "UNLIKE",
+   "before": "",
+   "after": "not good at sport.",
+   "parts": [
+    {
+     "accepted": [
+      "Unlike my"
+     ]
+    },
+    {
+     "accepted": [
+      "brother I'm",
+      "brother I am"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Unlike my brother I'm",
+    "Unlike my brother I am"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'unlike' = na rozdíl od."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "In spite of being tired, she went out.",
+   "keyWord": "ALTHOUGH",
+   "before": "She went out",
+   "after": "tired.",
+   "parts": [
+    {
+     "accepted": [
+      "although she"
+     ]
+    },
+    {
+     "accepted": [
+      "was",
+      "felt"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "although she was",
+    "although she felt"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'although' + věta."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He passed the exam and that made us very happy.",
+   "keyWord": "WHICH",
+   "before": "He passed the exam,",
+   "after": "very happy.",
+   "parts": [
+    {
+     "accepted": [
+      "which made"
+     ]
+    },
+    {
+     "accepted": [
+      "us"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "which made us"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'which' = což."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She took a book because she thought she might get bored.",
+   "keyWord": "CASE",
+   "before": "She took a book",
+   "after": "bored.",
+   "parts": [
+    {
+     "accepted": [
+      "in case"
+     ]
+    },
+    {
+     "accepted": [
+      "she got",
+      "she became"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in case she got",
+    "in case she became"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'in case' + minulý čas."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He didn't stop working before midnight.",
+   "keyWord": "UNTIL",
+   "before": "He",
+   "after": "midnight.",
+   "parts": [
+    {
+     "accepted": [
+      "went on",
+      "kept"
+     ]
+    },
+    {
+     "accepted": [
+      "working until",
+      "worked until"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "went on working until",
+    "kept working until"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'until' = až do."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He was the only one who didn't laugh.",
+   "keyWord": "APART",
+   "before": "Everybody laughed",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "apart from"
+     ]
+    },
+    {
+     "accepted": [
+      "him"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "apart from him"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'apart from' = kromě."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The flight was delayed because it was foggy.",
+   "keyWord": "OWING",
+   "before": "The flight was delayed",
+   "after": "fog.",
+   "parts": [
+    {
+     "accepted": [
+      "owing to"
+     ]
+    },
+    {
+     "accepted": [
+      "the",
+      "thick"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "owing to the",
+    "owing to thick"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'owing to' + podstatné jméno."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The box was so heavy that I couldn't lift it.",
+   "keyWord": "SUCH",
+   "before": "It was",
+   "after": "that I couldn't lift it.",
+   "parts": [
+    {
+     "accepted": [
+      "such a"
+     ]
+    },
+    {
+     "accepted": [
+      "heavy box"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "such a heavy box"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'such a' + přídavné + jméno."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She's too young to drive.",
+   "keyWord": "ENOUGH",
+   "before": "She",
+   "after": "to drive.",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "old enough"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not old enough",
+    "isn't old enough"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Přídavné jméno + 'enough'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "It was such a good book that I read it twice.",
+   "keyWord": "SO",
+   "before": "The book",
+   "after": "I read it twice.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "so good that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was so good that"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'so ... that' = tak, že."
+   }
+  }
+ ]
+}

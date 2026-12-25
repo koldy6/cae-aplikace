@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q044",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "44. Adjectives 6",
+ "topic": "adjectives 6",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The new law is very [[1]].\n\nHe's very [[2]] to his guests.\n\nThe film has a [[3]] ending.\n\nShe's [[4]] and believes that people are good.\n\nThe town has [[5]] links with Spain.\n\nIt's [[6]] but also sad.\n\nThis is a [[7]] idea.\n\nThey live a [[8]] life.\n\nThe land here is very [[9]].\n\nIt was a [[10]] attack on a much bigger enemy.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "RESTRICT",
+   "answers": [
+    "restrictive"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'restrictive' = omezující."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "ATTENTION",
+   "answers": [
+    "attentive"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'attentive' = pozorný."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "TRAGEDY",
+   "answers": [
+    "tragic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'tragedy - tragic' = tragický."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "IDEAL",
+   "answers": [
+    "idealistic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'idealistic' = idealistický."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "HISTORY",
+   "answers": [
+    "historical",
+    "historic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'historical' = historický."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "HUMOUR",
+   "answers": [
+    "humorous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "Vypadne 'u': 'humour - humorous'."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "REVOLUTION",
+   "answers": [
+    "revolutionary"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'revolutionary' = převratný."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "LUXURY",
+   "answers": [
+    "luxurious"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'luxurious' = přepychový."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "FERTILITY",
+   "answers": [
+    "fertile"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'fertility - fertile' = úrodný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "FEAR",
+   "answers": [
+    "fearless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'fearless' = nebojácný."
+   }
+  }
+ ]
+}

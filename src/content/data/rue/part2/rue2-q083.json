@@ -1,0 +1,119 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q083",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "83. Sleep",
+ "topic": "sleep",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Most adults need [[1]] seven and nine hours of sleep.\n\nWe spend [[2]] a third of our lives asleep.\n\n[[3]] much light keeps us awake.\n\nTry to go to bed [[4]] the same time every night.\n\nCoffee [[5]] be avoided after lunch.\n\nScreens make [[6]] harder to fall asleep.\n\nIt's better to get up [[7]] to lie there worrying.\n\nA lack of sleep can lead [[8]] illness.\n\n[[9]] who sleep badly often eat badly too.\n\nA short nap can [[10]] you good.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "between"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'between ... and' = mezi ... a."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "about",
+    "around",
+    "almost",
+    "nearly",
+    "over"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'about' = asi."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "Too"
+   ],
+   "type": "quantifier",
+   "explanation": {
+    "cs": "'too much' + nepočitatelné."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "at"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'at the same time' = ve stejnou dobu."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "should"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Doporučení v trpném rodě."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "it"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "Formální předmět 'it'."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'better ... than' = lepší než."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'lead to' = vést k."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "Those"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'those who' = ti, kdo."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "do"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'do sb good' = prospět."
+   }
+  }
+ ]
+}

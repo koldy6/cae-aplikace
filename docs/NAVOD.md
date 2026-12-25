@@ -20,11 +20,11 @@ Pokud stránka nejde otevřít, aplikace neběží – spusťte ji znovu jedním
 
 | Sekce | Obsah |
 |---|---|
-| Reading and Use of English | Part 1–8, 73 sad, 520 otázek |
-| Listening | Part 1–4, 20 sad, 150 otázek (čte hlas prohlížeče) |
-| Writing | 16 zadání (8 esejí, dopis, e-mail, 2× proposal, 2× report, 2× review) |
+| Reading and Use of English | Part 1–8, 449 sad, 4190 otázek. Part 1–4 mají každá asi 100 cvičení (z toho 88 rychlých po 10 větách), Part 5–8 mají 13, 12, 12 a 11 textů |
+| Listening | Part 1–4, 28 sad, 210 otázek (čte hlas prohlížeče) |
+| Writing | 50 zadání (22 esejí, 7 dopisů a e-mailů, 7× proposal, 7× report, 7× review) |
 | Učivo | 14 gramatických témat (pravidla, časté chyby, 56 otázek) a 14 balíčků slovíček (242 výrazů, kartičky oběma směry) |
-| Speaking | 10 sad, Part 1–4, nahrávání + odpočet |
+| Speaking | 15 sad, Part 1–4, nahrávání + odpočet |
 | Mini mock | Part 1–4 + volitelně Listening Part 1, s časovým limitem |
 
 Doporučený postup: **Domů → část zkoušky → sada → Zkontrolovat odpovědi → Zobrazit vysvětlení**. Po pár dnech se podívejte na **Slabá místa** (3 nejslabší typy otázek, od 10 odpovědí) a použijte **Opakování** (jen otázky, které jste měl naposledy špatně).

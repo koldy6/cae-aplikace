@@ -1,0 +1,307 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q066",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "66. Mixed transformations 17",
+ "topic": "mixed transformations 17",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "All the seats were taken when we came in.",
+   "keyWord": "SEAT",
+   "before": "There",
+   "after": "when we came in.",
+   "parts": [
+    {
+     "accepted": [
+      "was not",
+      "wasn't"
+     ]
+    },
+    {
+     "accepted": [
+      "a single seat left",
+      "a seat left",
+      "a free seat"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was not a single seat left",
+    "was not a seat left",
+    "was not a free seat",
+    "wasn't a single seat left",
+    "wasn't a seat left",
+    "wasn't a free seat"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'not a single' = ani jeden."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "You can't solve a problem like this with violence.",
+   "keyWord": "MEANS",
+   "before": "Violence is not",
+   "after": "a problem like this.",
+   "parts": [
+    {
+     "accepted": [
+      "a"
+     ]
+    },
+    {
+     "accepted": [
+      "means of solving"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a means of solving"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a means of + -ing' = prostředek k."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "We discussed the plan for hours.",
+   "keyWord": "DISCUSSION",
+   "before": "We",
+   "after": "the plan.",
+   "parts": [
+    {
+     "accepted": [
+      "had a long"
+     ]
+    },
+    {
+     "accepted": [
+      "discussion about"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had a long discussion about"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'have a discussion about' – ale sloveso 'discuss' je bez předložky."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He got dressed quickly.",
+   "keyWord": "CLOTHES",
+   "before": "He quickly",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "put"
+     ]
+    },
+    {
+     "accepted": [
+      "on his clothes",
+      "his clothes on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "put on his clothes",
+    "put his clothes on"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'put on' = obléct si."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "His joke made us all laugh.",
+   "keyWord": "LAUGHING",
+   "before": "We",
+   "after": "his joke.",
+   "parts": [
+    {
+     "accepted": [
+      "all started",
+      "all burst out",
+      "couldn't stop",
+      "could not stop"
+     ]
+    },
+    {
+     "accepted": [
+      "laughing at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "all started laughing at",
+    "all burst out laughing at",
+    "couldn't stop laughing at",
+    "could not stop laughing at"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'laugh at' = smát se čemu."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He isn't eighteen yet.",
+   "keyWord": "UNDER",
+   "before": "He",
+   "after": "eighteen.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "under the age of",
+      "still under"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is under the age of",
+    "is still under"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'under the age of' = mladší než."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "There is no information about where he is now.",
+   "keyWord": "KNOWS",
+   "before": "Nobody",
+   "after": "now.",
+   "parts": [
+    {
+     "accepted": [
+      "knows where"
+     ]
+    },
+    {
+     "accepted": [
+      "he is"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "knows where he is"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "Nepřímá otázka: oznamovací slovosled."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You've changed so much that I didn't know who you were.",
+   "keyWord": "RECOGNISE",
+   "before": "You've changed so much that I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "did not",
+      "didn't",
+      "could not",
+      "couldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "recognise you",
+      "recognise you at all"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not recognise you",
+    "did not recognise you at all",
+    "didn't recognise you",
+    "didn't recognise you at all",
+    "could not recognise you",
+    "could not recognise you at all",
+    "couldn't recognise you",
+    "couldn't recognise you at all"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'recognise' = poznat (povědomou osobu)."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "We're having a party because it's her birthday.",
+   "keyWord": "CELEBRATE",
+   "before": "We're having a party",
+   "after": "birthday.",
+   "parts": [
+    {
+     "accepted": [
+      "in order to",
+      "to"
+     ]
+    },
+    {
+     "accepted": [
+      "celebrate her"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in order to celebrate her",
+    "to celebrate her"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Infinitiv účelu."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You were driving too fast.",
+   "keyWord": "SPEED",
+   "before": "You were driving",
+   "after": "limit.",
+   "parts": [
+    {
+     "accepted": [
+      "above",
+      "over"
+     ]
+    },
+    {
+     "accepted": [
+      "the speed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "above the speed",
+    "over the speed"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'over the speed limit'."
+   }
+  }
+ ]
+}

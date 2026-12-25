@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q074",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "74. Wishes and regrets 3",
+ "topic": "wishes and regrets 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I would like you to be here.",
+   "keyWord": "WISH",
+   "before": "I",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "wish you",
+      "wish that"
+     ]
+    },
+    {
+     "accepted": [
+      "were",
+      "you were",
+      "could be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish you were",
+    "wish that you were",
+    "wish you could be"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + minulý čas."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I regret buying these shoes.",
+   "keyWord": "ONLY",
+   "before": "If",
+   "after": "these shoes!",
+   "parts": [
+    {
+     "accepted": [
+      "only I"
+     ]
+    },
+    {
+     "accepted": [
+      "had not bought",
+      "hadn't bought"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "only I had not bought",
+    "only I hadn't bought"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'if only' + předminulý čas."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I regret not going with them.",
+   "keyWord": "SHOULD",
+   "before": "I",
+   "after": "with them.",
+   "parts": [
+    {
+     "accepted": [
+      "should have"
+     ]
+    },
+    {
+     "accepted": [
+      "gone"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "should have gone"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'should have done' = měl jsem."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Why won't it stop raining?",
+   "keyWord": "WOULD",
+   "before": "I",
+   "after": "raining.",
+   "parts": [
+    {
+     "accepted": [
+      "wish it"
+     ]
+    },
+    {
+     "accepted": [
+      "would stop"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish it would stop"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + 'would'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I regret shouting at you.",
+   "keyWord": "SORRY",
+   "before": "I",
+   "after": "at you.",
+   "parts": [
+    {
+     "accepted": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "accepted": [
+      "sorry I shouted",
+      "sorry for shouting",
+      "sorry that I shouted"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "am sorry I shouted",
+    "am sorry for shouting",
+    "am sorry that I shouted",
+    "'m sorry I shouted",
+    "'m sorry for shouting",
+    "'m sorry that I shouted"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'sorry for + -ing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Please don't open the window.",
+   "keyWord": "RATHER",
+   "before": "I'd",
+   "after": "the window.",
+   "parts": [
+    {
+     "accepted": [
+      "rather you"
+     ]
+    },
+    {
+     "accepted": [
+      "did not open",
+      "didn't open"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "rather you did not open",
+    "rather you didn't open"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'would rather' + osoba + minulý čas."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I don't know the answer, unfortunately.",
+   "keyWord": "KNEW",
+   "before": "I",
+   "after": "the answer.",
+   "parts": [
+    {
+     "accepted": [
+      "wish"
+     ]
+    },
+    {
+     "accepted": [
+      "I knew",
+      "that I knew"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish I knew",
+    "wish that I knew"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + minulý čas."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "It's a pity I can't play the piano.",
+   "keyWord": "LEARNT",
+   "before": "I",
+   "after": "to play the piano.",
+   "parts": [
+    {
+     "accepted": [
+      "wish"
+     ]
+    },
+    {
+     "accepted": [
+      "I had learnt",
+      "that I had learnt"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish I had learnt",
+    "wish that I had learnt"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + předminulý čas."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He isn't the boss, but he behaves like one.",
+   "keyWord": "THOUGH",
+   "before": "He behaves",
+   "after": "the boss.",
+   "parts": [
+    {
+     "accepted": [
+      "as though"
+     ]
+    },
+    {
+     "accepted": [
+      "he were",
+      "he was"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as though he were",
+    "as though he was"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'as though' + minulý čas = jako by."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "What would happen if we missed the train?",
+   "keyWord": "SUPPOSE",
+   "before": "",
+   "after": "the train, what would happen?",
+   "parts": [
+    {
+     "accepted": [
+      "Suppose we"
+     ]
+    },
+    {
+     "accepted": [
+      "missed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Suppose we missed"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'suppose' + minulý čas = dejme tomu, že."
+   }
+  }
+ ]
+}

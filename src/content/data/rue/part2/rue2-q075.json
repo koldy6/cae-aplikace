@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q075",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "75. Phrasal verbs 5",
+ "topic": "phrasal verbs 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She turned [[1]] his offer of marriage.\n\nThe doctor told him to cut [[2]] sugar completely.\n\nIt all comes [[3]] to luck.\n\nWe put the delay [[4]] to bad weather.\n\nThe band split [[5]] after ten years.\n\nHe passed [[6]] peacefully in his sleep.\n\nPlease leave [[7]] the last question; it isn't important.\n\nYou'll just have to face up [[8]] the facts.\n\nShe talked me [[9]] buying the dress.\n\nThe noise died [[10]] after midnight.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'turn down' = odmítnout."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'cut out' = úplně vyřadit."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'come down to' = záležet nakonec na."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put down to' = přičítat."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'split up' = rozejít se."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "away"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'pass away' = zemřít."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'leave out' = vynechat."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "to"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'face up to' = postavit se čelem."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "into"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'talk into' = přemluvit."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "down",
+    "away"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'die down' = utichnout."
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-039",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A sports facility for the town",
+  "topic": "sport and health",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "proposal",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYour town council plans to build one new sports facility and has asked residents for their views.\n\nIn your proposal, you should recommend a type of facility, explain which groups of people would use it, and suggest how it could be paid for after it has been built.\n\nWrite your proposal.",
+  "inputText": "The council has a piece of land by the river and money to build either a swimming pool, a climbing hall or an outdoor gym. We are particularly interested in facilities that will be used all year round and by people of all ages.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel návrhu (The aim of this proposal is to...).\n- Podnadpisy podle zadání: doporučené zařízení, kdo ho využije, financování provozu.\n- Závěr s doporučením a hlavním přínosem.\n- Styl: formální.\n- Jazyk: cater for, regardless of age, cover the running costs, make full use of."
+}

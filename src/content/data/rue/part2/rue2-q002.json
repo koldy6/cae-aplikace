@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q002",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "2. Prepositions 1",
+ "topic": "prepositions 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I'm not used [[1]] driving on the left.\n\nShe was born [[2]] the early nineties.\n\nThe shop is open every day apart [[3]] Sunday.\n\nHe is very similar [[4]] his father.\n\nWe talked [[5]] hours about the old days.\n\nAccording [[6]] the forecast, it will snow.\n\nHe got married [[7]] a Spanish teacher.\n\nI'd like to thank you [[8]] coming.\n\nShe was dressed [[9]] black from head to foot.\n\nThey live [[10]] walking distance of the school.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'be used to + -ing' = být zvyklý."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in the nineties' = v devadesátých letech."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "from"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'apart from' = kromě."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'similar to' = podobný komu."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "for"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'for hours' = celé hodiny."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'according to' = podle."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'get married to' = vzít si koho."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "for"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'thank sb for' = poděkovat za."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'dressed in' = oblečený do."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "within"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'within walking distance' = v docházkové vzdálenosti."
+   }
+  }
+ ]
+}

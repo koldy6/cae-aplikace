@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q001",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "1. Conditionals 1",
+ "topic": "conditionals 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "If you don't leave now, you'll miss the train.",
+   "keyWord": "UNLESS",
+   "before": "You'll miss the train",
+   "after": "now.",
+   "parts": [
+    {
+     "accepted": [
+      "unless you"
+     ]
+    },
+    {
+     "accepted": [
+      "leave"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "unless you leave"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'unless' = pokud ne, sloveso je kladné."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I didn't call you because I didn't know your number.",
+   "keyWord": "HAD",
+   "before": "If",
+   "after": "your number, I would have called you.",
+   "parts": [
+    {
+     "accepted": [
+      "I had"
+     ]
+    },
+    {
+     "accepted": [
+      "known"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I had known"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál: 'if' + 'had' + příčestí."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You can stay here, but you must be quiet.",
+   "keyWord": "LONG",
+   "before": "You can stay here as",
+   "after": "quiet.",
+   "parts": [
+    {
+     "accepted": [
+      "long as"
+     ]
+    },
+    {
+     "accepted": [
+      "you are",
+      "you keep",
+      "you stay"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "long as you are",
+    "long as you keep",
+    "long as you stay"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'as long as' = pod podmínkou, že."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You can borrow my bike if you bring it back tonight.",
+   "keyWord": "PROVIDED",
+   "before": "You can borrow my bike",
+   "after": "it back tonight.",
+   "parts": [
+    {
+     "accepted": [
+      "provided you",
+      "provided that you"
+     ]
+    },
+    {
+     "accepted": [
+      "bring"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "provided you bring",
+    "provided that you bring"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'provided (that)' = pokud."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "My advice is to see a doctor.",
+   "keyWord": "WERE",
+   "before": "If I",
+   "after": "see a doctor.",
+   "parts": [
+    {
+     "accepted": [
+      "were you"
+     ]
+    },
+    {
+     "accepted": [
+      "I would",
+      "I'd"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "were you I would",
+    "were you I'd"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'if I were you, I would' = být tebou."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Take an umbrella because it might rain.",
+   "keyWord": "CASE",
+   "before": "Take an umbrella",
+   "after": "rains.",
+   "parts": [
+    {
+     "accepted": [
+      "in case"
+     ]
+    },
+    {
+     "accepted": [
+      "it"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in case it"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'in case' + přítomný čas = pro případ, že."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Without your help, I would have failed.",
+   "keyWord": "FOR",
+   "before": "But",
+   "after": "I would have failed.",
+   "parts": [
+    {
+     "accepted": [
+      "for your"
+     ]
+    },
+    {
+     "accepted": [
+      "help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "for your help"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'but for' = nebýt."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "If you don't hurry, we'll be late.",
+   "keyWord": "OTHERWISE",
+   "before": "You must hurry,",
+   "after": "late.",
+   "parts": [
+    {
+     "accepted": [
+      "otherwise we",
+      "otherwise we'll"
+     ]
+    },
+    {
+     "accepted": [
+      "will be",
+      "be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "otherwise we will be",
+    "otherwise we'll be"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'otherwise' = jinak."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I didn't know you were ill, so I didn't visit you.",
+   "keyWord": "KNOWN",
+   "before": "Had",
+   "after": "were ill, I would have visited you.",
+   "parts": [
+    {
+     "accepted": [
+      "I known"
+     ]
+    },
+    {
+     "accepted": [
+      "you",
+      "that you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I known you",
+    "I known that you"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Inverze místo 'if I had known'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He's tired today because he didn't sleep last night.",
+   "keyWord": "WOULD",
+   "before": "If he had slept last night, he",
+   "after": "today.",
+   "parts": [
+    {
+     "accepted": [
+      "would not",
+      "wouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "be tired"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not be tired"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Smíšená podmínka: minulá příčina, dnešní následek."
+   }
+  }
+ ]
+}

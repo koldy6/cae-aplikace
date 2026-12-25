@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q070",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "70. Harder mix 3",
+ "topic": "harder mix 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She was at her [[1]] when the pressure was greatest.\n\nHe may be rich, but he's [[2]] the happier for it.\n\n[[3]] the same, I'd like to check it again.\n\nThey're as different [[4]] chalk and cheese.\n\nI would no [[5]] lie to you than steal from you.\n\nHe's every [[6]] as talented as his father.\n\nThe situation went from bad to [[7]].\n\n[[8]] anything, the problem has got worse.\n\nShe had a smile [[9]] ear to ear.\n\n[[10]] the event of rain, the match will be cancelled.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "best"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'be at your best' = být ve vrcholné formě."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "none"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'none the happier' = o nic šťastnější."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "All"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'all the same' = přesto."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'as different as chalk and cheese' = úplně rozdílní."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "more"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'no more ... than' = o nic spíš ... než."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "bit"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'every bit as ... as' = zrovna tak."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "worse"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'go from bad to worse' = zhoršovat se čím dál víc."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "If"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'if anything' = pokud vůbec něco, tak."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "from"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'from ear to ear' = od ucha k uchu."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "In"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in the event of' = v případě."
+   }
+  }
+ ]
+}

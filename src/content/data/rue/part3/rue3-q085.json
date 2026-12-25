@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q085",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "85. Mixed forms 21",
+ "topic": "mixed forms 21",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] looks after the club's money.\n\nHer work is [[2]]; nobody does it better.\n\nI feel [[3]] about it.\n\nHe has a [[4]] right to buy the house.\n\nTheir [[5]] shocked us.\n\nYou have to be [[6]].\n\nThere's [[7]] evidence to charge him, so he's free.\n\nShe [[8]] married him.\n\nHe [[9]] took my coat.\n\nThe [[10]] in the book are lovely.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "TREASURE",
+   "answers": [
+    "treasurer"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'treasurer' = pokladník."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "OUT",
+   "answers": [
+    "outstanding"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'outstanding' = vynikající."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "GUILT",
+   "answers": [
+    "guilty"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'guilty' = provinilý."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "PREFER",
+   "answers": [
+    "preferential"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'preferential' = přednostní."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "HOSTILE",
+   "answers": [
+    "hostility"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'hostility' = nepřátelství."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "REAL",
+   "answers": [
+    "realistic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'realistic' = realistický."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "SUFFICIENT",
+   "answers": [
+    "insufficient"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'insufficient' = nedostatečný."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "SECRET",
+   "answers": [
+    "secretly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'secretly' = tajně."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "MISTAKE",
+   "answers": [
+    "mistakenly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'mistakenly' = omylem."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "ILLUSTRATE",
+   "answers": [
+    "illustrations"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'illustration' = ilustrace."
+   }
+  }
+ ]
+}

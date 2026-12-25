@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q053",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "53. Everyday conversation",
+ "topic": "everyday conversation",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "How [[1]] going for a pizza tonight?\n\n[[2]] is the weather like today?\n\nI'm sorry to keep [[3]] waiting.\n\n[[4]] don't we take a taxi?\n\n[[5]] mind, it doesn't matter.\n\nI don't feel [[6]] going out.\n\nIs it all right [[7]] I leave early?\n\nIt's nice [[8]] you to help me.\n\nMake [[9]] at home, Anna.\n\nWhat do you do [[10]] a living?",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "about"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'how about + -ing' = co kdybychom."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "What"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'what is ... like' = jaké je."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "you"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'keep sb waiting' = nechat čekat."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "Why"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'why don't we' = co kdybychom."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "Never"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'never mind' = nevadí."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "like"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'feel like + -ing' = mít chuť."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "if"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'is it all right if' = nevadí, když."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'nice of sb to' = milé od koho."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "yourself"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'make yourself at home' = buď jako doma."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'do for a living' = živit se čím."
+   }
+  }
+ ]
+}

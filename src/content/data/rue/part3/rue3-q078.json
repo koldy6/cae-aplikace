@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q078",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "78. Street art",
+ "topic": "street art",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "It was once seen as [[1]] damage.\n\nNow some [[2]] earn millions.\n\nWhole streets have become [[3]] attractions.\n\nThe works are often [[4]].\n\nTheir [[5]] isn't always clear.\n\nSome of them disappear [[6]].\n\nThe owners' [[7]] vary.\n\nA few are [[8]].\n\nOthers call it [[9]] and paint over it.\n\nIt has certainly made the city more [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "CRIME",
+   "answers": [
+    "criminal"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'criminal' = trestný."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "ART",
+   "answers": [
+    "artists"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'artist' = umělec."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "TOUR",
+   "answers": [
+    "tourist"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'tourist attraction' = turistická atrakce."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "HUMOUR",
+   "answers": [
+    "humorous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'humorous' = vtipný."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "MEAN",
+   "answers": [
+    "meaning"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'meaning' = význam."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "NIGHT",
+   "answers": [
+    "overnight"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'overnight' = přes noc."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "REACT",
+   "answers": [
+    "reactions"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'reaction' = reakce."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "DELIGHT",
+   "answers": [
+    "delighted"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'delighted' = nadšený."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "ACCEPT",
+   "answers": [
+    "unacceptable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unacceptable' = nepřijatelný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "COLOUR",
+   "answers": [
+    "colourful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'colourful' = barevný."
+   }
+  }
+ ]
+}

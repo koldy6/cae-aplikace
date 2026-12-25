@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q005",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "5. Family and friends",
+ "topic": "family and friends",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I've always [[1]] on well with my sister.\n\nThey [[2]] out over money and haven't spoken since.\n\nHe [[3]] after his grandfather in both looks and character.\n\nShe was [[4]] up in a small fishing village.\n\nWe've [[5]] touch with most of our school friends.\n\nThey finally [[6]] up after a week of silence.\n\nHe [[7]] me down badly when he didn't turn up.\n\nThey have a lot [[8]] common.\n\nShe [[9]] up to her older cousin.\n\nWe don't always see eye to [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "gone",
+    "B": "got",
+    "C": "come",
+    "D": "kept"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get on with' = vycházet s."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "dropped",
+    "B": "fell",
+    "C": "broke",
+    "D": "went"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fall out' = pohádat se."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "takes",
+    "B": "looks",
+    "C": "goes",
+    "D": "makes"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take after' = být po kom."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "brought",
+    "B": "grown",
+    "C": "raised",
+    "D": "taken"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'bring up' = vychovat; 'raise' je bez 'up'."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "missed",
+    "B": "dropped",
+    "C": "broken",
+    "D": "lost"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'lose touch with' = ztratit kontakt."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "did",
+    "B": "took",
+    "C": "made",
+    "D": "put"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'make up' = usmířit se."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "left",
+    "B": "let",
+    "C": "put",
+    "D": "set"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'let sb down' = zklamat."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "in",
+    "B": "at",
+    "C": "on",
+    "D": "with"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have in common' = mít společného."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "sees",
+    "B": "watches",
+    "C": "looks",
+    "D": "stares"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look up to' = vzhlížet k."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "face",
+    "B": "mind",
+    "C": "ear",
+    "D": "eye"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'see eye to eye' = shodnout se."
+   }
+  }
+ ]
+}

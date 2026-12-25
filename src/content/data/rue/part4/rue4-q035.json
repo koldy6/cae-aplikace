@@ -1,0 +1,276 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q035",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "35. Inversion 2",
+ "topic": "inversion 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He doesn't often make mistakes.",
+   "keyWord": "SELDOM",
+   "before": "",
+   "after": "mistakes.",
+   "parts": [
+    {
+     "accepted": [
+      "Seldom does"
+     ]
+    },
+    {
+     "accepted": [
+      "he make"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Seldom does he make"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'seldom' + inverze."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I understood the joke after she explained it.",
+   "keyWord": "ONLY",
+   "before": "",
+   "after": "explained it did I understand the joke.",
+   "parts": [
+    {
+     "accepted": [
+      "Only after"
+     ]
+    },
+    {
+     "accepted": [
+      "she had",
+      "she"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Only after she had",
+    "Only after she"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "Inverze až v hlavní větě."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You can't blame her for this at all.",
+   "keyWord": "WAY",
+   "before": "In",
+   "after": "blame her for this.",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "way can you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no way can you"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'in no way' + inverze."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "The passengers were never in danger.",
+   "keyWord": "TIME",
+   "before": "At",
+   "after": "in danger.",
+   "parts": [
+    {
+     "accepted": [
+      "no time"
+     ]
+    },
+    {
+     "accepted": [
+      "were the passengers"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no time were the passengers"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'at no time' + inverze."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He left because he was extremely angry.",
+   "keyWord": "SO",
+   "before": "",
+   "after": "that he left.",
+   "parts": [
+    {
+     "accepted": [
+      "So angry"
+     ]
+    },
+    {
+     "accepted": [
+      "was he"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "So angry was he"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'so' + přídavné + inverze."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He didn't thank me a single time.",
+   "keyWord": "ONCE",
+   "before": "Not",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "once did"
+     ]
+    },
+    {
+     "accepted": [
+      "he thank"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "once did he thank"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'not once' + inverze."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She was just coming in when they started to argue.",
+   "keyWord": "HAD",
+   "before": "Hardly",
+   "after": "when they started to argue.",
+   "parts": [
+    {
+     "accepted": [
+      "had she"
+     ]
+    },
+    {
+     "accepted": [
+      "arrived"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had she arrived"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'hardly had ... when'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You won't find better beaches anywhere.",
+   "keyWord": "NOWHERE",
+   "before": "",
+   "after": "better beaches.",
+   "parts": [
+    {
+     "accepted": [
+      "Nowhere will"
+     ]
+    },
+    {
+     "accepted": [
+      "you find"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Nowhere will you find"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'nowhere' + inverze."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'll never trust him in the future.",
+   "keyWord": "AGAIN",
+   "before": "Never",
+   "after": "him.",
+   "parts": [
+    {
+     "accepted": [
+      "again will"
+     ]
+    },
+    {
+     "accepted": [
+      "I trust"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "again will I trust"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'never again' + inverze."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I don't think you should go.",
+   "keyWord": "WERE",
+   "before": "",
+   "after": "your position, I wouldn't go.",
+   "parts": [
+    {
+     "accepted": [
+      "Were I"
+     ]
+    },
+    {
+     "accepted": [
+      "in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Were I in"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "Inverze místo 'if I were'."
+   }
+  }
+ ]
+}

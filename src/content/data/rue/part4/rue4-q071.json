@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q071",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "71. Passive 4",
+ "topic": "passive 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "They will post your ticket tomorrow.",
+   "keyWord": "SENT",
+   "before": "Your ticket",
+   "after": "tomorrow.",
+   "parts": [
+    {
+     "accepted": [
+      "will"
+     ]
+    },
+    {
+     "accepted": [
+      "be sent to you",
+      "be sent",
+      "be sent out"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will be sent to you",
+    "will be sent",
+    "will be sent out"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Budoucí trpný rod."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "A nurse showed us the new ward.",
+   "keyWord": "SHOWN",
+   "before": "We",
+   "after": "ward by a nurse.",
+   "parts": [
+    {
+     "accepted": [
+      "were"
+     ]
+    },
+    {
+     "accepted": [
+      "shown the new"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "were shown the new"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Osoba jako podmět trpného rodu."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The staff were very rude to me.",
+   "keyWord": "TREATED",
+   "before": "I",
+   "after": "the staff.",
+   "parts": [
+    {
+     "accepted": [
+      "was very badly",
+      "was badly"
+     ]
+    },
+    {
+     "accepted": [
+      "treated by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was very badly treated by",
+    "was badly treated by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be badly treated' = být s kým špatně zacházeno."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "They haven't found the missing dog yet.",
+   "keyWord": "STILL",
+   "before": "The missing dog",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "still has not",
+      "still hasn't"
+     ]
+    },
+    {
+     "accepted": [
+      "been found"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "still has not been found",
+    "still hasn't been found"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'still' stojí před záporem."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "They say this medicine helps people sleep.",
+   "keyWord": "MEANT",
+   "before": "This medicine",
+   "after": "people sleep.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "meant to help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is meant to help"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be meant to' = má (údajně)."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "There were eight plates on the table.",
+   "keyWord": "LAID",
+   "before": "The table",
+   "after": "eight people.",
+   "parts": [
+    {
+     "accepted": [
+      "was",
+      "had been"
+     ]
+    },
+    {
+     "accepted": [
+      "laid for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was laid for",
+    "had been laid for"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'lay the table' = prostřít."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "They say he stole the painting, but there's no proof.",
+   "keyWord": "ALLEGED",
+   "before": "He",
+   "after": "stolen the painting, but there's no proof.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "alleged to have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is alleged to have"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be alleged to have done' = údajně."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The storm made them turn back.",
+   "keyWord": "FORCED",
+   "before": "They",
+   "after": "back by the storm.",
+   "parts": [
+    {
+     "accepted": [
+      "were"
+     ]
+    },
+    {
+     "accepted": [
+      "forced to turn"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "were forced to turn"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be forced to do' = být nucen."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Nobody replied to my letter.",
+   "keyWord": "ANSWERED",
+   "before": "My letter",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "never answered",
+      "not answered"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was never answered",
+    "was not answered"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I think somebody is looking at us!",
+   "keyWord": "WATCHED",
+   "before": "I think",
+   "after": "!",
+   "parts": [
+    {
+     "accepted": [
+      "we are",
+      "we're"
+     ]
+    },
+    {
+     "accepted": [
+      "being watched"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "we are being watched",
+    "we're being watched"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Průběhový trpný rod."
+   }
+  }
+ ]
+}

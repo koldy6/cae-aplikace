@@ -1,0 +1,304 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q085",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "85. Everyday life",
+ "topic": "everyday life",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'll phone you tonight.",
+   "keyWord": "RING",
+   "before": "I'll",
+   "after": "tonight.",
+   "parts": [
+    {
+     "accepted": [
+      "give"
+     ]
+    },
+    {
+     "accepted": [
+      "you a ring"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "give you a ring"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'give sb a ring' = zavolat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I don't like having to clean the dishes.",
+   "keyWord": "WASHING",
+   "before": "I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "hate",
+      "dislike",
+      "do not like",
+      "don't like"
+     ]
+    },
+    {
+     "accepted": [
+      "washing the dishes",
+      "washing up the dishes",
+      "washing the dishes up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "hate washing the dishes",
+    "hate washing up the dishes",
+    "hate washing the dishes up",
+    "dislike washing the dishes",
+    "dislike washing up the dishes",
+    "dislike washing the dishes up",
+    "do not like washing the dishes",
+    "don't like washing the dishes"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Sloveso libosti + '-ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Don't be slow or we won't arrive on time.",
+   "keyWord": "LATE",
+   "before": "Hurry up or we",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "will",
+      "'ll"
+     ]
+    },
+    {
+     "accepted": [
+      "be late",
+      "arrive late",
+      "get there late"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will be late",
+    "will arrive late",
+    "will get there late",
+    "'ll be late",
+    "'ll arrive late",
+    "'ll get there late"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "Opak 'on time' = 'late'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Someone had turned off all the lights.",
+   "keyWord": "SWITCHED",
+   "before": "All the lights",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "been switched off"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had been switched off"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "Předminulý trpný rod."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I can't remember his name.",
+   "keyWord": "FORGOTTEN",
+   "before": "I",
+   "after": "name.",
+   "parts": [
+    {
+     "accepted": [
+      "have",
+      "'ve"
+     ]
+    },
+    {
+     "accepted": [
+      "forgotten his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have forgotten his",
+    "'ve forgotten his"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Předpřítomný čas = výsledek teď."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I've had enough of this weather.",
+   "keyWord": "FED",
+   "before": "I'm",
+   "after": "this weather.",
+   "parts": [
+    {
+     "accepted": [
+      "really",
+      "totally",
+      "absolutely",
+      "completely"
+     ]
+    },
+    {
+     "accepted": [
+      "fed up with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "really fed up with",
+    "totally fed up with",
+    "absolutely fed up with",
+    "completely fed up with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'fed up with' = mít dost čeho."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "This room is a mess, so clean it!",
+   "keyWord": "TIDY",
+   "before": "This room is a mess, so",
+   "after": "!",
+   "parts": [
+    {
+     "accepted": [
+      "please"
+     ]
+    },
+    {
+     "accepted": [
+      "tidy it up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "please tidy it up"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'tidy up' = uklidit."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The lift isn't working.",
+   "keyWord": "ORDER",
+   "before": "The lift",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "out of order"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is out of order"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of order' = mimo provoz."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Whose are these gloves?",
+   "keyWord": "BELONG",
+   "before": "Who",
+   "after": "to?",
+   "parts": [
+    {
+     "accepted": [
+      "do"
+     ]
+    },
+    {
+     "accepted": [
+      "these gloves belong"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "do these gloves belong"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'belong to' = patřit komu."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Mornings are difficult for him; he hates getting up.",
+   "keyWord": "FINDS",
+   "before": "He",
+   "after": "to get up in the morning.",
+   "parts": [
+    {
+     "accepted": [
+      "finds it"
+     ]
+    },
+    {
+     "accepted": [
+      "hard",
+      "difficult"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "finds it hard",
+    "finds it difficult"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'find it hard to do'."
+   }
+  }
+ ]
+}

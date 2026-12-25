@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q022",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "22. Education",
+ "topic": "education",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Her [[1]] was interrupted by the war.\n\n[[2]] at lectures is compulsory.\n\nHe failed because of a lack of [[3]].\n\nThe teacher's [[4]] made us love physics.\n\nYou can choose three [[5]] subjects.\n\nShe has a [[6]] knowledge of the subject, but no practice.\n\nThere's been a big [[7]] in your work.\n\nHe got the [[8]] vocabulary in the class.\n\n[[9]] is still common in poor countries where children don't go to school.\n\nI need some [[10]] about my studies.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "EDUCATE",
+   "answers": [
+    "education"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'education' = vzdělání."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "ATTEND",
+   "answers": [
+    "Attendance"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'attendance' = docházka."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "PREPARE",
+   "answers": [
+    "preparation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'preparation' = příprava."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "ENTHUSE",
+   "answers": [
+    "enthusiasm"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'enthusiasm' = nadšení."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "OPTION",
+   "answers": [
+    "optional"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'optional' = volitelný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "THEORY",
+   "answers": [
+    "theoretical"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'theoretical' = teoretický."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "IMPROVE",
+   "answers": [
+    "improvement"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'improvement' = zlepšení."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "WIDE",
+   "answers": [
+    "widest"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "Superlativ: 'the widest'."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "LITERATE",
+   "answers": [
+    "Illiteracy"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'illiteracy' = negramotnost."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "ADVISE",
+   "answers": [
+    "advice"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'advise' (sloveso) - 'advice' (podstatné jméno)."
+   }
+  }
+ ]
+}

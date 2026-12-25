@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-038",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Better meetings at work",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "proposal",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYour manager believes that the company spends too much time in meetings and has asked staff for proposals.\n\nIn your proposal, you should describe the main problems with meetings at present, suggest changes, and explain how the company would know whether the changes had worked.\n\nWrite your proposal.",
+  "inputText": "Message from the manager:\n\nLast month I spent sixty-one hours in meetings, and I cannot remember what most of them were about. I would be grateful for realistic proposals. Please do not suggest that we should have no meetings at all.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel návrhu (The aim of this proposal is to...).\n- Podnadpisy podle zadání: současné problémy, změny, jak změřit úspěch.\n- Závěr s doporučením a hlavním přínosem.\n- Styl: formální, věcný, diplomatický.\n- Jazyk: be time-consuming, stick to the agenda, It would be advisable to, on a trial basis."
+}

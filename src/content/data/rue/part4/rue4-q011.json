@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q011",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "11. Fixed phrases 1",
+ "topic": "fixed phrases 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She has decided to leave her job.",
+   "keyWord": "MIND",
+   "before": "She has",
+   "after": "to leave her job.",
+   "parts": [
+    {
+     "accepted": [
+      "made up"
+     ]
+    },
+    {
+     "accepted": [
+      "her mind"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made up her mind"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make up your mind' = rozhodnout se."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I haven't had any contact with Tom for years.",
+   "keyWord": "TOUCH",
+   "before": "I've",
+   "after": "Tom.",
+   "parts": [
+    {
+     "accepted": [
+      "lost touch",
+      "been out of touch"
+     ]
+    },
+    {
+     "accepted": [
+      "with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "lost touch with",
+    "been out of touch with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'lose touch with' = ztratit kontakt."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Could you watch my bag for a minute?",
+   "keyWord": "EYE",
+   "before": "Could you",
+   "after": "my bag for a minute?",
+   "parts": [
+    {
+     "accepted": [
+      "keep an"
+     ]
+    },
+    {
+     "accepted": [
+      "eye on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "keep an eye on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'keep an eye on' = dohlédnout na."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I met her by accident at the airport.",
+   "keyWord": "CHANCE",
+   "before": "I",
+   "after": "at the airport.",
+   "parts": [
+    {
+     "accepted": [
+      "met her"
+     ]
+    },
+    {
+     "accepted": [
+      "by chance"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "met her by chance"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by chance' = náhodou."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "His story is completely illogical.",
+   "keyWord": "SENSE",
+   "before": "His story",
+   "after": "all.",
+   "parts": [
+    {
+     "accepted": [
+      "does not make",
+      "doesn't make",
+      "makes no"
+     ]
+    },
+    {
+     "accepted": [
+      "sense at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "does not make sense at",
+    "doesn't make sense at",
+    "makes no sense at"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make sense' = dávat smysl."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "It's useless to complain.",
+   "keyWord": "POINT",
+   "before": "There",
+   "after": "complaining.",
+   "parts": [
+    {
+     "accepted": [
+      "is no",
+      "'s no"
+     ]
+    },
+    {
+     "accepted": [
+      "point in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is no point in",
+    "'s no point in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'there's no point in + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You shouldn't assume that he will help.",
+   "keyWord": "GRANTED",
+   "before": "You shouldn't",
+   "after": "that he will help.",
+   "parts": [
+    {
+     "accepted": [
+      "take it"
+     ]
+    },
+    {
+     "accepted": [
+      "for granted"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "take it for granted"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take it for granted that'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "They didn't consider the cost.",
+   "keyWord": "ACCOUNT",
+   "before": "They didn't",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "take the cost"
+     ]
+    },
+    {
+     "accepted": [
+      "into account"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "take the cost into account"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take into account' = vzít v úvahu."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Can you help me with these bags?",
+   "keyWord": "HAND",
+   "before": "Can you",
+   "after": "these bags?",
+   "parts": [
+    {
+     "accepted": [
+      "give me"
+     ]
+    },
+    {
+     "accepted": [
+      "a hand with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "give me a hand with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'give sb a hand with' = pomoct s."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "We should use the good weather to go out.",
+   "keyWord": "ADVANTAGE",
+   "before": "We should",
+   "after": "the good weather to go out.",
+   "parts": [
+    {
+     "accepted": [
+      "take"
+     ]
+    },
+    {
+     "accepted": [
+      "advantage of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "take advantage of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'take advantage of' = využít."
+   }
+  }
+ ]
+}

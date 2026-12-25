@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q018",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "18. Comparisons 2",
+ "topic": "comparisons 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Buses here are a lot cheaper than taxis.",
+   "keyWord": "MUCH",
+   "before": "Taxis here are",
+   "after": "buses.",
+   "parts": [
+    {
+     "accepted": [
+      "much more"
+     ]
+    },
+    {
+     "accepted": [
+      "expensive than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "much more expensive than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'much more ... than'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "This bag costs 20 euros and that one costs 40.",
+   "keyWord": "HALF",
+   "before": "This bag is",
+   "after": "that one.",
+   "parts": [
+    {
+     "accepted": [
+      "half as"
+     ]
+    },
+    {
+     "accepted": [
+      "expensive as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "half as expensive as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'half as ... as' = o polovinu."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I've never eaten a worse meal.",
+   "keyWord": "WORST",
+   "before": "It was",
+   "after": "ever eaten.",
+   "parts": [
+    {
+     "accepted": [
+      "the worst meal"
+     ]
+    },
+    {
+     "accepted": [
+      "I've",
+      "I have",
+      "that I have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the worst meal I've",
+    "the worst meal I have",
+    "the worst meal that I have"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ + předpřítomný čas."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He isn't as old as he looks.",
+   "keyWord": "THAN",
+   "before": "He",
+   "after": "is.",
+   "parts": [
+    {
+     "accepted": [
+      "looks older"
+     ]
+    },
+    {
+     "accepted": [
+      "than he"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "looks older than he"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'older than' = starší než."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I've never read such a long book.",
+   "keyWord": "LONGEST",
+   "before": "It's",
+   "after": "ever read.",
+   "parts": [
+    {
+     "accepted": [
+      "the longest book"
+     ]
+    },
+    {
+     "accepted": [
+      "I've",
+      "I have",
+      "that I have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the longest book I've",
+    "the longest book I have",
+    "the longest book that I have"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ + předpřítomný čas."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "If you wait, it'll be harder.",
+   "keyWord": "LONGER",
+   "before": "The",
+   "after": "harder it'll be.",
+   "parts": [
+    {
+     "accepted": [
+      "longer you wait"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "longer you wait the"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the longer ... the harder'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The second test was slightly easier than the first.",
+   "keyWord": "QUITE",
+   "before": "The second test wasn't",
+   "after": "as the first.",
+   "parts": [
+    {
+     "accepted": [
+      "quite as",
+      "quite so"
+     ]
+    },
+    {
+     "accepted": [
+      "hard",
+      "difficult"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "quite as hard",
+    "quite as difficult",
+    "quite so hard"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not quite as ... as' = ne tak docela."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "This coat is too small for me.",
+   "keyWord": "ENOUGH",
+   "before": "This coat",
+   "after": "for me.",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "big enough"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not big enough",
+    "isn't big enough"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'big enough' – 'enough' stojí za přídavným jménem."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The film wasn't as good as I expected.",
+   "keyWord": "SUCH",
+   "before": "It wasn't",
+   "after": "as I expected.",
+   "parts": [
+    {
+     "accepted": [
+      "such a"
+     ]
+    },
+    {
+     "accepted": [
+      "good film"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "such a good film"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'such a' + přídavné + podstatné jméno."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You and your sister are equally clever.",
+   "keyWord": "JUST",
+   "before": "You are",
+   "after": "your sister.",
+   "parts": [
+    {
+     "accepted": [
+      "just as"
+     ]
+    },
+    {
+     "accepted": [
+      "clever as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "just as clever as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'just as ... as' = stejně."
+   }
+  }
+ ]
+}

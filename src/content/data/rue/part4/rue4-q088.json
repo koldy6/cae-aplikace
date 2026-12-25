@@ -1,0 +1,298 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q088",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "88. Food and restaurants",
+ "topic": "food and restaurants",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "A friend told us to try this restaurant.",
+   "keyWord": "RECOMMENDED",
+   "before": "This restaurant",
+   "after": "a friend.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "recommended to us by",
+      "recommended by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was recommended to us by",
+    "was recommended by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'recommend sth to sb' (ne 'recommend sb sth')."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I didn't order this soup.",
+   "keyWord": "ASKED",
+   "before": "This isn't",
+   "after": "for.",
+   "parts": [
+    {
+     "accepted": [
+      "the soup"
+     ]
+    },
+    {
+     "accepted": [
+      "I asked",
+      "that I asked",
+      "which I asked"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the soup I asked",
+    "the soup that I asked",
+    "the soup which I asked"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'ask for' – předložka na konci vztažné věty."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The sauce has a strong taste of garlic.",
+   "keyWord": "TASTES",
+   "before": "The sauce",
+   "after": "garlic.",
+   "parts": [
+    {
+     "accepted": [
+      "tastes strongly",
+      "tastes very"
+     ]
+    },
+    {
+     "accepted": [
+      "of",
+      "strongly of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "tastes strongly of",
+    "tastes very strongly of"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'taste of' = chutnat po."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Could I have rice and not chips?",
+   "keyWord": "INSTEAD",
+   "before": "Could I have rice",
+   "after": "?",
+   "parts": [
+    {
+     "accepted": [
+      "instead of"
+     ]
+    },
+    {
+     "accepted": [
+      "chips",
+      "the chips"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "instead of chips",
+    "instead of the chips"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'instead of' = místo."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "There are too few chairs for everyone.",
+   "keyWord": "ENOUGH",
+   "before": "There",
+   "after": "for everyone.",
+   "parts": [
+    {
+     "accepted": [
+      "are not",
+      "aren't"
+     ]
+    },
+    {
+     "accepted": [
+      "enough chairs"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are not enough chairs",
+    "aren't enough chairs"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'enough' před podstatným jménem."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I couldn't eat a dessert after such a big meal.",
+   "keyWord": "FULL",
+   "before": "I",
+   "after": "eat a dessert.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "too full to",
+      "far too full to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was too full to",
+    "was far too full to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'too ... to' = příliš na to, aby."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The waiter brought our food after an hour.",
+   "keyWord": "SERVED",
+   "before": "We had to wait an hour",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "before we",
+      "until we"
+     ]
+    },
+    {
+     "accepted": [
+      "were served"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "before we were served",
+    "until we were served"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be served' = být obsloužen."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Nuts make her ill.",
+   "keyWord": "ALLERGIC",
+   "before": "She",
+   "after": "nuts.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "allergic to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very allergic to",
+    "is allergic to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'allergic to' = alergický na."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Let's divide the bill between us.",
+   "keyWord": "SPLIT",
+   "before": "I",
+   "after": "the bill.",
+   "parts": [
+    {
+     "accepted": [
+      "suggest"
+     ]
+    },
+    {
+     "accepted": [
+      "we split",
+      "that we split",
+      "splitting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "suggest we split",
+    "suggest that we split"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'suggest + -ing / that' = navrhnout."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "They use goat's milk to produce this cheese.",
+   "keyWord": "MADE",
+   "before": "This cheese",
+   "after": "goat's milk.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "made from",
+      "made out of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is made from",
+    "is made out of"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'made from' = vyrobený z (surovina se změnila)."
+   }
+  }
+ ]
+}

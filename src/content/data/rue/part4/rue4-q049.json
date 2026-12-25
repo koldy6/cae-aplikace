@@ -1,0 +1,289 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q049",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "49. Films, books and music",
+ "topic": "films, books and music",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "The idea for the film came from a novel.",
+   "keyWord": "BASED",
+   "before": "The film",
+   "after": "a novel.",
+   "parts": [
+    {
+     "accepted": [
+      "is",
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "based on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is based on",
+    "was based on"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be based on' = být založen na."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I've never heard a better song.",
+   "keyWord": "BEST",
+   "before": "It's",
+   "after": "ever heard.",
+   "parts": [
+    {
+     "accepted": [
+      "the best song"
+     ]
+    },
+    {
+     "accepted": [
+      "I've",
+      "I have",
+      "that I have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the best song I've",
+    "the best song I have",
+    "the best song that I have"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ + předpřítomný čas."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The film was so dull that I fell asleep.",
+   "keyWord": "BORED",
+   "before": "I",
+   "after": "I fell asleep.",
+   "parts": [
+    {
+     "accepted": [
+      "was so"
+     ]
+    },
+    {
+     "accepted": [
+      "bored that",
+      "bored by the film that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was so bored that"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'bored' = znuděný, 'boring' = nudný."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Who is the author of this book?",
+   "keyWord": "WRITTEN",
+   "before": "Who",
+   "after": "by?",
+   "parts": [
+    {
+     "accepted": [
+      "was this",
+      "is this"
+     ]
+    },
+    {
+     "accepted": [
+      "book written"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was this book written",
+    "is this book written"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Trpný rod v otázce."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I had to finish the book in one go.",
+   "keyWord": "PUT",
+   "before": "I couldn't",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "put the"
+     ]
+    },
+    {
+     "accepted": [
+      "book down"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "put the book down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put a book down' = odložit knihu."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "There are no tickets left for the concert.",
+   "keyWord": "SOLD",
+   "before": "The concert",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is completely",
+      "has completely",
+      "is already",
+      "has already"
+     ]
+    },
+    {
+     "accepted": [
+      "sold out"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is completely sold out",
+    "has completely sold out",
+    "is already sold out",
+    "has already sold out"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'sold out' = vyprodaný."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "When I hear this song, I think of my childhood.",
+   "keyWord": "REMINDS",
+   "before": "This song",
+   "after": "childhood.",
+   "parts": [
+    {
+     "accepted": [
+      "reminds me"
+     ]
+    },
+    {
+     "accepted": [
+      "of my"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "reminds me of my"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'remind sb of' = připomínat."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The events of the novel happen in Prague.",
+   "keyWord": "SET",
+   "before": "The novel",
+   "after": "Prague.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "set in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is set in"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be set in' = odehrávat se v."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The show was as good as we had expected.",
+   "keyWord": "LIVED",
+   "before": "The show",
+   "after": "our expectations.",
+   "parts": [
+    {
+     "accepted": [
+      "lived up"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "lived up to"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'live up to' = splnit."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The film is long and also boring.",
+   "keyWord": "NOT",
+   "before": "",
+   "after": "long, but it is also boring.",
+   "parts": [
+    {
+     "accepted": [
+      "Not only"
+     ]
+    },
+    {
+     "accepted": [
+      "is the film"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Not only is the film"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'not only' + inverze."
+   }
+  }
+ ]
+}

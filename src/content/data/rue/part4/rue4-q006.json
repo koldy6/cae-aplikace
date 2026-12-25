@@ -1,0 +1,299 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q006",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "6. Wishes and regrets 1",
+ "topic": "wishes and regrets 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'm sorry I didn't study harder.",
+   "keyWord": "WISH",
+   "before": "I",
+   "after": "harder.",
+   "parts": [
+    {
+     "accepted": [
+      "wish I",
+      "wish that I"
+     ]
+    },
+    {
+     "accepted": [
+      "had studied"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish I had studied",
+    "wish that I had studied"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + předminulý čas."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I'd love to have more time.",
+   "keyWord": "ONLY",
+   "before": "If",
+   "after": "more time!",
+   "parts": [
+    {
+     "accepted": [
+      "only I"
+     ]
+    },
+    {
+     "accepted": [
+      "had"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "only I had"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'if only' + minulý čas = kéž bych."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "It annoys me that you never listen.",
+   "keyWord": "WOULD",
+   "before": "I",
+   "after": "listen to me.",
+   "parts": [
+    {
+     "accepted": [
+      "wish"
+     ]
+    },
+    {
+     "accepted": [
+      "you would"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish you would"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish sb would' = stížnost na chování."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I wish I hadn't sold my car.",
+   "keyWord": "REGRET",
+   "before": "I",
+   "after": "my car.",
+   "parts": [
+    {
+     "accepted": [
+      "regret selling",
+      "regret having",
+      "regret that"
+     ]
+    },
+    {
+     "accepted": [
+      "sold",
+      "I sold"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "regret having sold",
+    "regret that I sold"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'regret + -ing' = litovat."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "It's a pity I can't speak French.",
+   "keyWord": "COULD",
+   "before": "I wish",
+   "after": "French.",
+   "parts": [
+    {
+     "accepted": [
+      "I could"
+     ]
+    },
+    {
+     "accepted": [
+      "speak"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I could speak"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "Přání o přítomnosti: 'could'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You should go to bed now.",
+   "keyWord": "TIME",
+   "before": "It's",
+   "after": "to bed.",
+   "parts": [
+    {
+     "accepted": [
+      "time you",
+      "time for"
+     ]
+    },
+    {
+     "accepted": [
+      "went",
+      "you to go"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "time you went",
+    "time for you to go"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'it's time' + minulý čas."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She's sorry that she lied to him.",
+   "keyWord": "HAD",
+   "before": "She wishes she",
+   "after": "to him.",
+   "parts": [
+    {
+     "accepted": [
+      "had not",
+      "hadn't"
+     ]
+    },
+    {
+     "accepted": [
+      "lied"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had not lied"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "Lítost nad minulostí."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I don't want you to smoke here.",
+   "keyWord": "RATHER",
+   "before": "I'd",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "rather you"
+     ]
+    },
+    {
+     "accepted": [
+      "did not smoke",
+      "didn't smoke"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "rather you did not smoke",
+    "rather you didn't smoke"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'would rather' + jiná osoba + minulý čas."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "'I'd love to live by the sea,' she thought.",
+   "keyWord": "WISHED",
+   "before": "She",
+   "after": "by the sea.",
+   "parts": [
+    {
+     "accepted": [
+      "wished she"
+     ]
+    },
+    {
+     "accepted": [
+      "lived",
+      "could live"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wished she lived",
+    "wished she could live"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + minulý čas."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I'm sorry you can't come.",
+   "keyWord": "PITY",
+   "before": "It's a",
+   "after": "come.",
+   "parts": [
+    {
+     "accepted": [
+      "pity you",
+      "pity that"
+     ]
+    },
+    {
+     "accepted": [
+      "can't",
+      "can not",
+      "cannot",
+      "you can't",
+      "you can not",
+      "you cannot"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "pity you can't",
+    "pity you can not",
+    "pity you cannot",
+    "pity that you can't",
+    "pity that you can not",
+    "pity that you cannot"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'it's a pity (that)' = je škoda."
+   }
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q064",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "64. The new boss",
+ "topic": "the new boss",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Her [[1]] was announced on Monday.\n\nShe has years of [[2]] experience.\n\nShe treats everybody with [[3]].\n\nShe wants to [[4]] the whole office.\n\nShe [[5]] asked us all for our ideas.\n\nSome of us feel a little [[6]] about the changes.\n\nThere will be more [[7]] in our working hours.\n\nWe'll have to work more [[8]].\n\nShe hates [[9]] people who arrive late.\n\nSo far, the [[10]] is good.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "APPOINT",
+   "answers": [
+    "appointment"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'appointment' = jmenování."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "MANAGE",
+   "answers": [
+    "managerial"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'managerial' = manažerský."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "FAIR",
+   "answers": [
+    "fairness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'fairness' = spravedlivost."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "MODERN",
+   "answers": [
+    "modernise",
+    "modernize"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'modernise' = modernizovat."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "POLITE",
+   "answers": [
+    "politely"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'politely' = zdvořile."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "EASE",
+   "answers": [
+    "uneasy"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'uneasy' = nesvůj."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "FLEXIBLE",
+   "answers": [
+    "flexibility"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'flexibility' = pružnost."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "CREATE",
+   "answers": [
+    "creatively"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'creatively' = tvořivě."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "PUNCTUAL",
+   "answers": [
+    "unpunctual"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unpunctual' = nedochvilný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "ATMOSPHERIC",
+   "answers": [
+    "atmosphere"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'atmosphere' = atmosféra."
+   }
+  }
+ ]
+}

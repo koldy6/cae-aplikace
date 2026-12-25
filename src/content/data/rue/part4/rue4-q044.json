@@ -1,0 +1,285 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q044",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "44. Studying",
+ "topic": "studying",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She was successful in all her exams.",
+   "keyWord": "PASS",
+   "before": "She",
+   "after": "all her exams.",
+   "parts": [
+    {
+     "accepted": [
+      "managed"
+     ]
+    },
+    {
+     "accepted": [
+      "to pass"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "managed to pass"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'manage to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "You have to know the poem without looking.",
+   "keyWord": "LEARN",
+   "before": "You have",
+   "after": "heart.",
+   "parts": [
+    {
+     "accepted": [
+      "to learn"
+     ]
+    },
+    {
+     "accepted": [
+      "the poem by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to learn the poem by"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'learn by heart' = naučit se nazpaměť."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He isn't very talented at languages.",
+   "keyWord": "GOOD",
+   "before": "He",
+   "after": "languages.",
+   "parts": [
+    {
+     "accepted": [
+      "is no",
+      "is not very",
+      "isn't very"
+     ]
+    },
+    {
+     "accepted": [
+      "good at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is no good at",
+    "is not very good at",
+    "isn't very good at"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'good at' = dobrý v."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "My German is rusty, so I need to practise it.",
+   "keyWord": "UP",
+   "before": "I need to",
+   "after": "German.",
+   "parts": [
+    {
+     "accepted": [
+      "brush"
+     ]
+    },
+    {
+     "accepted": [
+      "up my",
+      "up on my"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "brush up my",
+    "brush up on my"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'brush up (on)' = oprášit."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "You must give the teacher your essays by Friday.",
+   "keyWord": "HANDED",
+   "before": "Your essays must",
+   "after": "Friday.",
+   "parts": [
+    {
+     "accepted": [
+      "be"
+     ]
+    },
+    {
+     "accepted": [
+      "handed in by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "be handed in by"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'hand in' = odevzdat."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Our teacher forced us to read aloud.",
+   "keyWord": "MAKE",
+   "before": "Our teacher used",
+   "after": "aloud.",
+   "parts": [
+    {
+     "accepted": [
+      "to make"
+     ]
+    },
+    {
+     "accepted": [
+      "us read"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to make us read"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'make sb do' bez 'to'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "It's hard to think because of the noise.",
+   "keyWord": "CONCENTRATE",
+   "before": "I can't",
+   "after": "the noise.",
+   "parts": [
+    {
+     "accepted": [
+      "concentrate because",
+      "concentrate due"
+     ]
+    },
+    {
+     "accepted": [
+      "of",
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "concentrate because of",
+    "concentrate due to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'concentrate' = soustředit se."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She had an idea for a new timetable.",
+   "keyWord": "CAME",
+   "before": "She",
+   "after": "an idea for a new timetable.",
+   "parts": [
+    {
+     "accepted": [
+      "came up"
+     ]
+    },
+    {
+     "accepted": [
+      "with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "came up with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'come up with' = přijít s."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She began learning Greek in 2018.",
+   "keyWord": "LONG",
+   "before": "How",
+   "after": "been learning Greek?",
+   "parts": [
+    {
+     "accepted": [
+      "long has"
+     ]
+    },
+    {
+     "accepted": [
+      "she"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "long has she"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'how long' + předpřítomný čas."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You can't use a dictionary in the exam.",
+   "keyWord": "ALLOWED",
+   "before": "You",
+   "after": "a dictionary in the exam.",
+   "parts": [
+    {
+     "accepted": [
+      "are not allowed",
+      "aren't allowed"
+     ]
+    },
+    {
+     "accepted": [
+      "to use"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are not allowed to use",
+    "aren't allowed to use"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be allowed to' = smět."
+   }
+  }
+ ]
+}

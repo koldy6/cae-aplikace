@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-045",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A school trip to the capital",
+  "topic": "education and travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "report",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou helped to organise a three-day trip to the capital for a group of foreign students. The school has asked you for a report.\n\nIn your report, you should describe the programme, say which parts were successful and which were not, and make recommendations for next year.\n\nWrite your report.",
+  "inputText": "Notes on the students' comments:\n\n\"The guide was brilliant.\"\n\"Too much walking on the second day.\"\n\"I would have liked an evening without a programme.\"",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel zprávy a odkud máš informace (This report is based on...).\n- Podnadpisy podle zadání: program, co se povedlo a nepovedlo, doporučení.\n- Závěr: doporučení, která vyplývají z popsaných problémů.\n- Styl: formální.\n- Jazyk: be well received, be overambitious, with hindsight, allow more time for."
+}

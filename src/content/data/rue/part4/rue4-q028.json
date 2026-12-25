@@ -1,0 +1,295 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q028",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "28. Wishes and preferences 2",
+ "topic": "wishes and preferences 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'd prefer to stay at home than go there.",
+   "keyWord": "SOONER",
+   "before": "I'd",
+   "after": "go there.",
+   "parts": [
+    {
+     "accepted": [
+      "sooner stay"
+     ]
+    },
+    {
+     "accepted": [
+      "at home than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "sooner stay at home than"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'would sooner ... than'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He's sorry he didn't go to university.",
+   "keyWord": "WISHES",
+   "before": "He",
+   "after": "to university.",
+   "parts": [
+    {
+     "accepted": [
+      "wishes he",
+      "wishes that"
+     ]
+    },
+    {
+     "accepted": [
+      "had gone",
+      "he had gone"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wishes he had gone",
+    "wishes that he had gone"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + předminulý čas."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I hate being so shy.",
+   "keyWord": "WERE",
+   "before": "I wish",
+   "after": "shy.",
+   "parts": [
+    {
+     "accepted": [
+      "I"
+     ]
+    },
+    {
+     "accepted": [
+      "were not so",
+      "weren't so"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I were not so"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + 'were'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You really should get a haircut.",
+   "keyWord": "HIGH",
+   "before": "It's",
+   "after": "a haircut.",
+   "parts": [
+    {
+     "accepted": [
+      "high time"
+     ]
+    },
+    {
+     "accepted": [
+      "you got",
+      "you had"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "high time you got",
+    "high time you had"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'it's high time' + minulý čas."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I hate it when you shout at me.",
+   "keyWord": "STOP",
+   "before": "I wish",
+   "after": "at me.",
+   "parts": [
+    {
+     "accepted": [
+      "you"
+     ]
+    },
+    {
+     "accepted": [
+      "would stop shouting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you would stop shouting"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish sb would do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I'd rather you didn't tell anyone.",
+   "keyWord": "PREFER",
+   "before": "I'd",
+   "after": "tell anyone.",
+   "parts": [
+    {
+     "accepted": [
+      "prefer you",
+      "prefer it"
+     ]
+    },
+    {
+     "accepted": [
+      "not to",
+      "if you didn't",
+      "if you did not"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "prefer you not to",
+    "prefer it if you didn't",
+    "prefer it if you did not"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'I'd prefer you not to'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I don't mind which film we see.",
+   "keyWord": "MATTER",
+   "before": "It",
+   "after": "which film we see.",
+   "parts": [
+    {
+     "accepted": [
+      "does not",
+      "doesn't"
+     ]
+    },
+    {
+     "accepted": [
+      "matter to me"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "does not matter to me",
+    "doesn't matter to me"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'it doesn't matter to me'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She really wants to see the sea.",
+   "keyWord": "LONGING",
+   "before": "She",
+   "after": "the sea.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "longing to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is longing to see"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'long to do' = toužit."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The hotel was worse than I expected.",
+   "keyWord": "HOPED",
+   "before": "The hotel was not",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "as good"
+     ]
+    },
+    {
+     "accepted": [
+      "as I had hoped",
+      "as I'd hoped",
+      "as I hoped"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as good as I had hoped",
+    "as good as I'd hoped",
+    "as good as I hoped"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'not as good as I had hoped'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I'm sorry that you missed the party.",
+   "keyWord": "SHAME",
+   "before": "It",
+   "after": "you missed the party.",
+   "parts": [
+    {
+     "accepted": [
+      "is a",
+      "'s a",
+      "was a"
+     ]
+    },
+    {
+     "accepted": [
+      "shame that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is a shame that",
+    "'s a shame that",
+    "was a shame that"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'it's a shame that' = je škoda."
+   }
+  }
+ ]
+}

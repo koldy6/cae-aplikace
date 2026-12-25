@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-008",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The restaurant with no menu",
+  "topic": "food and memory",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The restaurant has six tables, no sign and no menu. When you book, a man with a quiet voice asks you a single question: what did your grandmother cook on Sundays? Most people laugh. Then there is usually a silence on the line, and then they begin to talk.\n\n[[1]]\n\nIlir, who has cooked here for nine years, does not claim to work miracles. He was trained in a hotel, where he learned to make the same sauce in the same way four hundred times a week, and he was, he says, extremely good at it.\n\n[[2]]\n\nIt was a plate of beans that changed his mind. His mother had died that winter, and he was trying, late at night in the hotel kitchen, to make the dish that she used to make. He had the recipe in her own handwriting. He followed it to the letter, and it tasted of nothing.\n\n[[3]]\n\nHe still has the pan. It hangs above the stove, and nobody else is allowed to wash it. The discovery that a taste can hide in something so ordinary is what the whole restaurant is built on.\n\n[[4]]\n\nThe answers are not always helpful. One guest could say only that the soup had been \"sort of green\". Another insisted on cinnamon, and it was not until he was standing in the kitchen, sniffing one jar after another, that he realised he had meant cloves.\n\n[[5]]\n\nNot everybody is so easily satisfied. A lady of ninety tasted her dumplings, put down her fork and informed him that they were excellent and completely wrong. He made them again on the Tuesday, and on the Thursday. On the third attempt she said nothing at all, and he saw that she was putting one in her handbag.\n\n[[6]]\n\nI had not intended to give him an answer of my own. But as I was putting on my coat I heard myself mention a cake, a rather plain one, with something in it that crunched. He took out his notebook. \"Start with the kitchen,\" he said. \"What could you see from the window?\"",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "So he asks. He wants to know what the stove was like, whether the windows were open, and who was shouting at whom. A family that cooked with coal, he explains, ate food that had been cooked slowly, whatever the recipe may say."
+    },
+    {
+      "id": "B",
+      "text": "What he remembers best about those years is that he never saw anybody eat. The plates went out through one door and came back through another, and he had no more idea of what happened in between than a man who posts letters."
+    },
+    {
+      "id": "C",
+      "text": "Prices are the same for everyone, and wine is extra. Guests who arrive more than twenty minutes late will find that their table has been given to somebody else, a policy which has cost him at least one friend."
+    },
+    {
+      "id": "D",
+      "text": "I asked him whether he was ever tempted to add something of his own. He looked quite shocked. A translator, he said, does not improve the poem. If people want to know what he himself likes to eat, they are welcome to come on a Monday, when the restaurant is closed."
+    },
+    {
+      "id": "E",
+      "text": "It took him until the spring to find out why. The recipe was perfectly correct, but it did not mention the old iron pan, which she had never washed with soap and which had added, over forty years, a flavour that she herself had probably never noticed."
+    },
+    {
+      "id": "F",
+      "text": "A week or so later they are sitting at one of the six tables, and a plate is put in front of them without a word. Some of them eat quickly. A surprising number have to go outside for a moment first."
+    },
+    {
+      "id": "G",
+      "text": "When he gets it right, though, he knows before they speak. They stop looking at the plate, he says, and start looking at something behind it. A builder with hands like shovels once shook his across the counter for a full minute and left without his change."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "type": "chronology",
+      "explanation": {
+        "en": "'A week or so later they' refers to the people who began to talk on the phone. The plate is then explained by 'does not claim to work miracles'.",
+        "cs": "'They' = lidé z telefonu, 'a week later' sedí v restauraci. Silné reakce vysvětlují 'miracles' za mezerou."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Those years' refers to the time in the hotel. 'It was a plate of beans that changed his mind' ends that period.",
+        "cs": "'Those years' = roky v hotelu, o nichž mluví předchozí odstavec."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It took him until the spring to find out why' explains why the dish 'tasted of nothing'. 'The pan' after the gap is introduced here.",
+        "cs": "'Why' = proč jídlo nechutnalo. 'The pan' za mezerou je pánev z odstavce E."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'So he asks' follows from the idea that taste hides in ordinary things. 'The answers' after the gap refers to his questions.",
+        "cs": "'So he asks' vyplývá z objevu; 'The answers' za mezerou jsou odpovědi na jeho otázky."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'When he gets it right, though' contrasts with the unhelpful answers. 'Not everybody is so easily satisfied' contrasts with the happy builder.",
+        "cs": "'Though' staví úspěch proti nepřesným odpovědím. 'Not everybody is so easily satisfied' navazuje na spokojeného stavitele."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "The writer's question about adding something of his own leads to the end of the conversation and to 'an answer of my own'. C, about prices, does not fit any gap.",
+        "cs": "Rozhovor se blíží ke konci; 'an answer of my own' navazuje na autorovy otázky. C o cenách je navíc."
+      }
+    }
+  ]
+}

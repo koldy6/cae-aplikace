@@ -1,0 +1,294 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q073",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "73. Linking 3",
+ "topic": "linking 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He was the oldest, so he had to drive.",
+   "keyWord": "SINCE",
+   "before": "He had to drive",
+   "after": "the oldest.",
+   "parts": [
+    {
+     "accepted": [
+      "since he"
+     ]
+    },
+    {
+     "accepted": [
+      "was"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "since he was"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'since' = protože."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She was tired, so she went to bed.",
+   "keyWord": "AS",
+   "before": "She went to bed",
+   "after": "tired.",
+   "parts": [
+    {
+     "accepted": [
+      "as she"
+     ]
+    },
+    {
+     "accepted": [
+      "was",
+      "felt"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as she was",
+    "as she felt"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as' = protože."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "It doesn't matter how hard I try, I can't do it.",
+   "keyWord": "HOWEVER",
+   "before": "I can't do it,",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "however hard"
+     ]
+    },
+    {
+     "accepted": [
+      "I try"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "however hard I try"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'however' + přídavné/příslovce = ať jakkoli."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I like the city but my husband prefers the country.",
+   "keyWord": "WHEREAS",
+   "before": "I like the city,",
+   "after": "the country.",
+   "parts": [
+    {
+     "accepted": [
+      "whereas my"
+     ]
+    },
+    {
+     "accepted": [
+      "husband prefers",
+      "husband likes"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "whereas my husband prefers",
+    "whereas my husband likes"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'whereas' = kdežto."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I hid the present because I didn't want her to see it.",
+   "keyWord": "THAT",
+   "before": "I hid the present",
+   "after": "see it.",
+   "parts": [
+    {
+     "accepted": [
+      "so that"
+     ]
+    },
+    {
+     "accepted": [
+      "she would not",
+      "she wouldn't",
+      "she could not",
+      "she couldn't"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "so that she would not",
+    "so that she wouldn't",
+    "so that she could not",
+    "so that she couldn't"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'so that' = aby."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "We only have to wait a few minutes more.",
+   "keyWord": "LONG",
+   "before": "It",
+   "after": "the bus comes.",
+   "parts": [
+    {
+     "accepted": [
+      "will not be long",
+      "won't be long"
+     ]
+    },
+    {
+     "accepted": [
+      "before"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will not be long before",
+    "won't be long before"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'it won't be long before' = brzy."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She has three cats as well as a dog.",
+   "keyWord": "ADDITION",
+   "before": "She has three cats",
+   "after": "dog.",
+   "parts": [
+    {
+     "accepted": [
+      "in"
+     ]
+    },
+    {
+     "accepted": [
+      "addition to a",
+      "addition to her"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in addition to a",
+    "in addition to her"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'in addition to' = kromě."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "He left as soon as he saw me.",
+   "keyWord": "MOMENT",
+   "before": "He left",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "the moment"
+     ]
+    },
+    {
+     "accepted": [
+      "he saw",
+      "that he saw"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the moment he saw",
+    "the moment that he saw"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'the moment' = jakmile."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The flight was cancelled because there was fog.",
+   "keyWord": "DUE",
+   "before": "The cancellation of the flight",
+   "after": "fog.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "due to",
+      "due to the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was due to",
+    "was due to the"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'be due to' = být způsoben."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He lost his job because he was always late.",
+   "keyWord": "CONSEQUENCE",
+   "before": "He lost his job as",
+   "after": "always being late.",
+   "parts": [
+    {
+     "accepted": [
+      "a"
+     ]
+    },
+    {
+     "accepted": [
+      "consequence of",
+      "direct consequence of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a consequence of",
+    "a direct consequence of"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as a consequence of' = v důsledku."
+   }
+  }
+ ]
+}

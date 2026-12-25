@@ -1,0 +1,287 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q036",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "36. Fixed phrases 4",
+ "topic": "fixed phrases 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Please don't disturb me.",
+   "keyWord": "LEAVE",
+   "before": "Please",
+   "after": "peace.",
+   "parts": [
+    {
+     "accepted": [
+      "leave me"
+     ]
+    },
+    {
+     "accepted": [
+      "in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "leave me in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'leave sb in peace' = nechat na pokoji."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She didn't mean to break the vase.",
+   "keyWord": "ACCIDENT",
+   "before": "She",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "broke the vase"
+     ]
+    },
+    {
+     "accepted": [
+      "by accident"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "broke the vase by accident"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by accident' = omylem."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "This road is closed, so we must find another route.",
+   "keyWord": "WAY",
+   "before": "This road is closed, so we must find another",
+   "after": "there.",
+   "parts": [
+    {
+     "accepted": [
+      "way of",
+      "way to"
+     ]
+    },
+    {
+     "accepted": [
+      "getting",
+      "get"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "way of getting",
+    "way to get"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a way of + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You think it's my fault, but it isn't.",
+   "keyWord": "BLAME",
+   "before": "I'm",
+   "after": "this.",
+   "parts": [
+    {
+     "accepted": [
+      "not"
+     ]
+    },
+    {
+     "accepted": [
+      "to blame for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not to blame for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be to blame for' = být vinen."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I didn't notice how late it was.",
+   "keyWord": "TRACK",
+   "before": "I",
+   "after": "time.",
+   "parts": [
+    {
+     "accepted": [
+      "lost"
+     ]
+    },
+    {
+     "accepted": [
+      "track of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "lost track of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'lose track of time'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I took your coat because I thought it was mine.",
+   "keyWord": "MISTAKE",
+   "before": "I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "took your coat"
+     ]
+    },
+    {
+     "accepted": [
+      "by mistake"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took your coat by mistake"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by mistake' = omylem."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She didn't know what to say.",
+   "keyWord": "LOSS",
+   "before": "She was",
+   "after": "what to say.",
+   "parts": [
+    {
+     "accepted": [
+      "at a loss"
+     ]
+    },
+    {
+     "accepted": [
+      "to know",
+      "as to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "at a loss to know",
+    "at a loss as to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be at a loss' = nevědět si rady."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "His smile made me feel relaxed.",
+   "keyWord": "EASE",
+   "before": "His smile",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "put me"
+     ]
+    },
+    {
+     "accepted": [
+      "at ease",
+      "at my ease"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "put me at ease",
+    "put me at my ease"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'put sb at ease' = uklidnit."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "What he did was not acceptable.",
+   "keyWord": "LINE",
+   "before": "What he did was",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "completely",
+      "totally",
+      "really"
+     ]
+    },
+    {
+     "accepted": [
+      "out of line"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "completely out of line",
+    "totally out of line",
+    "really out of line"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of line' = nepřijatelné."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I couldn't breathe properly after running.",
+   "keyWord": "BREATH",
+   "before": "I",
+   "after": "after running.",
+   "parts": [
+    {
+     "accepted": [
+      "was completely",
+      "was totally"
+     ]
+    },
+    {
+     "accepted": [
+      "out of breath"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was completely out of breath",
+    "was totally out of breath"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of breath' = udýchaný."
+   }
+  }
+ ]
+}

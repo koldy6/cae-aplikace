@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-009",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Giving something up",
+  "topic": "lifestyle",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Alma: sugar",
+      "text": "The first ten days were dreadful, and I will not pretend otherwise. I dreamed about jam. Everybody had told me that I would soon be full of energy, and I waited for the energy as one waits for a bus. It has never come. What I did get back was the taste of things. A carrot, I can report, is sweet; so is milk, so is bread, and an apple is almost too much. I had not realised that I had been eating with the volume turned up. My doctor is pleased, but it was not for her that I did it. I had made a bet with my brother, who gave up after four days and now eats chocolate in front of me with great ceremony. I do make an exception on birthdays. Other people's, chiefly."
+    },
+    {
+      "id": "B",
+      "heading": "Bogdan: my car",
+      "text": "I sold it because of the noise it had begun to make, and I meant to buy another. For the time being, I thought, I would manage. That was three years ago. I will not claim any credit for saving the planet, though people keep trying to give me some. The truth is that I am mean, and when I added up what the thing had been costing me I had to sit down. The surprising part is what happened to the town. I had driven through it for twenty years, and it turned out that I had never seen it. There is a man two streets away who keeps bees. The inconvenience is real: I have carried a lampshade home in the rain, and I no longer visit my cousin, who lives at the top of a hill with no bus. I had been looking for an excuse."
+    },
+    {
+      "id": "C",
+      "heading": "Chiara: the news",
+      "text": "I am a journalist, so this was rather like a baker giving up bread. I did not stop reading; I stopped checking. No headlines, no alerts, one newspaper, on paper, on Saturday. In the first week I was ashamed of how often my hand went to my pocket, like the hand of someone looking for a cigarette. My colleagues thought that I was having some sort of breakdown. What I learned is that most of what happens on a Tuesday has un-happened by Friday, and that I had been frightened, slightly but continuously, for years, without noticing it. I write better. I also write more slowly, and my editor and I have had words about that. I could not recommend it to someone who works on the daily pages. But I shall not go back."
+    },
+    {
+      "id": "D",
+      "heading": "Dov: saying yes",
+      "text": "I used to agree to everything: committees, lifts to the airport, other people's cats. In January I decided that for six months I would say no to any request that did not make me happy within three seconds. It was much harder than giving up smoking, which I have also done. I practised in front of the mirror. What astonished me was how little anybody minded. \"Oh, fine,\" they said, \"I'll ask Peter.\" I had believed for thirty years that the school fair would collapse without me. It was, to be honest, a bit of a blow. I lost one friend, or somebody whom I had taken for one. The six months were over in July, and I have relaxed the rule a little, because it turned out that I had actually been fond of some of the cats."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "felt hurt to find that they were less important than they had thought?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Dov believed that the school fair 'would collapse without me', and found the truth 'a bit of a blow'.",
+        "cs": "Dov zjistil, že se bez něj všichni obejdou: 'a bit of a blow'."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "did not experience a benefit that others had promised?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Everybody told Alma that she would be 'full of energy', but 'it has never come'.",
+        "cs": "Alma čekala slíbenou energii, ale nepřišla."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "discovered things about the place where they live?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Bogdan had driven through the town for twenty years and 'had never seen it'.",
+        "cs": "Bogdan po prodeji auta teprve objevil vlastní město."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "had a disagreement at work as a result of the change?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Chiara writes more slowly, and she and her editor 'have had words about that'.",
+        "cs": "'Have words about' = pohádat se. Chiara píše pomaleji."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "refuses to accept praise for their decision?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Bogdan 'will not claim any credit for saving the planet'.",
+        "cs": "Bogdan odmítá chválu za ekologii; přiznává, že je lakomý."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "gave something up because of a competition with a relative?",
+      "answer": "A",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Alma 'had made a bet with my brother'.",
+        "cs": "Alma se vsadila s bratrem."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "realised that they had been living with constant low-level anxiety?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Chiara 'had been frightened, slightly but continuously, for years'.",
+        "cs": "Chiara byla roky lehce, ale nepřetržitě vystrašená."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "has become less strict since a fixed period ended?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "After six months Dov has 'relaxed the rule a little'.",
+        "cs": "Dov po půl roce pravidlo trochu uvolnil. Alma dělá výjimky, ale žádné období neskončilo."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "uses the change as a reason to avoid someone?",
+      "answer": "B",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Bogdan no longer visits his cousin: 'I had been looking for an excuse.'",
+        "cs": "Bogdan hledal záminku, proč nejezdit za bratrancem/sestřenicí."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "admits that the change would not suit everyone in their profession?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Chiara 'could not recommend it to someone who works on the daily pages'.",
+        "cs": "Chiara by to nedoporučila novinářům z denního zpravodajství."
+      }
+    }
+  ]
+}

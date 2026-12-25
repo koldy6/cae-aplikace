@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q026",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "26. Mixed forms 2",
+ "topic": "mixed forms 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] of voters said no.\n\nHe was sent to prison for [[2]].\n\nThe two boys are [[3]] different.\n\nIt's a very [[4]] topic, and people argue about it.\n\nShe [[5]] in passing the test.\n\nThe [[6]] of weapons is forbidden.\n\nThere are [[7]] stars in the sky.\n\nWe were [[8]] by the noise of the explosion.\n\nHe behaved in a [[9]] way.\n\nYour [[10]] at the meeting is essential.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "MAJOR",
+   "answers": [
+    "majority"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'major - majority' = většina."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "BURGLE",
+   "answers": [
+    "burglary"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'burgle - burglary' = vloupání."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "DISTINCT",
+   "answers": [
+    "distinctly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'distinctly' = zřetelně."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "CONTROVERSY",
+   "answers": [
+    "controversial"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'controversial' = kontroverzní."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "SUCCESS",
+   "answers": [
+    "succeeded"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'success - succeed' = uspět."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "POSSESS",
+   "answers": [
+    "possession"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'possession' = držení."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "COUNT",
+   "answers": [
+    "countless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'countless' = nespočetný."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "DEAF",
+   "answers": [
+    "deafened"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'deaf - deafen' = ohlušit."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "CHILD",
+   "answers": [
+    "childish"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'childish' = dětinský."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "PRESENT",
+   "answers": [
+    "presence"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'present - presence' = přítomnost."
+   }
+  }
+ ]
+}

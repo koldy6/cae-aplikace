@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q033",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "33. Hobbies",
+ "topic": "hobbies",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I'm thinking [[1]] taking up chess.\n\nHe's crazy [[2]] football.\n\nShe started playing the piano [[3]] the age of four.\n\nWe play tennis [[4]] other day, on Mondays, Wednesdays and Fridays.\n\nThey don't sing very well, but they enjoy [[5]].\n\nI'd love [[6]] learn to paint.\n\nHe collects stamps, and so [[7]] I.\n\nI haven't got [[8]] time for hobbies.\n\nReading is [[9]] of my favourite activities.\n\nShe prefers dancing [[10]] running.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "of",
+    "about"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'be thinking of + -ing' = uvažovat o."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "about"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'crazy about' = blázen do."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "at"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'at the age of' = ve věku."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "every",
+    "each"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'every other day' = obden."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "themselves"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'enjoy yourself' = bavit se."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'would love to' = moc rád bych."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "do"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'so do I' = já také."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "enough"
+   ],
+   "type": "quantifier",
+   "explanation": {
+    "cs": "'enough' = dost."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "one"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'one of' + množné číslo."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "to"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'prefer A to B' = dávat přednost A před B."
+   }
+  }
+ ]
+}

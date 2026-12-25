@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q023",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "23. Science",
+ "topic": "science",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He made an important [[1]].\n\nThe [[2]] of the machine died poor.\n\nIt is [[3]] proven that sleep helps memory.\n\nThe [[4]] of the data took months.\n\nThe results were [[5]]: nobody could have guessed them.\n\nThe [[6]] question was hard to answer.\n\nThe [[7]] must be exact.\n\nGold is a [[8]] metal.\n\nThe machine was [[9]] built for war.\n\nThe [[10]] was surprisingly simple.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "DISCOVER",
+   "answers": [
+    "discovery"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'discovery' = objev."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "INVENT",
+   "answers": [
+    "inventor"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'inventor' = vynálezce."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "SCIENCE",
+   "answers": [
+    "scientifically"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'scientifically' = vědecky."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "ANALYSE",
+   "answers": [
+    "analysis"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'analyse - analysis' = rozbor."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "PREDICT",
+   "answers": [
+    "unpredictable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unpredictable' = nepředvídatelný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "HYPOTHESIS",
+   "answers": [
+    "hypothetical"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'hypothetical' = hypotetický."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "MEASURE",
+   "answers": [
+    "measurements"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'measurement' = měření."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "VALUE",
+   "answers": [
+    "valuable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'valuable' = cenný."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "ORIGIN",
+   "answers": [
+    "originally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'originally' = původně."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "SOLVE",
+   "answers": [
+    "solution"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'solve - solution' = řešení."
+   }
+  }
+ ]
+}

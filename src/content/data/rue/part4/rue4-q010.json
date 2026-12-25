@@ -1,0 +1,277 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q010",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "10. Phrasal verbs 1",
+ "topic": "phrasal verbs 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "The match has been postponed until Friday.",
+   "keyWord": "PUT",
+   "before": "The match",
+   "after": "Friday.",
+   "parts": [
+    {
+     "accepted": [
+      "has been"
+     ]
+    },
+    {
+     "accepted": [
+      "put off until"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has been put off until"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put off' = odložit."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I can't tolerate his behaviour any more.",
+   "keyWord": "PUT",
+   "before": "I can't",
+   "after": "behaviour any more.",
+   "parts": [
+    {
+     "accepted": [
+      "put up"
+     ]
+    },
+    {
+     "accepted": [
+      "with his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "put up with his"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put up with' = snášet."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You should stop smoking.",
+   "keyWord": "GIVE",
+   "before": "You ought",
+   "after": "smoking.",
+   "parts": [
+    {
+     "accepted": [
+      "to"
+     ]
+    },
+    {
+     "accepted": [
+      "give up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to give up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'give up + -ing' = přestat."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "There isn't any milk left.",
+   "keyWord": "RUN",
+   "before": "We",
+   "after": "milk.",
+   "parts": [
+    {
+     "accepted": [
+      "have run"
+     ]
+    },
+    {
+     "accepted": [
+      "out of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have run out of"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'run out of' = dojít."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He is just like his father in character.",
+   "keyWord": "AFTER",
+   "before": "In character, he",
+   "after": "father.",
+   "parts": [
+    {
+     "accepted": [
+      "takes"
+     ]
+    },
+    {
+     "accepted": [
+      "after his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "takes after his"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'take after' = být po."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I found this photo by chance in an old book.",
+   "keyWord": "ACROSS",
+   "before": "I",
+   "after": "in an old book.",
+   "parts": [
+    {
+     "accepted": [
+      "came"
+     ]
+    },
+    {
+     "accepted": [
+      "across this photo"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "came across this photo"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'come across' = náhodou najít."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She refused the job because of the pay.",
+   "keyWord": "TURNED",
+   "before": "She",
+   "after": "because of the pay.",
+   "parts": [
+    {
+     "accepted": [
+      "turned down",
+      "turned the"
+     ]
+    },
+    {
+     "accepted": [
+      "the job",
+      "job down"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "turned down the job",
+    "turned the job down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'turn down' = odmítnout."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Can you take care of the dog for me?",
+   "keyWord": "LOOK",
+   "before": "Can you",
+   "after": "dog for me?",
+   "parts": [
+    {
+     "accepted": [
+      "look after"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "look after the"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look after' = starat se o."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He started his own company in 2010.",
+   "keyWord": "SET",
+   "before": "He",
+   "after": "own company in 2010.",
+   "parts": [
+    {
+     "accepted": [
+      "set up"
+     ]
+    },
+    {
+     "accepted": [
+      "his"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "set up his"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set up' = založit."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You must eat less sugar.",
+   "keyWord": "CUT",
+   "before": "You must",
+   "after": "sugar.",
+   "parts": [
+    {
+     "accepted": [
+      "cut down"
+     ]
+    },
+    {
+     "accepted": [
+      "on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cut down on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'cut down on' = omezit."
+   }
+  }
+ ]
+}

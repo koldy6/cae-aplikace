@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q075",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "75. Phrasal verbs 4",
+ "topic": "phrasal verbs 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "It took her a year to feel at home in Oslo.",
+   "keyWord": "SETTLE",
+   "before": "It took her a year",
+   "after": "Oslo.",
+   "parts": [
+    {
+     "accepted": [
+      "to settle"
+     ]
+    },
+    {
+     "accepted": [
+      "down in",
+      "in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to settle down in",
+    "to settle in"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'settle down' = zabydlet se."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "They shut the factory for good last year.",
+   "keyWord": "CLOSED",
+   "before": "The factory",
+   "after": "last year.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "closed down"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was closed down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'close down' = zavřít natrvalo."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Everybody admires her.",
+   "keyWord": "LOOKED",
+   "before": "She",
+   "after": "everybody.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "looked up to by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is looked up to by"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look up to' = vzhlížet k."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I'll make sure that the bills are paid.",
+   "keyWord": "SEE",
+   "before": "I'll",
+   "after": "the bills are paid.",
+   "parts": [
+    {
+     "accepted": [
+      "see to"
+     ]
+    },
+    {
+     "accepted": [
+      "it that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "see to it that"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'see to it that' = postarat se, aby."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "The burglars entered through the window.",
+   "keyWord": "BREAK",
+   "before": "The burglars managed",
+   "after": "the window.",
+   "parts": [
+    {
+     "accepted": [
+      "to break"
+     ]
+    },
+    {
+     "accepted": [
+      "in through"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to break in through"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'break in' = vloupat se."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Let me check the figures again.",
+   "keyWord": "GO",
+   "before": "Let me",
+   "after": "again.",
+   "parts": [
+    {
+     "accepted": [
+      "go over",
+      "go through"
+     ]
+    },
+    {
+     "accepted": [
+      "the figures"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "go over the figures",
+    "go through the figures"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'go over/through' = projít si."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I can't find the answer to this problem.",
+   "keyWord": "WORK",
+   "before": "I can't",
+   "after": "this problem.",
+   "parts": [
+    {
+     "accepted": [
+      "work out"
+     ]
+    },
+    {
+     "accepted": [
+      "the answer to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "work out the answer to"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'work out' = vypočítat, přijít na."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "He left university after a year.",
+   "keyWord": "DROPPED",
+   "before": "He",
+   "after": "after a year.",
+   "parts": [
+    {
+     "accepted": [
+      "dropped out"
+     ]
+    },
+    {
+     "accepted": [
+      "of university"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "dropped out of university"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'drop out of' = nechat (školy)."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "My car often stops working.",
+   "keyWord": "BREAKS",
+   "before": "My car",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "breaks down"
+     ]
+    },
+    {
+     "accepted": [
+      "often",
+      "a lot",
+      "very often"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "breaks down often",
+    "breaks down a lot",
+    "breaks down very often"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'break down' = porouchat se."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The effect of the drug disappears after an hour.",
+   "keyWord": "WEAR",
+   "before": "The drug begins",
+   "after": "an hour.",
+   "parts": [
+    {
+     "accepted": [
+      "to wear"
+     ]
+    },
+    {
+     "accepted": [
+      "off after"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to wear off after"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'wear off' = vyprchat."
+   }
+  }
+ ]
+}

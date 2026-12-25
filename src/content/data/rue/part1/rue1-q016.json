@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q016",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "16. Communication",
+ "topic": "communication",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Could you [[1]] in touch with the agency?\n\nI couldn't [[2]] through to the office, so I sent an email.\n\nHe never [[3]] straight to the point.\n\nYou're [[4]] up; the signal here is terrible.\n\nDon't [[5]] to conclusions.\n\nShe hinted [[6]] leaving the company.\n\nHe [[7]] his mind, even if it upsets people.\n\nI didn't [[8]] your name.\n\nLet me [[9]] it another way.\n\nWe [[10]] a few polite words.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "make",
+    "B": "take",
+    "C": "get",
+    "D": "give"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'get in touch with' = spojit se s."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "get",
+    "B": "come",
+    "C": "reach",
+    "D": "put"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get through to' = dovolat se."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "comes",
+    "B": "goes",
+    "C": "arrives",
+    "D": "walks"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'come to the point' = přejít k věci."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "cutting",
+    "B": "breaking",
+    "C": "falling",
+    "D": "tearing"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'break up' (telefon) = vypadávat."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "run",
+    "B": "jump",
+    "C": "drive",
+    "D": "fly"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'jump to conclusions' = dělat ukvapené závěry."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "at",
+    "B": "on",
+    "C": "for",
+    "D": "of"
+   },
+   "answer": "A",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'hint at' = naznačovat."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "says",
+    "B": "tells",
+    "C": "talks",
+    "D": "speaks"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'speak your mind' = říkat, co si myslím."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "hold",
+    "B": "take",
+    "C": "grab",
+    "D": "catch"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'catch sb's name' = zachytit, rozumět."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "say",
+    "B": "tell",
+    "C": "put",
+    "D": "speak"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'put it another way' = říct to jinak."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "changed",
+    "B": "turned",
+    "C": "exchanged",
+    "D": "replaced"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'exchange words' = prohodit pár slov."
+   }
+  }
+ ]
+}

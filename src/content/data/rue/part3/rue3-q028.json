@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q028",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "28. Mixed forms 4",
+ "topic": "mixed forms 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I have no [[1]] of selling the car.\n\nThe meeting was [[2]]; we decided nothing.\n\nThe [[3]] noise came from the attic.\n\nHe's [[4]] to chocolate.\n\nShe gave me some [[5]] tips for the interview.\n\nThe country is politically [[6]], and the government changes every year.\n\nThe [[7]] of the police was needed.\n\nWe enjoyed the [[8]] of our hosts.\n\n[[9]], it rained on our only free day.\n\nThe film is [[10]] based on a true story.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "INTEND",
+   "answers": [
+    "intention"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'intend - intention' = záměr."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "PRODUCE",
+   "answers": [
+    "unproductive"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unproductive' = neproduktivní."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "MYSTERY",
+   "answers": [
+    "mysterious"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'mysterious' = záhadný."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "ADDICT",
+   "answers": [
+    "addicted"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'addicted to' = závislý na."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "USE",
+   "answers": [
+    "useful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'useful' = užitečný."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "STABLE",
+   "answers": [
+    "unstable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unstable' = nestabilní."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "ASSIST",
+   "answers": [
+    "assistance"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'assistance' = pomoc."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "HOSPITABLE",
+   "answers": [
+    "hospitality"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'hospitable - hospitality' = pohostinnost."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "LUCK",
+   "answers": [
+    "Unluckily"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unluckily' = bohužel."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "LOOSE",
+   "answers": [
+    "loosely"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'loosely' = volně."
+   }
+  }
+ ]
+}

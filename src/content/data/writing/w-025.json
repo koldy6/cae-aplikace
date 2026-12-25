@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-025",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Bringing art to more people",
+  "topic": "art",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has visited a gallery and discussed how to bring art to a wider public. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which approach would reach more people, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can art reach a wider public?\n\nOpinions expressed:\n'Take the pictures out of the museum and put them in the station.'\n'I never went because I thought it was not for people like me.'\n'Paint one bad picture yourself, and you will look at others differently.'",
+  "points": [
+    "art in public places",
+    "free entry to galleries",
+    "practical workshops"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; drž se slova *more people*: dosah, ne kvalita zážitku.\n- Jazyk: be accessible to, a broader audience, feel intimidated by, come across."
+}

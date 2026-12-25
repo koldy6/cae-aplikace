@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q054",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "54. Money",
+ "topic": "money",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He's [[1]] debt because he lost his job.\n\nMoney doesn't grow [[2]] trees.\n\nI'm saving [[3]] for a new bike.\n\nThe car cost me [[4]] as much as I had planned.\n\nI borrowed fifty euros [[5]] my brother.\n\nPrices went [[6]] by five per cent.\n\nPrices rose [[7]] five per cent last year.\n\nShe inherited a house [[8]] a million euros.\n\nHe can't afford to live [[9]] his pension.\n\nYou get what you pay [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in debt' = zadlužený."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'grow on trees' = růst na stromech."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'save up for' = šetřit na."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "twice"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'twice as much as' = dvakrát tolik."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "from"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'borrow from' = půjčit si od."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'go up' = vzrůst."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "by"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'rise by' = stoupnout o."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "worth"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'worth' = v hodnotě."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'live on' = žít z."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'you get what you pay for' = za málo peněz málo muziky."
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-049",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two series compared",
+  "topic": "television",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "review",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this announcement on a website about television.\n\nIn your review, you should compare two series of the same kind, explain which one is better and why, and say what other series could learn from it.\n\nWrite your review.",
+  "inputText": "One of them is better!\n\nTwo crime series, two comedies, two dramas about doctors: choose two series of the same kind and tell us which one deserves our time.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod, který čtenáře vtáhne.\n- Hlavní část: srovnání, která je lepší a proč, co se od ní naučit; popis drž krátký, hodnocení musí převažovat.\n- Závěr: komu to doporučuješ a proč.\n- Styl: živý, hodnotící.\n- Jazyk: by comparison, a far-fetched plot, convincing characters, outshine."
+}

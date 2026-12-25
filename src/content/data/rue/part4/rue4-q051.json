@@ -1,0 +1,278 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q051",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "51. Mixed transformations 2",
+ "topic": "mixed transformations 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'I have not met her before,' he said.",
+   "keyWord": "NEVER",
+   "before": "He said that",
+   "after": "her before.",
+   "parts": [
+    {
+     "accepted": [
+      "he"
+     ]
+    },
+    {
+     "accepted": [
+      "had never met"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "he had never met"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Posun času v nepřímé řeči."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "It isn't very likely to snow.",
+   "keyWord": "LIKELIHOOD",
+   "before": "There is",
+   "after": "snow.",
+   "parts": [
+    {
+     "accepted": [
+      "little",
+      "not much"
+     ]
+    },
+    {
+     "accepted": [
+      "likelihood of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "little likelihood of",
+    "not much likelihood of"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'likelihood of' = pravděpodobnost."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You can certainly borrow my pen.",
+   "keyWord": "MEANS",
+   "before": "By",
+   "after": "my pen.",
+   "parts": [
+    {
+     "accepted": [
+      "all means"
+     ]
+    },
+    {
+     "accepted": [
+      "borrow",
+      "use"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "all means borrow",
+    "all means use"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by all means' = samozřejmě."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I never thought that he might be lying.",
+   "keyWord": "OCCURRED",
+   "before": "It",
+   "after": "me that he might be lying.",
+   "parts": [
+    {
+     "accepted": [
+      "never"
+     ]
+    },
+    {
+     "accepted": [
+      "occurred to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "never occurred to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it occurs to sb' = napadne ho."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I'd prefer you to come tomorrow.",
+   "keyWord": "RATHER",
+   "before": "I'd",
+   "after": "tomorrow.",
+   "parts": [
+    {
+     "accepted": [
+      "rather you"
+     ]
+    },
+    {
+     "accepted": [
+      "came"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "rather you came"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'would rather' + osoba + minulý čas."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "It seems that somebody has taken my pen.",
+   "keyWord": "APPEARS",
+   "before": "My pen",
+   "after": "taken.",
+   "parts": [
+    {
+     "accepted": [
+      "appears to"
+     ]
+    },
+    {
+     "accepted": [
+      "have been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "appears to have been"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'appear to have been done'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Everyone was there except Paul.",
+   "keyWord": "BUT",
+   "before": "Everyone",
+   "after": "there.",
+   "parts": [
+    {
+     "accepted": [
+      "but Paul"
+     ]
+    },
+    {
+     "accepted": [
+      "was"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "but Paul was"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'everyone but' = všichni kromě."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I can't see any difference between these two photos.",
+   "keyWord": "TELL",
+   "before": "I can't",
+   "after": "these two photos.",
+   "parts": [
+    {
+     "accepted": [
+      "tell the"
+     ]
+    },
+    {
+     "accepted": [
+      "difference between"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "tell the difference between"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'tell the difference between' = rozeznat."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The heat caused us to feel sleepy.",
+   "keyWord": "MADE",
+   "before": "The heat",
+   "after": "sleepy.",
+   "parts": [
+    {
+     "accepted": [
+      "made us"
+     ]
+    },
+    {
+     "accepted": [
+      "feel"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made us feel"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'make sb feel' = způsobit pocit."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He had just sat down when his name was called.",
+   "keyWord": "SCARCELY",
+   "before": "",
+   "after": "when his name was called.",
+   "parts": [
+    {
+     "accepted": [
+      "Scarcely had"
+     ]
+    },
+    {
+     "accepted": [
+      "he sat down"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Scarcely had he sat down"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'scarcely had ... when' + inverze."
+   }
+  }
+ ]
+}

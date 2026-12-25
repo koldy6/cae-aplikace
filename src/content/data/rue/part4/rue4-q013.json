@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q013",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "13. Nominalisation",
+ "topic": "nominalisation",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "They decided to close the school.",
+   "keyWord": "DECISION",
+   "before": "They",
+   "after": "close the school.",
+   "parts": [
+    {
+     "accepted": [
+      "made a decision",
+      "took a decision"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a decision to",
+    "took a decision to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make a decision to'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "It was hard for me to understand him.",
+   "keyWord": "DIFFICULTY",
+   "before": "I",
+   "after": "him.",
+   "parts": [
+    {
+     "accepted": [
+      "had difficulty",
+      "had difficulty in"
+     ]
+    },
+    {
+     "accepted": [
+      "understanding"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had difficulty understanding",
+    "had difficulty in understanding"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'have difficulty (in) + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I don't intend to apologise.",
+   "keyWord": "INTENTION",
+   "before": "I have",
+   "after": "apologising.",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "intention of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no intention of"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'have no intention of + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He didn't try to hide the truth.",
+   "keyWord": "ATTEMPT",
+   "before": "He",
+   "after": "hide the truth.",
+   "parts": [
+    {
+     "accepted": [
+      "made no"
+     ]
+    },
+    {
+     "accepted": [
+      "attempt to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made no attempt to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make no attempt to'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Your English has improved a lot.",
+   "keyWord": "IMPROVEMENT",
+   "before": "There has been a",
+   "after": "your English.",
+   "parts": [
+    {
+     "accepted": [
+      "big improvement",
+      "great improvement"
+     ]
+    },
+    {
+     "accepted": [
+      "in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "big improvement in",
+    "great improvement in"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'an improvement in'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "It's possible that they will win.",
+   "keyWord": "POSSIBILITY",
+   "before": "There is",
+   "after": "winning.",
+   "parts": [
+    {
+     "accepted": [
+      "a possibility"
+     ]
+    },
+    {
+     "accepted": [
+      "of them",
+      "of their"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a possibility of them",
+    "a possibility of their"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'possibility of + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The new law didn't affect small firms.",
+   "keyWord": "EFFECT",
+   "before": "The new law",
+   "after": "small firms.",
+   "parts": [
+    {
+     "accepted": [
+      "had no"
+     ]
+    },
+    {
+     "accepted": [
+      "effect on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had no effect on"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'have an effect on'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The number of tourists has gone up sharply.",
+   "keyWord": "INCREASE",
+   "before": "There has been a",
+   "after": "the number of tourists.",
+   "parts": [
+    {
+     "accepted": [
+      "sharp"
+     ]
+    },
+    {
+     "accepted": [
+      "increase in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "sharp increase in"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'an increase in'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He suggested that we should wait.",
+   "keyWord": "SUGGESTION",
+   "before": "He",
+   "after": "that we should wait.",
+   "parts": [
+    {
+     "accepted": [
+      "made"
+     ]
+    },
+    {
+     "accepted": [
+      "a suggestion",
+      "the suggestion"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a suggestion",
+    "made the suggestion"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make a suggestion'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He didn't explain why he was late.",
+   "keyWord": "EXPLANATION",
+   "before": "He",
+   "after": "being late.",
+   "parts": [
+    {
+     "accepted": [
+      "gave no"
+     ]
+    },
+    {
+     "accepted": [
+      "explanation for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "gave no explanation for"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'an explanation for'."
+   }
+  }
+ ]
+}

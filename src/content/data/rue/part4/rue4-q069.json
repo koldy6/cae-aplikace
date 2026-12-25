@@ -1,0 +1,290 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q069",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "69. Mixed transformations 20",
+ "topic": "mixed transformations 20",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "When we arrived, the film was in progress.",
+   "keyWord": "ALREADY",
+   "before": "The film",
+   "after": "when we arrived.",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "already started",
+      "already begun"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had already started",
+    "had already begun"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Předminulý čas pro dřívější děj."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "We left early and now I'm sorry.",
+   "keyWord": "STAYED",
+   "before": "If",
+   "after": "longer!",
+   "parts": [
+    {
+     "accepted": [
+      "only we"
+     ]
+    },
+    {
+     "accepted": [
+      "had stayed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "only we had stayed"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'if only' + předminulý čas."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Many people have complained.",
+   "keyWord": "NUMBER",
+   "before": "There have been",
+   "after": "complaints.",
+   "parts": [
+    {
+     "accepted": [
+      "a large",
+      "a great",
+      "quite a"
+     ]
+    },
+    {
+     "accepted": [
+      "number of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a large number of",
+    "a great number of",
+    "quite a number of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'a large number of' + množné číslo."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I had never eaten such good bread.",
+   "keyWord": "TASTED",
+   "before": "It was the best bread",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "I had",
+      "that I had",
+      "I'd"
+     ]
+    },
+    {
+     "accepted": [
+      "ever tasted"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I had ever tasted",
+    "that I had ever tasted",
+    "I'd ever tasted"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Superlativ + předminulý čas."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Could you tell me how to get to the museum?",
+   "keyWord": "DIRECTIONS",
+   "before": "Could you",
+   "after": "the museum?",
+   "parts": [
+    {
+     "accepted": [
+      "give me"
+     ]
+    },
+    {
+     "accepted": [
+      "directions to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "give me directions to"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'give sb directions' = popsat cestu."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Dogs don't frighten her.",
+   "keyWord": "AFRAID",
+   "before": "She",
+   "after": "dogs.",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "afraid of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not afraid of",
+    "isn't afraid of"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'afraid of' = bát se čeho."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "He's been dead for five years.",
+   "keyWord": "DIED",
+   "before": "He",
+   "after": "ago.",
+   "parts": [
+    {
+     "accepted": [
+      "died five"
+     ]
+    },
+    {
+     "accepted": [
+      "years"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "died five years"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Minulý čas + 'ago'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "A small mistake was the cause of the disaster.",
+   "keyWord": "LED",
+   "before": "A small mistake",
+   "after": "disaster.",
+   "parts": [
+    {
+     "accepted": [
+      "led to"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "led to the"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'lead to' = vést k."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "'No, I'm not going to pay,' said the man.",
+   "keyWord": "REFUSED",
+   "before": "The man",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "absolutely",
+      "simply",
+      "flatly"
+     ]
+    },
+    {
+     "accepted": [
+      "refused to pay"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "absolutely refused to pay",
+    "simply refused to pay",
+    "flatly refused to pay"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'refuse to do'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "What's the problem with your car?",
+   "keyWord": "WRONG",
+   "before": "What",
+   "after": "your car?",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "wrong with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is wrong with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'what's wrong with' = co je s."
+   }
+  }
+ ]
+}

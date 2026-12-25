@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q026",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "26. More phrasal verbs",
+ "topic": "more phrasal verbs",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You'll have to work [[1]] the answer for yourself.\n\nWe were cut [[2]] in the middle of our phone call.\n\nShe stands [[3]] from the crowd because of her height.\n\nWhat does this abbreviation stand [[4]]?\n\nHe dropped [[5]] in front of the television.\n\nPlease fill [[6]] this form.\n\nHe was told [[7]] for talking in class.\n\nThe effects of the injection will wear [[8]] in an hour.\n\nChildren grow [[9]] of their clothes so fast.\n\nI'm counting [[10]] you to help me.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "off",
+    "B": "over",
+    "C": "out",
+    "D": "in"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'work out' = vypočítat, přijít na."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "out",
+    "B": "down",
+    "C": "up",
+    "D": "off"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'cut off' = přerušit spojení."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "out",
+    "B": "up",
+    "C": "by",
+    "D": "off"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'stand out' = vyčnívat."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "for",
+    "B": "by",
+    "C": "up",
+    "D": "to"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'stand for' = znamenat (o zkratce)."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "out",
+    "B": "in",
+    "C": "off",
+    "D": "by"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'drop off' = usnout."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "at",
+    "B": "in",
+    "C": "on",
+    "D": "off"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fill in' = vyplnit."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "out",
+    "B": "off",
+    "C": "on",
+    "D": "up"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'tell off' = vynadat."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "down",
+    "B": "up",
+    "C": "off",
+    "D": "over"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'wear off' = vyprchat."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "up",
+    "B": "out",
+    "C": "off",
+    "D": "away"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'grow out of' = vyrůst z."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "for",
+    "B": "with",
+    "C": "to",
+    "D": "on"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'count on' = spoléhat se na."
+   }
+  }
+ ]
+}

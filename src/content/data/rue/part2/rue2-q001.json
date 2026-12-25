@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q001",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "1. Articles and determiners 1",
+ "topic": "articles and determiners 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She is [[1]] honest woman, and everybody trusts her.\n\nIt was such [[2]] long film that I fell asleep.\n\nWhat [[3]] pity you can't come!\n\nHe plays [[4]] violin in an orchestra.\n\n[[5]] more you read, the more you learn.\n\nWe should do more to help [[6]] homeless.\n\nHalf [[7]] hour later, the police arrived.\n\nThere were trees on [[8]] sides of the road, left and right.\n\nThere were shops on [[9]] side of the street, all of them closed.\n\n[[10]] of my two sisters sent me a card.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "an"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'an' podle výslovnosti: 'honest' začíná samohláskou."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "a"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'such a' + přídavné + počitatelné jméno."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "a"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'what a pity' = jaká škoda."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "the"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "Hudební nástroje mají 'the'."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "The"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'the more ... the more' = čím víc, tím víc."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "the"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'the' + přídavné jméno = skupina lidí."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "an"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'half an hour' = půl hodiny."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "both"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'both sides' = obě strany; 'either' by mělo 'side'."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "either"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'either side' = po obou stranách, jednotné číslo."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "Each"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'each of' = každý z."
+   }
+  }
+ ]
+}

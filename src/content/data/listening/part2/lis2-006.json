@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-006",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: repairing musical instruments",
+  "topic": "crafts and music",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Leon Hart talking about his work repairing old violins."
+    },
+    {
+      "speaker": "B",
+      "text": "Hello, everyone. I'm Leon Hart, and I mend violins. I'm often asked whether I come from a musical family. I don't. My father was a dentist, and I sometimes think that the two jobs are much the same: small tools, and nervous customers."
+    },
+    {
+      "speaker": "B",
+      "text": "I learned the trade in Italy. I'd applied to three schools, and I expected to be tested on my woodwork. Instead, they gave me a pencil and asked me to do a drawing of an egg. Apparently it shows whether you can really see a curve."
+    },
+    {
+      "speaker": "B",
+      "text": "The course took four years. In the first year we didn't touch a violin at all. We learned to sharpen a knife. I spent eleven weeks on that, and I was close to going home."
+    },
+    {
+      "speaker": "B",
+      "text": "Now, what goes wrong with a violin? People imagine accidents, somebody sitting on it. That does happen. But the greatest enemy is dry air. In winter, when the heating is on, the wood shrinks, and it cracks along the grain."
+    },
+    {
+      "speaker": "B",
+      "text": "So the best advice I can give costs almost nothing. Put a cut potato in the case. Yes, really. It gives off just enough moisture. You can buy a special device for thirty pounds, but the potato is just as good, as long as you remember to change it."
+    },
+    {
+      "speaker": "B",
+      "text": "The glue surprises people as well. We don't use anything modern. We use glue made from animal skin, exactly as they did three hundred years ago. It isn't tradition for its own sake. The point is that it's weak. If the violin is under stress, the joint opens and the wood is saved."
+    },
+    {
+      "speaker": "B",
+      "text": "The strangest thing I've found inside an instrument was a train ticket, from Prague to Vienna, dated 1911. I've had a mouse, and love letters, but the ticket is the one that I think about. I put it back. It belongs to the violin now."
+    },
+    {
+      "speaker": "B",
+      "text": "And do I play? Badly. I know two pieces. But I've learned that I mustn't play to a customer. I just play one long note and listen. If that's right, the rest will be right too."
+    },
+    {
+      "speaker": "B",
+      "text": "If you'd like to see all this, we have an open day in September. You don't have to book, but please don't bring your own violin. Last year I had forty-one of them on the table by lunchtime."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Leon compares his work to that of his father, who was a",
+      "after": ".",
+      "answers": [
+        "dentist"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My father was a dentist, and I sometimes think that the two jobs are much the same.'",
+        "cs": "Otec byl zubař: malé nástroje a nervózní zákazníci."
+      }
+    },
+    {
+      "n": 2,
+      "before": "To get into the school, Leon had to draw",
+      "after": ".",
+      "answers": [
+        "an egg",
+        "egg"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They gave me a pencil and asked me to do a drawing of an egg.' He had expected a woodwork test.",
+        "cs": "Měl nakreslit vejce, i když čekal zkoušku z práce se dřevem."
+      }
+    },
+    {
+      "n": 3,
+      "before": "In the first year Leon spent",
+      "after": "weeks learning to sharpen a knife.",
+      "answers": [
+        "eleven",
+        "11"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'I spent eleven weeks on that.' The whole course took four years.",
+        "cs": "Jedenáct týdnů. Čtyři roky trval celý kurz."
+      }
+    },
+    {
+      "n": 4,
+      "before": "According to Leon, the biggest danger to a violin is",
+      "after": ".",
+      "answers": [
+        "dry air",
+        "the dry air"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The greatest enemy is dry air.' Accidents happen, but they are not the main problem.",
+        "cs": "Největším nepřítelem je suchý vzduch, ne nehody."
+      }
+    },
+    {
+      "n": 5,
+      "before": "He recommends keeping a",
+      "after": "in the violin case.",
+      "answers": [
+        "potato",
+        "cut potato"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Put a cut potato in the case.' The special device is not necessary.",
+        "cs": "Rozkrojená brambora dodá vlhkost stejně dobře jako přístroj za 30 liber."
+      }
+    },
+    {
+      "n": 6,
+      "before": "The traditional glue is useful because it is",
+      "after": ".",
+      "answers": [
+        "weak"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "'The point is that it's weak.' The joint opens and the wood is saved.",
+        "cs": "Lepidlo je schválně slabé: povolí spoj a dřevo nepraskne."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The most memorable object that he has found inside a violin is a",
+      "after": ".",
+      "answers": [
+        "train ticket",
+        "ticket"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The ticket is the one that I think about.' He also mentions a mouse and love letters.",
+        "cs": "Nejvíc na něj zapůsobila jízdenka; myš a dopisy zmiňuje jen navíc."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Visitors to the open day are asked not to bring their own",
+      "after": ".",
+      "answers": [
+        "violin",
+        "violins"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Please don't bring your own violin.'",
+        "cs": "Prosí návštěvníky, aby nenosili vlastní housle."
+      }
+    }
+  ]
+}

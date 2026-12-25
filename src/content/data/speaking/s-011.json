@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-011",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Working under pressure",
+  "topic": "work and stress",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "What do you do on a typical weekday?",
+      "Do you work better in the morning or in the evening?",
+      "What kind of job would you never want to do?",
+      "How do you relax after a hard day?",
+      "Do you like making plans, or do you prefer to wait and see?",
+      "What have you learned recently that was difficult?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people working under pressure. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A cook in a small restaurant kitchen is putting the last leaf on a plate while three waiters are waiting behind him.",
+      "A young doctor is walking fast down a hospital corridor. She is reading a screen and talking to a nurse at the same time.",
+      "Two students are sitting on the floor of a library at night, surrounded by open books and empty paper cups."
+    ],
+    "question": "What might be causing the pressure, and how well are the people dealing with it?",
+    "partnerQuestion": "Which of these situations do you think is the most stressful? Why?"
+  },
+  "part3": {
+    "question": "How can people deal with stress at work or at school?",
+    "options": [
+      "taking exercise",
+      "talking to other people",
+      "better planning",
+      "taking regular breaks",
+      "learning to say no"
+    ],
+    "decisionQuestion": "Which of these is the most difficult to do in practice?"
+  },
+  "part4": {
+    "questions": [
+      "Is a certain amount of stress good for us?",
+      "Do you think that life was less stressful for our grandparents?",
+      "Should employers be responsible for the health of their staff?",
+      "Why do some people enjoy competition more than others?",
+      "Is it a good idea to answer work emails in the evening?",
+      "Should schools do more to prepare pupils for stressful situations?"
+    ]
+  },
+  "tipsCs": "Srovnání: Both situations show..., but while the first..., the second...\nSpekulace: She might well be... / They could have just... / I get the impression that...\nOdpověz i na otázku, nejen na popis: nech si na ni aspoň polovinu minuty.\nPart 3: What about...? / That is a good point, and I would add that... / Shall we move on to...?\nPart 4: It depends on... / I would go as far as to say that... / That said, ..."
+}

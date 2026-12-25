@@ -1,0 +1,291 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q070",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "70. Reported speech 4",
+ "topic": "reported speech 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'Where is the nearest bank?' she asked.",
+   "keyWord": "KNOW",
+   "before": "She wanted",
+   "after": "the nearest bank was.",
+   "parts": [
+    {
+     "accepted": [
+      "to"
+     ]
+    },
+    {
+     "accepted": [
+      "know where"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to know where"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Nepřímá otázka po 'want to know'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "'You can't go out tonight,' said her father.",
+   "keyWord": "FORBADE",
+   "before": "Her father",
+   "after": "out that night.",
+   "parts": [
+    {
+     "accepted": [
+      "forbade her"
+     ]
+    },
+    {
+     "accepted": [
+      "to go",
+      "from going"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "forbade her to go",
+    "forbade her from going"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'forbid sb to do' = zakázat."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "'You never tidy your room!' she said to him.",
+   "keyWord": "CRITICISED",
+   "before": "She",
+   "after": "tidying his room.",
+   "parts": [
+    {
+     "accepted": [
+      "criticised him"
+     ]
+    },
+    {
+     "accepted": [
+      "for not",
+      "for never"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "criticised him for not",
+    "criticised him for never"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'criticise sb for + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "'Don't worry, the water is safe,' he told us.",
+   "keyWord": "ASSURED",
+   "before": "He",
+   "after": "safe.",
+   "parts": [
+    {
+     "accepted": [
+      "assured us"
+     ]
+    },
+    {
+     "accepted": [
+      "that the water was",
+      "the water was"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "assured us that the water was",
+    "assured us the water was"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'assure sb that' = ujistit."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "'The train was late, so I missed the meeting,' he said.",
+   "keyWord": "EXPLANATION",
+   "before": "His",
+   "after": "the meeting was that the train had been late.",
+   "parts": [
+    {
+     "accepted": [
+      "explanation for"
+     ]
+    },
+    {
+     "accepted": [
+      "missing",
+      "having missed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "explanation for missing",
+    "explanation for having missed"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'explanation for + -ing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "'I'll tell you when I've read it,' she said.",
+   "keyWord": "AFTER",
+   "before": "She said she would tell me",
+   "after": "it.",
+   "parts": [
+    {
+     "accepted": [
+      "after she",
+      "after reading",
+      "after having"
+     ]
+    },
+    {
+     "accepted": [
+      "had read",
+      "read"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "after she had read",
+    "after having read"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Posun času: předpřítomný → předminulý."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "'I'm the best player here,' he said.",
+   "keyWord": "BOASTED",
+   "before": "He",
+   "after": "the best player there.",
+   "parts": [
+    {
+     "accepted": [
+      "boasted of",
+      "boasted about",
+      "boasted that"
+     ]
+    },
+    {
+     "accepted": [
+      "being",
+      "he was"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "boasted of being",
+    "boasted about being",
+    "boasted that he was"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'boast of/about + -ing' = chlubit se."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "'You really must see a doctor,' she told me.",
+   "keyWord": "URGED",
+   "before": "She",
+   "after": "a doctor.",
+   "parts": [
+    {
+     "accepted": [
+      "urged me"
+     ]
+    },
+    {
+     "accepted": [
+      "to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "urged me to see"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'urge sb to do' = naléhat."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "'I like jazz too,' he told her.",
+   "keyWord": "SAME",
+   "before": "He told her that he had",
+   "after": "music.",
+   "parts": [
+    {
+     "accepted": [
+      "the same"
+     ]
+    },
+    {
+     "accepted": [
+      "taste in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the same taste in"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'taste in' = vkus v čem."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "'What time does the shop open?' I asked.",
+   "keyWord": "OPENED",
+   "before": "I asked",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "what time"
+     ]
+    },
+    {
+     "accepted": [
+      "the shop opened"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "what time the shop opened"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Nepřímá otázka bez 'did'."
+   }
+  }
+ ]
+}

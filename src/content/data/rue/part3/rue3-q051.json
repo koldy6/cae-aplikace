@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q051",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "51. Compounds 2",
+ "topic": "compounds 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] destroyed hundreds of houses.\n\nThere was a [[2]] scene at the airport, and we all cried.\n\nThe [[3]] of the election is still unknown.\n\nWe watched a [[4]] display on New Year's Eve.\n\nHe has a [[5]] job, forty hours a week.\n\nHe carried his things in a [[6]].\n\nThe [[7]] of the composer is now a museum.\n\nThere was a sudden [[8]] of flu at school.\n\nThe company has its [[9]] in Berlin.\n\nIt's a [[10]] problem, found on every continent.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "EARTH",
+   "answers": [
+    "earthquake"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'earthquake' = zemětřesení."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "HEART",
+   "answers": [
+    "heartbreaking"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'heartbreaking' = srdcervoucí."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "OUT",
+   "answers": [
+    "outcome"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'outcome' = výsledek."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "FIRE",
+   "answers": [
+    "firework"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'firework' = ohňostroj."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "FULL",
+   "answers": [
+    "full-time"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'full-time' = na plný úvazek."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "BACK",
+   "answers": [
+    "backpack"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'backpack' = batoh."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "BIRTH",
+   "answers": [
+    "birthplace"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'birthplace' = rodiště."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "OUT",
+   "answers": [
+    "outbreak"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'outbreak' = propuknutí."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "HEAD",
+   "answers": [
+    "headquarters"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'headquarters' = ústředí."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "WORLD",
+   "answers": [
+    "worldwide"
+   ],
+   "type": "compound-word",
+   "explanation": {
+    "cs": "'worldwide' = celosvětový."
+   }
+  }
+ ]
+}

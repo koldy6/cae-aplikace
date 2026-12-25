@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-048",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "An exhibition or a museum",
+  "topic": "culture",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "review",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this announcement in an English-language newspaper published in your country.\n\nIn your review, you should describe the exhibition or museum, say what makes it different from others, and suggest who would enjoy it.\n\nWrite your review.",
+  "inputText": "Reviews wanted: museums off the beaten track\n\nEveryone knows the national gallery. Tell our readers about a museum or an exhibition that deserves to be better known.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod, který čtenáře vtáhne.\n- Hlavní část: popis, čím je výjimečné, pro koho; popis drž krátký, hodnocení musí převažovat.\n- Závěr: komu to doporučuješ a proč.\n- Styl: živý, přesvědčivý.\n- Jazyk: be tucked away in, bring something to life, be well worth a visit, a hidden gem."
+}

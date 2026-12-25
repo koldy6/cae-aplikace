@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-044",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A new computer system",
+  "topic": "technology and work",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "report",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYour office has been using a new computer system for three months. Your manager has asked you to write a report on it.\n\nIn your report, you should describe the advantages of the new system, explain what problems the staff have had, and recommend what should be done next.\n\nWrite your report.",
+  "inputText": "Message from the manager:\n\nI hear very different opinions about the new system. Could you talk to your colleagues and summarise their views? I need to decide by June whether we should keep it.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel zprávy a odkud máš informace (This report is based on...).\n- Podnadpisy podle zadání: výhody, potíže zaměstnanců, další postup.\n- Závěr: doporučení, která vyplývají z popsaných problémů.\n- Styl: formální, vyvážený.\n- Jazyk: according to the majority of, prove to be, be prone to, provided that further training is offered."
+}

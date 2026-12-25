@@ -88,7 +88,7 @@ describe('content data', () => {
 describe('broken fixtures fail with a readable message naming the file', () => {
   const cases: [string, RegExp][] = [
     ['bad-three-options', /options/],
-    ['bad-seven-gaps', /gaps \[\[1\]\]\.\.\[\[8\]\]/],
+    ['bad-seven-gaps', /needs 8 questions/],
     ['bad-kwt-no-keyword', /must contain the key word UNLESS/],
     ['bad-two-word-answer', /exactly one word/],
     ['bad-html-tag', /"<" or ">"/],

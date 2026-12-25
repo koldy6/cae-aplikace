@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-010",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The smell of old paper",
+  "topic": "science and heritage",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Matija does her most important work with her eyes closed. In front of her, in a basement laboratory of the national library, lies an account book from 1790, and over it she has placed something that looks like an upturned glass bowl. A thin tube leads from the bowl to a machine the size of a fridge. In an hour the machine will print out a list of forty or so chemicals. Before it does, Matija lifts the bowl an inch, bends down and breathes in. \"Vanilla,\" she says. \"A little almond. And someone was smoking a pipe.\"\n\nShe is one of a small number of scientists who study what they call heritage smells. The idea may sound like a hobby for the eccentric, but it began with a practical problem. Paper is made from wood, and as it ages it falls apart, slowly and from the inside, giving off tiny amounts of gas while it does so. Until recently the only way to find out how far the process had gone was to cut a piece from the page and test it, which is rather like finding out whether a cake is ready by eating it. Matija realised as a student that the information was already floating in the air above the book. Every librarian had been smelling it for centuries. It was just that nobody had thought of writing it down.\n\nHer method is now used in eleven countries. A book which smells strongly of vinegar is in danger and must be moved to a colder room; one that smells of vanilla has some decades left. Libraries, which can afford to rescue only a fraction of what they own, at last have a way of deciding what to rescue first. If the story had ended there, she would have had a respectable career, and I should probably never have heard of her.\n\nWhat happened instead was that she received a letter from a museum. It had restored the study of a nineteenth-century politician, down to the ink stains, and visitors said that it was perfect and that it left them cold. Could she help? She spent a week with the original furniture, the curtains and a box of the great man's gloves, and with a perfume maker she produced a small bottle of liquid that smelled of leather, coal and boiled cabbage. The museum's director hated the cabbage and asked for it to be removed. Matija refused. A week after the bottle was opened, the average visit to the room had grown from two minutes to nine.\n\nNot all of her colleagues are comfortable with this. A smell, some of them object, is not a fact. You can prove that a chair stood in a room, but you can never prove that the room smelled as you say it did, and a visitor who has been moved by a bottle may leave with a false certainty. Matija does not brush the criticism aside. She labels everything, she says, and she publishes her recipes, including the guesses. But she also points out that nobody makes the same demand of colours. The reds and blues in any restored painting are somebody's best estimate, and we do not ask for a warning on the wall.\n\nThe project that occupies her at present is of a different kind. She is collecting the smells of things that have not disappeared yet: a petrol station, a school changing room, a shop that repairs shoes. In fifty years, she says, somebody will want to know, and it would be a pity to have to guess again. When I ask her which one she is proudest of, she goes to a cupboard and hands me a small jar without a label. I open it and am seven years old, in my grandmother's hall, with wet boots on. \"Everybody says that,\" says Matija. \"It's only floor polish.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What is suggested by the first paragraph?",
+      "options": {
+        "A": "Matija does not trust the machine.",
+        "B": "Matija can recognise by nose what the machine will analyse.",
+        "C": "The machine is too slow to be useful.",
+        "D": "The account book was damaged by a smoker."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "She names smells before the machine prints the list of chemicals. The text does not say that she distrusts it.",
+        "cs": "Matija pozná pachy dřív, než přístroj vytiskne seznam. O nedůvěře text nemluví."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why does the writer compare the old way of testing with eating a cake?",
+      "options": {
+        "A": "to show that the tests were easy to carry out",
+        "B": "to suggest that librarians enjoyed the work",
+        "C": "to explain why paper has a sweet smell",
+        "D": "to point out that the test destroyed what it examined"
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "A piece had to be cut from the page. Similarly, eating a cake to test it leaves no cake.",
+        "cs": "Z knihy se musel vyříznout kus, takže zkouška ničila to, co zkoumala."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What is the main benefit of Matija's method for libraries?",
+      "options": {
+        "A": "It helps them to set priorities.",
+        "B": "It stops old paper from falling apart.",
+        "C": "It makes restoration cheaper.",
+        "D": "It shows how old a book is."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "Libraries 'at last have a way of deciding what to rescue first'.",
+        "cs": "'Deciding what to rescue first' = určit priority. Rozpad papíru metoda nezastaví, jen měří."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What did visitors mean when they said that the study 'left them cold'?",
+      "options": {
+        "A": "The room was not heated.",
+        "B": "They felt no emotion there.",
+        "C": "They found it frightening.",
+        "D": "They had expected to see more objects."
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'Leave somebody cold' means to fail to interest or move somebody.",
+        "cs": "'Leave sb cold' = nechat koho chladným, nedojmout. Nejde o teplotu."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How does Matija respond to her colleagues' criticism?",
+      "options": {
+        "A": "She believes that they are jealous.",
+        "B": "She has stopped working for museums.",
+        "C": "She takes it seriously but finds it inconsistent.",
+        "D": "She thinks that visitors do not care about facts."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "She 'does not brush the criticism aside', but notes that nobody makes 'the same demand of colours'.",
+        "cs": "Kritiku bere vážně ('does not brush aside'), ale upozorňuje, že u barev nikdo totéž nežádá."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the final scene illustrate?",
+      "options": {
+        "A": "the difficulty of storing smells",
+        "B": "the writer’s unhappy childhood",
+        "C": "the way a smell can bring back the past",
+        "D": "the high price of the collection"
+      },
+      "answer": "C",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The writer opens the jar and 'is seven years old' in the grandmother's hall.",
+        "cs": "Po otevření sklenice je autor(ka) zpátky v dětství: vůně vyvolává vzpomínky."
+      }
+    }
+  ]
+}

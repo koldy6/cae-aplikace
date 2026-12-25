@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-040",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Welcoming new students",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "proposal",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nNew students at your language school often feel lost in the first weeks. The director has asked for proposals.\n\nIn your proposal, you should explain what new students find difficult, suggest activities for the first week, and recommend how older students could help.\n\nWrite your proposal.",
+  "inputText": "Comments from new students:\n\n\"I did not know whom to ask.\"\n\"Everybody already had friends.\"\n\"I found the library in my fourth week.\"",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel návrhu (The aim of this proposal is to...).\n- Podnadpisy podle zadání: potíže nováčků, program prvního týdne, pomoc starších studentů.\n- Závěr s doporučením a hlavním přínosem.\n- Styl: polo-formální.\n- Jazyk: find one's feet, settle in, be paired with, make somebody feel welcome."
+}

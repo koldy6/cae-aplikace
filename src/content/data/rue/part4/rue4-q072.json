@@ -1,0 +1,296 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q072",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "72. Modal verbs 3",
+ "topic": "modal verbs 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "You shouldn't have read my letters.",
+   "keyWord": "RIGHT",
+   "before": "You had",
+   "after": "my letters.",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "right to read"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no right to read"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'have no right to do' = nemít právo."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "You should book a table.",
+   "keyWord": "ADVISABLE",
+   "before": "It",
+   "after": "a table.",
+   "parts": [
+    {
+     "accepted": [
+      "is",
+      "would be"
+     ]
+    },
+    {
+     "accepted": [
+      "advisable to book"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is advisable to book",
+    "would be advisable to book"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'it is advisable to' = je vhodné."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You mustn't feed the animals here.",
+   "keyWord": "PROHIBITED",
+   "before": "Feeding",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "the animals"
+     ]
+    },
+    {
+     "accepted": [
+      "is prohibited",
+      "is strictly prohibited"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the animals is prohibited",
+    "the animals is strictly prohibited"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be prohibited' = být zakázán."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He's likely to win the prize.",
+   "keyWord": "PROBABLY",
+   "before": "He",
+   "after": "the prize.",
+   "parts": [
+    {
+     "accepted": [
+      "will",
+      "'ll"
+     ]
+    },
+    {
+     "accepted": [
+      "probably win"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will probably win",
+    "'ll probably win"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'will probably do' = pravděpodobně."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "You had the chance to win, but you didn't try.",
+   "keyWord": "COULD",
+   "before": "You",
+   "after": "if you had tried.",
+   "parts": [
+    {
+     "accepted": [
+      "could have"
+     ]
+    },
+    {
+     "accepted": [
+      "won"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "could have won"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'could have done' = mohl (ale neudělal)."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I'm sure they were sleeping when we rang.",
+   "keyWord": "MUST",
+   "before": "They",
+   "after": "when we rang.",
+   "parts": [
+    {
+     "accepted": [
+      "must have"
+     ]
+    },
+    {
+     "accepted": [
+      "been sleeping",
+      "been asleep"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must have been sleeping",
+    "must have been asleep"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'must have been doing' = určitě."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You have to wear a helmet here.",
+   "keyWord": "COMPULSORY",
+   "before": "Wearing",
+   "after": "here.",
+   "parts": [
+    {
+     "accepted": [
+      "a helmet"
+     ]
+    },
+    {
+     "accepted": [
+      "is compulsory"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a helmet is compulsory"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'compulsory' = povinný."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The rules say no dogs in the park.",
+   "keyWord": "ALLOWED",
+   "before": "You",
+   "after": "dogs into the park.",
+   "parts": [
+    {
+     "accepted": [
+      "are not",
+      "aren't"
+     ]
+    },
+    {
+     "accepted": [
+      "allowed to take",
+      "allowed to bring"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are not allowed to take",
+    "are not allowed to bring",
+    "aren't allowed to take",
+    "aren't allowed to bring"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be allowed to' = smět."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You cooked dinner, but we had already eaten.",
+   "keyWord": "NECESSARY",
+   "before": "It",
+   "after": "cook dinner, because we had already eaten.",
+   "parts": [
+    {
+     "accepted": [
+      "was not",
+      "wasn't"
+     ]
+    },
+    {
+     "accepted": [
+      "necessary for you to",
+      "necessary to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was not necessary for you to",
+    "was not necessary to",
+    "wasn't necessary for you to",
+    "wasn't necessary to"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'it wasn't necessary to' = nebylo třeba."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "It's possible that they don't know.",
+   "keyWord": "MAY",
+   "before": "They",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "may not"
+     ]
+    },
+    {
+     "accepted": [
+      "know",
+      "know it",
+      "know about it"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "may not know",
+    "may not know it",
+    "may not know about it"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'may not' = možná ne."
+   }
+  }
+ ]
+}

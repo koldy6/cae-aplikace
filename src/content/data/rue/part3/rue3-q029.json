@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q029",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "29. Mixed forms 5",
+ "topic": "mixed forms 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Her [[1]] came as a shock.\n\nThe path was [[2]] close to the edge.\n\nHe's a man of great [[3]].\n\nThis is my [[4]] song.\n\nThere was a long [[5]] after his speech.\n\nWe ran out of money [[6]].\n\nYou'll have to [[7]] the whole speech.\n\nThe shop offers a wide [[8]] of cheeses.\n\nThe snow made driving [[9]].\n\nIt's a [[10]] pain; I can't stand it.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "RESIGN",
+   "answers": [
+    "resignation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'resign - resignation' = rezignace."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "DANGER",
+   "answers": [
+    "dangerously"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'dangerously' = nebezpečně."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "WISE",
+   "answers": [
+    "wisdom"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'wise - wisdom' = moudrost."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "FAVOUR",
+   "answers": [
+    "favourite"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'favour - favourite' = oblíbený."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "SILENT",
+   "answers": [
+    "silence"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'silent - silence' = ticho."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "EXPECT",
+   "answers": [
+    "unexpectedly"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unexpectedly' = nečekaně."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "MEMORY",
+   "answers": [
+    "memorise",
+    "memorize"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'memory - memorise' = naučit se nazpaměť."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "SELECT",
+   "answers": [
+    "selection"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'selection' = výběr."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "HAZARD",
+   "answers": [
+    "hazardous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'hazard - hazardous' = nebezpečný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "BEAR",
+   "answers": [
+    "unbearable"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'unbearable' = nesnesitelný."
+   }
+  }
+ ]
+}

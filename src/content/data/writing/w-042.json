@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-042",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Getting around the city",
+  "topic": "transport",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "report",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nAn international student organisation is preparing information about transport in different cities and has asked you to write a report on yours.\n\nIn your report, you should describe how visitors can travel around, explain what problems they may meet, and suggest how the city could make travelling easier for them.\n\nWrite your report.",
+  "inputText": "We are interested in the experience of people who do not speak the local language and who are staying for less than a month.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel zprávy a odkud máš informace (This report is based on...).\n- Podnadpisy podle zadání: možnosti dopravy, problémy cizinců, doporučení pro město.\n- Závěr: doporučení, která vyplývají z popsaných problémů.\n- Styl: formální, přehledný.\n- Jazyk: be well connected, at rush hour, be unfamiliar with, purchase a ticket."
+}

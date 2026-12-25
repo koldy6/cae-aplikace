@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-011",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A village for sale",
+  "topic": "places and change",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "The advertisement was four lines long. It offered fourteen houses, a chapel, a bakery oven and the right to graze sheep, at a price which would have bought a garage in Madrid. I cut it out and stuck it on the fridge as a joke. By the end of the summer my sister had stopped laughing, and by Christmas the two of us, together with three friends and a retired plumber called Anselmo whom nobody could remember inviting, were the owners of a village in which no one had lived since 1968.\n\nThere are more than three thousand such places in the mountains of northern Spain. The usual account of how they emptied is that the young went to the cities in search of work, and so they did, but Anselmo, who was born two valleys away, tells it a little differently. First the teacher was withdrawn, because there were only nine children. Then the doctor stopped coming, because there was no school to visit. When the last families asked for a proper road, they were told that it could not be justified for so few people. \"Nobody threw them out,\" he says. \"They were just helped to leave.\"\n\nWe had imagined, I think, that the difficulties would be physical. There were plenty of those. A walnut tree was growing through the roof of the best house, and it was three weeks before we found the well. But walls are honest things: you can see what is wrong with them. What we had not reckoned with was one another. Six people who had been the best of friends in a city, where each could go home at eleven, discovered that they held violent opinions about compost. There was a night in the first February when nobody spoke at supper, and I lay in my sleeping bag composing the advertisement by which we would sell the place again.\n\nIt was an outsider who saved us, though she had no idea of it. One Sunday a woman of about eighty came up the track on her grandson's arm. She walked past us without a word and into the house with the tree in it, and she stood there for some time. She had been born, she told us, in the corner where we kept the cement. We made coffee and prepared to be thanked, for we were proud of what we had done. Instead she went from house to house and told us what we had got wrong. We had put a window where the wind came from. We had been carrying water uphill, when there was a channel under the grass which would have brought it to the door. The room that we had painted white for yoga had been for the pigs.\n\nWe laughed, but something shifted that afternoon. Until then we had talked about the village as a thing that we were creating. It had not occurred to us that it was a thing which already knew how to work, and that our job was chiefly to find out. We dug up the channel. We closed the window. We began to visit the old people in the town below and ask them questions, with cake, and it is a strange fact that six people who are trying to discover something quarrel a good deal less than six people who are trying to decide something.\n\nThere are nineteen of us now, including two babies, and the regional government has started to bring visitors up the track to look at us. They like the word \"model\". I am always polite to them, but I do my best to discourage it. It took luck, savings that most people do not have, and a plumber. And when an official asked me lately what other empty villages could learn from ours, I heard myself say that he might start by asking why they were empty, and whether the road would be mended by the winter. He wrote down \"compost\".",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What impression does the writer give of the decision to buy the village?",
+      "options": {
+        "A": "It was the result of careful planning.",
+        "B": "It grew almost by accident out of something not meant seriously.",
+        "C": "It was forced on the group by high prices in the city.",
+        "D": "It was mainly the idea of a local man."
+      },
+      "answer": "B",
+      "type": "gist",
+      "explanation": {
+        "en": "The advertisement was put on the fridge 'as a joke', and nobody remembers inviting Anselmo.",
+        "cs": "Inzerát visel na lednici 'as a joke'; vše vzniklo skoro náhodou."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Anselmo imply by 'They were just helped to leave'?",
+      "options": {
+        "A": "The authorities gave the families new homes.",
+        "B": "The families were glad to go.",
+        "C": "The authorities made life there impossible.",
+        "D": "The young encouraged their parents to move."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "Services were withdrawn one after another. The word 'helped' is ironic.",
+        "cs": "'Helped' je ironie: úřady postupně zrušily školu, lékaře i cestu, takže se tam nedalo žít."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What did the group find most difficult at first?",
+      "options": {
+        "A": "getting on with each other",
+        "B": "repairing the roofs",
+        "C": "finding water",
+        "D": "coping with loneliness"
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'What we had not reckoned with was one another.' Physical problems were expected.",
+        "cs": "'What we had not reckoned with was one another' = nepočítali s vlastními spory."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How did the old woman's visit differ from what the group expected?",
+      "options": {
+        "A": "She wanted her house back.",
+        "B": "She refused to talk to them.",
+        "C": "She was more upset than they had imagined.",
+        "D": "She criticised their work instead of praising it."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "They 'prepared to be thanked', but 'she told us what we had got wrong'.",
+        "cs": "Čekali poděkování, ale ona jim vyjmenovala chyby."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the writer mean by saying that the village 'already knew how to work'?",
+      "options": {
+        "A": "The former inhabitants had solved its practical problems.",
+        "B": "The buildings were in better condition than they seemed.",
+        "C": "The villagers had been hard-working people.",
+        "D": "The place needed no further changes."
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "The channel and the position of the windows show that earlier people had found good solutions, which the group had to rediscover.",
+        "cs": "Dřívější obyvatelé měli vše vymyšlené (vodní kanál, okna); stačilo to zjistit."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does the writer mention that the official wrote down 'compost'?",
+      "options": {
+        "A": "to show that the visit was successful",
+        "B": "to show that he had missed the point of the answer",
+        "C": "to show that he was interested in farming",
+        "D": "to show that compost had become important to the group"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "The writer spoke about the causes of emptiness and the road. The official noted a harmless detail and ignored the criticism.",
+        "cs": "Autor(ka) mluví o příčinách a o cestě, úředník si zapíše nepodstatný detail: podstatu nepochopil."
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q063",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "63. Mixed transformations 14",
+ "topic": "mixed transformations 14",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "She's always worrying about her son.",
+   "keyWord": "CONSTANT",
+   "before": "Her son is",
+   "after": "worry to her.",
+   "parts": [
+    {
+     "accepted": [
+      "a"
+     ]
+    },
+    {
+     "accepted": [
+      "constant source of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a constant source of"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a source of worry' = zdroj starostí."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Everyone thinks the food there is very good.",
+   "keyWord": "SAY",
+   "before": "People",
+   "after": "there is very good.",
+   "parts": [
+    {
+     "accepted": [
+      "say that",
+      "say the"
+     ]
+    },
+    {
+     "accepted": [
+      "the food",
+      "food"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "say that the food",
+    "say the food"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'people say (that)' = říká se."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "It's a pity you missed the party, because it was great.",
+   "keyWord": "LOVED",
+   "before": "You",
+   "after": "the party.",
+   "parts": [
+    {
+     "accepted": [
+      "would",
+      "'d"
+     ]
+    },
+    {
+     "accepted": [
+      "have loved"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would have loved",
+    "'d have loved"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'would have done' = byl by."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Two hundred runners were in the race.",
+   "keyWord": "PART",
+   "before": "Two hundred runners",
+   "after": "the race.",
+   "parts": [
+    {
+     "accepted": [
+      "took"
+     ]
+    },
+    {
+     "accepted": [
+      "part in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took part in"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'take part in' = účastnit se."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I've never had a day as bad as this.",
+   "keyWord": "WORSE",
+   "before": "This day is",
+   "after": "I've ever had.",
+   "parts": [
+    {
+     "accepted": [
+      "worse than"
+     ]
+    },
+    {
+     "accepted": [
+      "any other",
+      "any day",
+      "any"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "worse than any other",
+    "worse than any day",
+    "worse than any"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Komparativ + 'than any'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "My father's birthplace was Dublin.",
+   "keyWord": "BORN",
+   "before": "My father",
+   "after": "Dublin.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "born in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was born in"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be born in' = narodit se v."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I've seen this film three or four times.",
+   "keyWord": "SEVERAL",
+   "before": "I have",
+   "after": "times.",
+   "parts": [
+    {
+     "accepted": [
+      "seen this"
+     ]
+    },
+    {
+     "accepted": [
+      "film several"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "seen this film several"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'several' = několik."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "We got lost and finally arrived in a small village.",
+   "keyWord": "ENDED",
+   "before": "We got lost and",
+   "after": "a small village.",
+   "parts": [
+    {
+     "accepted": [
+      "ended up"
+     ]
+    },
+    {
+     "accepted": [
+      "in",
+      "going to",
+      "visiting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "ended up in",
+    "ended up going to",
+    "ended up visiting"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'end up in' = skončit kde."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'm sure that he's lying.",
+   "keyWord": "CONVINCED",
+   "before": "I",
+   "after": "he's lying.",
+   "parts": [
+    {
+     "accepted": [
+      "am absolutely",
+      "am completely",
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "accepted": [
+      "convinced that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "am absolutely convinced that",
+    "am completely convinced that",
+    "am convinced that",
+    "'m convinced that"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be convinced that' = být přesvědčen, že."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The children can't wait to go to the zoo.",
+   "keyWord": "EXCITED",
+   "before": "The children",
+   "after": "to the zoo.",
+   "parts": [
+    {
+     "accepted": [
+      "are really",
+      "are very",
+      "are so",
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "excited about going",
+      "excited to go"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are really excited about going",
+    "are really excited to go",
+    "are very excited about going",
+    "are very excited to go",
+    "are so excited about going",
+    "are so excited to go",
+    "are excited about going",
+    "are excited to go"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'excited about + -ing' = natěšený na."
+   }
+  }
+ ]
+}

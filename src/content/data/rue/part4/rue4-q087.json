@@ -1,0 +1,298 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q087",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "87. Technology and media",
+ "topic": "technology and media",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "The computer system has stopped working again.",
+   "keyWord": "DOWN",
+   "before": "The computer system",
+   "after": "again.",
+   "parts": [
+    {
+     "accepted": [
+      "has"
+     ]
+    },
+    {
+     "accepted": [
+      "broken down",
+      "gone down"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has broken down",
+    "has gone down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'break down / go down' = přestat fungovat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "There's no internet on this laptop.",
+   "keyWord": "CONNECTED",
+   "before": "This laptop",
+   "after": "the internet.",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "connected to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not connected to",
+    "isn't connected to"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'connected to' = připojený k."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I need my phone all the time.",
+   "keyWord": "SURVIVE",
+   "before": "I",
+   "after": "my phone.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot",
+      "can't",
+      "can not",
+      "could not",
+      "couldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "survive without"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot survive without",
+    "can't survive without",
+    "can not survive without",
+    "could not survive without",
+    "couldn't survive without"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'survive without' = přežít bez."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Bell was the inventor of the telephone.",
+   "keyWord": "INVENTED",
+   "before": "The telephone",
+   "after": "Bell.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "invented by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was invented by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "You can read the files from any computer.",
+   "keyWord": "ACCESSED",
+   "before": "The files",
+   "after": "from any computer.",
+   "parts": [
+    {
+     "accepted": [
+      "can"
+     ]
+    },
+    {
+     "accepted": [
+      "be accessed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "can be accessed"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Modální sloveso + trpný rod."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "There's a photo with this email.",
+   "keyWord": "ATTACHED",
+   "before": "I",
+   "after": "this email.",
+   "parts": [
+    {
+     "accepted": [
+      "have",
+      "'ve"
+     ]
+    },
+    {
+     "accepted": [
+      "attached a photo to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have attached a photo to",
+    "'ve attached a photo to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'attach sth to' = připojit k."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "All the newspapers wrote about the story.",
+   "keyWord": "COVERED",
+   "before": "The story",
+   "after": "the newspapers.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "covered by all",
+      "covered in all"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was covered by all",
+    "was covered in all"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'cover a story' = psát o události."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "My phone's battery is almost empty.",
+   "keyWord": "RUNNING",
+   "before": "My phone",
+   "after": "battery.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "running out of",
+      "running low on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is running out of",
+    "is running low on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'run out of / low on' = docházet."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "This map is too old to use.",
+   "keyWord": "DATE",
+   "before": "This map is",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "completely",
+      "totally",
+      "very"
+     ]
+    },
+    {
+     "accepted": [
+      "out of date"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "completely out of date",
+    "totally out of date",
+    "very out of date"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of date' = zastaralý."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Someone needs to make this website more modern.",
+   "keyWord": "UPDATED",
+   "before": "This website",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "needs",
+      "has"
+     ]
+    },
+    {
+     "accepted": [
+      "to be updated"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "needs to be updated",
+    "has to be updated"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'need to be done'."
+   }
+  }
+ ]
+}

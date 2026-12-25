@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q031",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "31. Technology and media",
+ "topic": "technology and media",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "My phone is [[1]] of date.\n\nTurn the radio [[2]]; it's too loud!\n\nThere's [[3]] wrong with my laptop.\n\nHe's always the first [[4]] buy a new gadget.\n\nThe app allows users [[5]] share photos.\n\nWe depend [[6]] the internet for everything.\n\nI can't do [[7]] my headphones.\n\nMore and [[8]] people work from home.\n\nThe site was down, [[9]] I couldn't check my account.\n\nThe interview can be seen [[10]] YouTube.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "out"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of date' = zastaralý."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'turn down' = ztlumit."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "something"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'something wrong with' = něco není v pořádku."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'the first to do' = první, kdo."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'allow sb to' = umožnit."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "on",
+    "upon"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'depend on' = záviset na."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "without"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'do without' = obejít se bez."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "more"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'more and more' = čím dál víc."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "so"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'so' = takže."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'on' + platforma."
+   }
+  }
+ ]
+}

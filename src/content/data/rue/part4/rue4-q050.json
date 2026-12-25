@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q050",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "50. Mixed transformations 1",
+ "topic": "mixed transformations 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I had almost no money left.",
+   "keyWord": "HARDLY",
+   "before": "I had",
+   "after": "left.",
+   "parts": [
+    {
+     "accepted": [
+      "hardly any"
+     ]
+    },
+    {
+     "accepted": [
+      "money"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "hardly any money"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'hardly any' = skoro žádný."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She didn't want to hurt you.",
+   "keyWord": "INTENDED",
+   "before": "She never",
+   "after": "you.",
+   "parts": [
+    {
+     "accepted": [
+      "intended to"
+     ]
+    },
+    {
+     "accepted": [
+      "hurt"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "intended to hurt"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'intend to do' = mít v úmyslu."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I recognised him the moment I saw him.",
+   "keyWord": "SIGHT",
+   "before": "I recognised him",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "at"
+     ]
+    },
+    {
+     "accepted": [
+      "first sight"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "at first sight"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at first sight' = na první pohled."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "We got lost because we didn't have a map with us.",
+   "keyWord": "BROUGHT",
+   "before": "If we",
+   "after": ", we wouldn't have got lost.",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "brought a map",
+      "brought a map with us"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had brought a map",
+    "had brought a map with us"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He did what I advised him to do.",
+   "keyWord": "ADVICE",
+   "before": "He",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "took",
+      "followed"
+     ]
+    },
+    {
+     "accepted": [
+      "my advice"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took my advice",
+    "followed my advice"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'take/follow sb's advice'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Whose job is it to lock the doors?",
+   "keyWord": "RESPONSIBLE",
+   "before": "Who",
+   "after": "the doors?",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "responsible for locking"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is responsible for locking"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'responsible for + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Whatever you say, he won't listen.",
+   "keyWord": "MATTER",
+   "before": "He won't listen, no",
+   "after": "say.",
+   "parts": [
+    {
+     "accepted": [
+      "matter what"
+     ]
+    },
+    {
+     "accepted": [
+      "you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "matter what you"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'no matter what' = ať cokoli."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Her second book is better than her first.",
+   "keyWord": "COMPARED",
+   "before": "Her second book is good",
+   "after": "her first.",
+   "parts": [
+    {
+     "accepted": [
+      "when"
+     ]
+    },
+    {
+     "accepted": [
+      "compared to",
+      "compared with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "when compared to",
+    "when compared with"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'compared to/with' = ve srovnání s."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I don't want to wait any longer.",
+   "keyWord": "TIRED",
+   "before": "I'm",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "sick and",
+      "getting"
+     ]
+    },
+    {
+     "accepted": [
+      "tired of waiting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "sick and tired of waiting",
+    "getting tired of waiting"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be tired of + -ing' = mít dost."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Please answer as quickly as you can.",
+   "keyWord": "POSSIBLE",
+   "before": "Please answer",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "as quickly"
+     ]
+    },
+    {
+     "accepted": [
+      "as possible",
+      "as is possible"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as quickly as possible",
+    "as quickly as is possible"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'as ... as possible' = co nej..."
+   }
+  }
+ ]
+}

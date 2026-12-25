@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-009",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning to fall",
+  "topic": "sport and fear",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I took up climbing at forty-six because my daughter, who was eleven, had taken it up first. I had been driving her to the climbing hall twice a week and reading a newspaper in the cafe, and one Tuesday I had finished the newspaper.\n\n[[1]]\n\nThat was in October. By Christmas I could get to the top of the easier walls, and I had bought my own shoes, which are designed by somebody who hates feet. I was rather pleased with myself. There was just one difficulty, and it was not one that I could hide.\n\n[[2]]\n\nIt was the instructor, a cheerful giant called Bram, who put his finger on it. \"You're not climbing,\" he told me. \"You're holding on.\" Then he said something that I took at first for a joke. For the next month, he said, I was not to try to reach the top of anything.\n\n[[3]]\n\nThe first time, it took me eleven minutes to let go. I know, because my daughter timed it. I explained to Bram, from a height of three metres, that my hands had simply stopped taking orders. He nodded and ate an apple.\n\n[[4]]\n\nNothing happened, of course. That is the whole point of a rope. But my body did not believe it, and had to be told again, and then again, some sixty times in all, from a little higher each week.\n\n[[5]]\n\nI should like to report that I am now without fear. I am not, and Bram says that he would refuse to climb with me if I were. What has changed is that the fear no longer speaks first. I hear it, I thank it for its opinion, and I move my foot.\n\n[[6]]\n\nMy daughter has given up climbing, by the way. She plays the drums. On Tuesdays she sits in the cafe with her homework while I am on the wall, and now and then she looks up from her book and shouts, in Bram's voice, \"Let go!\"",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "What I was to do instead was fall. I was to climb to the third hold, call out, let go of the wall, and be caught by the rope. When I could do that without closing my eyes, I might go up to the fourth."
+    },
+    {
+      "id": "B",
+      "text": "It has turned out to be useful in places where there is no wall at all. In February I told my employer that I disagreed with him, in a meeting, aloud. I had been holding on to that sentence for about nine years."
+    },
+    {
+      "id": "C",
+      "text": "The history of the sport goes back further than most people think. In the nineteenth century, climbers in Saxony were already grading rocks by difficulty, and they despised anyone who used a ladder."
+    },
+    {
+      "id": "D",
+      "text": "And then, on an evening in March, I noticed that I was talking. I had let go of the wall in the middle of a sentence, about what we were going to have for supper, and I finished it in mid-air."
+    },
+    {
+      "id": "E",
+      "text": "Whenever I had to reach for a hold that was a little too far away, I froze. I would stand there with my cheek against the plastic and my knees shaking, while ten-year-olds went past me on either side like lizards."
+    },
+    {
+      "id": "F",
+      "text": "\"You could always try it,\" she said, in the tone in which one suggests something to a person who will certainly refuse. So I hired a pair of shoes and got two metres off the ground, and I came down with my heart racing and signed a form."
+    },
+    {
+      "id": "G",
+      "text": "In the end it was tiredness, not courage, that did it. My fingers opened by themselves. There was a short and very interesting moment in which I weighed nothing, and then I was sitting in the air, turning slowly, and somebody was applauding in the cafe."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She said' refers to the daughter. 'That was in October' refers to the first attempt and to signing the form.",
+        "cs": "'She' = dcera. 'That was in October' odkazuje na první pokus a přihlášku."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "E",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "E explains the 'one difficulty'. 'Put his finger on it' after the gap means that Bram named the problem.",
+        "cs": "E popisuje 'one difficulty': strnutí. 'Put his finger on it' = přesně pojmenoval problém."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'What I was to do instead' follows the ban on reaching the top. 'The first time' after the gap refers to falling.",
+        "cs": "'Instead' navazuje na zákaz lézt nahoru. 'The first time' za mezerou = první pád."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "type": "chronology",
+      "explanation": {
+        "en": "'In the end it was tiredness' tells how the writer finally let go. 'Nothing happened, of course' follows the fall.",
+        "cs": "'In the end' = konečně se pustil(a). 'Nothing happened' za mezerou komentuje pád."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "type": "chronology",
+      "explanation": {
+        "en": "'And then, on an evening in March' shows the result of the sixty falls: the writer lets go without thinking.",
+        "cs": "'And then' ukazuje výsledek šedesáti pádů: pouští se bez přemýšlení."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It' refers to the new way of dealing with fear, which is useful at work as well. C, about the history of climbing, is not needed.",
+        "cs": "'It' = nový způsob, jak zacházet se strachem, užitečný i v práci. C o historii je navíc."
+      }
+    }
+  ]
+}

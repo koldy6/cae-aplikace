@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-030",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Travelling responsibly",
+  "topic": "travel and environment",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has watched a film about the effects of tourism. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which way of reducing the damage is more realistic, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can we reduce the damage done by tourism?\n\nOpinions expressed:\n'Stay for two weeks, not for two days.'\n'Some places simply need a limit.'\n'If you spend your money in a village shop, everybody gains.'",
+  "points": [
+    "fewer but longer trips",
+    "limiting the number of visitors",
+    "supporting local businesses"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; klíčové slovo je *realistic*: co lidé a úřady opravdu udělají.\n- Jazyk: do damage to, be overrun with, set a limit on, leave behind."
+}

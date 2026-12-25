@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-043",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Free time in your area",
+  "topic": "leisure",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "report",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nA television company is planning a series about how young people in Europe spend their free time. It has asked you to write a report about your area.\n\nIn your report, you should describe the most popular activities, explain how these have changed in recent years, and say what is missing.\n\nWrite your report.",
+  "inputText": "Our researchers would like to know what is really going on, not what the tourist office says.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod: účel zprávy a odkud máš informace (This report is based on...).\n- Podnadpisy podle zadání: oblíbené činnosti, změny, co chybí.\n- Závěr: doporučení, která vyplývají z popsaných problémů.\n- Styl: polo-formální.\n- Jazyk: be on the increase, lose its appeal, the vast majority of, there is a lack of."
+}

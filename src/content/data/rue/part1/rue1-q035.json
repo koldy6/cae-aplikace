@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q035",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "35. Prepositional phrases with in and on",
+ "topic": "prepositional phrases with in and on",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The lift is [[1]] of order again.\n\nEverything is [[2]] control.\n\nThe thieves were caught [[3]] the act.\n\nHe did it [[4]] purpose.\n\nI took your umbrella [[5]] mistake.\n\nThe house is [[6]] sale.\n\nShe broke the record [[7]] her first attempt.\n\nThe workers have been [[8]] strike since Monday.\n\nHe is [[9]] charge of the kitchen.\n\nI'm [[10]] favour of the change.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "off",
+    "B": "out",
+    "C": "away",
+    "D": "down"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of order' = mimo provoz."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "under",
+    "B": "in",
+    "C": "on",
+    "D": "below"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'under control' = pod kontrolou."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "on",
+    "B": "at",
+    "C": "by",
+    "D": "in"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in the act' = při činu."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "by",
+    "B": "on",
+    "C": "for",
+    "D": "with"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on purpose' = schválně."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "for",
+    "B": "in",
+    "C": "by",
+    "D": "on"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by mistake' = omylem."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "on",
+    "B": "at",
+    "C": "for",
+    "D": "by"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'for sale' = na prodej (určeno k prodeji)."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "on",
+    "B": "in",
+    "C": "by",
+    "D": "at"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at the first attempt' = na první pokus."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "in",
+    "B": "at",
+    "C": "on",
+    "D": "by"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on strike' = ve stávce."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "on",
+    "B": "in",
+    "C": "under",
+    "D": "at"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in charge of' = mít na starosti."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "in",
+    "B": "on",
+    "C": "at",
+    "D": "under"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in favour of' = pro (podporovat)."
+   }
+  }
+ ]
+}

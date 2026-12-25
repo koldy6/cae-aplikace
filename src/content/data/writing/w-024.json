@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-024",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Motivating employees",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has listened to a talk by a business psychologist on motivation at work. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which factor motivates employees more, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "What motivates people at work?\n\nOpinions expressed:\n'A bonus makes me happy for a week.'\n'I would do anything for a boss who says thank you.'\n'I stayed because they let me decide how to do my job.'",
+  "points": [
+    "pay",
+    "recognition",
+    "independence"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; připusť, že bez slušného platu ostatní nefunguje, a pak rozhodni.\n- Jazyk: feel valued, be in charge of, go the extra mile, a sense of achievement."
+}

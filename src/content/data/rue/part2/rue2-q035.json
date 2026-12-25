@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q035",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "35. Nature",
+ "topic": "nature",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Many species are [[1]] danger of dying out.\n\nBears live [[2]] fish and berries.\n\nThe forest is home [[3]] many birds.\n\nThis plant needs watering [[4]] a week.\n\nThe river is [[5]] its deepest here, so be careful.\n\nThese animals sleep during the day [[6]] hunt at night.\n\nWhales are mammals [[7]] than fish.\n\nWe must stop cutting [[8]] trees.\n\n[[9]] cats, dogs love company.\n\nIt's one of the [[10]] places where you can still see wolves.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in danger of' = v nebezpečí čeho."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "on"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'live on' = živit se čím."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'home to' = domov pro."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "once"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'once a week' = jednou týdně."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "at"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at its deepest' = v nejhlubším místě."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "and"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Prosté spojení 'and'."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "rather"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'rather than' = spíše než."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'cut down' = kácet."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "Unlike"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'unlike' = na rozdíl od."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "few"
+   ],
+   "type": "quantifier",
+   "explanation": {
+    "cs": "'one of the few' = jedno z mála."
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q078",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "78. Shopping and services",
+ "topic": "shopping and services",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I got a real [[1]]: these boots were only ten euros.\n\nCan I have a [[2]], please? The kettle doesn't work.\n\nThe shop offers free [[3]] on large orders.\n\nAlways keep your [[4]] in case you want to return something.\n\nThey were [[5]] off old stock at half price.\n\nShall we [[6]] around before we decide?\n\nThese trousers are not [[7]] stock at the moment.\n\nI couldn't [[8]] buying another pair of shoes.\n\nHe bought the car on [[9]].\n\nCustomers are asked to [[10]] up at the desk.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "discount",
+    "B": "cheap",
+    "C": "sale",
+    "D": "bargain"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'a bargain' = výhodná koupě."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "repay",
+    "B": "refund",
+    "C": "return",
+    "D": "reward"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'refund' = vrácení peněz."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "delivery",
+    "B": "deliverance",
+    "C": "transport",
+    "D": "sending"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'free delivery' = doprava zdarma."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "recipe",
+    "B": "reception",
+    "C": "receipt",
+    "D": "prescription"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'receipt' = účtenka; 'recipe' = recept na vaření."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "buying",
+    "B": "giving",
+    "C": "selling",
+    "D": "putting"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'sell off' = vyprodávat."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "look",
+    "B": "shop",
+    "C": "buy",
+    "D": "walk"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'shop around' = porovnat nabídky."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "in",
+    "B": "on",
+    "C": "at",
+    "D": "by"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in stock' = na skladě."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "refuse",
+    "B": "resist",
+    "C": "oppose",
+    "D": "deny"
+   },
+   "answer": "B",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'can't resist + -ing' = neodolat."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "pulse",
+    "B": "instance",
+    "C": "impulse",
+    "D": "reflex"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on impulse' = impulzivně."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "line",
+    "B": "order",
+    "C": "row",
+    "D": "queue"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'queue up' = postavit se do fronty."
+   }
+  }
+ ]
+}

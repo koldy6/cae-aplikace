@@ -1,0 +1,293 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q077",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "77. Comparisons 4",
+ "topic": "comparisons 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Flying is a lot faster than driving.",
+   "keyWord": "CONSIDERABLY",
+   "before": "Driving is",
+   "after": "flying.",
+   "parts": [
+    {
+     "accepted": [
+      "considerably slower"
+     ]
+    },
+    {
+     "accepted": [
+      "than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "considerably slower than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'considerably slower' = výrazně pomalejší."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Water isn't as expensive as juice.",
+   "keyWord": "MUCH",
+   "before": "Juice costs",
+   "after": "water.",
+   "parts": [
+    {
+     "accepted": [
+      "much more"
+     ]
+    },
+    {
+     "accepted": [
+      "than",
+      "money than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "much more than",
+    "much more money than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'much more than'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "No exam I've taken was as hard as this.",
+   "keyWord": "HARDEST",
+   "before": "This is",
+   "after": "ever taken.",
+   "parts": [
+    {
+     "accepted": [
+      "the hardest exam"
+     ]
+    },
+    {
+     "accepted": [
+      "I've",
+      "I have",
+      "that I have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the hardest exam I've",
+    "the hardest exam I have",
+    "the hardest exam that I have"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ + předpřítomný čas."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He earns four times as much as I do.",
+   "keyWord": "QUARTER",
+   "before": "I earn",
+   "after": "of what he does.",
+   "parts": [
+    {
+     "accepted": [
+      "only",
+      "just"
+     ]
+    },
+    {
+     "accepted": [
+      "a quarter"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "only a quarter",
+    "just a quarter"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Zlomek + 'of what'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "She isn't lazy; she's just tired.",
+   "keyWord": "MORE",
+   "before": "She's",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "more tired"
+     ]
+    },
+    {
+     "accepted": [
+      "than lazy",
+      "than she is lazy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "more tired than lazy",
+    "more tired than she is lazy"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'more A than B' = spíš A než B."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "It's better to walk than to wait.",
+   "keyWord": "PREFERABLE",
+   "before": "Walking",
+   "after": "waiting.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "preferable to",
+      "far preferable to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is preferable to",
+    "is far preferable to"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'preferable to' (ne 'than')."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Nobody cooks better than my dad.",
+   "keyWord": "WELL",
+   "before": "Nobody cooks",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "as"
+     ]
+    },
+    {
+     "accepted": [
+      "well as my dad"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as well as my dad"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'as well as' = stejně dobře jako."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The school is nearer than the station.",
+   "keyWord": "FURTHER",
+   "before": "The station is",
+   "after": "school.",
+   "parts": [
+    {
+     "accepted": [
+      "further away",
+      "further than"
+     ]
+    },
+    {
+     "accepted": [
+      "than the",
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "further away than the",
+    "further than the"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Komparativ: 'far - further'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I expected the food to be worse.",
+   "keyWord": "BAD",
+   "before": "The food wasn't",
+   "after": "expected.",
+   "parts": [
+    {
+     "accepted": [
+      "as bad"
+     ]
+    },
+    {
+     "accepted": [
+      "as I had",
+      "as I'd",
+      "as I"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as bad as I had",
+    "as bad as I'd",
+    "as bad as I"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not as bad as' = ne tak špatný jako."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He has ten books and I have twenty.",
+   "keyWord": "TWICE",
+   "before": "I have",
+   "after": "he has.",
+   "parts": [
+    {
+     "accepted": [
+      "twice as"
+     ]
+    },
+    {
+     "accepted": [
+      "many books as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "twice as many books as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'twice as many ... as'."
+   }
+  }
+ ]
+}

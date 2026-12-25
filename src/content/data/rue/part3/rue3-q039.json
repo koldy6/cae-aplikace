@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q039",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "39. Nouns 5",
+ "topic": "nouns 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] of the bridge took five years.\n\nWe received a warm [[2]] to the wedding.\n\nHe has a strong [[3]] to the plan.\n\nHer [[4]] turned out to be wrong.\n\nThe [[5]] of slavery took decades.\n\nThere was an [[6]] at the factory.\n\nMy first [[7]] was to laugh.\n\nThe [[8]] took all evening, but he finally agreed.\n\nWe had a long [[9]] about money.\n\nThey signed a [[10]] of peace.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "CONSTRUCT",
+   "answers": [
+    "construction"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'construction' = stavba."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "INVITE",
+   "answers": [
+    "invitation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'invitation' = pozvání."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "OBJECT",
+   "answers": [
+    "objection"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'objection to' = námitka proti."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "ASSUME",
+   "answers": [
+    "assumption"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'assume - assumption' = předpoklad."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "ABOLISH",
+   "answers": [
+    "abolition"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'abolish - abolition' = zrušení."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "EXPLODE",
+   "answers": [
+    "explosion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'explode - explosion' = výbuch."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "REACT",
+   "answers": [
+    "reaction"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'reaction' = reakce."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "PERSUADE",
+   "answers": [
+    "persuasion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'persuade - persuasion' = přesvědčování."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "DISCUSS",
+   "answers": [
+    "discussion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'discussion' = diskuse."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "DECLARE",
+   "answers": [
+    "declaration"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'declare - declaration' = prohlášení."
+   }
+  }
+ ]
+}

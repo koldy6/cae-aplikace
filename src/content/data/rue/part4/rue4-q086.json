@@ -1,0 +1,296 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q086",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "86. People and character",
+ "topic": "people and character",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "You can always trust Jana.",
+   "keyWord": "RELIED",
+   "before": "Jana can always",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "be"
+     ]
+    },
+    {
+     "accepted": [
+      "relied on",
+      "relied upon"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "be relied on",
+    "be relied upon"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'rely on' v trpném rodě – předložka zůstává."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She doesn't believe in herself.",
+   "keyWord": "CONFIDENCE",
+   "before": "She",
+   "after": "herself.",
+   "parts": [
+    {
+     "accepted": [
+      "has no",
+      "has little"
+     ]
+    },
+    {
+     "accepted": [
+      "confidence in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has no confidence in",
+    "has little confidence in"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'confidence in' = důvěra v."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He wishes he had his brother's success.",
+   "keyWord": "JEALOUS",
+   "before": "He",
+   "after": "success.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "jealous of his brother's"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is jealous of his brother's"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'jealous of' = závidět."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He never finds anything funny.",
+   "keyWord": "SENSE",
+   "before": "He has",
+   "after": "humour.",
+   "parts": [
+    {
+     "accepted": [
+      "absolutely no",
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "sense of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "absolutely no sense of",
+    "no sense of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'sense of humour' = smysl pro humor."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "People say he is very mean.",
+   "keyWord": "REPUTATION",
+   "before": "He has",
+   "after": "very mean.",
+   "parts": [
+    {
+     "accepted": [
+      "a"
+     ]
+    },
+    {
+     "accepted": [
+      "reputation for being"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a reputation for being"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'a reputation for + -ing' = mít pověst."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "All the students have a high opinion of her.",
+   "keyWord": "RESPECTED",
+   "before": "She",
+   "after": "all the students.",
+   "parts": [
+    {
+     "accepted": [
+      "is highly",
+      "is greatly",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "respected by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is highly respected by",
+    "is greatly respected by",
+    "is respected by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be highly respected' = být velmi vážený."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "It isn't like him to get angry.",
+   "keyWord": "NATURE",
+   "before": "It's not",
+   "after": "get angry.",
+   "parts": [
+    {
+     "accepted": [
+      "in"
+     ]
+    },
+    {
+     "accepted": [
+      "his nature to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in his nature to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be in sb's nature' = být v čí povaze."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "His behaviour towards his staff is awful.",
+   "keyWord": "TREATS",
+   "before": "He",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "treats his"
+     ]
+    },
+    {
+     "accepted": [
+      "staff badly",
+      "staff awfully",
+      "staff terribly"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "treats his staff badly",
+    "treats his staff awfully",
+    "treats his staff terribly"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'treat sb badly' = špatně zacházet."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She loves her little cousin.",
+   "keyWord": "FOND",
+   "before": "She",
+   "after": "her little cousin.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is really",
+      "is so",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "fond of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very fond of",
+    "is really fond of",
+    "is so fond of",
+    "is fond of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'fond of' = mít rád."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Eva and Petra are equally clever.",
+   "keyWord": "INTELLIGENT",
+   "before": "Eva is",
+   "after": "Petra.",
+   "parts": [
+    {
+     "accepted": [
+      "just as",
+      "as"
+     ]
+    },
+    {
+     "accepted": [
+      "intelligent as"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "just as intelligent as",
+    "as intelligent as"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'as ... as' = stejně ... jako."
+   }
+  }
+ ]
+}

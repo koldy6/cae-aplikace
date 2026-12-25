@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q074",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "74. Phrasal verbs 4",
+ "topic": "phrasal verbs 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The company was set [[1]] in 1998.\n\nI'll see [[2]] the dinner if you do the shopping.\n\nHe went [[3]] a difficult time last year.\n\nWe'll have to make up [[4]] lost time.\n\nThey got [[5]] of their old sofa.\n\nShe stood [[6]] for her brother.\n\nIt took me years to get [[7]] his death.\n\nNobody owned [[8]] to breaking the window.\n\nHe dropped [[9]] of school at sixteen.\n\nI can't keep up [[10]] you; slow down!",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set up' = založit."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "to"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'see to' = postarat se o."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "through"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'go through' = prožívat."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "for"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'make up for' = vynahradit."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "rid"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get rid of' = zbavit se."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'stand up for' = zastat se."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "over"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get over' = překonat."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'own up to' = přiznat se."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'drop out of' = odejít předčasně."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'keep up with' = stačit komu."
+   }
+  }
+ ]
+}

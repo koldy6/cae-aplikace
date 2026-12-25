@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q038",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "38. Sport",
+ "topic": "sport",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He is the best [[1]] in the team.\n\n[[2]] is important at any age.\n\nShe trained [[3]] for the race.\n\nHe's our [[4]] player by far.\n\nTheir [[5]] was weak, and we scored twice.\n\nHe's an [[6]] player.\n\nThe match was [[7]] to watch.\n\nThe [[8]] cheered loudly.\n\nIt was a [[9]] victory: the other team was much better.\n\nSwimming is a good way to [[10]] weight.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "COMPETE",
+   "answers": [
+    "competitor"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'competitor' = závodník."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "FIT",
+   "answers": [
+    "Fitness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'fitness' = kondice."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "TIRE",
+   "answers": [
+    "tirelessly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'tireless - tirelessly' = neúnavně."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "STRONG",
+   "answers": [
+    "strongest"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "Superlativ: 'strongest'."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "DEFEND",
+   "answers": [
+    "defence",
+    "defense"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'defend - defence' = obrana."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "ENERGY",
+   "answers": [
+    "energetic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'energetic' = energický."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "EXCITE",
+   "answers": [
+    "exciting"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'exciting' = napínavý."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "SPECTATE",
+   "answers": [
+    "spectators"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'spectator' = divák."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "DESERVE",
+   "answers": [
+    "undeserved"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'undeserved' = nezasloužený."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "LOSS",
+   "answers": [
+    "lose"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'loss - lose' = zhubnout."
+   }
+  }
+ ]
+}

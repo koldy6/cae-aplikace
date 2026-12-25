@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q082",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "82. Letters and emails",
+ "topic": "letters and emails",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I'm writing [[1]] response to your letter.\n\nI'd be grateful [[2]] you could reply soon.\n\nPlease do [[3]] hesitate to contact me.\n\nI apologise [[4]] the delay.\n\nWith [[5]] to your question, the answer is yes.\n\nI look [[6]] to hearing from you.\n\nThank you [[7]] advance for your help.\n\nSay hello to your parents [[8]] me.\n\nIt was great to hear [[9]] you after all this time.\n\nWrite back [[10]] soon as you can.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in response to' = v reakci na."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "if"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'I'd be grateful if' = byl bych vděčný, kdyby."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "not"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'do not hesitate to' = neváhejte."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "for"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'apologise for' = omluvit se za."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "regard",
+    "respect"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'with regard to' = ohledně."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "forward"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'look forward to + -ing' = těšit se."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'thank you in advance' = předem děkuji."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "from"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'say hello from' = pozdravuj ode mě."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "from"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'hear from sb' = dostat zprávu od."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "as"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as soon as' = jakmile."
+   }
+  }
+ ]
+}

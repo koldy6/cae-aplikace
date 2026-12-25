@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q014",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "14. Conditionals 2",
+ "topic": "conditionals 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He won't pass unless he works harder.",
+   "keyWord": "IF",
+   "before": "He'll fail",
+   "after": "work harder.",
+   "parts": [
+    {
+     "accepted": [
+      "if he"
+     ]
+    },
+    {
+     "accepted": [
+      "does not",
+      "doesn't"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "if he does not",
+    "if he doesn't"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'unless' = 'if not'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "She'll come only if you invite her brother.",
+   "keyWord": "CONDITION",
+   "before": "She'll come",
+   "after": "you invite her brother.",
+   "parts": [
+    {
+     "accepted": [
+      "on"
+     ]
+    },
+    {
+     "accepted": [
+      "condition that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "on condition that"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'on condition that' = pod podmínkou, že."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "If you see Tom, tell him to ring me.",
+   "keyWord": "SHOULD",
+   "before": "",
+   "after": "Tom, tell him to ring me.",
+   "parts": [
+    {
+     "accepted": [
+      "Should you"
+     ]
+    },
+    {
+     "accepted": [
+      "see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Should you see"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Inverze: 'should you see' = kdybys náhodou."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "If I had more money, I'd travel.",
+   "keyWord": "WERE",
+   "before": "",
+   "after": "more money, I'd travel.",
+   "parts": [
+    {
+     "accepted": [
+      "Were I"
+     ]
+    },
+    {
+     "accepted": [
+      "to have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Were I to have"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Formální 'were I to'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I failed because I followed your bad advice.",
+   "keyWord": "BEEN",
+   "before": "If it",
+   "after": "your bad advice, I'd have passed.",
+   "parts": [
+    {
+     "accepted": [
+      "had not been",
+      "hadn't been"
+     ]
+    },
+    {
+     "accepted": [
+      "for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had not been for",
+    "hadn't been for"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'if it hadn't been for' = nebýt."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "We missed the start because we set off late.",
+   "keyWord": "LEFT",
+   "before": "If",
+   "after": "earlier, we wouldn't have missed the start.",
+   "parts": [
+    {
+     "accepted": [
+      "we"
+     ]
+    },
+    {
+     "accepted": [
+      "had left"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "we had left"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "We sold the house, so we don't live there now.",
+   "keyWord": "STILL",
+   "before": "If we hadn't sold the house, we",
+   "after": "there now.",
+   "parts": [
+    {
+     "accepted": [
+      "would"
+     ]
+    },
+    {
+     "accepted": [
+      "still live",
+      "still be living"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would still live",
+    "would still be living"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Smíšená podmínka."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "If by any chance you find my keys, let me know.",
+   "keyWord": "HAPPEN",
+   "before": "If",
+   "after": "my keys, let me know.",
+   "parts": [
+    {
+     "accepted": [
+      "you happen"
+     ]
+    },
+    {
+     "accepted": [
+      "to find"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you happen to find"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'happen to' = náhodou."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'll lend you the money if you pay me back soon.",
+   "keyWord": "AS",
+   "before": "I'll lend you the money",
+   "after": "pay me back soon.",
+   "parts": [
+    {
+     "accepted": [
+      "as long"
+     ]
+    },
+    {
+     "accepted": [
+      "as you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as long as you"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'as long as' = pokud."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You can't go in without a ticket.",
+   "keyWord": "ONLY",
+   "before": "You can go in",
+   "after": "a ticket.",
+   "parts": [
+    {
+     "accepted": [
+      "only if"
+     ]
+    },
+    {
+     "accepted": [
+      "you have",
+      "you've got"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "only if you have",
+    "only if you've got"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'only if' = jen pokud."
+   }
+  }
+ ]
+}

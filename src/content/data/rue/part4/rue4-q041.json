@@ -1,0 +1,286 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q041",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "41. On holiday",
+ "topic": "on holiday",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'm very excited about going to Spain.",
+   "keyWord": "LOOKING",
+   "before": "I'm",
+   "after": "to Spain.",
+   "parts": [
+    {
+     "accepted": [
+      "looking forward",
+      "really looking forward"
+     ]
+    },
+    {
+     "accepted": [
+      "to going"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "looking forward to going",
+    "really looking forward to going"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'look forward to + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I had never flown before.",
+   "keyWord": "FIRST",
+   "before": "It was",
+   "after": "flown.",
+   "parts": [
+    {
+     "accepted": [
+      "the first"
+     ]
+    },
+    {
+     "accepted": [
+      "time I had",
+      "time I'd"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the first time I had",
+    "the first time I'd"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'it was the first time' + předminulý čas."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "My aunt let us stay at her house.",
+   "keyWord": "PUT",
+   "before": "My aunt",
+   "after": "her house.",
+   "parts": [
+    {
+     "accepted": [
+      "put us"
+     ]
+    },
+    {
+     "accepted": [
+      "up at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "put us up at"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'put sb up' = ubytovat."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You should visit the castle.",
+   "keyWord": "WORTH",
+   "before": "The castle",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "well worth visiting",
+      "worth visiting",
+      "worth a visit"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is well worth visiting",
+    "is worth visiting",
+    "is worth a visit"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be worth + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "There were no free rooms at the hotel.",
+   "keyWord": "FULLY",
+   "before": "The hotel",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "fully booked"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was fully booked"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'fully booked' = plně obsazený."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "We left at dawn to avoid the traffic.",
+   "keyWord": "SET",
+   "before": "We",
+   "after": "dawn to avoid the traffic.",
+   "parts": [
+    {
+     "accepted": [
+      "set off",
+      "set out"
+     ]
+    },
+    {
+     "accepted": [
+      "at"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "set off at",
+    "set out at"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'set off' = vyrazit."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "It's a pity we didn't stay longer.",
+   "keyWord": "WISH",
+   "before": "I",
+   "after": "longer.",
+   "parts": [
+    {
+     "accepted": [
+      "wish we"
+     ]
+    },
+    {
+     "accepted": [
+      "had stayed",
+      "could have stayed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "wish we had stayed",
+    "wish we could have stayed"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + předminulý čas."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "It was cheaper to go by bus than by train.",
+   "keyWord": "MORE",
+   "before": "Going by train",
+   "after": "going by bus.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "more expensive than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was more expensive than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'more expensive than'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "We were on the beach the whole week.",
+   "keyWord": "SPENT",
+   "before": "We",
+   "after": "the beach.",
+   "parts": [
+    {
+     "accepted": [
+      "spent the"
+     ]
+    },
+    {
+     "accepted": [
+      "whole week on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "spent the whole week on"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'spend time' = strávit."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "The weather was bad, but we enjoyed ourselves.",
+   "keyWord": "DESPITE",
+   "before": "We enjoyed ourselves",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "despite the"
+     ]
+    },
+    {
+     "accepted": [
+      "bad weather"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "despite the bad weather"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'despite' + podstatné jméno."
+   }
+  }
+ ]
+}

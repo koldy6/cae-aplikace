@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-012",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Getting from A to B",
+  "topic": "travel and transport",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "How do you usually travel to work or school?",
+      "What is the longest journey you have ever made?",
+      "Do you enjoy travelling alone?",
+      "What do you always take with you when you travel?",
+      "Which place in your country should every visitor see?",
+      "Would you rather travel by train or by plane?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people waiting during a journey. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "A family with four suitcases is sitting on the floor of an airport. The children are playing cards and the father is asleep.",
+      "A cyclist is standing under a tree in heavy rain. He is looking at the sky and eating a sandwich.",
+      "A woman in smart clothes is standing on an empty station platform. She keeps looking at her watch."
+    ],
+    "question": "Why might the people be waiting, and how do you think they are feeling?",
+    "partnerQuestion": "Which of these people do you think will have to wait the longest?"
+  },
+  "part3": {
+    "question": "What influences the way people choose to travel?",
+    "options": [
+      "cost",
+      "comfort",
+      "speed",
+      "the environment",
+      "safety"
+    ],
+    "decisionQuestion": "Which of these will become more important in the future?"
+  },
+  "part4": {
+    "questions": [
+      "Do people travel too much nowadays?",
+      "What can we learn from travelling that we cannot learn from books or films?",
+      "Should there be fewer cars in city centres?",
+      "Is it better to visit many places or to get to know one place well?",
+      "How might people travel in fifty years' time?",
+      "Do tourists do more good or more harm to the places that they visit?"
+    ]
+  },
+  "tipsCs": "Srovnání: Both situations show..., but while the first..., the second...\nSpekulace: She might well be... / They could have just... / I get the impression that...\nOdpověz i na otázku, nejen na popis: nech si na ni aspoň polovinu minuty.\nPart 3: What about...? / That is a good point, and I would add that... / Shall we move on to...?\nPart 4: It depends on... / I would go as far as to say that... / That said, ..."
+}

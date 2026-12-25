@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q059",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "59. Friends",
+ "topic": "friends",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I've known her [[1]] we were children.\n\nWe have been friends ever [[2]].\n\nHe's always there [[3]] me when I need him.\n\nA friend of [[4]] is staying with us this week.\n\nWe've got a lot [[5]] common.\n\nThey haven't spoken to each [[6]] for a month.\n\nYou can always count [[7]] me.\n\nShe invited me [[8]] her wedding.\n\nI bumped [[9]] Tom yesterday.\n\nHe's [[10]] a good listener that everybody tells him their secrets.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "since"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'since' + začátek."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "since"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'ever since' = od té doby."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be there for sb' = být oporou."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "ours"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'a friend of ours' = náš přítel."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have in common' = mít společného."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "other"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'each other' = spolu navzájem."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'count on' = spolehnout se na."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'invite to' = pozvat na."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "into"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'bump into' = náhodou potkat."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "such"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'such a ... that' = tak dobrý, že."
+   }
+  }
+ ]
+}

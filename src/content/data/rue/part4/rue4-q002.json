@@ -1,0 +1,278 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q002",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "2. Passive 1",
+ "topic": "passive 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "People say that he is very rich.",
+   "keyWord": "SAID",
+   "before": "He",
+   "after": "very rich.",
+   "parts": [
+    {
+     "accepted": [
+      "is said"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is said to be"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'is said to be' = prý je."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "They are repairing the road at the moment.",
+   "keyWord": "BEING",
+   "before": "The road",
+   "after": "at the moment.",
+   "parts": [
+    {
+     "accepted": [
+      "is being"
+     ]
+    },
+    {
+     "accepted": [
+      "repaired"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is being repaired"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Průběhový trpný rod: 'is being done'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The teacher forced him to stay after school.",
+   "keyWord": "MADE",
+   "before": "He",
+   "after": "after school.",
+   "parts": [
+    {
+     "accepted": [
+      "was made"
+     ]
+    },
+    {
+     "accepted": [
+      "to stay"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was made to stay"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "V trpném rodě se vrací 'to'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Nobody has told me about the party.",
+   "keyWord": "BEEN",
+   "before": "I",
+   "after": "about the party.",
+   "parts": [
+    {
+     "accepted": [
+      "have not been",
+      "haven't been"
+     ]
+    },
+    {
+     "accepted": [
+      "told"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have not been told",
+    "haven't been told"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Předpřítomný trpný rod."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "They gave her a prize for her essay.",
+   "keyWord": "GIVEN",
+   "before": "She",
+   "after": "for her essay.",
+   "parts": [
+    {
+     "accepted": [
+      "was given"
+     ]
+    },
+    {
+     "accepted": [
+      "a prize"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was given a prize"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Osoba jako podmět trpného rodu."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "People think that the thief escaped by boat.",
+   "keyWord": "THOUGHT",
+   "before": "The thief",
+   "after": "escaped by boat.",
+   "parts": [
+    {
+     "accepted": [
+      "is thought"
+     ]
+    },
+    {
+     "accepted": [
+      "to have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is thought to have"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý děj: 'to have' + příčestí."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You must finish the report by Friday.",
+   "keyWord": "BE",
+   "before": "The report",
+   "after": "by Friday.",
+   "parts": [
+    {
+     "accepted": [
+      "must be"
+     ]
+    },
+    {
+     "accepted": [
+      "finished"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must be finished"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Modální sloveso + 'be' + příčestí."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Somebody broke the window during the storm.",
+   "keyWord": "WAS",
+   "before": "The window",
+   "after": "the storm.",
+   "parts": [
+    {
+     "accepted": [
+      "was broken"
+     ]
+    },
+    {
+     "accepted": [
+      "during"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was broken during"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "People believe that the castle is haunted.",
+   "keyWord": "BELIEVED",
+   "before": "The castle",
+   "after": "haunted.",
+   "parts": [
+    {
+     "accepted": [
+      "is believed"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is believed to be"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'is believed to be' = věří se, že je."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "They don't let us use phones in class.",
+   "keyWord": "ALLOWED",
+   "before": "We",
+   "after": "use phones in class.",
+   "parts": [
+    {
+     "accepted": [
+      "are not allowed",
+      "aren't allowed"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are not allowed to",
+    "aren't allowed to"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be allowed to' = smět."
+   }
+  }
+ ]
+}

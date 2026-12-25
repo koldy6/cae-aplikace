@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-007",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: a winter with reindeer",
+  "topic": "travel and traditional life",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Nadia Brook talking about a winter that she spent with a family of reindeer herders in northern Norway."
+    },
+    {
+      "speaker": "A",
+      "text": "Good afternoon. I'm Nadia Brook. Three years ago I was working as a map editor, and there was one area in the north that I'd corrected so often that I wanted to see whether it existed."
+    },
+    {
+      "speaker": "A",
+      "text": "I wrote to a family who keep reindeer there, and they agreed to take me for the winter. They didn't want money. What they asked for was help with English, because their daughter had an exam in the spring."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd prepared for the cold, and the cold was all right. You get used to minus twenty. What I hadn't prepared for was the darkness. The sun went down in November, and it didn't come back until the middle of January."
+    },
+    {
+      "speaker": "A",
+      "text": "They move with the animals, not the other way round. People think that a herder decides where to go. In fact the reindeer decide, and they decide by the wind. They like to walk into it, so that they can smell what's in front of them."
+    },
+    {
+      "speaker": "A",
+      "text": "My first job was not very glamorous. I was given a bucket, and I carried snow into the tent to melt for water. You wouldn't believe how much you need. Ten buckets of snow make one bucket of water."
+    },
+    {
+      "speaker": "A",
+      "text": "The language is wonderful for anyone who makes maps. They've got more than a hundred words for snow, and I learned about thirty. But the word that I still use has nothing to do with snow. It means a place where you once had a good meal."
+    },
+    {
+      "speaker": "A",
+      "text": "What do they worry about? Not wolves, although there are wolves. It's rain. If it rains in December, and nowadays it does, the water freezes on the ground, and the animals can't reach their food through the ice."
+    },
+    {
+      "speaker": "A",
+      "text": "I had expected silence, by the way. It isn't silent at all. Reindeer click when they walk. There's a sort of tendon in the foot that clicks at every step, and with two thousand animals it sounds like rain on a roof. I've got a recording of it, and I play it when I can't sleep."
+    },
+    {
+      "speaker": "A",
+      "text": "I went back to my office in April. I'd left as an editor, and I handed in my notice in June. I'm training to be a teacher now. The daughter passed her exam, I'm happy to say, and she sends me a photograph on the first day that the sun comes back."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Before her trip, Nadia worked as a",
+      "after": ".",
+      "answers": [
+        "map editor"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I was working as a map editor.' At the end she is training to be a teacher.",
+        "cs": "Pracovala jako redaktorka map. Učitelkou se stává až teď."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Instead of money, the family wanted help with",
+      "after": ".",
+      "answers": [
+        "English"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What they asked for was help with English', because of the daughter's exam.",
+        "cs": "Rodina chtěla pomoc s angličtinou kvůli zkoušce dcery."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The most difficult thing for Nadia was the",
+      "after": ".",
+      "answers": [
+        "darkness",
+        "dark"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "She had prepared for the cold, but not for 'the darkness'.",
+        "cs": "Na zimu byla připravená, na tmu ne."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The direction in which the reindeer walk depends on the",
+      "after": ".",
+      "answers": [
+        "wind"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They decide by the wind. They like to walk into it.'",
+        "cs": "Sobi jdou proti větru, aby cítili, co je před nimi."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Nadia found that",
+      "after": "buckets of snow produce one bucket of water.",
+      "answers": [
+        "ten",
+        "10"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'Ten buckets of snow make one bucket of water.'",
+        "cs": "Deset kbelíků sněhu = jeden kbelík vody."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Her favourite word describes a place where people once had a good",
+      "after": ".",
+      "answers": [
+        "meal"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It means a place where you once had a good meal.' It has nothing to do with snow.",
+        "cs": "Slovo znamená místo, kde jste se kdysi dobře najedli."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The herders are most worried about",
+      "after": "in winter.",
+      "answers": [
+        "rain"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Not wolves... It's rain.' The water freezes and covers the food.",
+        "cs": "Bojí se deště, který zmrzne; vlci jsou jen past."
+      }
+    },
+    {
+      "n": 8,
+      "before": "When reindeer walk, their",
+      "after": "make a clicking noise.",
+      "answers": [
+        "feet",
+        "foot"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There's a sort of tendon in the foot that clicks at every step.'",
+        "cs": "Při chůzi cvakají nohy (šlacha v noze). Věta vyžaduje množné číslo 'feet'."
+      }
+    }
+  ]
+}

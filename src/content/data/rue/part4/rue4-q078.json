@@ -1,0 +1,289 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q078",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "78. Conditionals 5",
+ "topic": "conditionals 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Take my number because you may need help.",
+   "keyWord": "CASE",
+   "before": "Take my number",
+   "after": "help.",
+   "parts": [
+    {
+     "accepted": [
+      "in case"
+     ]
+    },
+    {
+     "accepted": [
+      "you need"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in case you need"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'in case' + přítomný čas."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "Take the medicine or you won't get better.",
+   "keyWord": "IF",
+   "before": "You won't get better",
+   "after": "the medicine.",
+   "parts": [
+    {
+     "accepted": [
+      "if you"
+     ]
+    },
+    {
+     "accepted": [
+      "do not take",
+      "don't take"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "if you do not take",
+    "if you don't take"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "První kondicionál."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She failed because she was too lazy to learn.",
+   "keyWord": "STUDIED",
+   "before": "She would have passed if",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "she"
+     ]
+    },
+    {
+     "accepted": [
+      "had studied",
+      "had studied harder"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "she had studied",
+    "she had studied harder"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "If you need any help, just ring me.",
+   "keyWord": "SHOULD",
+   "before": "",
+   "after": "any help, just ring me.",
+   "parts": [
+    {
+     "accepted": [
+      "Should you"
+     ]
+    },
+    {
+     "accepted": [
+      "need"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Should you need"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Inverze: 'should you need'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Only call me if it's urgent.",
+   "keyWord": "UNLESS",
+   "before": "Don't call me",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "unless it",
+      "unless it's"
+     ]
+    },
+    {
+     "accepted": [
+      "is urgent",
+      "urgent"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "unless it is urgent",
+    "unless it's urgent"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'unless' = pokud ne."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You reminded me, so I went to the meeting.",
+   "keyWord": "MISSED",
+   "before": "If you hadn't reminded me, I",
+   "after": "the meeting.",
+   "parts": [
+    {
+     "accepted": [
+      "would"
+     ]
+    },
+    {
+     "accepted": [
+      "have missed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would have missed"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I wouldn't sell it for a million euros.",
+   "keyWord": "EVEN",
+   "before": "I wouldn't sell it",
+   "after": "me a million euros.",
+   "parts": [
+    {
+     "accepted": [
+      "even if"
+     ]
+    },
+    {
+     "accepted": [
+      "you offered",
+      "you gave"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "even if you offered",
+    "even if you gave"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'even if' = i kdyby."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I came because you invited me.",
+   "keyWord": "HERE",
+   "before": "If you hadn't invited me, I",
+   "after": "now.",
+   "parts": [
+    {
+     "accepted": [
+      "would not",
+      "wouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "be here"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not be here",
+    "wouldn't be here"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Smíšená podmínka: minulá příčina, dnešní následek."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "If the weather is good, we'll eat outside; if not, inside.",
+   "keyWord": "DEPENDING",
+   "before": "We'll eat outside or inside,",
+   "after": "weather.",
+   "parts": [
+    {
+     "accepted": [
+      "depending on",
+      "depending upon"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "depending on the",
+    "depending upon the"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'depending on' = podle."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "If you don't start now, you won't finish.",
+   "keyWord": "OTHERWISE",
+   "before": "Start now,",
+   "after": "finish.",
+   "parts": [
+    {
+     "accepted": [
+      "otherwise you"
+     ]
+    },
+    {
+     "accepted": [
+      "will not",
+      "won't"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "otherwise you will not",
+    "otherwise you won't"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'otherwise' = jinak."
+   }
+  }
+ ]
+}

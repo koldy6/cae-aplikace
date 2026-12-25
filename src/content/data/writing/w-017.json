@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-017",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Making public transport more attractive",
+  "topic": "transport",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has watched a discussion about how to persuade people to use public transport. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which measure would be more effective, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can people be persuaded to use public transport?\n\nOpinions expressed:\n'If it were free, I would sell my car tomorrow.'\n'I do not mind paying, but I do mind waiting.'\n'As long as parking is cheap, nothing will change.'",
+  "points": [
+    "lower fares",
+    "more frequent services",
+    "limits on private cars"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; srovnej dopad obou opatření na lidi, kteří dnes jezdí autem.\n- Jazyk: leave the car at home, a reliable service, be put off by, in the long run."
+}

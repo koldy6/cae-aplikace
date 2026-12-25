@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-034",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "In defence of a local library",
+  "topic": "community",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "letter",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou have read this notice on the website of your town.\n\nWrite a letter to the town council. You should explain who uses the library and why, comment on the reason given for closing it, and suggest a way of saving money.\n\nWrite your letter.",
+  "inputText": "The branch library in Mill Street will close at the end of the year. The number of borrowed books has fallen by a third since 2015, and many services are now available online. The council invites comments from the public.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Oslovení a důvod dopisu v první větě.\n- Hlavní část: každému požadavku ze zadání věnuj vlastní odstavec (kdo knihovnu využívá, reakce na důvod, návrh úspor).\n- Závěr: co má čtenář udělat dál, a odpovídající rozloučení.\n- Styl: formální a přesvědčivý.\n- Jazyk: I was dismayed to learn that, fail to take into account, serve as, I would urge the council to."
+}

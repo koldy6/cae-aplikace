@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q057",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "57. Learning a language",
+ "topic": "learning a language",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The best way [[1]] learn is to speak.\n\nDon't be afraid [[2]] making mistakes.\n\nI can understand Italian, but I can't speak [[3]].\n\nShe speaks [[4]] French nor German.\n\nLook the word [[5]] in a dictionary.\n\nHow do you say 'dog' [[6]] Finnish?\n\nI learn ten new words [[7]] day.\n\nWhat [[8]] this word mean?\n\nIt is [[9]] trying to read easy books first.\n\nYou won't get better [[10]] you practise.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'the best way to' = nejlepší způsob."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'afraid of + -ing' = bát se."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "it"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'it' zastupuje 'Italian'."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "neither"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'neither ... nor' = ani ... ani."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look up' = vyhledat."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in Finnish' = finsky."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "each",
+    "every",
+    "a"
+   ],
+   "type": "article-determiner",
+   "explanation": {
+    "cs": "'every day' = každý den."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "does"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Otázka s 'does'."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "worth"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'worth + -ing' = stojí za to."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "unless"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'unless' = pokud ne."
+   }
+  }
+ ]
+}

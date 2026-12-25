@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q037",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "37. Films and books",
+ "topic": "films and books",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The story is set [[1]] ancient Rome.\n\nThe book was made [[2]] a film.\n\nI was so bored that I fell asleep halfway [[3]].\n\nIt's the kind of film [[4]] makes you cry.\n\nThe ending left [[5]] speechless.\n\nThe novel was written [[6]] a doctor.\n\nI've read it several [[7]].\n\nShe's best known [[8]] a poet, although she also wrote plays.\n\nYou can't stop reading [[9]] you've started.\n\nThe film wasn't [[10]] as good as the book.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "in"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'set in' = odehrávající se v."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "into"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'make into' = zpracovat jako."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "through"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'halfway through' = v polovině."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "that",
+    "which"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'that' = který."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "me"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'leave sb speechless' = vyrazit dech."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "by"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "Původce děje: 'by'."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "times"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'several times' = několikrát."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "as"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'known as' = známý jako."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "once"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'once' = jakmile."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "nearly"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'not nearly as' = zdaleka ne tak."
+   }
+  }
+ ]
+}

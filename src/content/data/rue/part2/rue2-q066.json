@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q066",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "66. Quick mix 2",
+ "topic": "quick mix 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "[[1]] it not for the children, she would leave him.\n\nHe's thought to [[2]] escaped by boat.\n\nThey made a decision [[3]] close the school.\n\nI have no choice [[4]] to accept.\n\nIt's about [[5]] you apologised.\n\nThe car is [[6]] repaired at the moment.\n\nHe's something [[7]] an expert.\n\nThe film is [[8]] worth seeing.\n\nShe's by no [[9]] stupid.\n\nYou may [[10]] well go home now.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "Were"
+   ],
+   "type": "inversion",
+   "explanation": {
+    "cs": "'were it not for' = nebýt."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "have"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'be thought to have done' = prý udělal."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'decision to do' = rozhodnutí udělat."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "but"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'no choice but to' = nezbývá než."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "time"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it's about time' + minulý čas = už bylo načase."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "being"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Průběhový trpný rod."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'something of a(n)' = tak trochu."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "well"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'well worth' = rozhodně stojí za."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "means"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by no means' = rozhodně ne."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "as"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'may as well' = klidně můžeš."
+   }
+  }
+ ]
+}

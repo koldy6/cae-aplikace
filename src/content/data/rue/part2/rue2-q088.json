@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q088",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "88. Mixed gaps, last round",
+ "topic": "mixed gaps, last round",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "I had no choice [[1]] to accept the offer.\n\n[[2]] surprised me most was his honesty.\n\nShe speaks French as [[3]] as Italian.\n\nHe was accused [[4]] lying to the police.\n\nIt was [[5]] a hot day that we stayed inside.\n\nBy the time we arrived, they [[6]] already left.\n\nYou'd better hurry, [[7]] you'll miss the bus.\n\nThere were hardly [[8]] people on the beach.\n\nThe hotel [[9]] we stayed was near the beach.\n\nWe're looking forward [[10]] meeting your family.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "but"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have no choice but to' = nemít na výběr než."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "What"
+   ],
+   "type": "pronoun",
+   "explanation": {
+    "cs": "'what' = to, co."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "well"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'as well as' = i, a také."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'accuse of + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "such"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'such a' + přídavné + podstatné jméno."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "had"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Předminulý čas: 'had left'."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "or",
+    "otherwise"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'or / otherwise' = jinak."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "any"
+   ],
+   "type": "quantifier",
+   "explanation": {
+    "cs": "'hardly any' = skoro žádní."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "where"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'where' = kde (místo)."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'look forward to + -ing'."
+   }
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q031",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "31. Conditionals 4",
+ "topic": "conditionals 4",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "If you hadn't seen my letter by luck, we'd never have met again.",
+   "keyWord": "CHANCED",
+   "before": "If you",
+   "after": "see my letter, we'd never have met again.",
+   "parts": [
+    {
+     "accepted": [
+      "had not",
+      "hadn't"
+     ]
+    },
+    {
+     "accepted": [
+      "chanced to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had not chanced to",
+    "hadn't chanced to"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'chance to do' = náhodou udělat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I didn't take a map, so I got lost.",
+   "keyWord": "HAD",
+   "before": "",
+   "after": "a map, I wouldn't have got lost.",
+   "parts": [
+    {
+     "accepted": [
+      "Had I"
+     ]
+    },
+    {
+     "accepted": [
+      "taken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Had I taken"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Inverze místo 'if I had taken'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He helped me, so I finished on time.",
+   "keyWord": "NOT",
+   "before": "Had he",
+   "after": ", I wouldn't have finished on time.",
+   "parts": [
+    {
+     "accepted": [
+      "not helped"
+     ]
+    },
+    {
+     "accepted": [
+      "me"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not helped me"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'had he not' = kdyby nebyl."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He feels ill because he drinks too much coffee.",
+   "keyWord": "DRINK",
+   "before": "He'd feel better if he",
+   "after": "coffee.",
+   "parts": [
+    {
+     "accepted": [
+      "did not drink",
+      "didn't drink"
+     ]
+    },
+    {
+     "accepted": [
+      "so much"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not drink so much",
+    "didn't drink so much"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Druhý kondicionál."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I live so far away that I don't visit them often.",
+   "keyWord": "GO",
+   "before": "If I lived nearer, I",
+   "after": "them more often.",
+   "parts": [
+    {
+     "accepted": [
+      "would go",
+      "could go"
+     ]
+    },
+    {
+     "accepted": [
+      "and visit",
+      "and see",
+      "to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would go and visit",
+    "would go and see",
+    "would go to see",
+    "could go and visit",
+    "could go and see",
+    "could go to see"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Druhý kondicionál."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He survived because he was wearing a helmet.",
+   "keyWord": "BEEN",
+   "before": "If he hadn't worn a helmet, he",
+   "after": "killed.",
+   "parts": [
+    {
+     "accepted": [
+      "would",
+      "might"
+     ]
+    },
+    {
+     "accepted": [
+      "have been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would have been",
+    "might have been"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál v trpném rodě."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You can use the kitchen if you clean it afterwards.",
+   "keyWord": "PROVIDING",
+   "before": "You can use the kitchen",
+   "after": "it afterwards.",
+   "parts": [
+    {
+     "accepted": [
+      "providing you",
+      "providing that you"
+     ]
+    },
+    {
+     "accepted": [
+      "clean"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "providing you clean",
+    "providing that you clean"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'providing (that)' = pokud."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "We'll have a picnic if it doesn't rain.",
+   "keyWord": "UNLESS",
+   "before": "We'll have a picnic",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "unless it"
+     ]
+    },
+    {
+     "accepted": [
+      "rains",
+      "is raining"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "unless it rains",
+    "unless it is raining"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'unless' + kladné sloveso."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I'm not rich, so I have to work.",
+   "keyWord": "WOULD",
+   "before": "If I were rich, I",
+   "after": "to work.",
+   "parts": [
+    {
+     "accepted": [
+      "would not",
+      "wouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "have",
+      "need"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "would not have",
+    "would not need"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Druhý kondicionál."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I only know her because Tom introduced us.",
+   "keyWord": "MET",
+   "before": "If Tom hadn't introduced us, I would",
+   "after": "her.",
+   "parts": [
+    {
+     "accepted": [
+      "never",
+      "not"
+     ]
+    },
+    {
+     "accepted": [
+      "have met"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "never have met",
+    "not have met"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "Třetí kondicionál."
+   }
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q052",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "52. Mixed transformations 3",
+ "topic": "mixed transformations 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "All the rooms except this one have a balcony.",
+   "keyWord": "EXCEPTION",
+   "before": "All the rooms have a balcony,",
+   "after": "this one.",
+   "parts": [
+    {
+     "accepted": [
+      "with"
+     ]
+    },
+    {
+     "accepted": [
+      "the exception of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "with the exception of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'with the exception of' = s výjimkou."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "It wasn't necessary to hurry, so we walked slowly.",
+   "keyWord": "NEED",
+   "before": "We",
+   "after": ", so we walked slowly.",
+   "parts": [
+    {
+     "accepted": [
+      "did not",
+      "didn't"
+     ]
+    },
+    {
+     "accepted": [
+      "need to hurry"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not need to hurry",
+    "didn't need to hurry"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'didn't need to' = nemuseli jsme."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She didn't manage to convince the jury.",
+   "keyWord": "FAILED",
+   "before": "She",
+   "after": "the jury.",
+   "parts": [
+    {
+     "accepted": [
+      "failed to"
+     ]
+    },
+    {
+     "accepted": [
+      "convince"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "failed to convince"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'fail to do' = nepodařit se."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He's very young, but he's an excellent doctor.",
+   "keyWord": "THOUGH",
+   "before": "He's an excellent doctor,",
+   "after": "is.",
+   "parts": [
+    {
+     "accepted": [
+      "young"
+     ]
+    },
+    {
+     "accepted": [
+      "though he"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "young though he"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'young though he is' = ačkoli je mladý."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "It isn't worth your time to read this.",
+   "keyWord": "WHILE",
+   "before": "It isn't worth",
+   "after": "this.",
+   "parts": [
+    {
+     "accepted": [
+      "your"
+     ]
+    },
+    {
+     "accepted": [
+      "while reading",
+      "while to read"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "your while reading",
+    "your while to read"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be worth your while' = stát za čas."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You don't have to wash the plates.",
+   "keyWord": "BOTHER",
+   "before": "Don't",
+   "after": "the plates.",
+   "parts": [
+    {
+     "accepted": [
+      "bother to",
+      "bother washing",
+      "bother about"
+     ]
+    },
+    {
+     "accepted": [
+      "wash",
+      "washing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "bother to wash",
+    "bother about washing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'not bother to do / + -ing' = neobtěžovat se."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The police think he set fire to the shop.",
+   "keyWord": "SUSPECTED",
+   "before": "He",
+   "after": "fire to the shop.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "suspected of setting",
+      "suspected of having set"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is suspected of setting",
+    "is suspected of having set"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be suspected of + -ing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Nobody in our team can run as fast as Lucy.",
+   "keyWord": "FASTER",
+   "before": "Lucy can",
+   "after": "in our team.",
+   "parts": [
+    {
+     "accepted": [
+      "run"
+     ]
+    },
+    {
+     "accepted": [
+      "faster than anyone",
+      "faster than anybody"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "run faster than anyone",
+    "run faster than anybody"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Komparativ + 'anyone'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She was going to buy the coat, but then she decided not to.",
+   "keyWord": "CHANGED",
+   "before": "She was going to buy the coat, but she",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "suddenly",
+      "then"
+     ]
+    },
+    {
+     "accepted": [
+      "changed her mind"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "suddenly changed her mind",
+    "then changed her mind"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'change your mind' = rozmyslet si to."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Whenever I see her, she's reading.",
+   "keyWord": "EVERY",
+   "before": "She's reading",
+   "after": "her.",
+   "parts": [
+    {
+     "accepted": [
+      "every time"
+     ]
+    },
+    {
+     "accepted": [
+      "I see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "every time I see"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'every time' = pokaždé když."
+   }
+  }
+ ]
+}

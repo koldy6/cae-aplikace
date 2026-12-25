@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q019",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "19. Verbs 2",
+ "topic": "verbs 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He [[1]] to call the police.\n\nLet me [[2]] what I mean.\n\nThe film [[3]] the children so much that they cried.\n\nYou should [[4]] that the door is locked.\n\nThe news [[5]] us all.\n\nThe sky began to [[6]] before the storm.\n\nThey hope to [[7]] the car park.\n\nReading [[8]] your vocabulary.\n\nHe [[9]] the thief from a photo.\n\nI have [[10]] a photo with this letter.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "THREAT",
+   "answers": [
+    "threatened"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'threat - threaten' = vyhrožovat."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "CLEAR",
+   "answers": [
+    "clarify"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'clear - clarify' = objasnit."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "FRIGHT",
+   "answers": [
+    "frightened"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'frighten' = vyděsit."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "SURE",
+   "answers": [
+    "ensure"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'ensure' = zajistit."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "SAD",
+   "answers": [
+    "saddened"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'sadden' = zarmoutit."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "DARK",
+   "answers": [
+    "darken"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'darken' = ztmavnout."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "LARGE",
+   "answers": [
+    "enlarge"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'enlarge' = zvětšit."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "RICH",
+   "answers": [
+    "enriches"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'enrich' = obohatit."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "IDENTITY",
+   "answers": [
+    "identified"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'identify' = určit, poznat."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "CLOSE",
+   "answers": [
+    "enclosed"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'enclose' = přiložit."
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-009",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Should people go to Mars?",
+  "topic": "space exploration",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "I have built instruments for unmanned spacecraft for twenty-five years, and I say with some regret that there is almost nothing on Mars that a person could do and a robot could not. The robot, moreover, does not eat, sleep or expect to come home. For the price of one crew we could send probes to every interesting moon in the solar system. I know what the reply will be: that people do not dream about robots. But they do. When our last vehicle fell silent, children sent it farewell cards. The other argument, that we need a second home in case we ruin the first, seems to me not so much wrong as wicked. The coldest valley in Antarctica is a garden by comparison, and anyone who tells us that we can move is helping us to neglect the only house we have."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "A geologist with a hammer can learn more in an afternoon than a robot in a year. I say this as one who has spent weeks steering a robot round a stone that I could have picked up and turned over in two seconds. For science alone, then, the journey would be worth making, and I find it odd when colleagues claim otherwise. I also believe that it would do for this generation what the moon landings did for mine: half of my department are there because of a black and white picture that they saw when they were six. No machine will ever have that effect. The cost sounds frightening until one compares it with what is spent on chewing gum. As for living there permanently, that belongs in films. We would go, we would look, and we would come home and be thankful for rain."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "Human beings have never yet stopped at a coast. Sooner or later some of us will live on Mars, and since a single large rock from space could end our history in a day, I would prefer it to be sooner. That is the real case for the journey, and it is a pity that its supporters are too embarrassed to make it. Instead they talk about research. Here I side with the sceptics: for collecting stones, machines are quite good enough, and they are improving all the time. Nor do I pretend that it would be cheap. It would cost a very great deal, money which will not then be available for hospitals and schools, and voters should be told so honestly. I believe that, if they were, many would still say yes, because an adventure with people in it speaks to something which no robot can reach."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "Each time I read that a mission to Mars would cost no more than we spend on some foolish luxury, I wonder why the money saved on the luxury never seems to reach the hospitals either. The sum is enormous, and it is not a joke. I run a charity which provides clean water, and for one per cent of it I could finish my work and retire. I am told that the voyage will inspire the young. Perhaps so; it certainly inspired me, and I had a rocket on my wall. But the young people whom I employ are inspired by quite different things, and most of them could not name a living astronaut. If scientists assure me that a trained person on the spot would discover far more than a machine, I am ready to believe them. I simply think that the stones can wait. They have been there for four billion years."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares B's view of the scientific value of sending people rather than robots?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: a geologist can learn more 'in an afternoon than a robot in a year'. D is 'ready to believe' that a person 'would discover far more'. A and C think that machines are good enough.",
+        "cs": "B i D uznávají, že člověk na místě objeví víc. A a C považují roboty za dostačující."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer has a different opinion from the others who mention it about the idea of people settling on Mars permanently?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C calls it 'the real case for the journey'. A finds the idea 'wicked', and B says that it 'belongs in films'.",
+        "cs": "C to považuje za hlavní důvod ('the real case'). A myšlenku odsuzuje a B ji řadí do filmů."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with C about whether robots can capture the public's imagination?",
+      "answer": "A",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C speaks of 'something which no robot can reach'. A says that people do dream about robots: children sent farewell cards. B agrees with C.",
+        "cs": "C: robot lidi neosloví. A: 'But they do' (děti posílaly přání). B souhlasí s C."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares C's concern that the mission would take money from more urgent needs?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C admits that the money 'will not then be available for hospitals and schools', and D gives the example of clean water. B plays the cost down.",
+        "cs": "C i D zdůrazňují, že peníze budou chybět jinde. B cenu zlehčuje ('chewing gum')."
+      }
+    }
+  ]
+}

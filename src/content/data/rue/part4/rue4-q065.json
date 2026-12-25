@@ -1,0 +1,285 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q065",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "65. Mixed transformations 16",
+ "topic": "mixed transformations 16",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Everyone in the village came to the wedding.",
+   "keyWord": "WHOLE",
+   "before": "The",
+   "after": "to the wedding.",
+   "parts": [
+    {
+     "accepted": [
+      "whole village"
+     ]
+    },
+    {
+     "accepted": [
+      "came"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "whole village came"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'the whole' + jednotné číslo = celý."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "The book was dull and I didn't enjoy it.",
+   "keyWord": "BORED",
+   "before": "I",
+   "after": "the book.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "bored by",
+      "bored with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was bored by",
+    "was bored with"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'bored by/with' = znuděný čím."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He speaks Italian and he also knows some Greek.",
+   "keyWord": "BESIDES",
+   "before": "",
+   "after": ", he knows some Greek.",
+   "parts": [
+    {
+     "accepted": [
+      "Besides speaking"
+     ]
+    },
+    {
+     "accepted": [
+      "Italian"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Besides speaking Italian"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'besides + -ing' = kromě toho, že."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "The strike didn't cause our late arrival.",
+   "keyWord": "NOTHING",
+   "before": "The strike",
+   "after": "our late arrival.",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "nothing to do with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had nothing to do with"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'have nothing to do with' = nesouviset s."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I don't go swimming as often as I used to.",
+   "keyWord": "FREQUENTLY",
+   "before": "I go swimming",
+   "after": "I used to.",
+   "parts": [
+    {
+     "accepted": [
+      "less"
+     ]
+    },
+    {
+     "accepted": [
+      "frequently than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "less frequently than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'less frequently than' = méně často než."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "She made a decision not to sell the house.",
+   "keyWord": "DECIDED",
+   "before": "She",
+   "after": "the house.",
+   "parts": [
+    {
+     "accepted": [
+      "decided not",
+      "decided against"
+     ]
+    },
+    {
+     "accepted": [
+      "to sell",
+      "selling"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "decided not to sell",
+    "decided against selling"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'decide not to do / against + -ing'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "My grandfather died last spring.",
+   "keyWord": "PASSED",
+   "before": "My grandfather",
+   "after": "spring.",
+   "parts": [
+    {
+     "accepted": [
+      "passed away"
+     ]
+    },
+    {
+     "accepted": [
+      "last"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "passed away last"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'pass away' = zesnout."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I'm sure that isn't Tom; he's in Rome.",
+   "keyWord": "BE",
+   "before": "That",
+   "after": "; he's in Rome.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot",
+      "can't",
+      "can not"
+     ]
+    },
+    {
+     "accepted": [
+      "be Tom"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot be Tom",
+    "can't be Tom",
+    "can not be Tom"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'can't be' = určitě to není."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "The guide took us round the castle.",
+   "keyWord": "SHOWED",
+   "before": "The guide",
+   "after": "castle.",
+   "parts": [
+    {
+     "accepted": [
+      "showed us"
+     ]
+    },
+    {
+     "accepted": [
+      "round the",
+      "around the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "showed us round the",
+    "showed us around the"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'show sb round' = provést."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "'The shop is closed because of the holiday,' he told us.",
+   "keyWord": "EXPLAINED",
+   "before": "He",
+   "after": "the shop was closed because of the holiday.",
+   "parts": [
+    {
+     "accepted": [
+      "explained to"
+     ]
+    },
+    {
+     "accepted": [
+      "us that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "explained to us that"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'explain to sb that' (ne 'explain us')."
+   }
+  }
+ ]
+}

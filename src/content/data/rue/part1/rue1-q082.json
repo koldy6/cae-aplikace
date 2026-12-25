@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q082",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "82. Personality and behaviour",
+ "topic": "personality and behaviour",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She's very [[1]]: she always asks how I am.\n\nHe's too [[2]] to ask for help.\n\nMy boss is [[3]]-going and never gets angry.\n\nShe is [[4]] to become a vet.\n\nDon't be so [[5]]! You're thirty!\n\nYou can [[6]] on him completely.\n\nHe has a [[7]] to exaggerate.\n\nShe [[8]] the initiative and organised the trip herself.\n\nHe always [[9]] the queue.\n\nHe's full of [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "considerate",
+    "B": "considerable",
+    "C": "considered",
+    "D": "considering"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'considerate' = ohleduplný; 'considerable' = značný."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "arrogantly",
+    "B": "proud",
+    "C": "pride",
+    "D": "boast"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'too proud to' = příliš hrdý na to, aby."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "easy",
+    "B": "light",
+    "C": "simple",
+    "D": "calm"
+   },
+   "answer": "A",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'easy-going' = pohodový."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "determining",
+    "B": "decisive",
+    "C": "determined",
+    "D": "definite"
+   },
+   "answer": "C",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'determined to do' = odhodlaný."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "childbirth",
+    "B": "childish",
+    "C": "childhood",
+    "D": "childless"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'childish' = dětinský; 'childless' = bezdětný."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "trust",
+    "B": "believe",
+    "C": "rely",
+    "D": "confide"
+   },
+   "answer": "C",
+   "type": "dependent-preposition",
+   "explanation": {
+    "cs": "'rely on' = spolehnout se na."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "trend",
+    "B": "fashion",
+    "C": "tense",
+    "D": "tendency"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'have a tendency to' = mít sklon."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "took",
+    "B": "made",
+    "C": "did",
+    "D": "got"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'take the initiative' = chopit se iniciativy."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "goes",
+    "B": "walks",
+    "C": "cuts",
+    "D": "jumps"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'jump the queue' = předbíhat ve frontě."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "oneself",
+    "B": "him",
+    "C": "his",
+    "D": "himself"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be full of yourself' = být domýšlivý."
+   }
+  }
+ ]
+}

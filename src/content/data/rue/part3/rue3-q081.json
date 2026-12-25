@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q081",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "81. Mixed forms 17",
+ "topic": "mixed forms 17",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He's a [[1]] speaker, and half the room was asleep.\n\nThe [[2]] hurts.\n\nShe [[3]] walked onto the stage.\n\nWe're looking for [[4]] ideas.\n\nThe [[5]] will be held in May.\n\nIt's [[6]] parked.\n\nHe gave a [[7]] answer.\n\nThe [[8]] escape was in all the papers.\n\nShe [[9]] her horizons by travelling.\n\nHis [[10]] face looked older.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "BORE",
+   "answers": [
+    "boring"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'boring' = nudný."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "TRUE",
+   "answers": [
+    "truth"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'truth' = pravda."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "CONFIDENT",
+   "answers": [
+    "confidently"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'confidently' = sebejistě."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "IMAGINE",
+   "answers": [
+    "imaginative"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'imaginative' = nápaditý."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "ELECT",
+   "answers": [
+    "election"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'election' = volby."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "ILLEGAL",
+   "answers": [
+    "illegally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'illegally' = nezákonně."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "SATISFY",
+   "answers": [
+    "satisfactory"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'satisfactory' = uspokojivý."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "MIRACLE",
+   "answers": [
+    "miraculous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'miracle - miraculous' = zázračný."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "BROAD",
+   "answers": [
+    "broadened"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'broaden' = rozšířit."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "BEARD",
+   "answers": [
+    "bearded"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'bearded' = vousatý."
+   }
+  }
+ ]
+}

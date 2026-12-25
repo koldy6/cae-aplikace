@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-012",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The pause",
+  "topic": "interpreting and language",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "The first thing they teach you is to breathe. The second is to stop listening to yourself. I have been a conference interpreter for twenty-two years, which means that I sit in a glass box at the back of a room and say in one language what somebody else is saying in another, at the same time, or rather about three seconds later. Those three seconds are where I live.\n\nPeople assume that the difficulty lies in the words. They come up to me in the coffee break and ask, with a gleam in their eye, for the Portuguese for some species of duck. But words can be prepared. The night before a meeting on fishing rights I learn my ducks, and by the weekend I have forgotten them again. No, the difficulty lies in the end of the sentence. A German speaker may talk for half a minute before he reaches the verb, and until he does so I cannot know whether his government has welcomed the proposal, postponed it or torn it up. I have to begin all the same. So I walk out on to the bridge while it is still being built, and I trust that he will put down the next plank before I need it.\n\nThere are tricks, naturally. You learn to start with something that commits you to nothing. You learn what certain people always say. I worked for so long with one minister that I could feel his jokes coming, like rain, and would have a substitute ready, because jokes about the grammar of one language are not funny in another. Once, when there was no time to find one, I simply told the delegates that the minister had made a joke that could not be translated and that it would be kind to laugh. They roared. He mentioned to me later that he had never had such an intelligent audience.\n\nIt is a story that I have told at many dinners, and lately I have been a little ashamed of it. Not because of the minister, who enjoyed it more than anyone, but because it makes the interpreter sound like a person of power, pulling strings behind the glass. The truth is that one's whole effort goes into not being there. If the delegates turn round to look at the box, something has gone wrong. On a good day two people who have argued through my voice for six hours will shake hands and walk off together, and it will not have crossed their minds that they do not share a language. I used to find that hurtful. Now I regard it as applause.\n\nWhat no one can teach you is what to do with the things that you have said. In hospitals and in court the interpreter says \"I\". I have said \"I did not see the child\" and \"I am not in pain any more\", and in the evening I have bought tomatoes. A younger colleague asked me how one gets used to it, and I gave her the answer that I was given, which is that it is not your sentence, that you only carried it across the room. It is a good answer. She was too polite to ask me why, in that case, I could still repeat every word.\n\nThey say that the machines will be doing my job before long, and at the easier meetings they already do. I have tried them, and they are impressive. They know all the ducks. What they do not seem to notice is the pause. Some years ago a man was asked, across a long table, whether his side would accept the terms, and he said \"Yes\". But he waited before he said it, a second, not more. I waited too, for exactly as long, and then I said \"Yes\" in the same voice. On the other side of the table somebody put down her pen and asked him what was worrying him. They talked until midnight, and the agreement has lasted. There is no word for what I translated.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "According to the writer, what is the hardest part of the job?",
+      "options": {
+        "A": "learning technical vocabulary",
+        "B": "speaking for hours without a rest",
+        "C": "having to start before the meaning is clear",
+        "D": "understanding different accents"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "The difficulty 'lies in the end of the sentence': the writer must begin before knowing the verb.",
+        "cs": "Musí začít překládat, i když ještě nezná sloveso na konci věty. Slovíčka se dají připravit."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "The writer uses the image of a bridge to emphasise",
+      "options": {
+        "A": "the need to trust the speaker.",
+        "B": "the friendship between nations.",
+        "C": "the importance of good preparation.",
+        "D": "the distance between two languages."
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "'I trust that he will put down the next plank before I need it.'",
+        "cs": "Obraz mostu: tlumočník vykročí a věří, že řečník položí další prkno ('I trust that he will ...')."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why has the writer become uncomfortable with the story about the minister?",
+      "options": {
+        "A": "It was unkind to the minister.",
+        "B": "It gives a false idea of the interpreter’s role.",
+        "C": "It has been told too many times.",
+        "D": "It shows that the translation was wrong."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "It makes the interpreter sound 'like a person of power', while the real aim is 'not being there'.",
+        "cs": "Historka vyvolává dojem moci, ale skutečným cílem je být neviditelný. Ministr sám se bavil."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does 'that' refer to in 'I used to find that hurtful'?",
+      "options": {
+        "A": "being criticised by the delegates",
+        "B": "having to work for six hours",
+        "C": "people turning to look at the box",
+        "D": "people being unaware of the interpreter’s work"
+      },
+      "answer": "D",
+      "type": "reference",
+      "explanation": {
+        "en": "The delegates do not realise that they needed an interpreter: 'it will not have crossed their minds'.",
+        "cs": "Odkazuje na to, že si delegáti práci tlumočníka vůbec neuvědomí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the writer suggest about the advice given to the younger colleague?",
+      "options": {
+        "A": "It does not fully describe the writer’s own experience.",
+        "B": "It is only useful in court.",
+        "C": "The colleague did not understand it.",
+        "D": "It should be replaced by proper training."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "The writer 'could still repeat every word', so the sentences have not simply been carried across the room.",
+        "cs": "Autor(ka) si dodnes pamatuje každé slovo, takže rada sama o sobě nestačí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is the main point of the last paragraph?",
+      "options": {
+        "A": "Machines will never learn enough words.",
+        "B": "Important agreements take a long time.",
+        "C": "Meaning can lie in something other than words.",
+        "D": "Interpreters should sometimes give advice."
+      },
+      "answer": "C",
+      "type": "gist",
+      "explanation": {
+        "en": "The interpreter reproduced a pause, which made the other side ask a question. 'There is no word for what I translated.'",
+        "cs": "Význam nesla pauza, ne slovo: 'There is no word for what I translated.'"
+      }
+    }
+  ]
+}

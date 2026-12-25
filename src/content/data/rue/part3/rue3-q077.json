@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q077",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "77. Teenagers and sleep",
+ "topic": "teenagers and sleep",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "It isn't [[1]] that keeps teenagers in bed.\n\nTheir body clock is [[2]] from ours.\n\nEarly lessons can be [[3]]: nobody learns anything at seven.\n\nLack of sleep affects their [[4]].\n\nIt also makes them more [[5]].\n\nSeveral schools have made a [[6]] change to later lessons.\n\n[[7]] has gone up.\n\nThere are [[8]] fewer accidents.\n\nSome parents find it [[9]], as they start work at eight.\n\nStill, the [[10]] is clear.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "LAZY",
+   "answers": [
+    "laziness"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'laziness' = lenost."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "DIFFER",
+   "answers": [
+    "different"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'different from' = odlišný od."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "EFFECT",
+   "answers": [
+    "ineffective"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'ineffective' = neúčinný."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "CONCENTRATE",
+   "answers": [
+    "concentration"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'concentration' = soustředění."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "EMOTION",
+   "answers": [
+    "emotional"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'emotional' = citlivý."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "SUCCESS",
+   "answers": [
+    "successful"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'successful' = úspěšný."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "ATTEND",
+   "answers": [
+    "Attendance"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'attendance' = docházka."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "SIGNIFY",
+   "answers": [
+    "significantly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'significant - significantly' = výrazně."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "CONVENIENT",
+   "answers": [
+    "inconvenient"
+   ],
+   "type": "negative-prefix",
+   "explanation": {
+    "cs": "'inconvenient' = nevyhovující."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "EVIDENT",
+   "answers": [
+    "evidence"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'evidence' = důkazy."
+   }
+  }
+ ]
+}

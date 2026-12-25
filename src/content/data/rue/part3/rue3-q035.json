@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q035",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "35. Money and business",
+ "topic": "money and business",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The company made a [[1]] investment.\n\n[[2]] has reached ten per cent.\n\nThe [[3]] crisis hit small firms.\n\nIt's more [[4]] to buy large packets.\n\nThe [[5]] of the land is not clear.\n\nAll [[6]] must be made by Friday.\n\nThe firm faces [[7]].\n\nShe works for an [[8]] agency.\n\nThey have lowered prices to stay [[9]].\n\nHe's one of the [[10]] men in the country.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "PROFIT",
+   "answers": [
+    "profitable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'profitable' = výnosný."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "INFLATE",
+   "answers": [
+    "Inflation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'inflation' = inflace."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "ECONOMY",
+   "answers": [
+    "economic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'economic' = hospodářský."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "ECONOMY",
+   "answers": [
+    "economical"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'economical' = úsporný."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "OWN",
+   "answers": [
+    "ownership"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'ownership' = vlastnictví."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "PAY",
+   "answers": [
+    "payments"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'payment' = platba."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "BANKRUPT",
+   "answers": [
+    "bankruptcy"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'bankruptcy' = bankrot."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "ADVERTISE",
+   "answers": [
+    "advertising"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'advertising agency' = reklamní agentura."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "COMPETE",
+   "answers": [
+    "competitive"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'competitive' = konkurenceschopný."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "WEALTH",
+   "answers": [
+    "wealthiest"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "Superlativ: 'wealthiest' = nejbohatší."
+   }
+  }
+ ]
+}

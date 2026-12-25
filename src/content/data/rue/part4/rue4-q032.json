@@ -1,0 +1,278 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q032",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "32. Passive 3",
+ "topic": "passive 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "They are doing tests on the water.",
+   "keyWord": "CARRIED",
+   "before": "Tests",
+   "after": "on the water.",
+   "parts": [
+    {
+     "accepted": [
+      "are being"
+     ]
+    },
+    {
+     "accepted": [
+      "carried out"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are being carried out"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'carry out tests' v trpném rodě."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "A neighbour takes care of our cat.",
+   "keyWord": "LOOKED",
+   "before": "Our cat",
+   "after": "a neighbour.",
+   "parts": [
+    {
+     "accepted": [
+      "is looked"
+     ]
+    },
+    {
+     "accepted": [
+      "after by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is looked after by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Předložka 'after' zůstává."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "They took him to hospital by helicopter.",
+   "keyWord": "TAKEN",
+   "before": "He",
+   "after": "hospital by helicopter.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "taken to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was taken to"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "People are saying that the actor is ill.",
+   "keyWord": "RUMOURED",
+   "before": "The actor",
+   "after": "ill.",
+   "parts": [
+    {
+     "accepted": [
+      "is rumoured"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is rumoured to be"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be rumoured to be' = prý je."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Nobody asked me to the wedding.",
+   "keyWord": "INVITED",
+   "before": "I",
+   "after": "the wedding.",
+   "parts": [
+    {
+     "accepted": [
+      "was not",
+      "wasn't"
+     ]
+    },
+    {
+     "accepted": [
+      "invited to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was not invited to",
+    "wasn't invited to"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Someone has put my books in another place.",
+   "keyWord": "MOVED",
+   "before": "My books",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have"
+     ]
+    },
+    {
+     "accepted": [
+      "been moved"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have been moved"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Předpřítomný trpný rod."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "They pay her very well.",
+   "keyWord": "PAID",
+   "before": "She",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is very"
+     ]
+    },
+    {
+     "accepted": [
+      "well paid"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very well paid"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'well paid' = dobře placený."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The shop had no more tickets when I got there.",
+   "keyWord": "SOLD",
+   "before": "All the tickets",
+   "after": "when I got there.",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "been sold"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had been sold"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Předminulý trpný rod."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "It took them two years to build the bridge.",
+   "keyWord": "BUILT",
+   "before": "The bridge",
+   "after": "two years.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "built in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was built in"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Minulý trpný rod."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Many people think he is the best player.",
+   "keyWord": "CONSIDERED",
+   "before": "He",
+   "after": "the best player.",
+   "parts": [
+    {
+     "accepted": [
+      "is widely considered",
+      "is considered by many"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is widely considered to be",
+    "is considered by many to be"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be considered to be'."
+   }
+  }
+ ]
+}

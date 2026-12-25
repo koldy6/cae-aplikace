@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q073",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "73. Adjectives with prepositions",
+ "topic": "adjectives with prepositions",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The museum is popular [[1]] tourists.\n\nShe is married [[2]] an Australian.\n\nHe was unaware [[3]] the danger.\n\nThe results are consistent [[4]] our theory.\n\nAre you satisfied [[5]] the service?\n\nShe's superior [[6]] everybody else, or so she thinks.\n\nHe is notorious [[7]] being late.\n\nThe two events are not related [[8]] each other.\n\nI'm not accustomed [[9]] such luxury.\n\nShe is devoted [[10]] her work.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "with",
+    "among"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'popular with' = oblíbený u."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'married to' = vdaná za."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "of"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'unaware of' = nevědomý si."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "with"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'consistent with' = v souladu s."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "with"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'satisfied with' = spokojený s."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'superior to' = nadřazený."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "for"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'notorious for' = nechvalně známý čím."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'related to' = související s."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'accustomed to' = zvyklý na."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "to"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'devoted to' = oddaný čemu."
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q051",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "51. Phrasal verbs 3",
+ "topic": "phrasal verbs 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Get [[1]] the bus at the next stop.\n\nCan you pick me [[2]] at the station?\n\nHe fell [[3]] with his best friend.\n\nThey're doing [[4]] their old house.\n\nI've been looking [[5]] my glasses all morning.\n\nWatch [[6]]! The floor is wet.\n\nThe bomb went [[7]] at noon.\n\nShe came up [[8]] a great idea.\n\nHe let me [[9]] when I needed him.\n\nWe'll have to cut down [[10]] meat.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "off"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get off' = vystoupit."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'pick up' = vyzvednout."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fall out with' = pohádat se."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'do up' = zrekonstruovat."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "for"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'look for' = hledat."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "out"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'watch out' = dávat pozor."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "off"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'go off' = vybuchnout."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "with"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'come up with' = přijít s."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "down"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'let down' = zklamat."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'cut down on' = omezit."
+   }
+  }
+ ]
+}

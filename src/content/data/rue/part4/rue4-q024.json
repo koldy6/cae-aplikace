@@ -1,0 +1,286 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q024",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "24. Relative and cleft sentences",
+ "topic": "relative and cleft sentences",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Anna told me the news.",
+   "keyWord": "WHO",
+   "before": "It",
+   "after": "me the news.",
+   "parts": [
+    {
+     "accepted": [
+      "was Anna"
+     ]
+    },
+    {
+     "accepted": [
+      "who told"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was Anna who told"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Vytýkací věta."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I need a holiday more than anything.",
+   "keyWord": "WHAT",
+   "before": "",
+   "after": "a holiday.",
+   "parts": [
+    {
+     "accepted": [
+      "What I"
+     ]
+    },
+    {
+     "accepted": [
+      "need is",
+      "really need is"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "What I need is",
+    "What I really need is"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'what I need is' = co potřebuji, je."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I met a man and his son plays for Arsenal.",
+   "keyWord": "WHOSE",
+   "before": "I met a man",
+   "after": "for Arsenal.",
+   "parts": [
+    {
+     "accepted": [
+      "whose son"
+     ]
+    },
+    {
+     "accepted": [
+      "plays"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "whose son plays"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'whose' = jehož."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I only want some peace.",
+   "keyWord": "ALL",
+   "before": "",
+   "after": "some peace.",
+   "parts": [
+    {
+     "accepted": [
+      "All I"
+     ]
+    },
+    {
+     "accepted": [
+      "want is"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "All I want is"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'all I want is' = jediné, co chci."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "We stayed in a hotel that had no lift.",
+   "keyWord": "WHICH",
+   "before": "The hotel",
+   "after": "no lift.",
+   "parts": [
+    {
+     "accepted": [
+      "in which"
+     ]
+    },
+    {
+     "accepted": [
+      "we stayed had"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in which we stayed had"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Předložka před 'which'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He left because he was bored.",
+   "keyWord": "REASON",
+   "before": "The",
+   "after": "was that he was bored.",
+   "parts": [
+    {
+     "accepted": [
+      "reason he",
+      "reason why",
+      "reason for"
+     ]
+    },
+    {
+     "accepted": [
+      "left",
+      "he left",
+      "his leaving"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "reason he left",
+    "reason why he left",
+    "reason for his leaving"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'the reason (why)' = důvod, proč."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "I was born in that house.",
+   "keyWord": "WHERE",
+   "before": "That's",
+   "after": "born.",
+   "parts": [
+    {
+     "accepted": [
+      "the house"
+     ]
+    },
+    {
+     "accepted": [
+      "where I was"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the house where I was"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'the house where'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I only heard about it yesterday.",
+   "keyWord": "UNTIL",
+   "before": "It",
+   "after": "that I heard about it.",
+   "parts": [
+    {
+     "accepted": [
+      "was not",
+      "wasn't"
+     ]
+    },
+    {
+     "accepted": [
+      "until yesterday"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was not until yesterday",
+    "wasn't until yesterday"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'it was not until ... that' = až."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He has two sisters and they are both doctors.",
+   "keyWord": "WHOM",
+   "before": "He has two sisters,",
+   "after": "doctors.",
+   "parts": [
+    {
+     "accepted": [
+      "both of"
+     ]
+    },
+    {
+     "accepted": [
+      "whom are"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "both of whom are"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'both of whom' = z nichž obě."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I love the way she laughs best.",
+   "keyWord": "THING",
+   "before": "The",
+   "after": "is the way she laughs.",
+   "parts": [
+    {
+     "accepted": [
+      "thing I love"
+     ]
+    },
+    {
+     "accepted": [
+      "best about her",
+      "most about her"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "thing I love best about her",
+    "thing I love most about her"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'the thing I love most is'."
+   }
+  }
+ ]
+}

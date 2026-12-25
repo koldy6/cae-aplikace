@@ -1,0 +1,295 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q084",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "84. Mixed transformations 24",
+ "topic": "mixed transformations 24",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I know you can do better than this.",
+   "keyWord": "CAPABLE",
+   "before": "I know you",
+   "after": "better than this.",
+   "parts": [
+    {
+     "accepted": [
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "capable of doing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are capable of doing"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'capable of + -ing' = schopen."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I was surprised to see him there.",
+   "keyWord": "EXPECT",
+   "before": "I",
+   "after": "him there.",
+   "parts": [
+    {
+     "accepted": [
+      "did not",
+      "didn't"
+     ]
+    },
+    {
+     "accepted": [
+      "expect to see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not expect to see",
+    "didn't expect to see"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'expect to do' = očekávat."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "He rang me again and again.",
+   "keyWord": "KEPT",
+   "before": "He",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "kept on",
+      "kept ringing"
+     ]
+    },
+    {
+     "accepted": [
+      "ringing me",
+      "me"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "kept on ringing me",
+    "kept ringing me"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'keep (on) + -ing' = pořád dělat."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I had no idea it was your birthday; I didn't remember.",
+   "keyWord": "COMPLETELY",
+   "before": "I",
+   "after": "your birthday.",
+   "parts": [
+    {
+     "accepted": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "accepted": [
+      "completely forgotten",
+      "completely forgotten about"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had completely forgotten",
+    "had completely forgotten about",
+    "'d completely forgotten",
+    "'d completely forgotten about"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'completely forget' = úplně zapomenout."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "This photo makes me think of my childhood.",
+   "keyWord": "BRINGS",
+   "before": "This photo",
+   "after": "my childhood.",
+   "parts": [
+    {
+     "accepted": [
+      "brings back"
+     ]
+    },
+    {
+     "accepted": [
+      "memories of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "brings back memories of"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'bring back memories of' = připomenout."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "He had no difficulty in finding the house.",
+   "keyWord": "EASY",
+   "before": "It",
+   "after": "to find the house.",
+   "parts": [
+    {
+     "accepted": [
+      "was very",
+      "was really",
+      "was quite",
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "easy for him"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was very easy for him",
+    "was really easy for him",
+    "was quite easy for him",
+    "was easy for him"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it is easy for sb to do'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "This hotel belongs to a famous actor.",
+   "keyWord": "OWNED",
+   "before": "This hotel",
+   "after": "a famous actor.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "owned by"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is owned by"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be owned by' = patřit komu."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "The long strike finally ended in May.",
+   "keyWord": "CAME",
+   "before": "The long strike finally",
+   "after": "May.",
+   "parts": [
+    {
+     "accepted": [
+      "came to"
+     ]
+    },
+    {
+     "accepted": [
+      "an end in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "came to an end in"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'come to an end' = skončit."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She has all the diplomas you need to teach.",
+   "keyWord": "QUALIFIED",
+   "before": "She",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is fully",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "qualified to teach",
+      "qualified as a teacher"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is fully qualified to teach",
+    "is fully qualified as a teacher",
+    "is qualified to teach",
+    "is qualified as a teacher"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be qualified to do' = mít kvalifikaci."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "She visited her aunt on Sunday.",
+   "keyWord": "VISIT",
+   "before": "She",
+   "after": "aunt on Sunday.",
+   "parts": [
+    {
+     "accepted": [
+      "paid"
+     ]
+    },
+    {
+     "accepted": [
+      "a visit to her"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "paid a visit to her"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'pay a visit to' = navštívit."
+   }
+  }
+ ]
+}

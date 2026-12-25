@@ -1,0 +1,289 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q030",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "30. Time and tense",
+ "topic": "time and tense",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I last saw him in May.",
+   "keyWord": "SINCE",
+   "before": "I",
+   "after": "May.",
+   "parts": [
+    {
+     "accepted": [
+      "have not seen",
+      "haven't seen"
+     ]
+    },
+    {
+     "accepted": [
+      "him since"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have not seen him since",
+    "haven't seen him since"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Předpřítomný čas + 'since'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I've never been here before.",
+   "keyWord": "FIRST",
+   "before": "This",
+   "after": "I've been here.",
+   "parts": [
+    {
+     "accepted": [
+      "is the"
+     ]
+    },
+    {
+     "accepted": [
+      "first time that",
+      "first time"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is the first time that",
+    "is the first time"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'this is the first time' + předpřítomný čas."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "We haven't spoken for two years.",
+   "keyWord": "AGO",
+   "before": "We last spoke",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "two"
+     ]
+    },
+    {
+     "accepted": [
+      "years ago"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "two years ago"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'ago' = před."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She hasn't eaten meat for a year.",
+   "keyWord": "LAST",
+   "before": "She",
+   "after": "ago.",
+   "parts": [
+    {
+     "accepted": [
+      "last ate"
+     ]
+    },
+    {
+     "accepted": [
+      "meat a year"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "last ate meat a year"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'last did' = naposledy."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He has been working here for ten years.",
+   "keyWord": "STARTED",
+   "before": "He",
+   "after": "ten years ago.",
+   "parts": [
+    {
+     "accepted": [
+      "started working",
+      "started to"
+     ]
+    },
+    {
+     "accepted": [
+      "here",
+      "work here"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "started working here",
+    "started to work here"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Minulý čas + 'ago'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "When did you move here?",
+   "keyWord": "LONG",
+   "before": "How",
+   "after": "here?",
+   "parts": [
+    {
+     "accepted": [
+      "long have"
+     ]
+    },
+    {
+     "accepted": [
+      "you lived",
+      "you been living",
+      "you been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "long have you lived",
+    "long have you been living",
+    "long have you been"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'how long' + předpřítomný čas."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The party finished before we arrived.",
+   "keyWord": "TIME",
+   "before": "By the",
+   "after": "had finished.",
+   "parts": [
+    {
+     "accepted": [
+      "time we arrived"
+     ]
+    },
+    {
+     "accepted": [
+      "the party"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "time we arrived the party"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'by the time' + předminulý čas."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "She hasn't finished her homework yet.",
+   "keyWord": "STILL",
+   "before": "She",
+   "after": "her homework.",
+   "parts": [
+    {
+     "accepted": [
+      "still has not",
+      "still hasn't"
+     ]
+    },
+    {
+     "accepted": [
+      "finished"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "still has not finished",
+    "still hasn't finished"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'still' stojí před záporem."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Come and see us the moment you get back.",
+   "keyWord": "SOON",
+   "before": "Come and see us",
+   "after": "back.",
+   "parts": [
+    {
+     "accepted": [
+      "as"
+     ]
+    },
+    {
+     "accepted": [
+      "soon as you get",
+      "soon as you're"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "as soon as you get",
+    "as soon as you're"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Po 'as soon as' přítomný čas."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "It started raining on Monday and it's still raining.",
+   "keyWord": "BEEN",
+   "before": "It",
+   "after": "Monday.",
+   "parts": [
+    {
+     "accepted": [
+      "has"
+     ]
+    },
+    {
+     "accepted": [
+      "been raining since"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has been raining since"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Předpřítomný průběhový čas."
+   }
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q058",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "58. Mixed transformations 9",
+ "topic": "mixed transformations 9",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'Why don't we take a taxi?' said Leo.",
+   "keyWord": "SUGGESTED",
+   "before": "Leo",
+   "after": "a taxi.",
+   "parts": [
+    {
+     "accepted": [
+      "suggested taking",
+      "suggested that"
+     ]
+    },
+    {
+     "accepted": [
+      "we take",
+      "we should take"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "suggested that we take",
+    "suggested that we should take"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'suggest + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "More people like football than any other sport.",
+   "keyWord": "POPULAR",
+   "before": "Football is",
+   "after": "sport of all.",
+   "parts": [
+    {
+     "accepted": [
+      "the"
+     ]
+    },
+    {
+     "accepted": [
+      "most popular"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "the most popular"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Superlativ: 'the most popular'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I had to have another piece of cake.",
+   "keyWord": "RESIST",
+   "before": "I",
+   "after": "another piece of cake.",
+   "parts": [
+    {
+     "accepted": [
+      "could not",
+      "couldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "resist having",
+      "resist eating",
+      "resist taking"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "could not resist having",
+    "could not resist eating",
+    "could not resist taking",
+    "couldn't resist having",
+    "couldn't resist eating",
+    "couldn't resist taking"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'can't resist + -ing' = neodolat."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You can never tell what he'll do next.",
+   "keyWord": "KNOWING",
+   "before": "There's",
+   "after": "he'll do next.",
+   "parts": [
+    {
+     "accepted": [
+      "no"
+     ]
+    },
+    {
+     "accepted": [
+      "knowing what"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no knowing what"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'there's no knowing' = nikdo neví."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I don't like horror films and my wife doesn't like them.",
+   "keyWord": "NEITHER",
+   "before": "",
+   "after": "horror films.",
+   "parts": [
+    {
+     "accepted": [
+      "Neither my wife"
+     ]
+    },
+    {
+     "accepted": [
+      "nor I like"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Neither my wife nor I like"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'neither ... nor' = ani ... ani."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I'm sorry you had to wait for so long.",
+   "keyWord": "WAITING",
+   "before": "I'm sorry to",
+   "after": "for so long.",
+   "parts": [
+    {
+     "accepted": [
+      "have"
+     ]
+    },
+    {
+     "accepted": [
+      "kept you waiting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have kept you waiting"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'keep sb waiting' = nechat čekat."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "He has started biting his nails.",
+   "keyWord": "HABIT",
+   "before": "He has",
+   "after": "his nails.",
+   "parts": [
+    {
+     "accepted": [
+      "got into",
+      "fallen into"
+     ]
+    },
+    {
+     "accepted": [
+      "the habit of biting"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "got into the habit of biting",
+    "fallen into the habit of biting"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'get into the habit of + -ing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Most people are against the new road.",
+   "keyWord": "OPPOSED",
+   "before": "Most people",
+   "after": "the new road.",
+   "parts": [
+    {
+     "accepted": [
+      "are"
+     ]
+    },
+    {
+     "accepted": [
+      "opposed to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are opposed to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be opposed to' = být proti."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "Keep this medicine where children can't get it.",
+   "keyWord": "REACH",
+   "before": "Keep this medicine",
+   "after": "children.",
+   "parts": [
+    {
+     "accepted": [
+      "out"
+     ]
+    },
+    {
+     "accepted": [
+      "of reach of",
+      "of the reach of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "out of reach of",
+    "out of the reach of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of reach of' = mimo dosah."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I might buy a dog.",
+   "keyWord": "THINKING",
+   "before": "I",
+   "after": "a dog.",
+   "parts": [
+    {
+     "accepted": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "accepted": [
+      "thinking of buying",
+      "thinking about buying"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "am thinking of buying",
+    "am thinking about buying",
+    "'m thinking of buying",
+    "'m thinking about buying"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'think of + -ing' = uvažovat o."
+   }
+  }
+ ]
+}

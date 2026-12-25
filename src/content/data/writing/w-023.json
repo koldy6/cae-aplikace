@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-023",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Social media and friendship",
+  "topic": "media and relationships",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has had a discussion about the effects of social media on friendship. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which effect is more significant, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How has social media affected friendship?\n\nOpinions expressed:\n'I have friends on four continents, and I speak to them every day.'\n'Everybody's life looks better than mine.'\n'We sat at one table and looked at four screens.'",
+  "points": [
+    "keeping in touch over long distances",
+    "comparing oneself with others",
+    "time spent together in person"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; jasně řekni, který vliv je podle tebe významnější, ne oba stejně.\n- Jazyk: keep up with, feel left out, a false impression of, face to face."
+}

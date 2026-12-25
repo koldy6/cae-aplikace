@@ -1,0 +1,321 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q079",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "79. Verb patterns 5",
+ "topic": "verb patterns 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "My car won't start this morning.",
+   "keyWord": "REFUSES",
+   "before": "My car",
+   "after": "this morning.",
+   "parts": [
+    {
+     "accepted": [
+      "simply",
+      "just"
+     ]
+    },
+    {
+     "accepted": [
+      "refuses to start"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "simply refuses to start",
+    "just refuses to start"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'refuse to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "If we leave late, we might miss the plane.",
+   "keyWord": "RISK",
+   "before": "If we leave late, we",
+   "after": "the plane.",
+   "parts": [
+    {
+     "accepted": [
+      "will risk",
+      "'ll risk"
+     ]
+    },
+    {
+     "accepted": [
+      "missing"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will risk missing",
+    "'ll risk missing"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'risk + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "It's true that I was there.",
+   "keyWord": "DENY",
+   "before": "I",
+   "after": "there.",
+   "parts": [
+    {
+     "accepted": [
+      "do not",
+      "don't",
+      "cannot",
+      "can't",
+      "can not"
+     ]
+    },
+    {
+     "accepted": [
+      "deny being",
+      "deny that I was",
+      "deny having been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "do not deny being",
+    "do not deny that I was",
+    "do not deny having been",
+    "don't deny being",
+    "don't deny that I was",
+    "don't deny having been",
+    "cannot deny being",
+    "cannot deny that I was",
+    "cannot deny having been",
+    "can't deny being",
+    "can't deny that I was",
+    "can't deny having been",
+    "can not deny being",
+    "can not deny that I was",
+    "can not deny having been"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'deny + -ing'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "By chance, I was at home that day.",
+   "keyWord": "HAPPENED",
+   "before": "I",
+   "after": "at home that day.",
+   "parts": [
+    {
+     "accepted": [
+      "just"
+     ]
+    },
+    {
+     "accepted": [
+      "happened to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "just happened to be"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'happen to do' = náhodou."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I'd prefer him not to leave.",
+   "keyWord": "WANT",
+   "before": "I",
+   "after": "leave.",
+   "parts": [
+    {
+     "accepted": [
+      "do not want",
+      "don't want"
+     ]
+    },
+    {
+     "accepted": [
+      "him to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "do not want him to",
+    "don't want him to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'want sb to do' (ne 'want that')."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Did you forget your key?",
+   "keyWord": "REMEMBER",
+   "before": "Did",
+   "after": "your key?",
+   "parts": [
+    {
+     "accepted": [
+      "you"
+     ]
+    },
+    {
+     "accepted": [
+      "remember to bring",
+      "remember to take"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you remember to bring",
+    "you remember to take"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'remember to do' = nezapomenout udělat."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "He's sorry he lied to his friends.",
+   "keyWord": "REGRETS",
+   "before": "He",
+   "after": "to his friends.",
+   "parts": [
+    {
+     "accepted": [
+      "really",
+      "deeply",
+      "now"
+     ]
+    },
+    {
+     "accepted": [
+      "regrets lying",
+      "regrets having lied"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "really regrets lying",
+    "really regrets having lied",
+    "deeply regrets lying",
+    "deeply regrets having lied",
+    "now regrets lying",
+    "now regrets having lied"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'regret + -ing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "It was raining when we left the house.",
+   "keyWord": "STARTED",
+   "before": "It",
+   "after": "before we left the house.",
+   "parts": [
+    {
+     "accepted": [
+      "had"
+     ]
+    },
+    {
+     "accepted": [
+      "started raining",
+      "started to rain",
+      "already started raining"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had started raining",
+    "had started to rain",
+    "had already started raining"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Předminulý čas."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "I shouldn't wait any longer to see a dentist.",
+   "keyWord": "DELAY",
+   "before": "I shouldn't",
+   "after": "a dentist any longer.",
+   "parts": [
+    {
+     "accepted": [
+      "delay going",
+      "delay seeing"
+     ]
+    },
+    {
+     "accepted": [
+      "to see",
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "delay going to see",
+    "delay going to"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'delay + -ing'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I nearly bought the red one.",
+   "keyWord": "TEMPTED",
+   "before": "I",
+   "after": "the red one.",
+   "parts": [
+    {
+     "accepted": [
+      "was very",
+      "was really",
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "tempted to buy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was very tempted to buy",
+    "was really tempted to buy",
+    "was tempted to buy"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be tempted to do' = mít chuť."
+   }
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q008",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "8. Causatives",
+ "topic": "causatives",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "A mechanic repaired my car.",
+   "keyWord": "HAD",
+   "before": "I",
+   "after": "by a mechanic.",
+   "parts": [
+    {
+     "accepted": [
+      "had my car"
+     ]
+    },
+    {
+     "accepted": [
+      "repaired"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had my car repaired"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth done' = nechat si udělat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "The hairdresser cuts my hair every month.",
+   "keyWord": "CUT",
+   "before": "I",
+   "after": "every month.",
+   "parts": [
+    {
+     "accepted": [
+      "have my",
+      "get my"
+     ]
+    },
+    {
+     "accepted": [
+      "hair cut"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have my hair cut",
+    "get my hair cut"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have your hair cut' = nechat se ostříhat."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Somebody stole her bag on the bus.",
+   "keyWord": "STOLEN",
+   "before": "She",
+   "after": "on the bus.",
+   "parts": [
+    {
+     "accepted": [
+      "had her"
+     ]
+    },
+    {
+     "accepted": [
+      "bag stolen"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had her bag stolen"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth stolen' = přijít o něco krádeží."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "You should ask an optician to test your eyes.",
+   "keyWord": "TESTED",
+   "before": "You should",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have your",
+      "get your"
+     ]
+    },
+    {
+     "accepted": [
+      "eyes tested"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have your eyes tested",
+    "get your eyes tested"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have your eyes tested'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I persuaded him to help me.",
+   "keyWord": "GOT",
+   "before": "I",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "got him"
+     ]
+    },
+    {
+     "accepted": [
+      "to help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "got him to help"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'get sb to do' = přimět."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "The film was so sad that I cried.",
+   "keyWord": "MADE",
+   "before": "The film was so sad that it",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "made me"
+     ]
+    },
+    {
+     "accepted": [
+      "cry"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made me cry"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'make sb do' bez 'to'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "They are painting our house next week.",
+   "keyWord": "PAINTED",
+   "before": "We are",
+   "after": "next week.",
+   "parts": [
+    {
+     "accepted": [
+      "having our",
+      "getting our"
+     ]
+    },
+    {
+     "accepted": [
+      "house painted"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "having our house painted",
+    "getting our house painted"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth done' v průběhovém čase."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "My parents didn't allow me to go out.",
+   "keyWord": "LET",
+   "before": "My parents didn't",
+   "after": "out.",
+   "parts": [
+    {
+     "accepted": [
+      "let me"
+     ]
+    },
+    {
+     "accepted": [
+      "go"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "let me go"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'let sb do' bez 'to'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "A photographer took our picture.",
+   "keyWord": "TAKEN",
+   "before": "We",
+   "after": "by a photographer.",
+   "parts": [
+    {
+     "accepted": [
+      "had our"
+     ]
+    },
+    {
+     "accepted": [
+      "picture taken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had our picture taken"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have your picture taken'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "Somebody cleans her windows once a year.",
+   "keyWord": "CLEANED",
+   "before": "She",
+   "after": "once a year.",
+   "parts": [
+    {
+     "accepted": [
+      "has her",
+      "gets her"
+     ]
+    },
+    {
+     "accepted": [
+      "windows cleaned"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has her windows cleaned",
+    "gets her windows cleaned"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth cleaned'."
+   }
+  }
+ ]
+}

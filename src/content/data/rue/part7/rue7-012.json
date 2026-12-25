@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-012",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My year as a beginner",
+  "topic": "lifelong learning",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On my fiftieth birthday I made a list of things that I was good at. It was not a long list, but what struck me was the dates. There was nothing on it that I had learned after the age of twenty-eight.\n\n[[1]]\n\nThe rules were simple. Every month for a year I would start something about which I knew nothing, in a group, with a teacher, and I would not be allowed to give it up before the month was over. The group was important. Failing alone in one's kitchen does not count.\n\n[[2]]\n\nIt was in February, with the ice skating, that I began to notice how other people behaved. The children fell down and got up again in one movement, as though falling were a part of skating. We adults fell down and apologised.\n\n[[3]]\n\nI tried to keep that in mind when spring came, and with it the choir. I had been told at the age of nine, by a woman with a tuning fork, that it would be better for everybody if I just moved my lips. I had been moving my lips for forty-one years.\n\n[[4]]\n\nNot every month was a success. I shall say nothing about pottery. In August I learned that I am afraid of horses and that horses are aware of it, and I spent most of September's money on a tool that I still cannot name.\n\n[[5]]\n\nThis, it seems to me now, was the real subject of the course, whatever happened to be written on the door. To be a beginner is to be helped, and I had arranged my life so that nobody needed to help me with anything.\n\n[[6]]\n\nMy birthday came round again last week. I looked for the list, meaning to add to it, and then I saw that I should have to cross out the heading first. I am not good at any of these things. I put \"Things I do\", and I had to turn the page over.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "Yet even the bad months gave me something. When you cannot do a thing, you have to ask, and people whom I should never otherwise have spoken to, a bus driver, a girl with a ring through her eyebrow, took my hands and showed me where to put them."
+    },
+    {
+      "id": "B",
+      "text": "January, accordingly, found me in a cold hall with eleven strangers, learning to juggle. By the end of the evening I had hit a dentist in the face with a beanbag. By the end of the month we were friends, and I could keep three balls in the air for as long as it takes to say so."
+    },
+    {
+      "id": "C",
+      "text": "This teacher had other ideas. She put me between two large men with voices like cellos and told me to lean on them. I do not suppose that anyone in the audience noticed me at the concert in June, but I was there, and my mouth was open, and something was coming out of it."
+    },
+    {
+      "id": "D",
+      "text": "Psychologists have a good deal to say about the brain at fifty. It is slower to store new facts, they tell us, but better at seeing connections, and crossword puzzles make rather less difference than the makers of crossword puzzles would like."
+    },
+    {
+      "id": "E",
+      "text": "I mentioned this to my husband, who said that it was perfectly normal and passed the salt. But it went on bothering me. By the time the cake was finished I had decided what to do about it."
+    },
+    {
+      "id": "F",
+      "text": "I have kept up two of the twelve. On Mondays I sing, and on Thursdays the dentist and I juggle, badly, in a park. As for the rest, I do not regret a single one of them, with the possible exception of the horse."
+    },
+    {
+      "id": "G",
+      "text": "I asked the instructor about it. She had taught both for years, she said, and there was no difference in talent. The only difference was that the small ones had come to skate, while the big ones had come to be seen to be able to skate."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I mentioned this' refers to the discovery about the dates. The decision leads to 'The rules were simple'.",
+        "cs": "'This' = zjištění o datech. Rozhodnutí na konci E vede k 'The rules were simple'."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "chronology",
+      "explanation": {
+        "en": "'January, accordingly' is the first month under the rules. 'It was in February' follows it.",
+        "cs": "'January' je první měsíc podle pravidel, po něm přichází 'February'."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I asked the instructor about it' refers to the difference between children and adults. 'I tried to keep that in mind' refers to her answer.",
+        "cs": "'About it' = rozdíl mezi dětmi a dospělými. 'Keep that in mind' za mezerou = její odpověď."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'This teacher had other ideas' contrasts with the woman with the tuning fork.",
+        "cs": "'This teacher' stojí v kontrastu k paní s ladičkou, která ji nenechala zpívat."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Yet even the bad months' follows the list of failures. 'This' after the gap refers to being helped by other people.",
+        "cs": "'Yet even the bad months' navazuje na neúspěchy; 'This' za mezerou = pomoc od druhých."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "F",
+      "type": "chronology",
+      "explanation": {
+        "en": "'I have kept up two of the twelve' sums up the result before the next birthday. D gives general facts about the brain, which no paragraph refers to.",
+        "cs": "F shrnuje, co z dvanácti měsíců zbylo, než přijdou další narozeniny. D o mozku je navíc."
+      }
+    }
+  ]
+}

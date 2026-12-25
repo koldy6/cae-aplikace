@@ -1,0 +1,287 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q017",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "17. Modal verbs 2",
+ "topic": "modal verbs 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "It's possible that she missed the bus.",
+   "keyWord": "COULD",
+   "before": "She",
+   "after": "the bus.",
+   "parts": [
+    {
+     "accepted": [
+      "could have"
+     ]
+    },
+    {
+     "accepted": [
+      "missed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "could have missed"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'could have done' = možná."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "It was a mistake to tell him.",
+   "keyWord": "NOT",
+   "before": "I",
+   "after": "told him.",
+   "parts": [
+    {
+     "accepted": [
+      "should not",
+      "shouldn't"
+     ]
+    },
+    {
+     "accepted": [
+      "have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "should not have"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'should not have done' = neměl jsem."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "You bought bread, but it wasn't necessary.",
+   "keyWord": "NEED",
+   "before": "You",
+   "after": "bread.",
+   "parts": [
+    {
+     "accepted": [
+      "need not have",
+      "needn't have"
+     ]
+    },
+    {
+     "accepted": [
+      "bought"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "need not have bought"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'needn't have done' = zbytečně."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I'm certain he was at home, because the light was on.",
+   "keyWord": "HAVE",
+   "before": "He",
+   "after": "at home, because the light was on.",
+   "parts": [
+    {
+     "accepted": [
+      "must"
+     ]
+    },
+    {
+     "accepted": [
+      "have been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must have been"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'must have been' = určitě byl."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "I'm sure they will be late.",
+   "keyWord": "BOUND",
+   "before": "They",
+   "after": "late.",
+   "parts": [
+    {
+     "accepted": [
+      "are bound"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are bound to be"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be bound to' = jistě."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "They will probably win the match.",
+   "keyWord": "LIKELY",
+   "before": "They",
+   "after": "the match.",
+   "parts": [
+    {
+     "accepted": [
+      "are likely"
+     ]
+    },
+    {
+     "accepted": [
+      "to win"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are likely to win"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be likely to' = pravděpodobně."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Maybe he was joking.",
+   "keyWord": "BEEN",
+   "before": "He",
+   "after": "joking.",
+   "parts": [
+    {
+     "accepted": [
+      "may",
+      "might",
+      "could"
+     ]
+    },
+    {
+     "accepted": [
+      "have been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "may have been",
+    "might have been",
+    "could have been"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'may have been doing'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You don't have to answer these questions.",
+   "keyWord": "OBLIGED",
+   "before": "You",
+   "after": "these questions.",
+   "parts": [
+    {
+     "accepted": [
+      "are not obliged",
+      "aren't obliged"
+     ]
+    },
+    {
+     "accepted": [
+      "to answer"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are not obliged to answer",
+    "aren't obliged to answer"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be obliged to' = být povinen."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "You mustn't take photos in here.",
+   "keyWord": "FORBIDDEN",
+   "before": "It",
+   "after": "photos in here.",
+   "parts": [
+    {
+     "accepted": [
+      "is forbidden"
+     ]
+    },
+    {
+     "accepted": [
+      "to take"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is forbidden to take"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'it is forbidden to'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He was afraid to tell her the truth.",
+   "keyWord": "DARE",
+   "before": "He",
+   "after": "her the truth.",
+   "parts": [
+    {
+     "accepted": [
+      "did not dare",
+      "didn't dare"
+     ]
+    },
+    {
+     "accepted": [
+      "to tell",
+      "tell"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "did not dare to tell",
+    "did not dare tell",
+    "didn't dare to tell",
+    "didn't dare tell"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'dare (to) do' = odvážit se."
+   }
+  }
+ ]
+}

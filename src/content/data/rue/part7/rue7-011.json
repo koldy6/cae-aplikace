@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-011",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What the ice remembers",
+  "topic": "climate science",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "In a warehouse on the edge of Copenhagen, at a temperature of thirty degrees below zero, there are twenty-five kilometres of ice. It is stored in cardboard tubes, on shelves, and the man who looks after it wears two hats. \"People expect a laboratory,\" he says. \"It's more of a library.\"\n\n[[1]]\n\nThe comparison is a good one. Snow that falls on Greenland does not melt. It is buried by the snow of the next year, and that by the next, until the weight turns it into ice, and each winter leaves a layer that can be told from its neighbours much as one can count the rings of a tree.\n\n[[2]]\n\nIt is the bubbles that make it priceless. When snow is pressed into ice, a little of the air between the flakes is trapped, and it stays there. To open one of them is to release a breath of the atmosphere as it was before there were cities.\n\n[[3]]\n\nWhat such samples have shown is not altogether comforting. Scientists had supposed that the climate of the past changed as slowly as a glacier moves. The ice told another story: at the end of the last cold period, temperatures in Greenland rose by some ten degrees within a single human lifetime.\n\n[[4]]\n\nGetting hold of the evidence is a slow and uncomfortable business. The drill brings up two or three metres at a time, day and night, for several summers, and the camp has to be dug out of the snow each spring. There is one shower. There is also, by tradition, a dance on Saturdays.\n\n[[5]]\n\nThat piece now lies on the lowest shelf, and I was allowed to hold it for a moment in a gloved hand. It was as clear as glass, and it was a hundred and twenty thousand years old. I found that I was holding my own breath.\n\n[[6]]\n\nBefore I left, he cut a thin slice from a broken end that was of no use to anybody and dropped it into a glass of water. It crackled as it melted. \"Listen,\" he said, and we stood there in our two hats each and heard the air come out.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "The deeper you go, the thinner these layers become, squeezed by everything that lies above them. Near the surface a year is as long as your arm. At a depth of two kilometres it is thinner than a coin, and it takes a trained eye, and some chemistry, to read it."
+    },
+    {
+      "id": "B",
+      "text": "It is not a record that could be made again. The places where the best ice was found are getting warmer, and water has begun to run down through layers that had been dry since they were laid down. He does not raise his voice when he tells me this. He checks the thermometer by the door."
+    },
+    {
+      "id": "C",
+      "text": "The machine that does this is surprisingly small. A piece of ice the size of a sugar lump is crushed in a vacuum, and within a quarter of an hour a line on a screen shows how much carbon dioxide was in the air on some particular afternoon when mammoths were alive."
+    },
+    {
+      "id": "D",
+      "text": "Tourism to the region has grown rapidly, and cruise ships now visit fjords that were closed by ice until July within living memory. Local opinion about this is divided."
+    },
+    {
+      "id": "E",
+      "text": "What pushed it so fast is still being argued about. Most researchers suspect that ocean currents switched from one pattern to another, almost as a light is switched on. The word that they use for such a moment, and they use it unwillingly, is \"tipping point\"."
+    },
+    {
+      "id": "F",
+      "text": "He takes down a tube, wipes the frost from the label and slides out something that looks like a long, cloudy candle. Then he points to a faint grey line. That, he says, is a volcano. It went off in Iceland in 1783, and here is the dust."
+    },
+    {
+      "id": "G",
+      "text": "The dancing was still going on, I was told, on the night in July 2003 when the drill stopped turning. It had struck rock. They had reached the bottom, three kilometres down, and the last piece to come up had small stones and what might have been a pine needle in it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'He takes down a tube' continues the scene with the man and his shelves. 'The comparison' after the gap is with a library, in which events can be looked up.",
+        "cs": "'He takes down a tube' pokračuje ve scéně u regálů; ukázka sopky ilustruje přirovnání ke knihovně."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'These layers' refers to the yearly layers described before the gap.",
+        "cs": "'These layers' = roční vrstvy z předchozího odstavce."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The machine that does this' refers to opening the bubbles. 'Such samples' after the gap refers to the pieces that are measured.",
+        "cs": "'Does this' = otevírá bublinky. 'Such samples' za mezerou = rozdrcené kousky ledu."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'What pushed it so fast' asks for the cause of the rise in temperature.",
+        "cs": "'What pushed it so fast' = co způsobilo tak rychlé oteplení z předchozího odstavce."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'The dancing was still going on' picks up the Saturday dance. 'That piece' after the gap is 'the last piece to come up'.",
+        "cs": "'The dancing' navazuje na sobotní tanec; 'That piece' za mezerou = poslední vytažený kus."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Not a record that could be made again' follows the oldest piece of ice and explains the care taken with it. D, on tourism, has no link with the text around any gap.",
+        "cs": "Po nejstarším kusu ledu následuje úvaha, že záznam nelze pořídit znovu. D o turistech je navíc."
+      }
+    }
+  ]
+}

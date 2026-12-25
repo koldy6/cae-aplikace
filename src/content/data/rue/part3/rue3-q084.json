@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q084",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "84. Mixed forms 20",
+ "topic": "mixed forms 20",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He was [[1]] guarding his secret.\n\nThe [[2]] chapter is the best.\n\nI was [[3]] with surprise.\n\nThe [[4]] asked me about my hobbies.\n\nThe [[5]] of the ticket is two hours.\n\nYou look [[6]] than last year.\n\nHe [[7]] sat down.\n\nThe [[8]] of colours is perfect.\n\nDoctors must respect [[9]] and never talk about patients.\n\nThey had [[10]] problems.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "JEALOUS",
+   "answers": [
+    "jealously"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'jealously' = žárlivě."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "INTRODUCE",
+   "answers": [
+    "introductory"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'introductory' = úvodní."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "SPEECH",
+   "answers": [
+    "speechless"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'speechless' = beze slova."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "EXAMINE",
+   "answers": [
+    "examiner"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'examiner' = zkoušející."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "VALID",
+   "answers": [
+    "validity"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'validity' = platnost."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "HEALTH",
+   "answers": [
+    "healthier"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "Komparativ: 'healthier'."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "OBEDIENT",
+   "answers": [
+    "obediently"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'obediently' = poslušně."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "COMBINE",
+   "answers": [
+    "combination"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'combination' = kombinace."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "CONFIDENT",
+   "answers": [
+    "confidentiality"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'confidentiality' = mlčenlivost."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "NUMBER",
+   "answers": [
+    "numerous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'numerous' = četný."
+   }
+  }
+ ]
+}

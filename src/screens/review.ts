@@ -1,5 +1,6 @@
 import { listeningById, setById } from '../content/loader';
 import { isDrillSet, isOpen, questionId, questionsOf, recomputeSession, selfMarkAttempt, type DrillQuestion, type DrillSet } from '../domain/drill';
+import type { Explanation } from '../content/types';
 import type { Attempt, Store } from '../storage/store';
 import { correctListening, givenListening, listeningQuestions } from '../domain/listening';
 import { scriptView } from './listening';
@@ -43,7 +44,7 @@ export function reviewScreen(store: Store, sessionId: string, setId?: string): R
   const attempted = new Set(store.get().attempts.filter((x) => x.sessionId === sessionId).map((x) => x.questionId));
   // a retry session only has attempts for the retried questions
   const info = (lset ?? set)!;
-  interface Row { n: number; type: string; explanation: { en: string; cs: string }; correct: string; given: (a: Attempt) => string; open: boolean }
+  interface Row { n: number; type: string; explanation: Explanation; correct: string; given: (a: Attempt) => string; open: boolean }
   const all: Row[] = lset
     ? listeningQuestions(lset).map((x) => ({ n: x.n, type: x.type, explanation: x.explanation, correct: correctListening(x), given: (a) => givenListening(x, a.answer), open: !x.options }))
     : questionsOf(set as DrillSet).map((x) => ({ n: x.n, type: x.type, explanation: x.explanation, correct: correctText(set as DrillSet, x), given: (a) => givenText(set as DrillSet, x, a), open: isOpen(info.part) }));
@@ -99,7 +100,7 @@ export function reviewScreen(store: Store, sessionId: string, setId?: string): R
         h('dt', {}, 'Zdroj'), h('dd', {}, labelBadge(info.label)),
       ),
       h('div', { class: 'review-item__explanation' },
-        h('p', { lang: 'en' }, q.explanation.en),
+        q.explanation.en ? h('p', { lang: 'en' }, q.explanation.en) : null,
         h('p', { lang: 'cs' }, q.explanation.cs),
       ),
       actions,

@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q001",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "1. Nouns 1",
+ "topic": "nouns 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] was made without us.\n\nThey came to the [[2]] that he was innocent.\n\nDo you need [[3]] to film here?\n\nThe [[4]] was too complicated.\n\nWe need a clear [[5]] of the term.\n\nThe museum has a fine [[6]] of clocks.\n\nThere was a lot of [[7]] about the date.\n\nThe [[8]] of the euro took years.\n\nShe made a good first [[9]].\n\nHe couldn't hide his [[10]] when he lost.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "DECIDE",
+   "answers": [
+    "decision"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'decide - decision' = rozhodnutí."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "CONCLUDE",
+   "answers": [
+    "conclusion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'conclude - conclusion' = závěr."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "PERMIT",
+   "answers": [
+    "permission"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'permit - permission' = povolení."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "EXPLAIN",
+   "answers": [
+    "explanation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "Vypadne 'i': 'explain - explanation'."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "DEFINE",
+   "answers": [
+    "definition"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'define - definition' = definice."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "COLLECT",
+   "answers": [
+    "collection"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'collection' = sbírka."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "CONFUSE",
+   "answers": [
+    "confusion"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'confuse - confusion' = zmatek."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "INTRODUCE",
+   "answers": [
+    "introduction"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'introduce - introduction' = zavedení."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "IMPRESS",
+   "answers": [
+    "impression"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'impression' = dojem."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "DISAPPOINT",
+   "answers": [
+    "disappointment"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'-ment': 'disappointment' = zklamání."
+   }
+  }
+ ]
+}

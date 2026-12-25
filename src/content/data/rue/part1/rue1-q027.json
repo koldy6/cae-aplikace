@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q027",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "27. Make or do?",
+ "topic": "make or do?",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You've [[1]] a real difference to my life.\n\nCould you [[2]] me a favour?\n\nShe [[3]] a complaint about the service.\n\nJust [[4]] your best; nobody can ask for more.\n\nThey [[5]] an effort to speak Czech.\n\nWe [[6]] a lot of business with Italian firms.\n\nHe [[7]] fun of my accent.\n\nShe has [[8]] a lot of research into sleep.\n\nI [[9]] a fool of myself at the party.\n\nA cup of tea will [[10]] you good.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "done",
+    "B": "taken",
+    "C": "given",
+    "D": "made"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'make a difference' = mít vliv, něco změnit."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "make",
+    "B": "give",
+    "C": "do",
+    "D": "take"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'do sb a favour' = udělat laskavost."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "did",
+    "B": "had",
+    "C": "made",
+    "D": "put"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'make a complaint' = podat stížnost."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "do",
+    "B": "make",
+    "C": "give",
+    "D": "have"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'do your best' = snažit se, jak to jde."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "made",
+    "B": "did",
+    "C": "took",
+    "D": "held"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'make an effort' = vynaložit úsilí."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "make",
+    "B": "do",
+    "C": "hold",
+    "D": "take"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'do business with' = obchodovat s."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "did",
+    "B": "gave",
+    "C": "said",
+    "D": "made"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make fun of' = dělat si legraci z."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "made",
+    "B": "done",
+    "C": "taken",
+    "D": "given"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'do research' = provádět výzkum."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "did",
+    "B": "made",
+    "C": "had",
+    "D": "got"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'make a fool of yourself' = ztrapnit se."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "do",
+    "B": "make",
+    "C": "give",
+    "D": "get"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'do sb good' = prospět."
+   }
+  }
+ ]
+}

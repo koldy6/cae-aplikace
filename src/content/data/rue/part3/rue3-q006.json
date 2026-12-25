@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q006",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "6. Adverbs 1",
+ "topic": "adverbs 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "He was [[1]] injured.\n\n[[2]], nobody was in the house.\n\nShe speaks English [[3]].\n\nThe number of cars has [[4]] increased over the years.\n\nHe [[5]] deleted all the photos.\n\nPrices have risen [[6]].\n\nI [[7]] agree with you.\n\nShe looked at him [[8]].\n\nThe two boys are [[9]] similar.\n\nIt's [[10]] difficult to find a flat.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "SERIOUS",
+   "answers": [
+    "seriously"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "Příslovce na '-ly' před příčestím."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "FORTUNE",
+   "answers": [
+    "Fortunately"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'fortune - fortunate - fortunately' = naštěstí."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "FLUENT",
+   "answers": [
+    "fluently"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'fluently' = plynule."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "GRADUAL",
+   "answers": [
+    "gradually"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'gradually' = postupně."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "ACCIDENT",
+   "answers": [
+    "accidentally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'accidental - accidentally' = omylem."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "DRAMA",
+   "answers": [
+    "dramatically"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'-ic' + '-ally': 'dramatically' = výrazně."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "TOTAL",
+   "answers": [
+    "totally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'totally' = zcela."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "ANGER",
+   "answers": [
+    "angrily"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'anger - angry - angrily' = rozzlobeně."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "REMARK",
+   "answers": [
+    "remarkably"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'remarkable - remarkably' = pozoruhodně."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "INCREASE",
+   "answers": [
+    "increasingly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'increasingly' = čím dál víc."
+   }
+  }
+ ]
+}

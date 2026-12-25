@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-006",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a cooking class, a broken phone, a city tree",
+  "topic": "free time, technology and city life",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends, Tara and Ben, talking about a cooking class that they attended. Tara speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, that wasn't what I'd pictured. I thought we'd each have our own little stove and be shouted at by somebody in a white hat."
+        },
+        {
+          "speaker": "B",
+          "text": "I was rather hoping for the shouting. No, I liked him. He never once told us an exact quantity, did you notice? It was all \"until it smells right\"."
+        },
+        {
+          "speaker": "A",
+          "text": "That's what made it so good. I've got a hundred cookery books, and not one of them has ever told me to use my nose."
+        },
+        {
+          "speaker": "B",
+          "text": "True, though I wouldn't have minded a sheet of paper at the end. I've already forgotten what went into that sauce."
+        },
+        {
+          "speaker": "A",
+          "text": "You could ring him."
+        },
+        {
+          "speaker": "B",
+          "text": "I might. I'll tell you what I won't do, and that's sign up for the whole course. Not at that price. But I'm going to make that bread on Sunday, and you're coming to eat it."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What did Tara like most about the class?",
+          "options": {
+            "A": "the strict teacher",
+            "B": "the emphasis on using the senses",
+            "C": "the modern equipment"
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "Tara says that being told to judge by smell is 'what made it so good'.",
+            "cs": "Taře se líbilo vaření podle vůně, ne podle přesných množství."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does Ben intend to do next?",
+          "options": {
+            "A": "enrol for more lessons",
+            "B": "ask for a refund",
+            "C": "try one of the recipes"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "Ben says: 'I'm going to make that bread on Sunday.' He will not sign up for the course because of the price.",
+            "cs": "Ben chce v neděli upéct chleba. Na celý kurz se kvůli ceně nepřihlásí."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman telling a colleague about breaking her phone. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I dropped it down the stairs on Friday, and the shop said ten days. Ten days! I nearly cried in front of the poor man."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd be lost. I mean literally, I can't find my dentist without it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's what I thought. And the first evening was awful, I kept reaching for it. But do you know what I noticed by Sunday? I'd had whole conversations. I'd finished a book."
+        },
+        {
+          "speaker": "B",
+          "text": "So you're going to throw it away and live in a forest."
+        },
+        {
+          "speaker": "A",
+          "text": "Hardly. I missed my sister's photos, and I couldn't get into my bank. No, I want it back. But it's going to live in the hall, in a drawer, and not next to my pillow."
+        },
+        {
+          "speaker": "B",
+          "text": "I give it a week."
+        },
+        {
+          "speaker": "A",
+          "text": "Probably. But you could say that about most good ideas, couldn't you? They're still worth a week."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "How did the woman feel about being without her phone after a few days?",
+          "options": {
+            "A": "surprised by the benefits",
+            "B": "bored in the evenings",
+            "C": "worried about her safety"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "She noticed that she had had 'whole conversations' and finished a book. The bad feelings were only on the first evening.",
+            "cs": "Po pár dnech ji překvapilo, že měla čas na rozhovory a knihu. Špatný byl jen první večer."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does she plan to do when the phone is repaired?",
+          "options": {
+            "A": "buy a simpler model",
+            "B": "use it in a more limited way",
+            "C": "give it to her sister"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "It is going to live 'in the hall, in a drawer', and not next to her bed.",
+            "cs": "Telefon bude ležet v zásuvce v předsíni, ne u postele: omezí jeho používání."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear part of a radio interview with a man who looks after the trees in a large city. The interviewer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You decided to cut down a very old tree in the main square, and people were furious."
+        },
+        {
+          "speaker": "B",
+          "text": "They were, and I'd have been disappointed if they hadn't been. I'd rather have angry people than people who don't notice. That tree was two hundred years old, and it was hollow. One storm, and it would have been lying on the tram stop."
+        },
+        {
+          "speaker": "A",
+          "text": "Couldn't you have explained that beforehand?"
+        },
+        {
+          "speaker": "B",
+          "text": "We put up a notice. A notice! Two paragraphs of small print on a lamp post. I wrote it myself, and I'm ashamed of it. What I ought to have done is open the trunk and let people look inside."
+        },
+        {
+          "speaker": "A",
+          "text": "And now?"
+        },
+        {
+          "speaker": "B",
+          "text": "Now there are three young trees in the square, and a school class waters each of them. They'll be magnificent in about eighty years. I shan't see it, and nor will the people who wrote to me. But somebody planted the old one without expecting to see it either."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What was the man's reaction to the public anger?",
+          "options": {
+            "A": "He thought that it was unfair.",
+            "B": "He was pleased that people cared.",
+            "C": "He regretted the decision to cut down the tree."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "He would 'rather have angry people than people who don't notice'. He regrets only the way it was explained.",
+            "cs": "Je rád, že lidem na stromu záleželo. Lituje jen způsobu, jak to vysvětlil, ne rozhodnutí."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "Why does he mention the person who planted the old tree?",
+          "options": {
+            "A": "to show that planting trees means thinking of the future",
+            "B": "to prove that the tree was planted in the wrong place",
+            "C": "to complain that nobody remembers the past"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "That person planted it 'without expecting to see it' fully grown. The same is true of the new trees.",
+            "cs": "Kdo starý strom sázel, také se jeho krásy nedožil: sázení je myšlení na budoucnost."
+          }
+        }
+      ]
+    }
+  ]
+}

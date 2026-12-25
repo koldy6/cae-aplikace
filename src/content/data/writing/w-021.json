@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-021",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Attracting visitors to a region",
+  "topic": "tourism",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has attended a seminar on how a little-known region can attract visitors. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which strategy would bring greater benefits to the region, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How can a little-known region attract visitors?\n\nOpinions expressed:\n'Give people a reason to stay longer than one afternoon.'\n'We have forests and silence. That is what we should sell.'\n'One good video is worth a thousand leaflets.'",
+  "points": [
+    "events",
+    "nature and outdoor activities",
+    "online promotion"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; mysli na místní obyvatele, ne jen na počet turistů.\n- Jazyk: off the beaten track, boost the local economy, put a place on the map, at the expense of."
+}

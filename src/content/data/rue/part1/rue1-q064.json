@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q064",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "64. Amounts and degrees",
+ "topic": "amounts and degrees",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "There were [[1]] of seats left.\n\n[[2]] anyone came to the meeting.\n\nHe's not [[3]] as tall as his brother.\n\nThis is by [[4]] the best book I've read.\n\nThe film was [[5]] brilliant.\n\nI'm [[6]] exhausted.\n\nWe have barely [[7]] money for the rent.\n\nA great [[8]] of effort went into the project.\n\nHe [[9]] knows his neighbours.\n\nTwo hours is [[10]] time to get to the airport.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "many",
+    "B": "several",
+    "C": "much",
+    "D": "plenty"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'plenty of' = spousta; 'many / several' jsou zde bez 'of'."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "Nearly",
+    "B": "Hardly",
+    "C": "Almost",
+    "D": "Mostly"
+   },
+   "answer": "B",
+   "type": "linking",
+   "explanation": {
+    "cs": "'hardly anyone' = téměř nikdo."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "near",
+    "B": "nearly",
+    "C": "close",
+    "D": "almost"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'not nearly as ... as' = zdaleka ne tak."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "long",
+    "B": "much",
+    "C": "far",
+    "D": "wide"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by far' + superlativ = zdaleka."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "very",
+    "B": "extremely",
+    "C": "slightly",
+    "D": "utterly"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'brilliant' je krajní význam, pojí se s 'utterly / absolutely', ne s 'very'."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "very",
+    "B": "extremely",
+    "C": "absolutely",
+    "D": "fairly"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'exhausted' se stupňuje slovy 'absolutely / completely'."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "enough",
+    "B": "plenty",
+    "C": "lots",
+    "D": "full"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'barely enough' = stěží dost."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "number",
+    "B": "deal",
+    "C": "lot",
+    "D": "many"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'a great deal of' + nepočitatelné; 'number of' + počitatelné."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "scarce",
+    "B": "rare",
+    "C": "seldomly",
+    "D": "scarcely"
+   },
+   "answer": "D",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'scarcely' = sotva, téměř ne."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "ample",
+    "B": "huge",
+    "C": "thick",
+    "D": "vast"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'ample time' = dostatek času."
+   }
+  }
+ ]
+}

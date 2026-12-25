@@ -1,0 +1,288 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q016",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "16. Reported speech 2",
+ "topic": "reported speech 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'I was wrong,' he said.",
+   "keyWord": "ADMITTED",
+   "before": "He",
+   "after": "wrong.",
+   "parts": [
+    {
+     "accepted": [
+      "admitted that he",
+      "admitted he"
+     ]
+    },
+    {
+     "accepted": [
+      "was",
+      "had been"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "admitted that he was",
+    "admitted that he had been",
+    "admitted he was",
+    "admitted he had been"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'admit that' = přiznat."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "'You should rest,' the doctor said to me.",
+   "keyWord": "ADVISED",
+   "before": "The doctor",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "advised me"
+     ]
+    },
+    {
+     "accepted": [
+      "to rest"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "advised me to rest"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'advise sb to do'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "'I'll call the police if you don't leave,' she told him.",
+   "keyWord": "THREATENED",
+   "before": "She",
+   "after": "the police if he didn't leave.",
+   "parts": [
+    {
+     "accepted": [
+      "threatened to"
+     ]
+    },
+    {
+     "accepted": [
+      "call"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "threatened to call"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'threaten to do'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "'Well done, you've passed!' he said to me.",
+   "keyWord": "CONGRATULATED",
+   "before": "He",
+   "after": "the exam.",
+   "parts": [
+    {
+     "accepted": [
+      "congratulated me"
+     ]
+    },
+    {
+     "accepted": [
+      "on passing",
+      "on having passed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "congratulated me on passing",
+    "congratulated me on having passed"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'congratulate sb on + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "'It's your fault that we're late,' she told him.",
+   "keyWord": "BLAMED",
+   "before": "She",
+   "after": "late.",
+   "parts": [
+    {
+     "accepted": [
+      "blamed him"
+     ]
+    },
+    {
+     "accepted": [
+      "for being",
+      "for their being"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "blamed him for being",
+    "blamed him for their being"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'blame sb for + -ing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "'I'll definitely write to you,' she told us.",
+   "keyWord": "PROMISED",
+   "before": "She",
+   "after": "to us.",
+   "parts": [
+    {
+     "accepted": [
+      "promised to",
+      "promised that"
+     ]
+    },
+    {
+     "accepted": [
+      "write",
+      "she would write"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "promised to write",
+    "promised that she would write"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'promise to do'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "'Go on, apply for the job!' he told me.",
+   "keyWord": "ENCOURAGED",
+   "before": "He",
+   "after": "for the job.",
+   "parts": [
+    {
+     "accepted": [
+      "encouraged me"
+     ]
+    },
+    {
+     "accepted": [
+      "to apply"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "encouraged me to apply"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'encourage sb to do'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "'It was kind of you to help us,' they told her.",
+   "keyWord": "THANKED",
+   "before": "They",
+   "after": "them.",
+   "parts": [
+    {
+     "accepted": [
+      "thanked her"
+     ]
+    },
+    {
+     "accepted": [
+      "for helping"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "thanked her for helping"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'thank sb for + -ing'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "'Did you see the film?' she asked me.",
+   "keyWord": "SEEN",
+   "before": "She asked me",
+   "after": "the film.",
+   "parts": [
+    {
+     "accepted": [
+      "if I",
+      "whether I"
+     ]
+    },
+    {
+     "accepted": [
+      "had seen"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "if I had seen",
+    "whether I had seen"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Nepřímá otázka + posun času."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "'Shall I carry your bag?' he asked me.",
+   "keyWord": "OFFERED",
+   "before": "He",
+   "after": "my bag.",
+   "parts": [
+    {
+     "accepted": [
+      "offered to"
+     ]
+    },
+    {
+     "accepted": [
+      "carry"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "offered to carry"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'offer to do'."
+   }
+  }
+ ]
+}

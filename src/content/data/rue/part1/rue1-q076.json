@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q076",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "76. Fixed phrases with at, by, for and out of",
+ "topic": "fixed phrases with at, by, for and out of",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "[[1]] first sight, the problem looks simple.\n\nHe knows the poem [[2]] heart.\n\n[[3]] once, he was on time.\n\nShe was out of [[4]] after running up the stairs.\n\n[[5]] chance, we were staying at the same hotel.\n\nHe is [[6]] a loss to explain what happened.\n\nThe book is out of [[7]], so try a second-hand shop.\n\nI'd like to stay here for [[8]].\n\nAt [[9]] two hundred people were there.\n\nThis model is out of [[10]].",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "In",
+    "B": "At",
+    "C": "On",
+    "D": "By"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at first sight' = na první pohled."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "from",
+    "B": "by",
+    "C": "with",
+    "D": "in"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by heart' = nazpaměť."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "On",
+    "B": "By",
+    "C": "For",
+    "D": "In"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'for once' = pro jednou."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "air",
+    "B": "wind",
+    "C": "oxygen",
+    "D": "breath"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of breath' = udýchaný."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "With",
+    "B": "On",
+    "C": "In",
+    "D": "By"
+   },
+   "answer": "D",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by chance' = náhodou."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "at",
+    "B": "in",
+    "C": "on",
+    "D": "by"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at a loss' = nevědět si rady."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "press",
+    "B": "paper",
+    "C": "print",
+    "D": "page"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of print' = rozebraný (kniha)."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "long",
+    "B": "good",
+    "C": "always",
+    "D": "better"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'for good' = navždy."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "last",
+    "B": "latest",
+    "C": "least",
+    "D": "less"
+   },
+   "answer": "C",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'at least' = alespoň; 'at last' = konečně."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "date",
+    "B": "time",
+    "C": "day",
+    "D": "age"
+   },
+   "answer": "A",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of date' = zastaralý."
+   }
+  }
+ ]
+}

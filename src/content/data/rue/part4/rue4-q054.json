@@ -1,0 +1,294 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q054",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "54. Mixed transformations 5",
+ "topic": "mixed transformations 5",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "You can trust me to keep the secret.",
+   "keyWord": "COUNT",
+   "before": "You can",
+   "after": "keep the secret.",
+   "parts": [
+    {
+     "accepted": [
+      "count on"
+     ]
+    },
+    {
+     "accepted": [
+      "me to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "count on me to"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'count on sb to do' = spolehnout se na."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He promised to help, but then he didn't keep his promise.",
+   "keyWord": "BACK",
+   "before": "He",
+   "after": "his promise to help.",
+   "parts": [
+    {
+     "accepted": [
+      "went"
+     ]
+    },
+    {
+     "accepted": [
+      "back on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "went back on"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'go back on your promise' = nedodržet slib."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Smoking can cause serious illness.",
+   "keyWord": "LEAD",
+   "before": "Smoking",
+   "after": "illness.",
+   "parts": [
+    {
+     "accepted": [
+      "can"
+     ]
+    },
+    {
+     "accepted": [
+      "lead to serious"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "can lead to serious"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'lead to' = vést k."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "She likes all vegetables but not carrots.",
+   "keyWord": "EXCEPT",
+   "before": "She likes",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "every vegetable",
+      "all vegetables",
+      "all the vegetables"
+     ]
+    },
+    {
+     "accepted": [
+      "except for carrots",
+      "except carrots"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "every vegetable except for carrots",
+    "every vegetable except carrots",
+    "all vegetables except for carrots",
+    "all vegetables except carrots",
+    "all the vegetables except for carrots",
+    "all the vegetables except carrots"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'except (for)' = kromě."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "My parents never forced me to study law.",
+   "keyWord": "PRESSURE",
+   "before": "My parents never",
+   "after": "to study law.",
+   "parts": [
+    {
+     "accepted": [
+      "put me"
+     ]
+    },
+    {
+     "accepted": [
+      "under pressure",
+      "under any pressure"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "put me under pressure",
+    "put me under any pressure"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'put sb under pressure' = tlačit na."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "In the end, we found the right house.",
+   "keyWord": "EVENTUALLY",
+   "before": "We",
+   "after": "right house.",
+   "parts": [
+    {
+     "accepted": [
+      "eventually found"
+     ]
+    },
+    {
+     "accepted": [
+      "the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "eventually found the"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'eventually' = nakonec."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Listen carefully to what she says.",
+   "keyWord": "ATTENTION",
+   "before": "Pay",
+   "after": "what she says.",
+   "parts": [
+    {
+     "accepted": [
+      "careful",
+      "close",
+      "good"
+     ]
+    },
+    {
+     "accepted": [
+      "attention to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "careful attention to",
+    "close attention to",
+    "good attention to"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'pay attention to' = dávat pozor na."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I'm sad because my family isn't here.",
+   "keyWord": "MISSING",
+   "before": "I'm",
+   "after": "very much.",
+   "parts": [
+    {
+     "accepted": [
+      "really"
+     ]
+    },
+    {
+     "accepted": [
+      "missing my family"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "really missing my family"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'miss sb' = stýskat se po."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "This is the best cake I've eaten in my life.",
+   "keyWord": "ANY",
+   "before": "This cake is better",
+   "after": "I've ever eaten.",
+   "parts": [
+    {
+     "accepted": [
+      "than"
+     ]
+    },
+    {
+     "accepted": [
+      "any other",
+      "any cake"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "than any other",
+    "than any cake"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Komparativ + 'than any other'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "What do you think about the new teacher?",
+   "keyWord": "OPINION",
+   "before": "What",
+   "after": "the new teacher?",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "your opinion of",
+      "your opinion on",
+      "your opinion about"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is your opinion of",
+    "is your opinion on",
+    "is your opinion about"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'opinion of/on/about' = názor na."
+   }
+  }
+ ]
+}

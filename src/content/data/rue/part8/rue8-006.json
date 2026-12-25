@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-006",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Living on a boat",
+  "topic": "homes",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Hanna",
+      "text": "I moved on to the canal for the worst of reasons, which was money. I could not afford a flat in the city, and a friend of a friend was selling a narrowboat with a leaking roof. I had imagined that I would stay a year. I had also imagined quiet mornings with coffee on the deck, and I do have those, about four times each summer. The rest of the time I am carrying things: water, gas, wood, bags of what one politely calls waste. Nobody warned me how much of the day it takes simply to keep going. And yet when my sister offered me her spare room last winter, I found that I was offended. I have learned to repair an engine from videos, and I am prouder of that than of my degree. What I would tell anyone who is tempted is to spend one February on somebody else's boat first."
+    },
+    {
+      "id": "B",
+      "heading": "Mick",
+      "text": "I was a long-distance driver for thirty years, and what I wanted when I retired was to go at the speed of a duck. My wife took some persuading. She had her garden and her choir, and she agreed to a trial of six months, in writing. That was eleven years ago, and it is she who now refuses to go back. We move every fortnight, because the rules oblige us to, and I have come to be grateful for the rule; without it we would have taken root like everybody else. You meet the same boats again and again, a hundred miles apart, and pick up the conversation where you left it. My only real worry is the knees. There are forty steps a day that a man of seventy-five should not be taking, and one icy morning will settle the matter for us, I expect."
+    },
+    {
+      "id": "C",
+      "heading": "Soraya",
+      "text": "People tell me that it must be romantic to bring up children on the water, and I ask them whether they have ever dried school uniforms over a stove the size of a shoebox. There are four of us in a space smaller than most kitchens. What surprised me is how little we argue. When there is nowhere to slam a door, you learn to say the thing at once and have it over with. The children swim like otters, and they can tell you which birds are back before the calendar does. My eldest has started to be embarrassed about it, though. She does not invite friends home, and I noticed last week that she gave somebody our old address. So we are looking at houses. I tell everyone that it is for the sake of the washing."
+    },
+    {
+      "id": "D",
+      "heading": "Tobias",
+      "text": "I write music for films, and I bought the boat as a studio, not as a home. I needed a place without neighbours. What I had not considered is that water carries sound: I could hear a couple discussing their divorce from the far bank, and they, no doubt, could hear me playing the same four bars for a week. After a month I had almost decided to sell it. Then a storm kept me there overnight, and I woke at five with the light moving on the ceiling, and wrote the best thing that I have ever written. I have slept there ever since. My friends in town complain that I have become hard to reach, and they are right, but I notice that the ones who matter have bought rubber boots. It is not a cheaper way of living, whatever you may have read. The boat eats money."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "moved on to a boat after their partner had agreed to a limited trial?",
+      "answer": "B",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Mick's wife 'agreed to a trial of six months, in writing'.",
+        "cs": "Mickova žena souhlasila jen se šestiměsíční zkouškou, 'in writing'."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "warns that the lifestyle is more expensive than is often claimed?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Tobias: 'It is not a cheaper way of living, whatever you may have read. The boat eats money.'",
+        "cs": "Tobias: 'not a cheaper way of living'. Hanna se naopak přistěhovala kvůli úspoře."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "reacted unexpectedly to a relative's kind offer?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "When her sister offered a room, Hanna 'found that I was offended'.",
+        "cs": "Hannu nabídka sestřina pokoje urazila ('offended')."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "thinks that lack of space has improved the way people deal with disagreements?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Soraya: with 'nowhere to slam a door, you learn to say the thing at once'.",
+        "cs": "Soraya: není kde bouchnout dveřmi, takže se věci řeknou hned."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "has come to appreciate a restriction?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Mick must move every fortnight and has 'come to be grateful for the rule'.",
+        "cs": "Mick je vděčný za pravidlo, že se musí každé dva týdny přesunout."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "gives a reason that is probably not the real one?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Soraya says that they are looking for a house 'for the sake of the washing', but her daughter's embarrassment is the true reason.",
+        "cs": "Soraya tvrdí, že jde o prádlo, ale skutečný důvod je, že se dcera stydí."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "originally had no intention of living on the boat?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Tobias bought it 'as a studio, not as a home'.",
+        "cs": "Tobias: 'as a studio, not as a home'. Hanna chtěla na lodi bydlet, jen kratší dobu."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "recommends experiencing the least pleasant season before deciding?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Hanna advises people 'to spend one February on somebody else's boat first'.",
+        "cs": "Hanna radí strávit nejdřív únor na cizí lodi."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "is concerned that physical problems will one day force them to stop?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Mick worries about his knees: 'one icy morning will settle the matter for us'.",
+        "cs": "Mick se bojí o kolena: jedno ledové ráno rozhodne za ně."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "discovered that the place did not offer the privacy they had expected?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Tobias wanted 'a place without neighbours', but 'water carries sound'.",
+        "cs": "Tobias chtěl klid bez sousedů, ale voda přenáší zvuk."
+      }
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q064",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "64. Mixed transformations 15",
+ "topic": "mixed transformations 15",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "He said he would write every week.",
+   "keyWord": "PROMISE",
+   "before": "He",
+   "after": "every week.",
+   "parts": [
+    {
+     "accepted": [
+      "made"
+     ]
+    },
+    {
+     "accepted": [
+      "a promise to write"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "made a promise to write"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'make a promise to do'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "We have almost no information about the author.",
+   "keyWord": "LITTLE",
+   "before": "We have",
+   "after": "about the author.",
+   "parts": [
+    {
+     "accepted": [
+      "very"
+     ]
+    },
+    {
+     "accepted": [
+      "little information"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "very little information"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'little' + nepočitatelné = málo."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Lucy and I live in the same flat.",
+   "keyWord": "SHARE",
+   "before": "I",
+   "after": "Lucy.",
+   "parts": [
+    {
+     "accepted": [
+      "share a",
+      "share my",
+      "share the"
+     ]
+    },
+    {
+     "accepted": [
+      "flat with"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "share a flat with",
+    "share my flat with",
+    "share the flat with"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'share sth with' = dělit se s."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "We should meet for lunch soon.",
+   "keyWord": "TOGETHER",
+   "before": "We should",
+   "after": "lunch soon.",
+   "parts": [
+    {
+     "accepted": [
+      "get"
+     ]
+    },
+    {
+     "accepted": [
+      "together for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "get together for"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'get together' = sejít se."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Why did you do that?",
+   "keyWord": "REASON",
+   "before": "What",
+   "after": "doing that?",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "your reason for",
+      "the reason for your",
+      "the reason for you"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was your reason for",
+    "was the reason for your",
+    "was the reason for you"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'reason for + -ing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "The river flooded without anyone expecting it.",
+   "keyWord": "WARNING",
+   "before": "The river flooded",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "with"
+     ]
+    },
+    {
+     "accepted": [
+      "no warning",
+      "no warning at all"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "with no warning",
+    "with no warning at all"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'with no warning' = bez varování."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "She's worried about her exam results.",
+   "keyWord": "CONCERNED",
+   "before": "She",
+   "after": "her exam results.",
+   "parts": [
+    {
+     "accepted": [
+      "is very",
+      "is really",
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "concerned about"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is very concerned about",
+    "is really concerned about",
+    "is concerned about"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'concerned about' = znepokojený čím."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "This is the cheapest phone in the shop.",
+   "keyWord": "CHEAPER",
+   "before": "There",
+   "after": "in the shop than this.",
+   "parts": [
+    {
+     "accepted": [
+      "is no",
+      "isn't a",
+      "is not a"
+     ]
+    },
+    {
+     "accepted": [
+      "cheaper phone"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is no cheaper phone",
+    "isn't a cheaper phone",
+    "is not a cheaper phone"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "'no cheaper ... than'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He hasn't stopped smoking.",
+   "keyWord": "STILL",
+   "before": "He",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "accepted": [
+      "still smoking"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is still smoking",
+    "'s still smoking"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'still' = pořád ještě."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "You must see this exhibition.",
+   "keyWord": "NOT",
+   "before": "You",
+   "after": "this exhibition.",
+   "parts": [
+    {
+     "accepted": [
+      "must",
+      "should"
+     ]
+    },
+    {
+     "accepted": [
+      "not miss"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must not miss",
+    "should not miss"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'not miss' = nezmeškat."
+   }
+  }
+ ]
+}

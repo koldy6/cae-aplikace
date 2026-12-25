@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q038",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "38. Verb patterns",
+ "topic": "verb patterns",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "She [[1]] going to the seaside.\n\nHe [[2]] to answer the question.\n\nI [[3]] driving in the city centre.\n\nThey [[4]] me to apply for the job.\n\nHe [[5]] breaking the window.\n\nShe [[6]] to call the police.\n\nI [[7]] your helping me.\n\nMy parents didn't [[8]] me stay out late.\n\nWe were [[9]] to wait for an hour.\n\nIt's no [[10]] crying over it.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "suggested",
+    "B": "told",
+    "C": "offered",
+    "D": "invited"
+   },
+   "answer": "A",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'suggest + -ing' = navrhnout."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "denied",
+    "B": "avoided",
+    "C": "refused",
+    "D": "disliked"
+   },
+   "answer": "C",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'refuse to do' = odmítnout."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "refuse",
+    "B": "hesitate",
+    "C": "decide",
+    "D": "avoid"
+   },
+   "answer": "D",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'avoid + -ing' = vyhýbat se."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "suggested",
+    "B": "insisted",
+    "C": "hoped",
+    "D": "encouraged"
+   },
+   "answer": "D",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'encourage sb to do' = povzbudit."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "agreed",
+    "B": "admitted",
+    "C": "offered",
+    "D": "promised"
+   },
+   "answer": "B",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'admit + -ing' = přiznat."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "warned",
+    "B": "threatened",
+    "C": "accused",
+    "D": "blamed"
+   },
+   "answer": "B",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'threaten to do' = vyhrožovat."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "appreciate",
+    "B": "thank",
+    "C": "agree",
+    "D": "apologise"
+   },
+   "answer": "A",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'appreciate' + předmět / -ing = oceňovat."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "allow",
+    "B": "permit",
+    "C": "let",
+    "D": "enable"
+   },
+   "answer": "C",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'let sb do' bez 'to'; ostatní s 'to'."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "made",
+    "B": "let",
+    "C": "had",
+    "D": "got"
+   },
+   "answer": "A",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be made to do' = být donucen."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "point",
+    "B": "use",
+    "C": "sense",
+    "D": "worth"
+   },
+   "answer": "B",
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it's no use + -ing' = nemá cenu."
+   }
+  }
+ ]
+}

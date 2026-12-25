@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-011",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Rebuilding what was lost",
+  "topic": "architecture",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "When a palace that was destroyed eighty years ago is built again, stone by stone, from photographs, we are told that a wound has been healed. I would call it make-up. The new walls contain lifts, cables and concrete; they have no more history than a supermarket, and to present them as the old palace is to tell a lie in stone. I do understand why the citizens want it. The square has looked wrong to them all their lives, and architects of my generation have offered them little that is worth loving. That is our shame. But the answer to bad modern buildings is good modern buildings, and a city which has the courage to put something of its own time in the gap shows more respect for its past than one which orders a copy. As for the visitors who are supposed to come, they will photograph anything."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "It has become fashionable among experts to sneer at reconstructed buildings, and I have noticed that the experts seldom live opposite the hole. I do. For forty years I looked out at a car park where a church had stood, and when the church was rebuilt I saw grown men weep. Nobody was deceived. The people who wept knew perfectly well that the stones were new; it was the shape of the sky that they had got back. I was told that something modern would have been more honest, and I was shown the plans. They might have been for an airport. Since the reopening the streets around have come to life, and there are cafes where nobody used to walk. That was not the purpose, and I dislike it when the project is praised for it. We did not do it for the tourists."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "A building is not only its material. Certain temples in Japan are taken down and built again every twenty years, and it would not occur to anyone there to call them false; what is preserved is the form, and the skill of making it. Seen in this way, a careful reconstruction is not a lie but a performance, as a symphony is. What is more, it keeps alive crafts that would otherwise vanish. More than two hundred stonemasons were trained for the project on which I worked. I will not deny that the city also had its eye on hotel bookings, and I see no harm in that, because beauty that pays its way is safer than beauty that does not. My one condition is that it should be an exception. Most gaps ought to be filled with the best that our own architects can do, and they can do a great deal."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I have been asked by three cities to calculate what a rebuilt castle would bring in, and my figures have disappointed all three. There is a rush of visitors for two or three years, after which the curve falls back to where it was. Money is therefore a poor reason. Are there better ones? The argument from feeling is respectable, but the people who remember the old castle are now very few, and it seems to me that the rest are being sold a memory which is not their own. What finally troubles me is the choice of date. The castle was altered in every century; the version that is rebuilt is always the handsomest, and the awkward chapters are left out. That is not history but flattery, and children who are shown round it will be none the wiser. Leave the space empty, I say, and put up a sign explaining why."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares A's opinion that a rebuilt historic building misleads people about the past?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A calls it 'a lie in stone', and D says that it is 'not history but flattery'. B says that nobody was deceived, and C says that it is 'not a lie'.",
+        "cs": "A: 'a lie in stone', D: 'not history but flattery'. B a C klamání odmítají."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer has a different opinion from A about what modern architects would be able to offer in place of a lost building?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A believes in 'good modern buildings' for the gap. B compares the modern plans with an airport. C, like A, trusts modern architects.",
+        "cs": "A věří v dobrou moderní stavbu. B přirovnává moderní plány k letišti. C souhlasí s A."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different opinion from C about whether a city should rebuild in order to attract visitors?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C sees 'no harm' in hotel bookings. D's figures show that after two or three years 'the curve falls back to where it was'.",
+        "cs": "C na zisku z turismu nevidí nic špatného. D: po dvou až třech letech zájem opadne ('the curve falls back')."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares B's opinion that people are not deceived by a reconstructed building?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: 'Nobody was deceived.' C: 'a careful reconstruction is not a lie but a performance'.",
+        "cs": "B: 'Nobody was deceived.' C: 'not a lie but a performance'."
+      }
+    }
+  ]
+}

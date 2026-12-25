@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "s-013",
+  "paper": "speaking",
+  "label": "ai-generated",
+  "source": null,
+  "title": "Living with others",
+  "topic": "home and relationships",
+  "difficulty": 2,
+  "reviewed": true,
+  "part1": {
+    "questions": [
+      "Who do you live with?",
+      "What do you like most about your home?",
+      "Are you a tidy person?",
+      "Do you know your neighbours well?",
+      "What would your ideal home look like?",
+      "Have you ever shared a room with somebody?"
+    ]
+  },
+  "part2": {
+    "instructions": "Here are three situations showing people sharing a space. Choose two of them and talk about them on your own for about one minute. Compare the two situations and answer the question below. After that, your partner will answer a short question about your situations.",
+    "situations": [
+      "Three students are cooking in a tiny kitchen. One of them is tasting the sauce, and another one is looking for something in a full sink.",
+      "An elderly woman and her grandson are sitting on a sofa. He is showing her something on a phone, and she is wearing two pairs of glasses.",
+      "People in an open office are working at long tables. One man is wearing large headphones and has built a wall of folders around himself."
+    ],
+    "question": "What might be good and bad about sharing this space, and how well do the people seem to get on?",
+    "partnerQuestion": "Which of these places would you find the hardest to share?"
+  },
+  "part3": {
+    "question": "What helps people to live together happily?",
+    "options": [
+      "clear rules",
+      "a sense of humour",
+      "having enough space",
+      "similar habits",
+      "talking about problems"
+    ],
+    "decisionQuestion": "Which of these matters least if people really like each other?"
+  },
+  "part4": {
+    "questions": [
+      "At what age should young people leave home?",
+      "Is it a good idea for grandparents, parents and children to live together?",
+      "Why do so many people in cities not know their neighbours?",
+      "Do people today have less patience with each other than in the past?",
+      "Is it possible to be friends with somebody whose opinions you strongly dislike?",
+      "What are the advantages of living alone?"
+    ]
+  },
+  "tipsCs": "Srovnání: Both situations show..., but while the first..., the second...\nSpekulace: She might well be... / They could have just... / I get the impression that...\nOdpověz i na otázku, nejen na popis: nech si na ni aspoň polovinu minuty.\nPart 3: What about...? / That is a good point, and I would add that... / Shall we move on to...?\nPart 4: It depends on... / I would go as far as to say that... / That said, ..."
+}

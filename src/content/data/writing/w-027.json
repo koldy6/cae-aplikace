@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "w-027",
+  "paper": "writing",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Scientists and the public",
+  "topic": "science",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "essay",
+  "instructions": "You must answer this question. Write your answer in 220-260 words in an appropriate style.\n\nYour class has attended a science festival. You have made the notes below.\n\nWrite an essay discussing two of the points in your notes. You should explain which way of informing the public is more useful, giving reasons in support of your answer.\n\nYou may use the opinions expressed below if you wish, but you should use your own words as far as possible.",
+  "inputText": "How should scientists inform the public about their work?\n\nOpinions expressed:\n'A scientist who visits a school is worth ten programmes on television.'\n'I trust a newspaper more than a man in a white coat.'\n'Let people take part in the research and they will understand it.'",
+  "points": [
+    "visits to schools",
+    "the media",
+    "involving the public in research"
+  ],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Úvod: představ téma a řekni, které dva body budeš porovnávat (vyber jen dva ze tří).\n- 2. odstavec: první bod - co přináší, komu a jeden konkrétní příklad.\n- 3. odstavec: druhý bod - totéž, plus jedna slabina nebo námitka.\n- Závěr: jasně odpověz na otázku ze zadání; rozliš počet oslovených lidí a hloubku porozumění.\n- Jazyk: in layman's terms, arouse curiosity, gain first-hand experience, be misinformed about."
+}

@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q076",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "76. Set phrases with prepositions",
+ "topic": "set phrases with prepositions",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "We met [[1]] chance on a train.\n\nThe old lift is out [[2]] order.\n\nShe's [[3]] a lot of pressure at work.\n\n[[4]] the end, we decided to stay.\n\n[[5]] the end of the film, the hero dies.\n\nHe is [[6]] help now; nothing can be done.\n\nI'm speaking [[7]] behalf of the whole team.\n\nThe two countries are [[8]] war.\n\nThe film was, [[9]] the whole, quite good.\n\nThe matter is [[10]] great importance.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "by"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'by chance' = náhodou."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'out of order' = mimo provoz."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "under"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'under pressure' = pod tlakem."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "In"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'in the end' = nakonec."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "At"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'at the end of' = na konci čeho."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "beyond"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'beyond help' = už mu není pomoci."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on behalf of' = jménem koho."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "at"
+   ],
+   "type": "preposition",
+   "explanation": {
+    "cs": "'at war' = ve válce."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on the whole' = celkově."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be of importance' = být důležitý."
+   }
+  }
+ ]
+}

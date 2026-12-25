@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q081",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "81. Mixed transformations 21",
+ "topic": "mixed transformations 21",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'll always remember that summer.",
+   "keyWord": "FORGET",
+   "before": "I",
+   "after": "that summer.",
+   "parts": [
+    {
+     "accepted": [
+      "will",
+      "'ll"
+     ]
+    },
+    {
+     "accepted": [
+      "never forget"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will never forget",
+    "'ll never forget"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Kladná věta → 'never' + opačné sloveso."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "What's happening in this room?",
+   "keyWord": "GOING",
+   "before": "What",
+   "after": "in this room?",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "going on"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is going on"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'go on' = dít se."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "She stayed at home for three days because she was ill.",
+   "keyWord": "TOOK",
+   "before": "She",
+   "after": "work because she was ill.",
+   "parts": [
+    {
+     "accepted": [
+      "took three"
+     ]
+    },
+    {
+     "accepted": [
+      "days off"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "took three days off"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'take time off work' = vzít si volno."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "He came mainly because he wanted to see her.",
+   "keyWord": "MAIN",
+   "before": "His",
+   "after": "coming was to see her.",
+   "parts": [
+    {
+     "accepted": [
+      "main reason"
+     ]
+    },
+    {
+     "accepted": [
+      "for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "main reason for"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'the main reason for + -ing'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "All his friends were unable to come.",
+   "keyWord": "NONE",
+   "before": "",
+   "after": "were able to come.",
+   "parts": [
+    {
+     "accepted": [
+      "None of"
+     ]
+    },
+    {
+     "accepted": [
+      "his friends"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "None of his friends"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'none of' = nikdo z."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "We don't need to hurry.",
+   "keyWord": "PLENTY",
+   "before": "We",
+   "after": "time.",
+   "parts": [
+    {
+     "accepted": [
+      "have"
+     ]
+    },
+    {
+     "accepted": [
+      "plenty of",
+      "got plenty of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have plenty of",
+    "have got plenty of"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'plenty of' = spousta."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "Nobody supported me in the argument.",
+   "keyWord": "SIDE",
+   "before": "Nobody was",
+   "after": "the argument.",
+   "parts": [
+    {
+     "accepted": [
+      "on"
+     ]
+    },
+    {
+     "accepted": [
+      "my side in",
+      "my side during"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "on my side in",
+    "on my side during"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be on sb's side' = být na čí straně."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "My house is further from school than yours.",
+   "keyWord": "CLOSER",
+   "before": "Your house is",
+   "after": "mine.",
+   "parts": [
+    {
+     "accepted": [
+      "closer to"
+     ]
+    },
+    {
+     "accepted": [
+      "school than"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "closer to school than"
+   ],
+   "type": "comparison",
+   "explanation": {
+    "cs": "Komparativ opačného přídavného jména."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "He's thinner than he was last year.",
+   "keyWord": "WEIGHT",
+   "before": "He",
+   "after": "since last year.",
+   "parts": [
+    {
+     "accepted": [
+      "has",
+      "'s"
+     ]
+    },
+    {
+     "accepted": [
+      "lost weight",
+      "lost some weight"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "has lost weight",
+    "has lost some weight",
+    "'s lost weight",
+    "'s lost some weight"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'lose weight' = zhubnout."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "They don't live next door any more.",
+   "keyWord": "MOVED",
+   "before": "They used to live next door, but",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "they have",
+      "they've",
+      "they"
+     ]
+    },
+    {
+     "accepted": [
+      "moved away",
+      "moved out",
+      "moved house"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "they have moved away",
+    "they have moved out",
+    "they have moved house",
+    "they've moved away",
+    "they've moved out",
+    "they've moved house",
+    "they moved away",
+    "they moved out",
+    "they moved house"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'move away' = odstěhovat se."
+   }
+  }
+ ]
+}

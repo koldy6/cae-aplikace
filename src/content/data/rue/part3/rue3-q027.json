@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q027",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "27. Mixed forms 3",
+ "topic": "mixed forms 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The film received a lot of [[1]] in the press.\n\nIt was very [[2]] of her to speak out.\n\nWe were [[3]] surprised by the food.\n\nThe castle is said to be [[4]].\n\nHis [[5]] makes him unpopular.\n\nYou can't [[6]] spending so much.\n\nThere's no [[7]] between the two.\n\nThey were given [[8]] orders: one said go, the other stay.\n\nThe [[9]] of meat is falling.\n\nShe has an [[10]] habit of interrupting.",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "CRITIC",
+   "answers": [
+    "criticism"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'criticism' = kritika."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "COURAGE",
+   "answers": [
+    "courageous"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'courageous' = odvážný."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "PLEASE",
+   "answers": [
+    "pleasantly"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'pleasant - pleasantly' = příjemně."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "HAUNT",
+   "answers": [
+    "haunted"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'haunted' = strašidelný, kde straší."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "ARROGANT",
+   "answers": [
+    "arrogance"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'arrogant - arrogance' = arogance."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "JUST",
+   "answers": [
+    "justify"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'just - justify' = ospravedlnit."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "COMPARE",
+   "answers": [
+    "comparison"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'comparison' = srovnání."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "CONTRADICT",
+   "answers": [
+    "contradictory"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'contradictory' = protichůdný."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "CONSUME",
+   "answers": [
+    "consumption"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'consume - consumption' = spotřeba."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "IRRITATE",
+   "answers": [
+    "irritating"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'irritating' = otravný."
+   }
+  }
+ ]
+}

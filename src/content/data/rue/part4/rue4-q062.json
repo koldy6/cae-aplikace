@@ -1,0 +1,289 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q062",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "62. Mixed transformations 13",
+ "topic": "mixed transformations 13",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "You can have breakfast here from seven to ten.",
+   "keyWord": "SERVED",
+   "before": "Breakfast",
+   "after": "seven to ten.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "served from",
+      "served here from"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is served from",
+    "is served here from"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Trpný rod přítomný."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "This problem is too hard for me.",
+   "keyWord": "SOLVE",
+   "before": "I am not",
+   "after": "this problem.",
+   "parts": [
+    {
+     "accepted": [
+      "able"
+     ]
+    },
+    {
+     "accepted": [
+      "to solve"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "able to solve"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be able to do' = být schopen."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The soup was so hot that I burned my tongue.",
+   "keyWord": "SUCH",
+   "before": "It",
+   "after": "that I burned my tongue.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "such hot soup"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was such hot soup"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'such' + přídavné + nepočitatelné jméno (bez 'a')."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "I'll wash the car if you make dinner.",
+   "keyWord": "RETURN",
+   "before": "I'll wash the car",
+   "after": "dinner.",
+   "parts": [
+    {
+     "accepted": [
+      "in return"
+     ]
+    },
+    {
+     "accepted": [
+      "for you making",
+      "for your making",
+      "for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in return for you making",
+    "in return for your making",
+    "in return for"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'in return for' = výměnou za."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Someone saw her leaving the hotel.",
+   "keyWord": "NOTICED",
+   "before": "She",
+   "after": "the hotel.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "noticed leaving"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was noticed leaving"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'be noticed + -ing'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "We're going to move next year; that's what we want to do.",
+   "keyWord": "PLAN",
+   "before": "Our",
+   "after": "next year.",
+   "parts": [
+    {
+     "accepted": [
+      "plan is"
+     ]
+    },
+    {
+     "accepted": [
+      "to move"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "plan is to move"
+   ],
+   "type": "nominalisation",
+   "explanation": {
+    "cs": "'the plan is to do'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "In general, he gets up before seven.",
+   "keyWord": "RULE",
+   "before": "As",
+   "after": "up before seven.",
+   "parts": [
+    {
+     "accepted": [
+      "a rule"
+     ]
+    },
+    {
+     "accepted": [
+      "he gets"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "a rule he gets"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'as a rule' = zpravidla."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "From what I hear, you had a great time.",
+   "keyWord": "SOUNDS",
+   "before": "It",
+   "after": "you had a great time.",
+   "parts": [
+    {
+     "accepted": [
+      "sounds as",
+      "sounds like"
+     ]
+    },
+    {
+     "accepted": [
+      "if",
+      "though"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "sounds as if",
+    "sounds as though"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'it sounds as if' = zní to, jako by."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "She spent her childhood in Canada with her aunt.",
+   "keyWord": "BROUGHT",
+   "before": "She",
+   "after": "by her aunt in Canada.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "brought up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was brought up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'bring up' = vychovat."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I was happy to get your email.",
+   "keyWord": "PLEASED",
+   "before": "I",
+   "after": "from you.",
+   "parts": [
+    {
+     "accepted": [
+      "was very",
+      "was so",
+      "was really",
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "pleased to hear"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was very pleased to hear",
+    "was so pleased to hear",
+    "was really pleased to hear",
+    "was pleased to hear"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be pleased to do' = mít radost."
+   }
+  }
+ ]
+}

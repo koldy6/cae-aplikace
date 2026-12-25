@@ -1,0 +1,296 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q061",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "61. Mixed transformations 12",
+ "topic": "mixed transformations 12",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "If you park here, there'll be a problem for you.",
+   "keyWord": "TROUBLE",
+   "before": "If you park here, you",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "will",
+      "'ll"
+     ]
+    },
+    {
+     "accepted": [
+      "get into trouble",
+      "be in trouble"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "will get into trouble",
+    "will be in trouble",
+    "'ll get into trouble",
+    "'ll be in trouble"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'get into trouble' = dostat se do potíží."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "There were lots of spelling mistakes in his letter.",
+   "keyWord": "FULL",
+   "before": "His letter",
+   "after": "mistakes.",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "full of spelling"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was full of spelling"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'full of' = plný čeho."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "We've used all the paint.",
+   "keyWord": "UP",
+   "before": "There's no paint left; we",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have",
+      "'ve"
+     ]
+    },
+    {
+     "accepted": [
+      "used it up",
+      "used it all up"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have used it up",
+    "have used it all up",
+    "'ve used it up",
+    "'ve used it all up"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'use up' = spotřebovat."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Did you know that smoking isn't allowed here?",
+   "keyWord": "AWARE",
+   "before": "Were",
+   "after": "smoking isn't allowed here?",
+   "parts": [
+    {
+     "accepted": [
+      "you"
+     ]
+    },
+    {
+     "accepted": [
+      "aware that",
+      "aware of the fact that"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "you aware that",
+    "you aware of the fact that"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'be aware that' = vědět, že."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "Children shouldn't watch this film.",
+   "keyWord": "SUITABLE",
+   "before": "This film",
+   "after": "children.",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "suitable for"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not suitable for",
+    "isn't suitable for"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'suitable for' = vhodný pro."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I must ask someone to mend this chair.",
+   "keyWord": "GET",
+   "before": "I must",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "get this"
+     ]
+    },
+    {
+     "accepted": [
+      "chair mended",
+      "chair fixed",
+      "chair repaired"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "get this chair mended",
+    "get this chair fixed",
+    "get this chair repaired"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'get sth done' = nechat si udělat."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "He usually sleeps about six hours a night.",
+   "keyWord": "AVERAGE",
+   "before": "On",
+   "after": "six hours a night.",
+   "parts": [
+    {
+     "accepted": [
+      "average he"
+     ]
+    },
+    {
+     "accepted": [
+      "sleeps"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "average he sleeps"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on average' = v průměru."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Don't let anybody interrupt me.",
+   "keyWord": "DISTURBED",
+   "before": "I don't",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "want"
+     ]
+    },
+    {
+     "accepted": [
+      "to be disturbed"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "want to be disturbed"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'want to be done' = trpný infinitiv."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "We've made a plan and we mustn't change it.",
+   "keyWord": "STICK",
+   "before": "We must",
+   "after": "plan.",
+   "parts": [
+    {
+     "accepted": [
+      "stick to"
+     ]
+    },
+    {
+     "accepted": [
+      "the",
+      "our"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "stick to the",
+    "stick to our"
+   ],
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'stick to' = držet se čeho."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I'm sorry I'm not taller.",
+   "keyWord": "WAS",
+   "before": "I wish",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "I"
+     ]
+    },
+    {
+     "accepted": [
+      "was taller",
+      "was a bit taller"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I was taller",
+    "I was a bit taller"
+   ],
+   "type": "wish-regret",
+   "explanation": {
+    "cs": "'wish' + minulý čas."
+   }
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q004",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "4. Modal verbs 1",
+ "topic": "modal verbs 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'm sure he forgot about the meeting.",
+   "keyWord": "MUST",
+   "before": "He",
+   "after": "about the meeting.",
+   "parts": [
+    {
+     "accepted": [
+      "must have"
+     ]
+    },
+    {
+     "accepted": [
+      "forgotten"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "must have forgotten"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'must have done' = určitě."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "I'm sure she didn't see us.",
+   "keyWord": "CANNOT",
+   "before": "She",
+   "after": "us.",
+   "parts": [
+    {
+     "accepted": [
+      "cannot have",
+      "can't have"
+     ]
+    },
+    {
+     "accepted": [
+      "seen"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "cannot have seen"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'can't have done' = určitě ne."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "Perhaps they took the wrong road.",
+   "keyWord": "MIGHT",
+   "before": "They",
+   "after": "the wrong road.",
+   "parts": [
+    {
+     "accepted": [
+      "might have"
+     ]
+    },
+    {
+     "accepted": [
+      "taken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "might have taken"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'might have done' = možná."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "It was wrong of you not to tell me.",
+   "keyWord": "SHOULD",
+   "before": "You",
+   "after": "me.",
+   "parts": [
+    {
+     "accepted": [
+      "should have"
+     ]
+    },
+    {
+     "accepted": [
+      "told"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "should have told"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'should have done' = měl jsi."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "It isn't necessary for you to come.",
+   "keyWord": "NEED",
+   "before": "You",
+   "after": "come.",
+   "parts": [
+    {
+     "accepted": [
+      "do not need",
+      "don't need"
+     ]
+    },
+    {
+     "accepted": [
+      "to"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "do not need to",
+    "don't need to"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'don't need to' = nemusíš."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "It was silly of him to drive so fast.",
+   "keyWord": "HAVE",
+   "before": "He should",
+   "after": "so fast.",
+   "parts": [
+    {
+     "accepted": [
+      "not have"
+     ]
+    },
+    {
+     "accepted": [
+      "driven"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "not have driven"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'should not have done' = neměl."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "You should see a doctor.",
+   "keyWord": "BETTER",
+   "before": "You",
+   "after": "a doctor.",
+   "parts": [
+    {
+     "accepted": [
+      "had better",
+      "'d better"
+     ]
+    },
+    {
+     "accepted": [
+      "see"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had better see",
+    "'d better see"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'had better' + infinitiv bez 'to'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "You should be in bed now.",
+   "keyWord": "SUPPOSED",
+   "before": "You",
+   "after": "in bed now.",
+   "parts": [
+    {
+     "accepted": [
+      "are supposed"
+     ]
+    },
+    {
+     "accepted": [
+      "to be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "are supposed to be"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be supposed to' = mít (povinnost)."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "It would be a good idea for you to apologise.",
+   "keyWord": "OUGHT",
+   "before": "You",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "ought to"
+     ]
+    },
+    {
+     "accepted": [
+      "apologise"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "ought to apologise"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'ought to' = měl bys."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "He can't walk because of his injury.",
+   "keyWord": "ABLE",
+   "before": "He",
+   "after": "because of his injury.",
+   "parts": [
+    {
+     "accepted": [
+      "is not able",
+      "isn't able"
+     ]
+    },
+    {
+     "accepted": [
+      "to walk"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not able to walk",
+    "isn't able to walk"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'be able to' = být schopen."
+   }
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q015",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "15. Auxiliary and modal verbs 2",
+ "topic": "auxiliary and modal verbs 2",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You [[1]] have told me earlier; now it's too late.\n\nShe's Spanish, [[2]] she?\n\nLet's go for a walk, [[3]] we?\n\nHe used [[4]] smoke, but he gave up.\n\nThe windows are [[5]] cleaned at the moment.\n\nI wish I [[6]] listened to you.\n\nShe must [[7]] left her phone at home.\n\nIf only it [[8]] stop raining!\n\nHe [[9]] been working here since May.\n\nIt's time we [[10]] going.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "should",
+    "could",
+    "might"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'should have done' = měl jsi."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "isn't"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Dovětek k 'is'."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "shall"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Dovětek k 'let's' je 'shall we'."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "to"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'used to' = dříve míval ve zvyku."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "being"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Průběhový trpný rod: 'are being done'."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "had"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'wish' + předminulý čas = lítost."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "have"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'must have done' = určitě."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "would"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'if only ... would' = kéž by přestalo."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "has"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "Předpřítomný průběhový čas."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "were"
+   ],
+   "type": "auxiliary-verb",
+   "explanation": {
+    "cs": "'it's time' + minulý čas."
+   }
+  }
+ ]
+}

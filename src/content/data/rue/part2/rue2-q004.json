@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q004",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "4. Relative words 1",
+ "topic": "relative words 1",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The writer [[1]] books you love is in town.\n\nThat's the reason [[2]] I left.\n\nThe town [[3]] I was born has changed a lot.\n\nShe passed all her exams, [[4]] surprised everybody.\n\nI have two cousins, both of [[5]] live abroad.\n\n[[6]] I need is a long holiday.\n\nHe told me everything [[7]] he knew.\n\nThere were ten rooms, none of [[8]] had a window.\n\n[[9]] did this will be punished.\n\nI remember the day [[10]] we met.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "whose"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'whose' = jehož."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "why",
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'the reason why' = důvod, proč."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "where"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'where' = kde."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "which"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'which' = což."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "whom"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Po předložce o lidech 'whom'."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "What"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'what' = to, co."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Po 'everything' se používá 'that'."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "which"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Po předložce o věcech 'which'."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "Whoever"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'whoever' = kdokoli."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "when",
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'the day when' = den, kdy."
+   }
+  }
+ ]
+}

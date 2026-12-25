@@ -1,0 +1,290 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q033",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "33. Causatives and make, let, get",
+ "topic": "causatives and make, let, get",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I pay someone to do my garden.",
+   "keyWord": "DONE",
+   "before": "I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have my",
+      "get my"
+     ]
+    },
+    {
+     "accepted": [
+      "garden done"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have my garden done",
+    "get my garden done"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth done'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "He forced them to work at night.",
+   "keyWord": "MAKE",
+   "before": "He used",
+   "after": "at night.",
+   "parts": [
+    {
+     "accepted": [
+      "to make them"
+     ]
+    },
+    {
+     "accepted": [
+      "work"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to make them work"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'make sb do' bez 'to'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "The heating needs fixing.",
+   "keyWord": "REPAIRED",
+   "before": "We need to",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "have the",
+      "get the"
+     ]
+    },
+    {
+     "accepted": [
+      "heating repaired"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have the heating repaired",
+    "get the heating repaired"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth repaired'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "A shop brings our food to our door.",
+   "keyWord": "DELIVERED",
+   "before": "We",
+   "after": "to our door.",
+   "parts": [
+    {
+     "accepted": [
+      "have our",
+      "get our"
+     ]
+    },
+    {
+     "accepted": [
+      "food delivered"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have our food delivered",
+    "get our food delivered"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth delivered'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "She talked me into buying the dress.",
+   "keyWord": "PERSUADED",
+   "before": "She",
+   "after": "the dress.",
+   "parts": [
+    {
+     "accepted": [
+      "persuaded me"
+     ]
+    },
+    {
+     "accepted": [
+      "to buy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "persuaded me to buy"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'persuade sb to do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "Someone broke his nose in a fight.",
+   "keyWord": "BROKEN",
+   "before": "He",
+   "after": "in a fight.",
+   "parts": [
+    {
+     "accepted": [
+      "had his",
+      "got his"
+     ]
+    },
+    {
+     "accepted": [
+      "nose broken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had his nose broken",
+    "got his nose broken"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth broken' = nepříjemná událost."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "A doctor should look at that cut.",
+   "keyWord": "CHECKED",
+   "before": "You should",
+   "after": "by a doctor.",
+   "parts": [
+    {
+     "accepted": [
+      "have that",
+      "get that"
+     ]
+    },
+    {
+     "accepted": [
+      "cut checked"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "have that cut checked",
+    "get that cut checked"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth checked'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "My boss doesn't allow us to leave early.",
+   "keyWord": "LETTING",
+   "before": "My boss is against",
+   "after": "early.",
+   "parts": [
+    {
+     "accepted": [
+      "letting us"
+     ]
+    },
+    {
+     "accepted": [
+      "leave"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "letting us leave"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'let sb do' bez 'to'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "My mother won't let me have a dog.",
+   "keyWord": "ALLOW",
+   "before": "My mother won't",
+   "after": "a dog.",
+   "parts": [
+    {
+     "accepted": [
+      "allow me"
+     ]
+    },
+    {
+     "accepted": [
+      "to have",
+      "to keep",
+      "to get"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "allow me to have",
+    "allow me to keep",
+    "allow me to get"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'allow sb to do'."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "A dentist removed two of my teeth.",
+   "keyWord": "TAKEN",
+   "before": "I",
+   "after": "out by a dentist.",
+   "parts": [
+    {
+     "accepted": [
+      "had two",
+      "had two of my"
+     ]
+    },
+    {
+     "accepted": [
+      "teeth taken"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "had two teeth taken",
+    "had two of my teeth taken"
+   ],
+   "type": "causative",
+   "explanation": {
+    "cs": "'have sth taken out'."
+   }
+  }
+ ]
+}

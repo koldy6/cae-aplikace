@@ -1,0 +1,287 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q068",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "68. Mixed transformations 19",
+ "topic": "mixed transformations 19",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "Nobody could read his handwriting.",
+   "keyWord": "IMPOSSIBLE",
+   "before": "His handwriting",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "impossible to read"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was impossible to read"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "Přídavné jméno + 'to' + infinitiv."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "You needn't bring any food.",
+   "keyWord": "NECESSARY",
+   "before": "It",
+   "after": "any food.",
+   "parts": [
+    {
+     "accepted": [
+      "is not",
+      "isn't"
+     ]
+    },
+    {
+     "accepted": [
+      "necessary to bring",
+      "necessary for you to bring"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is not necessary to bring",
+    "isn't necessary to bring"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'it isn't necessary to' = není třeba."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I thought the test was easy.",
+   "keyWord": "FOUND",
+   "before": "I",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "found the"
+     ]
+    },
+    {
+     "accepted": [
+      "test easy",
+      "test to be easy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "found the test easy",
+    "found the test to be easy"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'find sth easy' = připadat snadným."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Neither of my parents can swim.",
+   "keyWord": "BOTH",
+   "before": "",
+   "after": "unable to swim.",
+   "parts": [
+    {
+     "accepted": [
+      "Both of"
+     ]
+    },
+    {
+     "accepted": [
+      "my parents are"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "Both of my parents are"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'both' = oba (kladné sloveso)."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "If there is a fire, leave the building at once.",
+   "keyWord": "EVENT",
+   "before": "",
+   "after": "fire, leave the building at once.",
+   "parts": [
+    {
+     "accepted": [
+      "In the"
+     ]
+    },
+    {
+     "accepted": [
+      "event of a",
+      "event of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "In the event of a",
+    "In the event of"
+   ],
+   "type": "conditional",
+   "explanation": {
+    "cs": "'in the event of' = v případě."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "You can go out when your homework is done.",
+   "keyWord": "UNTIL",
+   "before": "You can't go out",
+   "after": "your homework.",
+   "parts": [
+    {
+     "accepted": [
+      "until you"
+     ]
+    },
+    {
+     "accepted": [
+      "have done",
+      "'ve done",
+      "have finished"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "until you have done",
+    "until you 've done",
+    "until you have finished"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "Po 'until' předpřítomný čas pro dokončený děj."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "'Could I have the photos, please?' she said to him.",
+   "keyWord": "SEND",
+   "before": "She asked",
+   "after": "the photos.",
+   "parts": [
+    {
+     "accepted": [
+      "him"
+     ]
+    },
+    {
+     "accepted": [
+      "to send her"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "him to send her"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'ask sb to do'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "I'll help you if I have enough time.",
+   "keyWord": "TOO",
+   "before": "I'll help you unless",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "I am",
+      "I'm"
+     ]
+    },
+    {
+     "accepted": [
+      "too busy"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "I am too busy",
+    "I'm too busy"
+   ],
+   "type": "modal-verb",
+   "explanation": {
+    "cs": "'too' + přídavné jméno = příliš."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "What do you do when you're not working?",
+   "keyWord": "SPARE",
+   "before": "What do you do",
+   "after": "time?",
+   "parts": [
+    {
+     "accepted": [
+      "in"
+     ]
+    },
+    {
+     "accepted": [
+      "your spare"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "in your spare"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'in your spare time' = ve volném čase."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "My father says it will be a hot summer.",
+   "keyWord": "ACCORDING",
+   "before": "It will be a hot summer,",
+   "after": "father.",
+   "parts": [
+    {
+     "accepted": [
+      "according to"
+     ]
+    },
+    {
+     "accepted": [
+      "my"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "according to my"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'according to' = podle."
+   }
+  }
+ ]
+}

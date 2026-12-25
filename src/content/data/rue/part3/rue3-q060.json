@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "rue3-q060",
+ "paper": "rue",
+ "part": 3,
+ "label": "ai-generated",
+ "source": null,
+ "title": "60. Mixed forms 14",
+ "topic": "mixed forms 14",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "The [[1]] lasted three hours.\n\nThe boss [[2]] us with dismissal every week.\n\nThe company is a [[3]] in its field.\n\nIt was a [[4]] war for both sides.\n\nThe [[5]] of old houses is expensive.\n\nHe has a [[6]] memory.\n\nThey were [[7]] kind to us.\n\nThe museum has many [[8]] in summer.\n\nShe's a very [[9]] worker; you can always count on her.\n\nWhat's the [[10]] of this box?",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "OPERATE",
+   "answers": [
+    "operation"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'operation' = operace."
+   }
+  },
+  {
+   "n": 2,
+   "stem": "THREAT",
+   "answers": [
+    "threatens"
+   ],
+   "type": "verb-formation",
+   "explanation": {
+    "cs": "'threaten' = vyhrožovat."
+   }
+  },
+  {
+   "n": 3,
+   "stem": "LEAD",
+   "answers": [
+    "leader"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'leader' = vedoucí hráč."
+   }
+  },
+  {
+   "n": 4,
+   "stem": "COST",
+   "answers": [
+    "costly"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'costly' = nákladný (přídavné jméno na '-ly')."
+   }
+  },
+  {
+   "n": 5,
+   "stem": "MAINTAIN",
+   "answers": [
+    "maintenance"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'maintain - maintenance' = údržba."
+   }
+  },
+  {
+   "n": 6,
+   "stem": "PHOTOGRAPH",
+   "answers": [
+    "photographic"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'photographic memory' = fotografická paměť."
+   }
+  },
+  {
+   "n": 7,
+   "stem": "EXCEPTION",
+   "answers": [
+    "exceptionally"
+   ],
+   "type": "adverb-formation",
+   "explanation": {
+    "cs": "'exceptionally' = výjimečně."
+   }
+  },
+  {
+   "n": 8,
+   "stem": "VISIT",
+   "answers": [
+    "visitors"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'visitor' = návštěvník."
+   }
+  },
+  {
+   "n": 9,
+   "stem": "RELY",
+   "answers": [
+    "reliable"
+   ],
+   "type": "adjective-formation",
+   "explanation": {
+    "cs": "'reliable' = spolehlivý."
+   }
+  },
+  {
+   "n": 10,
+   "stem": "WEIGH",
+   "answers": [
+    "weight"
+   ],
+   "type": "noun-formation",
+   "explanation": {
+    "cs": "'weight' = váha."
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-009",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "On not finishing books",
+  "topic": "reading habits",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "I was brought up to believe that a book, once begun, was a promise. My father, who left school at fourteen and educated himself in the public library, finished everything, including a history of the drainage system of northern Italy that he had borrowed by mistake. To put a novel down halfway was, in our house, only slightly better than to leave a guest standing at the door. I kept this faith for thirty-five years. I lost it last winter, on page 212 of a prize-winning novel about a lighthouse, and I have been a happier reader ever since.\n\nIt is a curious superstition when you look at it closely. Nobody feels obliged to eat a disappointing meal to the last pea, or not in a restaurant at any rate. We walk out of parties, we change channels, and we abandon languages after the second lesson without the least shame. Yet people who have cheerfully given up the violin, vegetarianism and two husbands will lower their voices to confess that they could not get through a famous Russian novel. A friend of mine, a judge, keeps such a book on her bedside table with a marker in it. The marker has not moved since 2011. She dusts it.\n\nPart of the explanation, I suspect, is school. That is where most of us met the idea that books are good for us, and it is remarkable how thoroughly this can spoil the taste. What is good for us must be swallowed. If we do not enjoy it, the fault is ours, and the cure is to try harder. I taught literature for eleven years, and I am sorry to say that I spread this doctrine with energy. I once made a class of fifteen-year-olds finish a long poem that I myself had skipped at university. Not one of them, as far as I am aware, has forgiven either me or the poet.\n\nThere is an argument on the other side, and it deserves better than a joke. Some books are slow to open. They teach you how to read them as you go along, and the reader who leaves at page fifty will never know what was behind the door. I accept this entirely. Several of the novels that I love most bored me at first, and I am grateful to the stubborn young man who went on turning the pages. But notice what the argument proves. It proves that we should sometimes be patient. It does not prove that patience is always rewarded, and those who make the case tend to be rather quiet about the hundreds of evenings on which there was nothing behind the door but another door.\n\nThe sums, once you do them, are sobering. I read about thirty books a year. With luck I have thirty years left, which makes nine hundred: a single wall of a modest bookshop. Seen in this light, the hours I gave to the lighthouse were not simply dull, they were stolen from something that I shall now never read. It is this thought, and not laziness, that has made me ruthless. I give a book fifty pages. An American librarian has suggested that readers over fifty should subtract their age from a hundred and read only that number, so that at a hundred you may judge a book by its cover. I look forward to it.\n\nI had been rather nervous of telling my father. He is eighty-six now, and he reads with a magnifying glass. He listened to the whole of my theory, the restaurants, the nine hundred, the librarian from America, and he was silent for a while. \"I never finished the one about the drains, you know,\" he said at last. \"I only told your mother I had.\" Then he asked whether I had kept my copy of the lighthouse book. Somebody at the library, he said, had told him that it picked up at page 220.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What do we learn about the attitude to books in the writer's childhood home?",
+      "options": {
+        "A": "Books were considered a luxury.",
+        "B": "Giving up on a book was seen as bad manners.",
+        "C": "Children were told which books to read.",
+        "D": "Factual books were preferred to novels."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "Putting a novel down was 'only slightly better than to leave a guest standing at the door', i.e. rude.",
+        "cs": "Odložit knihu bylo skoro jako nechat hosta stát za dveřmi, tedy neslušnost."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why does the writer mention the judge's bedside table?",
+      "options": {
+        "A": "to prove that busy people have no time to read",
+        "B": "to criticise people who buy books for show",
+        "C": "to give an example of unnecessary guilt",
+        "D": "to show that some novels take years to finish"
+      },
+      "answer": "C",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The judge cannot admit that she has given the book up. She keeps the marker and dusts it. It illustrates the shame people feel about unfinished books.",
+        "cs": "Soudkyně si nedokáže přiznat, že knihu vzdala. Ilustruje to zbytečný pocit viny."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the writer regret about teaching literature?",
+      "options": {
+        "A": "choosing texts that were too modern",
+        "B": "encouraging reading as a duty",
+        "C": "giving pupils too little help",
+        "D": "failing to read the texts in advance"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'I spread this doctrine with energy': the idea that books are good for us and must be swallowed.",
+        "cs": "'This doctrine' = kniha je zdravá a musí se spolknout. To, že sám báseň přeskočil, je jen ironická ukázka."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does the writer mean by 'nothing behind the door but another door'?",
+      "options": {
+        "A": "Some books never become rewarding.",
+        "B": "Good books raise new questions.",
+        "C": "Long novels often have a complicated plot.",
+        "D": "Most readers give up too early."
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "The 'door' stands for the reward of a slow book. 'Another door' means that patience led to nothing.",
+        "cs": "'Door' = odměna za trpělivost. 'Another door' = odměna nikdy nepřišla."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does 'It is this thought' in the fifth paragraph refer to?",
+      "options": {
+        "A": "that he reads fewer books than other people",
+        "B": "that he will not live to be a hundred",
+        "C": "that bookshops are becoming smaller",
+        "D": "that a bad book costs him the chance of a better one"
+      },
+      "answer": "D",
+      "type": "reference",
+      "explanation": {
+        "en": "The hours were 'stolen from something that I shall now never read'.",
+        "cs": "Odkazuje na předchozí větu: nudná kniha ukradla čas jiné, kterou už nikdy nepřečte."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is suggested by the father's words at the end?",
+      "options": {
+        "A": "He was stricter in theory than in practice.",
+        "B": "He is offended by what his son has done.",
+        "C": "He no longer enjoys reading.",
+        "D": "He has never kept a secret from his wife."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "He admits that he never finished the book about drains and only said that he had.",
+        "cs": "Otec přiznává, že knihu o kanalizaci sám nedočetl a jen to tvrdil."
+      }
+    }
+  ]
+}

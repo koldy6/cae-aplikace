@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-007",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The island that counts its birds",
+  "topic": "nature volunteering",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The boat goes once a fortnight, if the sea allows it, and it does not wait. I was standing on the jetty with a rucksack, a box of potatoes and a strong suspicion that I had made a mistake, when it turned round and left me there.\n\n[[1]]\n\nShe introduced herself as Una, took the potatoes and told me that the first rule of the island was never to put your lunch down. The second was to wear a hat. I discovered the reason for both within the hour.\n\n[[2]]\n\nCounting them sounds simple. There are eleven thousand pairs, they nest in holes in the ground, and they are out at sea for most of the day. What the volunteers count, therefore, is not birds at all but holes, and in order to know whether a hole is occupied somebody has to lie down and put an arm into it.\n\n[[3]]\n\nBy the end of the first week I no longer noticed the bites. I had also stopped looking at my telephone, which had no signal in any case, and had begun to wake up at five without being asked.\n\n[[4]]\n\nThat evening nobody said very much. We sat in the hut and listened to the wind trying the door, and Una got out the notebooks. The oldest of them goes back to 1931, and in it a schoolmaster with beautiful handwriting has recorded exactly what we had been recording all day.\n\n[[5]]\n\nI thought about that a good deal afterwards. A single summer on the island proves nothing; a warm spring or a shortage of fish may explain almost any figure. It is only when ninety summers are laid end to end that one can see a line, and the line is going down.\n\n[[6]]\n\nI have signed up again for next June. There is a new volunteer coming, I am told, a man from a bank. I shall meet him on the jetty, and I know exactly what I am going to say about his lunch.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "Not that she is a gloomy person. When I asked her what the point was of measuring something that she could not prevent, she looked at me as if I had asked what the point was of a doctor. Then she sent me out to check the last forty holes before the rain came."
+    },
+    {
+      "id": "B",
+      "text": "The owners of these beaks, I should explain, are puffins, and they are the reason why anybody comes here at all. The gulls merely steal your sandwiches and dive at your head. The puffins ignore you completely, like small waiters in an expensive restaurant."
+    },
+    {
+      "id": "C",
+      "text": "It was only then that I noticed the woman sitting on an upturned bucket. She had evidently been there for some time, and she was watching me with the patience of someone who has seen a great many people arrive with the wrong shoes."
+    },
+    {
+      "id": "D",
+      "text": "The hotel, which had been full of birdwatchers in the 1980s, closed when the ferry company went bankrupt. Its dining room is still laid for breakfast, and on a clear day you can see the mainland from the terrace."
+    },
+    {
+      "id": "E",
+      "text": "On the ninth day the weather broke. We had been working on the western slope, and the rain came so fast that the path turned into a stream beneath our feet. It took us two hours to cover half a mile, and when we counted heads at the bottom we were one short. He turned up at last, soaked and apologetic, with somebody else's hat."
+    },
+    {
+      "id": "F",
+      "text": "This is less pleasant than it may sound. If you are lucky, there is nothing at the end but an egg, warm and slightly rough. If you are not, there is a parent, and I have the scars on my fingers to show how a puffin feels about visitors."
+    },
+    {
+      "id": "G",
+      "text": "What moved me was not the numbers but a remark in the margin. \"Miss Kerr doubts whether any of this will be of use to anybody,\" he had written, \"and I confess that I cannot tell her.\""
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She introduced herself' after the gap needs a woman to be introduced first. 'It was only then' follows the boat's departure.",
+        "cs": "'She introduced herself' za mezerou potřebuje ženu, kterou představí C. 'It was only then' = teprve když loď odjela."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "The gulls explain the two rules (lunch and hat). 'Counting them' after the gap refers to the puffins.",
+        "cs": "Racci vysvětlují obě pravidla (oběd, klobouk). 'Counting them' za mezerou = papuchalkové."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'This is less pleasant' refers to putting an arm into the hole. 'The bites' after the gap refers to the puffin's attack.",
+        "cs": "'This' = strčit ruku do díry. 'The bites' za mezerou navazují na jizvy na prstech."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "E",
+      "type": "chronology",
+      "explanation": {
+        "en": "'On the ninth day' follows 'the end of the first week', and 'That evening' follows the day of the storm.",
+        "cs": "'On the ninth day' následuje po prvním týdnu a 'That evening' je večer téhož dne."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He had written' refers to the schoolmaster. 'I thought about that' refers to his remark about the use of the work.",
+        "cs": "'He had written' = učitel. 'I thought about that' odkazuje na jeho poznámku na okraji."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Not that she is a gloomy person' reacts to the line that is 'going down'. 'She' is Una. D, about a hotel, is not connected to anything in the text.",
+        "cs": "'Not that she is gloomy' reaguje na klesající křivku. Odstavec D o hotelu je navíc."
+      }
+    }
+  ]
+}

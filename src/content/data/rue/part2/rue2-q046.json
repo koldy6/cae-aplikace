@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "rue2-q046",
+ "paper": "rue",
+ "part": 2,
+ "label": "ai-generated",
+ "source": null,
+ "title": "46. Relative words 3",
+ "topic": "relative words 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "It's a place [[1]] everybody feels at home.\n\n[[2]] I hear that song, I think of you.\n\nThat's the man [[3]] I told you about.\n\n[[4]] hard he tries, he can't stay awake.\n\nSit [[5]] you like.\n\nThe car, [[6]] was brand new, broke down.\n\nI don't understand [[7]] you mean.\n\nHe has three sons, all of [[8]] are doctors.\n\nThe reason [[9]] he left is a mystery.\n\nThose [[10]] arrive late will not be let in.",
+ "questions": [
+  {
+   "n": 1,
+   "answers": [
+    "where"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'where' = kde."
+   }
+  },
+  {
+   "n": 2,
+   "answers": [
+    "Whenever"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'whenever' = kdykoli."
+   }
+  },
+  {
+   "n": 3,
+   "answers": [
+    "who",
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'who' = o kterém; předložka na konci."
+   }
+  },
+  {
+   "n": 4,
+   "answers": [
+    "However"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'however hard' = ať sebevíc."
+   }
+  },
+  {
+   "n": 5,
+   "answers": [
+    "wherever"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'wherever' = kdekoli."
+   }
+  },
+  {
+   "n": 6,
+   "answers": [
+    "which"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Vložená věta s čárkami: 'which'."
+   }
+  },
+  {
+   "n": 7,
+   "answers": [
+    "what"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'what' = co."
+   }
+  },
+  {
+   "n": 8,
+   "answers": [
+    "whom"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "Po 'of' o lidech 'whom'."
+   }
+  },
+  {
+   "n": 9,
+   "answers": [
+    "why",
+    "that"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'the reason why' = důvod, proč."
+   }
+  },
+  {
+   "n": 10,
+   "answers": [
+    "who"
+   ],
+   "type": "relative-pronoun",
+   "explanation": {
+    "cs": "'those who' = ti, kdo."
+   }
+  }
+ ]
+}

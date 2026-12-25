@@ -1,0 +1,291 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q060",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "60. Mixed transformations 11",
+ "topic": "mixed transformations 11",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "I'm not surprised that you're tired after such a long walk.",
+   "keyWord": "WONDER",
+   "before": "It's",
+   "after": "tired after such a long walk.",
+   "parts": [
+    {
+     "accepted": [
+      "no wonder",
+      "little wonder"
+     ]
+    },
+    {
+     "accepted": [
+      "you are",
+      "you're",
+      "that you're",
+      "that you are"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "no wonder you are",
+    "no wonder you're",
+    "no wonder that you're",
+    "no wonder that you are",
+    "little wonder you are",
+    "little wonder you're",
+    "little wonder that you're",
+    "little wonder that you are"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'it's no wonder (that)' = není divu."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "People speak Spanish in most of South America.",
+   "keyWord": "SPOKEN",
+   "before": "Spanish",
+   "after": "most of South America.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "spoken in"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is spoken in"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "Trpný rod přítomný."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "I'd like a drink.",
+   "keyWord": "SOMETHING",
+   "before": "I'd like",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "to have"
+     ]
+    },
+    {
+     "accepted": [
+      "something to drink"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to have something to drink"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'something to drink' = něco k pití."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "Thank you, I'd love to help you.",
+   "keyWord": "GLAD",
+   "before": "I'd",
+   "after": "you.",
+   "parts": [
+    {
+     "accepted": [
+      "be"
+     ]
+    },
+    {
+     "accepted": [
+      "glad to help",
+      "only too glad to help"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "be glad to help",
+    "be only too glad to help"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'be glad to do' = rád udělat."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "He doesn't like flying because it frightens him.",
+   "keyWord": "SCARED",
+   "before": "He",
+   "after": "flying.",
+   "parts": [
+    {
+     "accepted": [
+      "is"
+     ]
+    },
+    {
+     "accepted": [
+      "scared of"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "is scared of"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'scared of + -ing' = bát se."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "I partly agree with you.",
+   "keyWord": "CERTAIN",
+   "before": "I agree with you",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "to"
+     ]
+    },
+    {
+     "accepted": [
+      "a certain extent",
+      "a certain degree"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "to a certain extent",
+    "to a certain degree"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'to a certain extent' = do určité míry."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "The students collected 500 euros for the hospital.",
+   "keyWord": "RAISED",
+   "before": "500 euros",
+   "after": "hospital by the students.",
+   "parts": [
+    {
+     "accepted": [
+      "was",
+      "were"
+     ]
+    },
+    {
+     "accepted": [
+      "raised for the"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was raised for the",
+    "were raised for the"
+   ],
+   "type": "passive",
+   "explanation": {
+    "cs": "'raise money' = vybrat peníze."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "Nobody helped her to build the boat.",
+   "keyWord": "OWN",
+   "before": "She built the boat",
+   "after": "help.",
+   "parts": [
+    {
+     "accepted": [
+      "on her own"
+     ]
+    },
+    {
+     "accepted": [
+      "without any"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "on her own without any"
+   ],
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'on your own' = sám, bez pomoci."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "This building was a cinema in the past.",
+   "keyWord": "USED",
+   "before": "This building",
+   "after": "a cinema.",
+   "parts": [
+    {
+     "accepted": [
+      "used to"
+     ]
+    },
+    {
+     "accepted": [
+      "be"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "used to be"
+   ],
+   "type": "verb-pattern",
+   "explanation": {
+    "cs": "'used to be' = dříve býval."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "I didn't go by train; I flew.",
+   "keyWord": "INSTEAD",
+   "before": "I flew",
+   "after": "by train.",
+   "parts": [
+    {
+     "accepted": [
+      "instead of"
+     ]
+    },
+    {
+     "accepted": [
+      "going"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "instead of going"
+   ],
+   "type": "linking",
+   "explanation": {
+    "cs": "'instead of + -ing'."
+   }
+  }
+ ]
+}

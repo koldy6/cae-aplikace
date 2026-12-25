@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q006",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "6. Studying",
+ "topic": "studying",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "You need to [[1]] up on the lessons you missed.\n\nHe [[2]] the exam with flying colours.\n\nI'm trying to [[3]] up on my French before the trip.\n\nYou must [[4]] attention to the details.\n\nShe [[5]] out of university after a year.\n\nHe has a good [[6]] of English.\n\nDon't [[7]] behind with your homework.\n\nI learned the poem by [[8]].\n\nThe lecture was so dull that I [[9]] off.\n\nShe [[10]] up with a brilliant idea for the project.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "hold",
+    "B": "fetch",
+    "C": "reach",
+    "D": "catch"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'catch up on' = dohnat."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "passed",
+    "B": "took",
+    "C": "succeeded",
+    "D": "made"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'pass with flying colours' = projít na výbornou."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "brush",
+    "B": "clean",
+    "C": "polish",
+    "D": "wash"
+   },
+   "answer": "A",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'brush up on' = oprášit znalosti."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "give",
+    "B": "make",
+    "C": "do",
+    "D": "pay"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'pay attention to' = věnovat pozornost."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "fell",
+    "B": "left",
+    "C": "dropped",
+    "D": "gave"
+   },
+   "answer": "C",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'drop out of' = předčasně odejít ze školy."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "command",
+    "B": "order",
+    "C": "rule",
+    "D": "power"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'have a good command of' = dobře ovládat jazyk."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "go",
+    "B": "fall",
+    "C": "jump",
+    "D": "step"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'fall behind with' = zpozdit se s."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "head",
+    "B": "heart",
+    "C": "memory",
+    "D": "mind"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'learn by heart' = naučit se nazpaměť."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "bowed",
+    "B": "shook",
+    "C": "bent",
+    "D": "nodded"
+   },
+   "answer": "D",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'nod off' = usnout, klímnout."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "went",
+    "B": "came",
+    "C": "ran",
+    "D": "fell"
+   },
+   "answer": "B",
+   "type": "phrasal-verb",
+   "explanation": {
+    "cs": "'come up with' = přijít s nápadem."
+   }
+  }
+ ]
+}

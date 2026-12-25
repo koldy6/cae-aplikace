@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-008",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "History on the screen",
+  "topic": "film and history",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Historians who go to the cinema in order to count mistakes are poor company. Of course the buttons are wrong. A film about the past is a film about people, and it has two hours in which to make us care for them; if that means turning three advisers into one, or moving a battle to the spring, so be it. I have never met anybody who took such a film for a textbook. What I do meet, every September, is students who have chosen to study a period because they saw it on a screen when they were twelve. That is worth any number of buttons. My own objection is to something else. In film after film, medieval peasants hold the opinions of educated people of our own time, and the past, which ought to surprise us, turns out to be full of our neighbours in costume."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "The usual defence of historical films is that everyone knows they are invented. My research suggests otherwise. When we questioned adults about a famous king, a third of them described a scene that had been made up by a scriptwriter, and most were certain that they had learned it at school. For that reason I think directors have a duty to keep to the facts wherever the facts are known, and to tell the audience at the end where they have not. This need not spoil the story: what really happened is generally stranger than what is put in its place. I am more relaxed about the way characters think and speak. Nobody could sit through two hours of genuine medieval conversation, and a hero has to be someone whom a modern audience can understand."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I advise film companies on historical matters, which means that I am paid to be ignored. I have learned to choose my battles. A changed date harms nobody, and I let it pass. What I fight for is the way people thought, because that is where films really mislead: a queen who marries for love and worries about equality tells us nothing about her century. Audiences do believe what they see, whatever my colleagues at the university may say, and they keep it for life. As to whether films lead people to serious history, I used to hope so. But the sales figures of the books that I have written to accompany them suggest that when the lights go up most of the audience go home satisfied, and look no further."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "Whenever a big historical film appears, the library where I work has to order extra copies of everything on the subject, and they are still being borrowed a year later. I therefore find it hard to join in the complaints. People are not fools. They know that there was no camera in the king's bedroom, and they come to us precisely because they want to find out what was true. All the same, I do wish that directors would take more trouble over plain facts, such as who was alive at the time and who won. To alter these for the sake of excitement seems to me lazy as well as disrespectful, since there were real people involved and they cannot object. A film can be both accurate and thrilling. It merely has to be better written."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares A's concern about how the characters in historical films think?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A complains that peasants 'hold the opinions of educated people of our own time'. C fights for 'the way people thought'. B is 'more relaxed' about this.",
+        "cs": "A i C vadí, že postavy myslí jako dnešní lidé. B je v tom 'more relaxed', D to neřeší."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion about whether audiences accept historical films as the truth?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A has 'never met anybody who took such a film for a textbook', and D says that 'people are not fools'. B and C think that audiences believe what they see.",
+        "cs": "A i D věří, že diváci film neberou jako pravdu ('People are not fools'). B a C tvrdí opak."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different view from D on whether films encourage people to study history further?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "D's library has to order extra books after each film. C's sales figures suggest that most of the audience 'look no further'. A agrees with D.",
+        "cs": "D: po filmu si lidé půjčují knihy. C: diváci dál nepátrají ('look no further'). A souhlasí s D."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares B's opinion about the importance of correct factual details?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: directors must 'keep to the facts'. D wants them to 'take more trouble over plain facts'. A and C accept changed facts.",
+        "cs": "B i D chtějí přesná fakta. A a C změněná data omlouvají."
+      }
+    }
+  ]
+}

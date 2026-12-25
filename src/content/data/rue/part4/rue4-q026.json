@@ -1,0 +1,286 @@
+{
+ "schemaVersion": 1,
+ "id": "rue4-q026",
+ "paper": "rue",
+ "part": 4,
+ "label": "ai-generated",
+ "source": null,
+ "title": "26. Reported speech 3",
+ "topic": "reported speech 3",
+ "difficulty": 2,
+ "reviewed": true,
+ "items": [
+  {
+   "n": 1,
+   "sentence1": "'I shouldn't have shouted,' she said.",
+   "keyWord": "SORRY",
+   "before": "She said that she",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "was"
+     ]
+    },
+    {
+     "accepted": [
+      "sorry for shouting",
+      "sorry for having shouted"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "was sorry for shouting",
+    "was sorry for having shouted"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'sorry for + -ing'."
+   }
+  },
+  {
+   "n": 2,
+   "sentence1": "'I wish I hadn't come,' he said.",
+   "keyWord": "REGRETTED",
+   "before": "He",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "said he"
+     ]
+    },
+    {
+     "accepted": [
+      "regretted coming",
+      "regretted having come"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "said he regretted coming",
+    "said he regretted having come"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'regret + -ing'."
+   }
+  },
+  {
+   "n": 3,
+   "sentence1": "'Put down your guns!' the officer told them.",
+   "keyWord": "ORDERED",
+   "before": "The officer",
+   "after": "down their guns.",
+   "parts": [
+    {
+     "accepted": [
+      "ordered them"
+     ]
+    },
+    {
+     "accepted": [
+      "to put"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "ordered them to put"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'order sb to do'."
+   }
+  },
+  {
+   "n": 4,
+   "sentence1": "'Please don't leave me,' he said to her.",
+   "keyWord": "BEGGED",
+   "before": "He",
+   "after": "him.",
+   "parts": [
+    {
+     "accepted": [
+      "begged her"
+     ]
+    },
+    {
+     "accepted": [
+      "not to leave"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "begged her not to leave"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'beg sb not to do'."
+   }
+  },
+  {
+   "n": 5,
+   "sentence1": "'You should try the fish,' the waiter told us.",
+   "keyWord": "RECOMMENDED",
+   "before": "The waiter",
+   "after": "the fish.",
+   "parts": [
+    {
+     "accepted": [
+      "recommended that"
+     ]
+    },
+    {
+     "accepted": [
+      "we try",
+      "we should try"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "recommended that we try",
+    "recommended that we should try"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'recommend that sb (should) do'."
+   }
+  },
+  {
+   "n": 6,
+   "sentence1": "'This room is too cold,' she told the manager.",
+   "keyWord": "COMPLAINED",
+   "before": "She",
+   "after": "that the room was too cold.",
+   "parts": [
+    {
+     "accepted": [
+      "complained to"
+     ]
+    },
+    {
+     "accepted": [
+      "the manager"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "complained to the manager"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'complain to sb that'."
+   }
+  },
+  {
+   "n": 7,
+   "sentence1": "'All right, I'll lend you the money,' he said to me.",
+   "keyWord": "AGREED",
+   "before": "He",
+   "after": "me the money.",
+   "parts": [
+    {
+     "accepted": [
+      "agreed to"
+     ]
+    },
+    {
+     "accepted": [
+      "lend"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "agreed to lend"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'agree to do'."
+   }
+  },
+  {
+   "n": 8,
+   "sentence1": "'Would you like to have lunch with us?' they asked me.",
+   "keyWord": "INVITED",
+   "before": "They",
+   "after": "lunch with them.",
+   "parts": [
+    {
+     "accepted": [
+      "invited me"
+     ]
+    },
+    {
+     "accepted": [
+      "to have"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "invited me to have"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'invite sb to do'."
+   }
+  },
+  {
+   "n": 9,
+   "sentence1": "'I can speak ten languages,' he said.",
+   "keyWord": "CLAIMED",
+   "before": "He",
+   "after": "to speak ten languages.",
+   "parts": [
+    {
+     "accepted": [
+      "claimed to",
+      "claimed that",
+      "claimed he"
+     ]
+    },
+    {
+     "accepted": [
+      "be able",
+      "he was able",
+      "was able"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "claimed to be able",
+    "claimed that he was able",
+    "claimed he was able"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "'claim to' = tvrdit, že."
+   }
+  },
+  {
+   "n": 10,
+   "sentence1": "'What does it cost?' I asked.",
+   "keyWord": "MUCH",
+   "before": "I asked",
+   "after": ".",
+   "parts": [
+    {
+     "accepted": [
+      "how"
+     ]
+    },
+    {
+     "accepted": [
+      "much it cost"
+     ]
+    }
+   ],
+   "fullAnswers": [
+    "how much it cost"
+   ],
+   "type": "reported-speech",
+   "explanation": {
+    "cs": "Nepřímá otázka."
+   }
+  }
+ ]
+}

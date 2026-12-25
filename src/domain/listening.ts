@@ -1,4 +1,4 @@
-import type { ListeningSet } from '../content/types';
+import type { Explanation, ListeningSet } from '../content/types';
 import type { Segment } from '../media/tts';
 import type { Attempt } from '../storage/store';
 import { questionId } from './drill';
@@ -8,7 +8,7 @@ import { maxMarks, scoreLetter, scoreOpen } from './scoring';
 export interface LQ {
   n: number;
   type: string;
-  explanation: { en: string; cs: string };
+  explanation: Explanation;
   /** Accepted answers; a single letter when `options` is set. */
   keys: string[];
   options?: Record<string, string>;

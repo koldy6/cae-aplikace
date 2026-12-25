@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 1,
+ "id": "rue1-q054",
+ "paper": "rue",
+ "part": 1,
+ "label": "ai-generated",
+ "source": null,
+ "title": "54. Trends and figures",
+ "topic": "trends and figures",
+ "difficulty": 2,
+ "reviewed": true,
+ "text": "Sales have [[1]] to record levels.\n\nThe number of visitors [[2]] dramatically in winter.\n\nPrices have [[3]] stable for a year.\n\nThere was a [[4]] increase in the birth rate.\n\nUnemployment reached a [[5]] in 2012.\n\nThe [[6]] majority of people agree.\n\nOnly a small [[7]] of students failed.\n\nTicket prices [[8]] from five to fifty euros.\n\nOne [[9]] five children cannot swim.\n\nThe population is expected to [[10]] by 2050.",
+ "questions": [
+  {
+   "n": 1,
+   "options": {
+    "A": "flown",
+    "B": "swum",
+    "C": "sailed",
+    "D": "soared"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'soar' = prudce vzrůst."
+   }
+  },
+  {
+   "n": 2,
+   "options": {
+    "A": "lost",
+    "B": "fell",
+    "C": "reduced",
+    "D": "lowered"
+   },
+   "answer": "B",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'fall' je bez předmětu; 'reduce / lower' ho potřebují."
+   }
+  },
+  {
+   "n": 3,
+   "options": {
+    "A": "kept",
+    "B": "continued",
+    "C": "remained",
+    "D": "lasted"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'remain stable' = zůstat stabilní."
+   }
+  },
+  {
+   "n": 4,
+   "options": {
+    "A": "slight",
+    "B": "light",
+    "C": "little",
+    "D": "thin"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'a slight increase' = mírný nárůst."
+   }
+  },
+  {
+   "n": 5,
+   "options": {
+    "A": "peak",
+    "B": "summit",
+    "C": "mountain",
+    "D": "roof"
+   },
+   "answer": "A",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'reach a peak' = dosáhnout vrcholu."
+   }
+  },
+  {
+   "n": 6,
+   "options": {
+    "A": "wide",
+    "B": "thick",
+    "C": "vast",
+    "D": "deep"
+   },
+   "answer": "C",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'the vast majority' = drtivá většina."
+   }
+  },
+  {
+   "n": 7,
+   "options": {
+    "A": "ratio",
+    "B": "proportion",
+    "C": "relation",
+    "D": "piece"
+   },
+   "answer": "B",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'a small proportion of' = malá část."
+   }
+  },
+  {
+   "n": 8,
+   "options": {
+    "A": "reach",
+    "B": "count",
+    "C": "spread",
+    "D": "range"
+   },
+   "answer": "D",
+   "type": "collocation",
+   "explanation": {
+    "cs": "'range from ... to ...' = pohybovat se od do."
+   }
+  },
+  {
+   "n": 9,
+   "options": {
+    "A": "from",
+    "B": "in",
+    "C": "of",
+    "D": "at"
+   },
+   "answer": "B",
+   "type": "fixed-phrase",
+   "explanation": {
+    "cs": "'one in five' = každý pátý."
+   }
+  },
+  {
+   "n": 10,
+   "options": {
+    "A": "twice",
+    "B": "duplicate",
+    "C": "double",
+    "D": "couple"
+   },
+   "answer": "C",
+   "type": "meaning-in-context",
+   "explanation": {
+    "cs": "'double' = zdvojnásobit se."
+   }
+  }
+ ]
+}

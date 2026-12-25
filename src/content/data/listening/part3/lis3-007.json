@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-007",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two friends on giving up city life for a year",
+  "topic": "work, choice and travel",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a conversation between two friends, Marcus and Helen. They spent a year looking after a mountain hut together. Marcus speaks first."
+    },
+    {
+      "speaker": "B",
+      "text": "It's a year to the day since we came down, you know. I've still got the key to the woodshed. I found it in my coat."
+    },
+    {
+      "speaker": "A",
+      "text": "Keep it. It's the only thing we took that we were entitled to. When people ask you about it, what do you say?"
+    },
+    {
+      "speaker": "B",
+      "text": "I used to talk about the view. I've noticed that's what they want. Nobody wants to hear that for the first two months I was mainly a plumber. I'd thought we would be, I don't know, hosts. Good evening, here's your soup. And instead there I was with my arm down a frozen pipe."
+    },
+    {
+      "speaker": "A",
+      "text": "I loved that part. No, I did! I'd spent ten years writing reports that nobody read. If I mended a window, it was mended. What I found hard was the guests. Not the difficult ones. The nice ones."
+    },
+    {
+      "speaker": "A",
+      "text": "They'd tell you their whole life by the stove, and in the morning they'd gone, and there were thirty more coming up the path."
+    },
+    {
+      "speaker": "B",
+      "text": "You never told me that."
+    },
+    {
+      "speaker": "A",
+      "text": "You never asked. You were in the woodshed."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair enough. We did argue, didn't we? My sister was sure that we'd come back enemies."
+    },
+    {
+      "speaker": "A",
+      "text": "We argued about the bread. I don't think we ever had a real quarrel, and I've wondered why. I think it's because there was always something that had to be done by four o'clock. You can't sulk when the generator's stopped."
+    },
+    {
+      "speaker": "B",
+      "text": "That's exactly it. I've tried to explain it to my team at work. They want a workshop on communication. I say, no, give them a broken generator."
+    },
+    {
+      "speaker": "A",
+      "text": "And did it change you? Everybody asks me that, and I feel I ought to have a better answer."
+    },
+    {
+      "speaker": "B",
+      "text": "I sleep better. I buy less. I'd expected to come home knowing what to do with my life, and I didn't, and for a while I was rather cross about it. Then I thought that perhaps that's what I'd learned, that you can manage perfectly well without knowing."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd put it differently. I came back and saw my old job as if through a window, and it looked very small. I handed in my notice in the third week. I'm not saying that the mountain told me to. I'd known it for years. I'd just never been far enough away to see it."
+    },
+    {
+      "speaker": "B",
+      "text": "They've written to me, by the way. The new people have left, and they're looking for a couple of fools for next winter."
+    },
+    {
+      "speaker": "A",
+      "text": "I know. They've written to me as well."
+    },
+    {
+      "speaker": "B",
+      "text": "And?"
+    },
+    {
+      "speaker": "A",
+      "text": "I haven't answered. I've been to look at boots, though."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What surprised Marcus about the first months at the hut?",
+      "options": {
+        "A": "the behaviour of the guests",
+        "B": "the amount of practical work",
+        "C": "the beauty of the landscape",
+        "D": "the quality of the food"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "He 'was mainly a plumber', although he had expected to be a host.",
+        "cs": "Čekal, že bude hostitel, a místo toho opravoval zamrzlé potrubí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What did Helen find difficult?",
+      "options": {
+        "A": "repairing things without help",
+        "B": "dealing with rude visitors",
+        "C": "writing reports in the evening",
+        "D": "saying goodbye to people she had got to know"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'The nice ones' told her their whole life, 'and in the morning they'd gone'.",
+        "cs": "Těžké bylo loučení s milými hosty. O nepříjemných výslovně mluví jako o něčem jiném ('Not the difficult ones')."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What do they both think prevented serious quarrels?",
+      "options": {
+        "A": "the need to deal with urgent tasks",
+        "B": "the fact that they had known each other for years",
+        "C": "the separate areas in which they worked",
+        "D": "their training in communication"
+      },
+      "answer": "A",
+      "type": "speaker-agreement",
+      "explanation": {
+        "en": "Helen says that 'there was always something that had to be done', and Marcus answers: 'That's exactly it.'",
+        "cs": "Vždy bylo něco naléhavého. Marcus souhlasí: 'That's exactly it.'"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does Marcus suggest about his expectations of the year?",
+      "options": {
+        "A": "They were completely fulfilled.",
+        "B": "They were lower than those of his sister.",
+        "C": "He had hoped for clear answers that he did not get.",
+        "D": "He had expected to save more money."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "He had expected 'to come home knowing what to do with my life, and I didn't'.",
+        "cs": "Čekal, že bude vědět, co se životem. Nevěděl, ale smířil se s tím."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Helen mean when she says that she saw her job 'as if through a window'?",
+      "options": {
+        "A": "She missed her colleagues.",
+        "B": "She was able to judge it from a distance.",
+        "C": "She felt shut out by her employer.",
+        "D": "She wanted an office with a better view."
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "She had 'never been far enough away to see it'. The year gave her distance.",
+        "cs": "Odstup jí umožnil práci zhodnotit: 'never been far enough away to see it'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Helen's last remark suggest?",
+      "options": {
+        "A": "She has decided to take up walking.",
+        "B": "She is angry that Marcus did not tell her sooner.",
+        "C": "She has already turned the offer down.",
+        "D": "She is seriously thinking of going back."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "She has not answered the letter, but she has 'been to look at boots'.",
+        "cs": "Neodpověděla, ale už si prohlížela boty: o návratu vážně uvažuje."
+      }
+    }
+  ]
+}

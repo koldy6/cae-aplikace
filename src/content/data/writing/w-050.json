@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "w-050",
+  "paper": "writing",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A concert or a festival",
+  "topic": "music",
+  "difficulty": 2,
+  "reviewed": true,
+  "taskType": "review",
+  "instructions": "Write your answer in 220-260 words in an appropriate style.\n\nYou see this announcement in an international music magazine.\n\nIn your review, you should describe the atmosphere, comment on the performance and the organisation, and say whether you would go again.\n\nWrite your review.",
+  "inputText": "Were you there?\n\nSend us your review of a concert or a festival that you have been to this year. We want to know about the music, but also about the queues, the food and the mud.",
+  "points": [],
+  "wordMin": 220,
+  "wordMax": 260,
+  "modelPlanCs": "- Titulek a úvod, který čtenáře vtáhne.\n- Hlavní část: atmosféra, výkon a organizace, šel/šla bys znovu?; popis drž krátký, hodnocení musí převažovat.\n- Závěr: komu to doporučuješ a proč.\n- Styl: neformálnější, plný dojmů.\n- Jazyk: be packed with, have the audience on their feet, leave a lot to be desired, make up for."
+}
