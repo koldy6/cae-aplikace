@@ -24,6 +24,7 @@ Pokud stránka nejde otevřít, aplikace neběží – spusťte ji znovu jedním
 | Listening | Part 1–4, 120 sad (30 v každé části), 750 otázek (čte hlas prohlížeče) |
 | Writing | 50 zadání (22 esejí, 7 dopisů a e-mailů, 7× proposal, 7× report, 7× review) |
 | Učivo | 14 gramatických témat (pravidla, časté chyby, 56 otázek) a 14 balíčků slovíček (242 výrazů, kartičky oběma směry) |
+| Slovníček | Vaše vlastní slovíčka: označíte slovo v textu a aplikace ho přeloží a vysvětlí |
 | Speaking | 15 sad, Part 1–4, nahrávání + odpočet |
 | Mini mock | Part 1–4 + volitelně Listening Part 1, s časovým limitem |
 
@@ -48,6 +49,17 @@ Aplikace sama AI nevolá. Místo toho připraví **prompt** pro váš Claude Pro
 Zpětná vazba od Claude je **AI hodnocení cvičné úlohy, ne známka Cambridge**.
 
 Speaking: při prvním nahrávání prohlížeč požádá o povolení mikrofonu – povolte ho. Nahrávky zůstávají jen ve vašem prohlížeči; tlačítkem **Stáhnout nahrávku** si je můžete uložit.
+
+## Slovníček
+
+1. V textu **označte slovo nebo krátkou frázi** (na mobilu podržte prst, na počítači dvojklik).
+2. Dole se ukáže lišta: klepněte na **Přidat do slovníčku**. Překlad se hned zobrazí.
+3. V nabídce **Slovníček** u slova najdete překlad, anglické vysvětlení, větu, kde jste na něj narazili, a výslovnost. Překlad jde přepsat, slovo smazat nebo přidat ručně.
+4. Procvičování: **Otočit** ukáže nejdřív češtinu, kartičku pak rozklikněte.
+
+- První překlad potřebuje internet. Offline se slovo uloží a překlad se doplní, až Slovníček otevřete online.
+- Překládá Wikislovník. Když tam slovo není, použije se strojový překlad MyMemory (je u něj poznámka, může být nepřesný). Vysvětlení dává Free Dictionary API. Vše je zdarma a posílá se jen přidané slovo.
+- Slovíčka jsou součástí zálohy.
 
 ## Zálohování dat (důležité)
 

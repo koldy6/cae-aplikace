@@ -215,7 +215,7 @@ type AppData = {
 - No secrets, accounts or backend, and no third-party scripts, fonts or CDNs. Everything is served from the local origin.
 - **XSS**: there are no HTML sinks anywhere. `noHtmlSinks.test.ts` scans `src/**/*.ts` and fails on `innerHTML`, `outerHTML`, `insertAdjacentHTML`, `document.write`, `eval` and `new Function`. All content, the user's answers and pasted claude.ai feedback are rendered via `textContent`, with `white-space: pre-wrap` for line breaks. Pasted feedback is shown as plain text (Markdown is not rendered).
 - **CSP** is injected into `index.html` at build time by a small inline Vite plugin (`apply: 'build'`, `transformIndexHtml`):
-  `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'`.
+  `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://api.mymemory.translated.net https://api.dictionaryapi.dev https://en.wiktionary.org; object-src 'none'; base-uri 'none'; form-action 'none'`.
   It is not applied in dev, because Vite injects CSS through `<style>` tags there. `npm run preview` is the production-like check.
 - Backup import is treated as untrusted input. It has a size limit (10 MB), is parsed in try/catch and validated with Zod before anything is written. Unknown keys are stripped.
 - Recordings and data never leave the device. The clipboard is written only on the owner's click.

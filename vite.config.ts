@@ -2,7 +2,7 @@ import { defineConfig, type Plugin } from 'vitest/config';
 
 const CSP =
   "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; " +
-  "media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
+  "media-src 'self' blob:; connect-src 'self' https://api.mymemory.translated.net https://api.dictionaryapi.dev https://en.wiktionary.org; object-src 'none'; base-uri 'none'; form-action 'none'";
 
 // Build-only: dev needs inline <style> injected by Vite (ARCHITECTURE section 9).
 const cspPlugin = (): Plugin => ({

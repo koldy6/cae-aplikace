@@ -60,6 +60,22 @@ export const IssueReportSchema = z.object({
   at: z.string(),
 });
 
+/** One entry of the personal dictionary (Slovníček). */
+export const WordSchema = z.object({
+  en: z.string(),
+  cs: z.string(),
+  /** True for an unchecked machine translation. */
+  machine: z.boolean(),
+  base: z.string(),
+  phonetic: z.string(),
+  meanings: z.array(z.object({ pos: z.string(), defs: z.array(z.object({ text: z.string(), example: z.string() })) })),
+  /** The sentence it was found in. */
+  context: z.string(),
+  addedAt: z.string(),
+  /** False until all lookups have succeeded. */
+  done: z.boolean(),
+});
+
 export const SettingsSchema = z.object({
   examDate: z.string().nullable(),
   ttsRate: z.number(),
@@ -78,6 +94,8 @@ export const AppDataSchema = z.object({
   writing: z.array(WritingEntrySchema),
   speaking: z.array(SpeakingEntrySchema),
   issues: z.array(IssueReportSchema),
+  /** Defaulted so data and backups saved before the dictionary existed still load. */
+  words: z.array(WordSchema).default([]),
 });
 
 export type AppData = z.infer<typeof AppDataSchema>;
@@ -86,6 +104,7 @@ export type Session = z.infer<typeof SessionSchema>;
 export type Attempt = z.infer<typeof AttemptSchema>;
 export type WritingEntry = z.infer<typeof WritingEntrySchema>;
 export type SpeakingEntry = z.infer<typeof SpeakingEntrySchema>;
+export type Word = z.infer<typeof WordSchema>;
 export type IssueReport = z.infer<typeof IssueReportSchema>;
 
 export function defaultData(): AppData {
@@ -97,6 +116,7 @@ export function defaultData(): AppData {
     writing: [],
     speaking: [],
     issues: [],
+    words: [],
   };
 }
 

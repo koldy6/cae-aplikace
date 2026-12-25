@@ -333,3 +333,16 @@ a.part-tile:hover { border-color: var(--c-primary); }
 /* Study: reveal cards */
 .card { padding: 0 var(--s-3); background: var(--c-surface); border-radius: var(--radius); }
 .card summary { padding: var(--s-3) 0; min-height: var(--tap); cursor: pointer; font-weight: 600; }
+
+/* Slovníček: bar for the selected word (bottom, so the phone's own selection menu does not cover it) */
+.word-bar {
+  position: fixed; inset: auto 0 0; z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s-2) var(--s-3);
+  padding: var(--s-3) var(--s-4) calc(var(--s-3) + env(safe-area-inset-bottom));
+  background: var(--c-surface); border-top: 2px solid var(--c-primary);
+}
+.word-bar[hidden], .word-bar [hidden], .drill__actions[hidden] { display: none; }
+.word-bar__text { overflow-wrap: anywhere; }
+.word-edit { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-bottom: var(--s-3); }
+.word-edit .field-label { flex-basis: 100%; margin: 0; }
+.word-edit .input { flex: 1 1 10rem; min-width: 0; }
