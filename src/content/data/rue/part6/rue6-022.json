@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-022",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Teaching children to cook",
+  "topic": "education and food",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "We teach fifteen-year-olds the structure of the atom and send them out into the world unable to boil an egg. I am a doctor, and I see the result thirty years later. A weekly cooking lesson would do more for the nation's health than all my advice, because people eat what they know how to make. I am told that this is the parents' business. Which parents? Mine worked nights. The parents of my patients open a packet, not because they are lazy but because theirs did the same. The chain has been broken, and only the school can mend it. The cost of a few stoves is nothing beside the cost of one heart operation."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I taught cookery for twenty years, and I loved it, and I must disappoint those who expect it to change the way people eat. My pupils made excellent soup on Tuesday and bought chips on Wednesday. Money, time and advertising decide what goes on the plate, and a girl of thirteen controls none of them. What the lessons did give them was something else. Children who had never succeeded at anything carried home a cake. They learned to share a stove, to wait and to wash up after somebody they disliked. For that alone I would make it compulsory from the first class to the last, if any school could still afford the kitchen. Mine is now a computer room."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "Whenever society has a problem, it is handed to the schools. We are to teach road safety, saving money, kindness and now stew. There are thirty hours in the week, and nobody ever tells me which of them I should drop. I am a headmaster, not a grandmother. Cooking is learned standing next to somebody who loves you, and I refuse to believe that a parent who can work a telephone cannot manage an omelette. We did in fact try it. The equipment cost as much as a teacher's salary, and it was out of order by the spring. I do not doubt that children who can cook eat better. I doubt that we are the ones to see to it."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "My son learned to cook at school, and then he taught me. I am not ashamed of it. I had grown up on sandwiches, and I could not have shown him anything. We eat at a table now, at least on Sundays, and I have lost nine kilos, which I had not planned. The school has no special kitchen. The teacher brings two electric rings and a box of vegetables, and they work in the corridor. So when people tell me that there is no money for it, I tell them about the corridor. I would only ask that it should remain a club for those who enjoy it. Give marks for soup, and I promise you that they will hate soup."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from the others on whether learning to cook leads to a healthier diet?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B's pupils 'made excellent soup on Tuesday and bought chips on Wednesday'. A, C and D believe that it does.",
+        "cs": "B: na jídelníčku se nic nezměnilo. A, C i D věří, že vaření zdravějšímu jídlu pomáhá."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer disagrees with A about whether parents are able to teach their children to cook?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A says that the chain 'has been broken'. C refuses to believe that a parent 'cannot manage an omelette'. D could not have taught his or her son.",
+        "cs": "A: rodiče to sami neumějí. C: každý rodič zvládne omeletu. D potvrzuje A."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares C's view of the cost of teaching cooking at school?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C's equipment cost 'as much as a teacher's salary'. B doubts that 'any school could still afford the kitchen'. A and D think that it is cheap.",
+        "cs": "B i C: je to pro školy drahé. A a D v penězích problém nevidí."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer has a different opinion from B about making cooking lessons compulsory?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B would 'make it compulsory'. D wants it to 'remain a club for those who enjoy it'.",
+        "cs": "B chce povinnou výuku, D jen dobrovolný kroužek."
+      }
+    }
+  ]
+}

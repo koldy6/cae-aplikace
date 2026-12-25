@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-016",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two friends on giving up their phones at weekends",
+  "topic": "technology and habits",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two friends, Julia and Sam, talking about spending weekends without their phones."
+    },
+    {
+      "speaker": "B",
+      "text": "So, twelve weekends. Did you cheat?"
+    },
+    {
+      "speaker": "A",
+      "text": "Once. I was waiting for the results of my driving test. And you?"
+    },
+    {
+      "speaker": "B",
+      "text": "I told everybody that I hadn't. In week three I went and sat in the car and read about a football match. I felt like a man having an affair."
+    },
+    {
+      "speaker": "A",
+      "text": "Why did you agree to it in the first place? You were so against it."
+    },
+    {
+      "speaker": "B",
+      "text": "It was my son. He's four, and he'd made me a phone out of a piece of wood. He said, \"This is yours, for when you're playing with me.\" I don't think that he meant anything by it. He thought that it was a nice present."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh, Sam. Mine was much less noble. I couldn't finish a book any more. I used to read one a week, and I'd got to the point where I'd read half a page and my hand would move by itself. I wanted my brain back."
+    },
+    {
+      "speaker": "B",
+      "text": "And have you got it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not at first. The first Saturday I cleaned the oven. Then I cleaned it again. It took about a month. And now I read on Saturday mornings until I'm hungry. I'd forgotten that you could get hungry from reading."
+    },
+    {
+      "speaker": "B",
+      "text": "What I found hardest was arranging anything. \"I'll text you when I'm there.\" You can't. You've got to say, \"Under the clock, at three,\" and then you've got to be under the clock."
+    },
+    {
+      "speaker": "A",
+      "text": "I rather liked that. People were on time. They knew that I couldn't be told that they'd be late."
+    },
+    {
+      "speaker": "B",
+      "text": "My mother was on time! That's never been known. What about the photographs, though? We went to the lake in June, and it was the best day of the year, and I haven't got a single picture of it."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you mind?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did. I kept reaching for my pocket. But I've noticed something odd. I can tell you what we ate, and what the water smelled of. And from the holiday last year I've got six hundred photographs, and I couldn't tell you a thing."
+    },
+    {
+      "speaker": "A",
+      "text": "Are you going to carry on?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not every weekend. My sister lives in Canada, and Sunday's the only time that we can talk. She's been very patient. I think I'll keep the Saturdays."
+    },
+    {
+      "speaker": "A",
+      "text": "I've been wondering about the opposite. I've been wondering about Wednesdays, as well."
+    },
+    {
+      "speaker": "B",
+      "text": "You're showing off now."
+    },
+    {
+      "speaker": "A",
+      "text": "A little. But come and look at my oven."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "When did Sam use his phone in secret?",
+      "options": {
+        "A": "when he was waiting for some results",
+        "B": "when he was talking to his sister",
+        "C": "when he wanted to follow a sports event",
+        "D": "when he was looking after his son"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'I went and sat in the car and read about a football match.' Julia was waiting for results.",
+        "cs": "Sam si v autě četl o fotbale. Na výsledky čekala Julia."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What made Sam decide to take part?",
+      "options": {
+        "A": "a toy that his son had made",
+        "B": "an argument with Julia",
+        "C": "an article about children",
+        "D": "a request from his wife"
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "His son made him a wooden phone 'for when you're playing with me'.",
+        "cs": "Syn mu vyrobil dřevěný telefon na hraní."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What was Julia's reason?",
+      "options": {
+        "A": "She wanted more time for housework.",
+        "B": "She needed to save money.",
+        "C": "She wanted to pass her test.",
+        "D": "She wanted to be able to concentrate again."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'I couldn't finish a book any more ... I wanted my brain back.'",
+        "cs": "Nemohla se soustředit na čtení."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What did Julia like about arranging meetings?",
+      "options": {
+        "A": "There were fewer of them.",
+        "B": "People were punctual.",
+        "C": "She met new people.",
+        "D": "She could change plans easily."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'People were on time.' It was Sam who found the arrangements hard.",
+        "cs": "Lidé chodili včas."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What has Sam noticed about the day at the lake?",
+      "options": {
+        "A": "He remembers it better without photographs.",
+        "B": "His family was bored.",
+        "C": "He regrets the lack of photographs more and more.",
+        "D": "It was better than a holiday abroad."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "He can say what they ate, but of the holiday with 600 photographs he 'couldn't tell you a thing'.",
+        "cs": "Bez fotek si den pamatuje lépe."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Sam plan to do from now on?",
+      "options": {
+        "A": "give up the experiment",
+        "B": "buy a simpler phone",
+        "C": "add another day",
+        "D": "continue on one day a week"
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'I think I'll keep the Saturdays.' On Sundays he talks to his sister.",
+        "cs": "Nechá si soboty; v neděli volá sestře."
+      }
+    }
+  ]
+}

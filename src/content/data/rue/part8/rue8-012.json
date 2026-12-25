@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-012",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Moving to the country",
+  "topic": "homes",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Dana",
+      "text": "We had talked about it for so long that our friends stopped listening. What decided it in the end was not the fresh air but a letter from our landlord. We found a farmhouse with a view, and I cried with happiness, and then, in the first November, I cried again. Nobody had told me how dark it would be. I had grown up with street lamps. It took me two winters to learn that you must go out every single day, whatever it looks like, and now I would miss the dark if it were taken away. What I do miss is anonymity. I bought a pregnancy test in the village shop, and by the evening I had been offered three cots."
+    },
+    {
+      "id": "B",
+      "heading": "Henrik",
+      "text": "My wife is from here, and I am not, and after nineteen years I am still introduced as \"Anna's husband, from the city\". I used to mind. I sat on the parish council, I helped to mow the football pitch, and I thought that one day somebody would say that I belonged. Then an old man explained to me that his own mother had been a newcomer: she had arrived in 1931, from the next valley. After that I gave up trying, and since I gave up it has been much easier. I work by computer for a firm in Oslo. The connection fails whenever it rains, and I have come to look forward to rain."
+    },
+    {
+      "id": "C",
+      "heading": "Priscilla",
+      "text": "I went for my son, who has asthma, and I counted the days. I am a person who needs a cinema, a queue and somebody to complain about. The doctor had said two years. In the second year I opened a stall outside my gate, with coffee and cake, purely in order to hear a voice, and on the first Sunday sixty cyclists came past. It has a roof now, and I employ four people. My son is as healthy as a horse and is studying in Berlin. He rings me up to ask when I am coming back. I tell him that I will, when things are quieter. I have been saying it for eleven years."
+    },
+    {
+      "id": "D",
+      "heading": "Matteo",
+      "text": "I had seen photographs of people who gave up banking and kept goats, and I gave up banking and kept goats. A goat is an intelligent animal which hates you. I read eleven books, and the goats had not read any of them. In fourteen months I lost six kilos, most of my savings and one tooth. I sold them to my neighbour, who had been watching me over the fence with great restraint and had never once said a word, though he admitted later that there had been a bet. I am back in the city, and people are sorry for me. They need not be. I sleep well, and I know what cheese ought to cost."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "was prompted to move by an unwelcome message?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Dana: 'What decided it in the end was ... a letter from our landlord.'",
+        "cs": "Danu rozhoupal dopis od pronajímatele."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "has stopped worrying about being accepted?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Henrik: 'After that I gave up trying, and since I gave up it has been much easier.'",
+        "cs": "Henrik se přestal snažit zapadnout a ulevilo se mu."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "started a business because of loneliness?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Priscilla opened the stall 'purely in order to hear a voice'.",
+        "cs": "Priscilla otevřela stánek, jen aby slyšela lidský hlas."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "realised that theoretical knowledge was of little use?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Matteo 'read eleven books, and the goats had not read any of them'.",
+        "cs": "Matteo četl příručky, ale v praxi mu nepomohly."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "found one season particularly hard at first?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Dana cried 'in the first November' because of the dark.",
+        "cs": "Dana těžce nesla tmu v listopadu."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "keeps giving the same excuse for not leaving?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Priscilla has been saying that she will go back 'when things are quieter' for eleven years.",
+        "cs": "Priscilla už 11 let tvrdí, že se vrátí, až bude klid."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "enjoys an interruption to work?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Henrik's connection fails in the rain, and he has 'come to look forward to rain'.",
+        "cs": "Henrikovi při dešti vypadne internet a on se na déšť těší."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "was being quietly observed by someone who expected failure?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Matteo's neighbour watched 'over the fence', and 'there had been a bet'.",
+        "cs": "Soused mlčky přihlížel a vesnice se sázela."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "dislikes the lack of privacy?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Dana misses 'anonymity': the village knew about the pregnancy test the same day.",
+        "cs": "Daně chybí anonymita."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "does not regret an experiment that went wrong?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Matteo: 'People are sorry for me. They need not be.'",
+        "cs": "Matteo nelituje: 'They need not be'."
+      }
+    }
+  ]
+}

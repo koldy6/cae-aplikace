@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-020",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Zoos today",
+  "topic": "animals and education",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "I stopped going to zoos on the day my son asked why the bear was walking in circles. I have since read a good deal about it, and I know that the best of them breed rare species, and that a handful of animals which had vanished from the wild have been put back. I am glad of it. But this could be done on quiet farms, without an ice cream stall. The usual defence is that children learn something. Mine learned that a tiger is a sort of striped rug at the back of a shed. A well-made film, in which the animal is doing what it was born to do, would have taught him a hundred times more."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Visitors spend, on average, under two minutes at each enclosure, and most of that time is taken up with photographs. I have measured it. When they are questioned at the exit, they know hardly more than they did at the gate. As a biologist I find this disappointing, and as an employee of a zoo I am expected to keep it to myself. The real work goes on behind the scenes. Without us there would be no wild horses in Mongolia. It is paid for by the people with the cameras, and I see no other way of paying for it, so I have learned to be polite to them. Our animals, I should add, live twice as long as their cousins in the wild, and I do not find that they suffer."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "When I was eight an elephant breathed on my hand. I am fifty now, I have worked in conservation all my life, and I can trace it back to that breath. No film has ever smelled of anything. People protect what they have met. I hear the objections, and I share some of them: there are still animals, the great apes and the bears above all, that no zoo can make happy, and we should have the courage to stop keeping them. As for breeding programmes, they look splendid in the annual report, but very few of the animals ever leave the building. The forest is what needs saving, and it is saved by grown-ups who were once breathed on."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "Zoos have become very good at talking about conservation. If you look at what they spend, you find that about a twentieth of the budget goes on it and rather more on the car park. The species that are bred are the ones that sell tickets; nobody queues for a rare snail. I do not say that the animals are badly treated. Standards have risen enormously, and the keepers I have met are devoted. What I question is whether there is any need for the thing at all. Take a class to the nearest pond with a net and a bucket. They will be wet, they will be happy, and they will know more about nature than the zoo could teach them in a year."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer, unlike the others, believes that seeing live animals in a zoo has a strong effect on children?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C's career began with an elephant's breath. A, B and D all doubt that visitors learn much.",
+        "cs": "C k ochraně přírody přivedl slon v zoo. A, B i D o poučení pochybují."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares D's doubts about the breeding work done by zoos?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D says that zoos breed what sells tickets. C says that 'very few of the animals ever leave the building'. A and B value it.",
+        "cs": "C i D přínos chovných programů zpochybňují. A a B ho uznávají."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares D's view of how well the animals are looked after?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D does not say 'that the animals are badly treated'. B does not find 'that they suffer'. A and C mention unhappy bears.",
+        "cs": "B i D: zvířata netrpí. A a C zmiňují nešťastné medvědy."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer has a different opinion from B about whether conservation work depends on having paying visitors?",
+      "answer": "A",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B sees 'no other way of paying for it'. A thinks that it 'could be done on quiet farms, without an ice cream stall'.",
+        "cs": "B: bez návštěvníků to nejde. A: šlo by to na klidných farmách."
+      }
+    }
+  ]
+}

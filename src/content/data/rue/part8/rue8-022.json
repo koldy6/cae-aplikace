@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-022",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four scientists on their failures",
+  "topic": "science",
+  "difficulty": 3,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Ingrid Aas, geologist",
+      "text": "I spent six years proving that a certain valley had been made by a river. It had been made by ice. I learned this from a student, in public, at the end of a lecture, and I can still see his pullover. I had had the evidence all along, in a box labelled \"contamination\". That is what I tell my own students: go and look in the box in which you have put whatever does not fit. I published a paper with the title \"I was wrong about the valley\", and it has been quoted more often than everything else that I have written. The student got a post in Canada. I wrote the reference, and it was a pleasure, more or less."
+    },
+    {
+      "id": "B",
+      "heading": "Kofi Mensah, chemist",
+      "text": "We were trying to make a glue, and it would not stick. It would not stick to glass, wood, metal or skin. In the third year the money was cut off. My colleague went into teaching, and I was clearing out the laboratory when I noticed that the cloth with which we had wiped up the stuff for three years was perfectly clean. You will have it on your raincoat. People like to call that luck. I have had a good deal of time to think about it, and I believe that the luck was in having to tidy up. If the grant had been renewed, we would still be trying to make it stick. I sent my colleague half of the money. He sent it back."
+    },
+    {
+      "id": "C",
+      "heading": "Thea Lindgren, psychologist",
+      "text": "My best-known experiment, the one in all the textbooks, cannot be repeated. Three teams have tried. I had tested forty students at one university on one rainy afternoon, and I had been thirty years old and in a hurry. When the first team wrote to me, I was offended, and I replied that they must have done it badly. I am not proud of that letter. Since then I have worked with them, and we have found out what went wrong, and it is far more interesting than what I had claimed. The textbooks still print the old version. I write to the publishers every January. They answer that readers are very fond of it."
+    },
+    {
+      "id": "D",
+      "heading": "Yusuf Demir, astronomer",
+      "text": "Our instrument was eleven years in the making, and it worked for forty seconds. I was in the control room, and I remember the silence, and then somebody opening a packet of biscuits, because one has to do something. There was an inquiry. A single screw had been measured in inches and not in millimetres. Nobody was blamed by name, though everyone knew, and he knew that we knew, and he came to work the next morning, which I consider the bravest thing that I have seen in science. In those forty seconds we received one picture. It is rather blurred. I have been studying it for nine years, and I have not finished."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "reacted badly to criticism at first?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Thea 'was offended' and wrote a letter that she is not proud of.",
+        "cs": "Thea se urazila a napsala dopis, na který není hrdá."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "had overlooked evidence that they themselves had set aside?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Ingrid had it 'in a box labelled \"contamination\"'.",
+        "cs": "Ingrid měla důkazy v krabici označené 'contamination'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "made a discovery only because a project was stopped?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Kofi noticed the clean cloth while clearing out the laboratory.",
+        "cs": "Kofi si čistého hadru všiml až při vyklízení."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "admires the way in which a colleague behaved?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Coming to work the next morning was 'the bravest thing that I have seen in science'.",
+        "cs": "Yusuf obdivuje kolegu, který druhý den přišel do práce."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "became better known for admitting a mistake than for other work?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Her paper 'I was wrong' has been quoted more than everything else.",
+        "cs": "Článek o vlastním omylu je nejcitovanější."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "is unable to get false information corrected?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The textbooks still print the old version.'",
+        "cs": "Učebnice pořád tisknou starou verzi."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "is still working with a very limited result?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Yusuf has been studying one blurred picture for nine years.",
+        "cs": "Yusuf devět let zkoumá jediný rozmazaný snímek."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "offered to share a reward?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Kofi sent his colleague 'half of the money'.",
+        "cs": "Kofi poslal kolegovi polovinu peněz."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "blames haste and too small a sample?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "She tested 'forty students ... on one rainy afternoon' and was 'in a hurry'.",
+        "cs": "Thea testovala jen 40 studentů a spěchala."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "was corrected in front of other people?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Ingrid learned it 'from a student, in public'.",
+        "cs": "Ingrid opravil student veřejně na přednášce."
+      }
+    }
+  ]
+}

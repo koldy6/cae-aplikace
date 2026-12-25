@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-027",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who left a job without having another",
+  "topic": "work and decisions",
+  "difficulty": 3,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd been offered promotion. That was what did it. I looked at the man whose place I was going to take, and he was fifty-two, and he was eating a sandwich over his keyboard with his coat on."
+        },
+        {
+          "speaker": "B",
+          "text": "I lived on my savings for eight months. I'd advise people to have ten. By the seventh I was turning the sofa upside down for coins. I teach carpentry now, and I eat at a table."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "They asked me to sign something that wasn't true. It was a small thing, a date. Everyone signs it, they said. I went and got my coat."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd got a mortgage and two children. My mother didn't speak to me for weeks. But my daughter was in the kitchen when I came home, and I told her exactly why. She's a judge now. I don't say that there's a connection. She does."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I just couldn't get off the train. It got to my station, and the doors opened, and my legs didn't move. I went on to the end of the line, and it was the seaside."
+        },
+        {
+          "speaker": "B",
+          "text": "I was ill, of course, I know that now. I was off for a year. If I'd one piece of advice, it would be to notice it before your legs do. I'd had headaches every Sunday for three years, and I'd taken tablets for them."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "We'd had a new manager, and she'd put up a screen, with our names on it, green or red. I'd been there for twenty-six years. I was red because I'd spent an hour with a customer whose husband had died."
+        },
+        {
+          "speaker": "A",
+          "text": "Four of us went on the same day. We opened up across the road. No screen. I'd be lying if I said that I didn't look out of the window now and then, to see how many people are going in over there."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "There was no reason, that's what nobody would believe. I liked it. I liked them. I was thirty-nine, and I could see the whole thing, like a road in Holland, right up to the clock that they'd give me."
+        },
+        {
+          "speaker": "B",
+          "text": "I walked to Istanbul. It took me seven months. And I came back, and I asked them whether I could have my old job again. They'd kept my mug. I'm looking forward to the clock now, as a matter of fact."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What made each speaker leave?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "a new system of control",
+      "B": "a quarrel with a colleague",
+      "C": "a life that was too predictable",
+      "D": "an illness",
+      "E": "a move to another city",
+      "F": "the sight of a possible future",
+      "G": "a matter of principle",
+      "H": "a salary that was too low"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say, looking back?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They still take an interest in the competition.",
+      "B": "One needs more money than one thinks.",
+      "C": "They wish that they had stayed.",
+      "D": "They should have recognised the signs earlier.",
+      "E": "They would never work for others again.",
+      "F": "They were lucky to meet the right person.",
+      "G": "They were happy to return.",
+      "H": "The decision may have influenced a child."
+    }
+  },
+  "answers1": [
+    "F",
+    "G",
+    "D",
+    "A",
+    "C"
+  ],
+  "answers2": [
+    "B",
+    "H",
+    "D",
+    "A",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "He saw the man whose job he would get, eating over his keyboard.",
+      "cs": "Viděl, jak by za pár let dopadl."
+    },
+    {
+      "en": "'They asked me to sign something that wasn't true.'",
+      "cs": "Nechtěla podepsat nepravdu."
+    },
+    {
+      "en": "'I was ill, of course, I know that now.'",
+      "cs": "Byl nemocný z přepracování."
+    },
+    {
+      "en": "The manager had put up a screen with names in green or red.",
+      "cs": "Vadila jí tabule hodnotící zaměstnance."
+    },
+    {
+      "en": "'I could see the whole thing, like a road in Holland.'",
+      "cs": "Viděl celý život dopředu."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "He lived for eight months on his savings: 'I'd advise people to have ten.'",
+      "cs": "Doporučuje mít větší úspory."
+    },
+    {
+      "en": "Her daughter, who was told the reason, is a judge now.",
+      "cs": "Rozhodnutí možná ovlivnilo dceru."
+    },
+    {
+      "en": "'Notice it before your legs do.' He had had headaches for three years.",
+      "cs": "Varovné příznaky přehlížel."
+    },
+    {
+      "en": "She looks out 'to see how many people are going in over there'.",
+      "cs": "Sleduje, kolik lidí chodí ke konkurenci."
+    },
+    {
+      "en": "He got his old job back and is 'looking forward to the clock now'.",
+      "cs": "Rád se vrátil do staré práce."
+    }
+  ]
+}

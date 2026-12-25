@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-020",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The girl who wrote to the bridge",
+  "topic": "letters and loneliness",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It began with a complaint. In 2009 the city engineers of Melbourne gave every one of their seventy thousand trees a number and an email address. The idea was that citizens should be able to report a broken branch without having to describe where it was.\n\n[[1]]\n\nOur own city read about this and decided to try it with something else, since we have few trees and a great many bridges. There are forty-four of them. Each was given a small plate with an address, and a young man in the roads department by the name of Ilya was asked to deal with the post.\n\n[[2]]\n\nThere was no form for this. Ilya thought it over during his lunch, and then he wrote back. He said that it did get tired, particularly on Mondays, but that it helped to be held at both ends. He signed it \"17\".\n\n[[3]]\n\nOf all that, he says, it was the stairs that kept him awake. He was a roads engineer, twenty-six years old, and he was pretending to be made of iron. He did not know if he ought to go on with it. He went to see a friend who worked with children, and put the whole correspondence on her desk.\n\n[[4]]\n\nSo 17 wrote that it had been thinking. It had stood there for ninety years, it said, and had seen many people cross who were carrying something heavy, and it had noticed that those who got on best were the ones who let somebody take the other handle. Was there anyone at her school with strong arms?\n\n[[5]]\n\nAfter that the letters became shorter and less frequent, as they do when things are going well. The last of them came in June. It said that she would be crossing by a different way from now on, because she and her friends took the tram, but that she would wave.\n\n[[6]]\n\nThe others he still answers himself, in the evening. He was at the station not long ago, waiting for a train, when a tram went by over the road. A young woman was standing at the window. She was looking at the bridge, and she had her hand up.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "There was no reply for eleven days. Ilya went down to the station twice and looked at the bridge, as if it might know something. Then a message arrived which was only two lines long. There was a teacher, it said. She had taken the other handle."
+    },
+    {
+      "id": "B",
+      "text": "He expected rust and loose stones, and he got them. On the third day, however, there was a message for Bridge 17, a plain iron footbridge behind the railway station. It was from a girl of twelve. She did not want anything to be repaired. She wanted to know whether it ever got tired of standing up."
+    },
+    {
+      "id": "C",
+      "text": "I heard this story from Ilya himself, who has given me permission to tell it with the number changed. He is head of the department now. There are nine hundred messages a month, and he has two people to help him with the rust and the loose stones."
+    },
+    {
+      "id": "D",
+      "text": "It was perhaps not what he was paid for, and he did not mention it to anybody. The answer came within the hour. They wrote to each other, the girl and the bridge, for the whole of that autumn. She told it about a new school, about her parents, and about a boy who called her a name on the stairs."
+    },
+    {
+      "id": "E",
+      "text": "Iron bridges of this kind have to be repainted about once every twenty years. The work is done by hand, for the most part at night, and the old paint, which contains lead, must be collected and taken away in sealed containers."
+    },
+    {
+      "id": "F",
+      "text": "The branches were reported. But within a few weeks the clerk who looked after the system noticed something odd. \"Dear 1037148,\" one message began, \"I walk past you every day on my way to lectures, and I have never told you how beautiful you are.\""
+    },
+    {
+      "id": "G",
+      "text": "She read it from beginning to end. A bridge, she told him, was a very good thing to talk to, since it did not interrupt and could not be shocked. But a bridge knew its limits. It could carry a person across to the other side. What it could not do was to walk along with her."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The branches were reported' picks up 'to report a broken branch'. 'Read about this' refers to the letter to the tree.",
+        "cs": "'The branches' navazuje na 'a broken branch'. 'This' = dopis stromu."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He' is Ilya, and the message is for Bridge 17. 'There was no form for this' refers to the girl's question.",
+        "cs": "'He' = Ilja. 'No form for this' = dívčina otázka."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The answer' is the girl's reply. 'Of all that ... the stairs' refers to the boy 'on the stairs'.",
+        "cs": "'It' = Iljova odpověď. 'The stairs' za mezerou = kluk na schodech."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She read it' refers to the friend and the correspondence. 'So 17 wrote' is the result of her advice.",
+        "cs": "'She' = kamarádka, 'it' = dopisy. 'So' = na základě její rady."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'There was no reply' follows the question about 'strong arms'. 'The other handle' repeats the image.",
+        "cs": "'No reply' na otázku o silných pažích. 'The other handle' opakuje obraz."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "C",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'The rust and the loose stones' contrast with 'the others', the personal letters. The number of the bridge has been changed. Paragraph E, about painting, does not fit.",
+        "cs": "'The others' za mezerou = osobní dopisy, na rozdíl od rzi a kamenů. Odstavec E o nátěrech je navíc."
+      }
+    }
+  ]
+}

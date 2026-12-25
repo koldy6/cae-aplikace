@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-030",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who teaches people to be bored",
+  "topic": "psychology and education",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Dr Frances Lowe, a psychologist who runs a course with an unusual title."
+    },
+    {
+      "speaker": "B",
+      "text": "Dr Lowe, your course is called \"Doing Nothing for Beginners\". And there's a waiting list."
+    },
+    {
+      "speaker": "A",
+      "text": "Eleven months. So the first lesson has been learned by the time that they arrive."
+    },
+    {
+      "speaker": "B",
+      "text": "Where did the idea come from?"
+    },
+    {
+      "speaker": "A",
+      "text": "From a broken lift. I was stuck in it for two hours with a colleague whom I couldn't stand. We hadn't got any signal. For the first half-hour we pressed buttons, then we talked about the company that makes lifts. And after an hour he told me about his brother."
+    },
+    {
+      "speaker": "A",
+      "text": "We've written four papers together since then. I'm not recommending lifts. But I started to wonder where those second hours had gone."
+    },
+    {
+      "speaker": "B",
+      "text": "What actually happens on the course?"
+    },
+    {
+      "speaker": "A",
+      "text": "You come into a room with twelve chairs. I take your phone and your watch. I tell you that I'll be back, and I don't tell you when. That's all. Some people are furious. A man once wrote out an invoice, for his time. He slid it under the door."
+    },
+    {
+      "speaker": "B",
+      "text": "And then?"
+    },
+    {
+      "speaker": "A",
+      "text": "Around the fortieth minute there's a change, you can nearly hear it. Up to then they've been waiting. They look at the door. And then they stop waiting for me, and they're simply there. Someone looks at his hands."
+    },
+    {
+      "speaker": "A",
+      "text": "I had a lawyer who noticed that she'd got a scar, and she couldn't remember how she'd got it, and she cried. She wasn't sad, she said. She'd just been away for a long time."
+    },
+    {
+      "speaker": "B",
+      "text": "Isn't it a luxury? There are people with three jobs who'd love to have an afternoon with nothing to do."
+    },
+    {
+      "speaker": "A",
+      "text": "You're quite right, and I've got no clever answer to that. Being bored because you've chosen it isn't the same thing as being bored because you've got no choice. I worked in a prison for six years, so I know what the other sort looks like. That's why half of the places are free."
+    },
+    {
+      "speaker": "A",
+      "text": "And I don't promise that it'll make you more creative or more successful. There are courses that do. I think that they've missed the point. If you do nothing in order to get something, you're working."
+    },
+    {
+      "speaker": "B",
+      "text": "What do you tell people when they go home?"
+    },
+    {
+      "speaker": "A",
+      "text": "To leave a gap. If you've got ten minutes before the train, don't fill them. I'm no saint. I was at the station yesterday, and I caught myself reading the back of a cough sweet packet. In Dutch."
+    },
+    {
+      "speaker": "B",
+      "text": "And do you speak Dutch?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not a word."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What did Frances learn from being stuck in a lift?",
+      "options": {
+        "A": "that lifts should be better maintained",
+        "B": "that something valuable can happen after boredom sets in",
+        "C": "that people talk about their work too much",
+        "D": "that she was afraid of small spaces"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "After an hour the colleague she disliked told her about his brother, and they have worked together since.",
+        "cs": "Po hodině nudy přišel skutečný rozhovor."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How do some participants react at first?",
+      "options": {
+        "A": "They laugh.",
+        "B": "They fall asleep.",
+        "C": "They start talking to each other.",
+        "D": "They are angry."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'Some people are furious.' One man wrote an invoice for his time.",
+        "cs": "Někteří zuří, jeden vystavil fakturu za svůj čas."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What happens after about forty minutes?",
+      "options": {
+        "A": "People stop expecting something to happen.",
+        "B": "People begin to leave.",
+        "C": "People ask for their phones.",
+        "D": "Frances comes back."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'They stop waiting for me, and they're simply there.'",
+        "cs": "Přestanou čekat a prostě tam jsou."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why does she mention the prison?",
+      "options": {
+        "A": "to compare the course with a punishment",
+        "B": "to explain where she got the idea",
+        "C": "to show that she knows about boredom which is not chosen",
+        "D": "to criticise the government"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "She worked there and knows 'what the other sort looks like'.",
+        "cs": "Zná i nudu, kterou si člověk nevybral."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does she think of courses that promise success?",
+      "options": {
+        "A": "They are too expensive.",
+        "B": "They misunderstand what doing nothing means.",
+        "C": "They are better organised than hers.",
+        "D": "They should be longer."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I think that they've missed the point. If you do nothing in order to get something, you're working.'",
+        "cs": "Kdo nedělá nic kvůli výsledku, vlastně pracuje."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the story about the packet show?",
+      "options": {
+        "A": "She is learning a language.",
+        "B": "She often travels by train.",
+        "C": "She finds her own advice hard to follow.",
+        "D": "She was suffering from a cold."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'I'm no saint.' She filled the gap by reading something that she could not understand.",
+        "cs": "Sama svou radu nedokázala dodržet."
+      }
+    }
+  ]
+}

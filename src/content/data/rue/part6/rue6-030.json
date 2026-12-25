@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-030",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Who should pay for the arts?",
+  "topic": "culture and politics",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "In our city the opera receives as much public money as all of the sports clubs together, and I sing in it, so I had better declare my interest. Without that money a seat would cost four hundred euros, and only bankers would hear Mozart. As it is, a student can come for eight. I am often told that we should find sponsors. We have one, a bank, and it is generous, and every season its director asks us, very nicely, whether it has to be anything so gloomy. The state has never once asked me that. A civil servant who does not care for music is the best friend that music has."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "The people who fill the opera in my town arrive in good cars. I have stood outside and counted. Their evening is paid for by a cleaning woman who has never set foot in the place, and nobody has ever been able to explain to me why this is called culture and not theft. The student with his cheap ticket is always mentioned; I counted eleven of him. Let those who love it pay for it, or persuade a rich man to. I am not afraid of his influence. The Medici had strong opinions, and I am told that the results are worth seeing. The money that was saved could go to school choirs, and there I would not object to a penny."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I have directed a small theatre on public money and a large one on private money, and in both of them I had to go to lunch. The rich man wanted his wife's favourite play. The ministry wanted a \"regional dimension\" and eleven copies of everything. The notion that the state asks for nothing in return can only be held by somebody who has never filled in the form. If I had to choose, I would take a little from each, so that none of them could afford to be offended. What I will not have is the argument that the arts should earn their own living. Nobody asks it of the fire brigade."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "Our festival has not had a penny from the state, and I am proud of it. Four thousand people each give us twenty euros a year. They are not rich, and they do not ask for lunch. When we put on something that they hate, they write to us, and then they pay again. I do not say that this would keep an opera going, with its chorus and its horses. I have no quarrel with the state paying for that; some things are simply too large for a hat to be passed round. But I notice that those who live on grants play to the committee, and that those who live on sponsors play to the sponsor. We play to the people who are sitting there."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer, unlike the others, is against the state paying for opera?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B calls it 'theft'. A defends it, C wants 'a little from each', and D has 'no quarrel' with it.",
+        "cs": "Jen B státní peníze pro operu odmítá."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer says, contrary to A, that he or she has personally had to satisfy the demands of the state?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A says that the state never asks. C says that this 'can only be held by somebody who has never filled in the form'.",
+        "cs": "A: stát do toho nemluví. C: stát má taky své požadavky. D to tvrdí jen obecně, ne z vlastní zkušenosti."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with A about how many people on low incomes benefit from cheap tickets?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A says that 'a student can come for eight'. B counted only 'eleven of him'.",
+        "cs": "A vyzdvihuje levné lístky pro studenty, B jich napočítal(a) jen jedenáct."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares C's view that both public and private money influence what is performed?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C had to 'go to lunch' in both cases. D says that some 'play to the committee' and others 'to the sponsor'.",
+        "cs": "C i D: umělce ovlivňuje stát i sponzor."
+      }
+    }
+  ]
+}

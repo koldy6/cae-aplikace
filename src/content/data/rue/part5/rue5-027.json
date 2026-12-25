@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-027",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Listening to the night train driver",
+  "topic": "transport",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"You never see the passengers,\" says Joachim Berg, \"but you know when they have fallen asleep.\" We are doing a hundred and forty kilometres an hour through a darkness so complete that the windscreen might be painted black. Behind us are fourteen carriages and four hundred people on their way from Hamburg to Zurich, and I have been given permission to sit beside him on condition that I touch nothing and do not ask him anything in stations.\n\nHow does he know? It is a matter of the brakes, he explains. A driver can stop a train in many ways, all of them correct. By day he drives to the timetable. After midnight he drives to the beds. He begins to slow down a full kilometre earlier than the manual requires, so gently that a glass of water beside a pillow will not notice. No one has ever thanked him for it. How could they? The better he does it, the less there is to thank him for. He mentions this without complaint, as he might mention the height of a bridge.\n\nHe came to nights by accident, when he was new and had no choice, and he had fully intended to give them up when his daughter was born. What happened was that he found he was at home when she came back from school. For twelve years he cooked lunch. His colleagues on the day shift, he says, were better paid in sleep, but they know their own children mainly from the side, in cars. He is careful to add that it has cost him something. He has not been properly awake at a party since 1996, and his wife, who is a teacher, used to say that they had a very happy marriage on Sundays.\n\nAt ten past two a red light brings us to a stand in the middle of nowhere. A goods train has to pass. He switches off the lamp above the controls, and slowly, as my eyes get used to it, a landscape comes up out of the black like a photograph in a bath: a field, a row of trees, two deer looking at us with their heads raised. \"They know the timetable,\" Joachim whispers. There is nobody within a kilometre, and all four hundred passengers are asleep behind thick glass, but he whispers, and so do I. It lasts for six minutes. I would not have exchanged them for the whole of Zurich.\n\nTen years ago the railway announced that night trains had no future. They were slow, they were old, they lost money, and people would fly. Joachim was given a course in customer relations and a jacket. He shows me the place in the timetable where his train was crossed out. Then, for reasons that nobody had put in the forecast, passengers started to ask for it back, students first, and then everyone, and the same managers who had held the farewell party held another party, with the same band. He attended both. He tells me that the sandwiches were better at the first.\n\nWe come into Zurich at six minutes past eight, a minute early. He could have been there at eight, he says, but it would have meant hurrying them through the bend at Baden, and there is always somebody shaving. We climb down. The passengers go past us along the platform with crumpled faces, and one of them, a man in a good coat, stops when he sees the uniform. I think for a moment that it is about to happen, after thirty-one years. \"Excuse me,\" says the man. \"Do you know if there's anywhere here to get a decent coffee?\" Joachim gives him directions, in detail, and recommends the cake.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How does Joachim change his driving at night?",
+      "options": {
+        "A": "He drives more slowly than by day.",
+        "B": "He brakes earlier and more softly.",
+        "C": "He avoids stopping in stations.",
+        "D": "He follows the manual more strictly."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "He 'begins to slow down a full kilometre earlier than the manual requires, so gently...'.",
+        "cs": "Brzdí o kilometr dřív a velmi jemně kvůli spícím."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why does nobody thank him?",
+      "options": {
+        "A": "His skill goes unnoticed because it works.",
+        "B": "Passengers are not allowed to speak to him.",
+        "C": "He has asked them not to.",
+        "D": "They blame him for delays."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "'The better he does it, the less there is to thank him for.'",
+        "cs": "Čím lépe to dělá, tím méně si toho kdo všimne."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does he mean by saying that his colleagues know their children 'mainly from the side, in cars'?",
+      "options": {
+        "A": "They drive too much.",
+        "B": "Their children are often ill.",
+        "C": "They spend little real time with them.",
+        "D": "They live far from the school."
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "They only see their children while driving them somewhere, whereas he cooked lunch every day.",
+        "cs": "Vidí děti hlavně z profilu za jízdy, tedy s nimi skoro nejsou."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why does the writer describe the stop in detail?",
+      "options": {
+        "A": "to explain a delay",
+        "B": "to show how dangerous deer can be",
+        "C": "to criticise the organisation of the railway",
+        "D": "to share the magic of the moment"
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "They whisper, and the writer 'would not have exchanged them for the whole of Zurich'.",
+        "cs": "Chce čtenáři předat kouzlo těch šesti minut."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What attitude to the managers is suggested in the fifth paragraph?",
+      "options": {
+        "A": "Joachim is grateful to them.",
+        "B": "He finds their changes of mind quietly amusing.",
+        "C": "He is still angry about the jacket.",
+        "D": "He believes that they were right the first time."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "He attended both parties and only comments that 'the sandwiches were better at the first'.",
+        "cs": "Suchý komentář o chlebíčcích prozrazuje pobavený odstup."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the writer expect to happen when the man stops?",
+      "options": {
+        "A": "that he will complain",
+        "B": "that he will ask about the uniform",
+        "C": "that he will thank the driver",
+        "D": "that he will recognise the writer"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'It is about to happen, after thirty-one years' refers to being thanked. The man asks for coffee instead.",
+        "cs": "'It' = poděkování, na které řidič čeká 31 let. Muž se ale ptá na kávu."
+      }
+    }
+  ]
+}

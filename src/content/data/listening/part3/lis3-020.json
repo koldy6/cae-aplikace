@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-020",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who maps the deep sea",
+  "topic": "science and discovery",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Professor Ngozi Eze, who makes maps of the ocean floor."
+    },
+    {
+      "speaker": "B",
+      "text": "Professor Eze, we've got better maps of Mars than of our own seabed. Is that really true?"
+    },
+    {
+      "speaker": "A",
+      "text": "I say it at every party, and yes, it is. Light goes through space quite happily. It gives up after about two hundred metres of water. So we have to use sound, and we've got to be right above the place. When I started, about six per cent had been properly mapped. We're at a quarter now."
+    },
+    {
+      "speaker": "B",
+      "text": "What drew you to it? You grew up a long way from the sea."
+    },
+    {
+      "speaker": "A",
+      "text": "Eight hundred kilometres. I'd never seen it until I was nineteen. There was an atlas at school, and all of the land was covered with names, and the sea was simply blue. I asked my teacher what was in the blue."
+    },
+    {
+      "speaker": "A",
+      "text": "He said, \"Nothing.\" He was a good teacher, and I'm grateful to him for that answer. If he'd said something sensible, I'd have become a doctor."
+    },
+    {
+      "speaker": "B",
+      "text": "What do you find down there?"
+    },
+    {
+      "speaker": "A",
+      "text": "Mountains. We find a mountain higher than anything in the Alps, on a Tuesday, before lunch. The first time, I ran round the ship telling everyone. The captain asked if we were going to hit it. I said that it was three kilometres below us, and he went back to his soup."
+    },
+    {
+      "speaker": "B",
+      "text": "Who uses your maps?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's the part that keeps me awake. They help us to predict where a wave will go after an earthquake, and that saves lives. But there are metals down there, and there are companies that would like to have them. Every map that I make is a map for them as well."
+    },
+    {
+      "speaker": "A",
+      "text": "I used to say that a map's only a map. I don't say that any more. I go to the meetings where they make the rules, and they're the dullest meetings in the world, and I wouldn't miss one."
+    },
+    {
+      "speaker": "B",
+      "text": "Do you get to name things?"
+    },
+    {
+      "speaker": "A",
+      "text": "There's a committee. You mustn't use the names of living people, and it's got to be in good taste. My students once put in for \"Mount Coffee\", and it was turned down. I've only ever proposed one. It's called after my teacher. He'd died by then, so it was allowed."
+    },
+    {
+      "speaker": "B",
+      "text": "The one who said that there was nothing?"
+    },
+    {
+      "speaker": "A",
+      "text": "It's four thousand metres high. I wrote to his daughter. She said that he'd have been furious to be proved wrong, and that he'd have told absolutely everybody."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why is it difficult to map the ocean floor?",
+      "options": {
+        "A": "The equipment is often lost.",
+        "B": "Light does not reach it.",
+        "C": "There is too much noise in the sea.",
+        "D": "Ships are not allowed to stop."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "Light 'gives up after about two hundred metres of water', so they must use sound from directly above.",
+        "cs": "Světlo vodou nepronikne, je nutné použít zvuk."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How does Ngozi feel about her teacher's answer?",
+      "options": {
+        "A": "She has forgotten the details.",
+        "B": "She is still annoyed by it.",
+        "C": "She thinks that it was a joke.",
+        "D": "She is thankful for it."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'm grateful to him for that answer', because it made her curious.",
+        "cs": "Je vděčná: právě ta odpověď v ní vzbudila zvědavost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does she mention the captain's soup?",
+      "options": {
+        "A": "to show that he did not share her excitement",
+        "B": "to describe a dangerous moment",
+        "C": "to explain the daily routine",
+        "D": "to complain about the food"
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "She was thrilled; he only wanted to know if they would hit the mountain.",
+        "cs": "Kapitána její objev nechal klidným."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What worries her about her work?",
+      "options": {
+        "A": "The maps contain mistakes.",
+        "B": "The maps are too expensive.",
+        "C": "The maps may be used to exploit the sea.",
+        "D": "The maps are not used enough."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'There are metals down there, and there are companies that would like to have them.'",
+        "cs": "Mapy mohou posloužit firmám k těžbě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does she say about the meetings?",
+      "options": {
+        "A": "They should be open to the public.",
+        "B": "They are boring but important.",
+        "C": "They take place too rarely.",
+        "D": "They are controlled by companies."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "They are 'the dullest meetings in the world, and I wouldn't miss one'.",
+        "cs": "Jsou nudné, ale nevynechala by žádnou."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Whom is the underwater mountain named after?",
+      "options": {
+        "A": "the captain of the ship",
+        "B": "her daughter",
+        "C": "a person who had doubted that it existed",
+        "D": "one of her students"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "It is named after the teacher who had said that there was 'nothing' in the blue.",
+        "cs": "Hora nese jméno učitele, který tvrdil, že tam nic není."
+      }
+    }
+  ]
+}

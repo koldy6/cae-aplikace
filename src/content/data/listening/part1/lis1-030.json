@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-030",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a walking group, a lost voice, a retirement plan",
+  "topic": "health and life changes",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman talking to the leader of a walking group. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm worried that I'll hold everybody up."
+        },
+        {
+          "speaker": "B",
+          "text": "Somebody has to. If nobody holds us up, we go past everything. Last week we'd have missed an otter if it hadn't been for Ron's hip."
+        },
+        {
+          "speaker": "A",
+          "text": "The website says \"moderate\"."
+        },
+        {
+          "speaker": "B",
+          "text": "The website was written by my son. It means that there's a pub. Look, we've got one rule, and it's that the slowest person goes in front."
+        },
+        {
+          "speaker": "A",
+          "text": "In front? Not at the back?"
+        },
+        {
+          "speaker": "B",
+          "text": "Never at the back. If you're at the back, you're always catching up, and the moment you do, everyone sets off again because they've had their rest. In front, it's your walk. The young ones hated it. Then they found out that they'd got enough breath to talk."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the leader think about slow walkers?",
+          "options": {
+            "A": "They should join another group.",
+            "B": "They are an advantage.",
+            "C": "They need special training."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'If nobody holds us up, we go past everything.'",
+            "cs": "Díky pomalým si skupina víc všímá okolí."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What is the rule of the group?",
+          "options": {
+            "A": "Nobody stops before the pub.",
+            "B": "Everybody walks in silence.",
+            "C": "Slow people lead the way."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'The slowest person goes in front.'",
+            "cs": "Nejpomalejší jde první."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a teacher talking about losing her voice. A presenter speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "You couldn't speak for six weeks. How did you manage with thirty ten-year-olds?"
+        },
+        {
+          "speaker": "A",
+          "text": "I was dreading it. I had a whistle and a blackboard. On the first day they were wild for about ten minutes, and then something funny happened. They started to whisper. I hadn't asked them to. If I can't shout, there's nobody to shout over."
+        },
+        {
+          "speaker": "B",
+          "text": "So it was a success?"
+        },
+        {
+          "speaker": "A",
+          "text": "They learned as much as they usually do. That was a bit of a blow, to be honest. I'd thought that all my talking was doing something."
+        },
+        {
+          "speaker": "B",
+          "text": "And now you've got it back?"
+        },
+        {
+          "speaker": "A",
+          "text": "I have, and I've cut down. I used to explain a thing four times. Now I say it once, and then I sit on my hands. They explain it to each other. They're much ruder about it than I'd be, but it goes in."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What was the woman's reaction to the results of the class?",
+          "options": {
+            "A": "Her pride was slightly hurt.",
+            "B": "She was relieved that it was over.",
+            "C": "She blamed the children."
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'That was a bit of a blow, to be honest. I'd thought that all my talking was doing something.'",
+            "cs": "Trochu se jí to dotklo: učili se stejně i bez jejího mluvení."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What has she changed since then?",
+          "options": {
+            "A": "She uses a whistle.",
+            "B": "She talks less.",
+            "C": "She has smaller classes."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'I've cut down ... Now I say it once.'",
+            "cs": "Méně mluví a nechává vysvětlovat děti."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a couple talking about retirement. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I've been making a list. Once I've stopped work, we can sail to Greece."
+        },
+        {
+          "speaker": "A",
+          "text": "You get sick in the bath."
+        },
+        {
+          "speaker": "B",
+          "text": "Or learn the piano. Or keep pigs."
+        },
+        {
+          "speaker": "A",
+          "text": "Can I ask you something? What did you do last Sunday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Nothing. I sat in the garden."
+        },
+        {
+          "speaker": "A",
+          "text": "And were you happy?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it isn't on the list. I worry about that list. My father had one. He got to number two, and he was so tired that he went back to work."
+        },
+        {
+          "speaker": "B",
+          "text": "So you think that I should tear it up?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, no. Put it in a drawer, where you can find it. Just give yourself a year first. You might be somebody who sits in gardens. I've suspected it for a long time."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the woman think of the list?",
+          "options": {
+            "A": "It is too short.",
+            "B": "It includes things that are too expensive.",
+            "C": "It may prevent him from relaxing."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "Her father had a list and got so tired that he went back to work.",
+            "cs": "Bojí se, že se kvůli seznamu jen unaví."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the woman advise?",
+          "options": {
+            "A": "waiting before starting new projects",
+            "B": "continuing to work",
+            "C": "choosing just one hobby"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'Just give yourself a year first.'",
+            "cs": "Radí mu, aby si dal rok čas."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-016",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Working with animals",
+  "topic": "jobs",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Constance, horse dentist",
+      "text": "Yes, it exists, and yes, I use a very long file. I trained as a human dentist and gave it up after four years, because my patients were afraid of me. Horses are afraid too, but they do not pretend otherwise. You stand there and breathe until they decide about you. I drive fifty thousand kilometres a year, my shoulders are ruined, and I have been bitten less often than you would imagine, twice, both times by ponies. What I had not foreseen was the owners. They will watch me do something that would have them screaming in a chair and say, \"Isn't he brave?\" My own dentist tells me that I put mine off for too long."
+    },
+    {
+      "id": "B",
+      "heading": "Idris, assistant at a dolphin research station",
+      "text": "When people hear what I do, I see them imagining sunsets. For eleven months of the year I sit in a hut and look at photographs of fins. Each has its own pattern of cuts, and I match them, one against another, nine thousand of them. It is about as romantic as tax. In the twelfth month I go out on the boat, and I am sick. I would not do anything else. Last week I came upon a fin that I had first seen in 2009, on a calf, and beside it there was a new small one. I got up and walked round the hut. There was nobody to tell, so I told the kettle."
+    },
+    {
+      "id": "C",
+      "heading": "Paloma, trainer of guide dogs",
+      "text": "The work takes two years, and then you give the dog away. Everybody asks how I can bear it. I tell them that I cannot, and that it does not matter. The first one was called Bruno, and I sat in the car afterwards and howled. What keeps me going is a film that I have on my telephone, of a man running. He had not run since he was nineteen. The dogs are easy, to be honest; it is the people who have to be trained. They have spent years learning to trust nobody's eyes but their own, and I have a fortnight in which to change their minds. I fail about one time in ten."
+    },
+    {
+      "id": "D",
+      "heading": "Gus, beekeeper at an airport",
+      "text": "They wanted to know if the air was clean, and bees are cheaper than a laboratory. I have sixteen hives at the end of the runway. We test the honey twice a year, and it is purer than what my cousin makes in the mountains, much to his annoyance, since nobody sprays an airport. I was a baggage handler, and I only applied because it meant working outdoors. I was terrified of the things. I still count my fingers at the end of the day. The passengers are given a small jar at Christmas. The noise does not trouble the bees at all, I am always asked that. It is I who have gone slightly deaf."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "gave up a related profession?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Constance 'trained as a human dentist and gave it up after four years'.",
+        "cs": "Constance dřív ošetřovala zuby lidem."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "thinks that people have a false picture of the job?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Idris: 'I see them imagining sunsets.' In fact he looks at photographs in a hut.",
+        "cs": "Lidé si představují západy slunce, on kouká na fotky ploutví."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "finds one part of the work painful every time?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Paloma has to give the dogs away and says that she 'cannot' bear it.",
+        "cs": "Paloma se s každým psem těžce loučí."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "has never completely lost a fear?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Gus was 'terrified' and still counts his fingers 'at the end of the day'.",
+        "cs": "Gus se včel pořád trochu bojí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "finds human beings harder to deal with than the animals?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Paloma: 'The dogs are easy ... it is the people who have to be trained.'",
+        "cs": "Paloma: cvičit je třeba hlavně lidi."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "obtained a result that annoyed a relative?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Gus's honey is purer than his cousin's, 'much to his annoyance'.",
+        "cs": "Med z letiště je čistší než bratrancův, a toho to štve."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "had nobody to share a moment of joy with?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Idris: 'There was nobody to tell, so I told the kettle.'",
+        "cs": "Idris se o radost podělil jen s konvicí."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "values the honesty of the animals?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Constance: horses are afraid, 'but they do not pretend otherwise'.",
+        "cs": "Koně svůj strach nepředstírají ani neskrývají."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "is motivated by the memory of one particular person?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Paloma keeps a film 'of a man running'.",
+        "cs": "Palomu žene video muže, který zase běží."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "neglects something in private life that they do at work?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Constance's own dentist says that she put her teeth off 'for too long'.",
+        "cs": "Constance zanedbává vlastní zuby."
+      }
+    }
+  ]
+}

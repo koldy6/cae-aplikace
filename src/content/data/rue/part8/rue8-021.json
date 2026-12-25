@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-021",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Neighbours",
+  "topic": "relationships",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Agathe",
+      "text": "The man upstairs practised the trombone. I wrote him a letter, and he wrote back, on lovely paper, to suggest a timetable. It hung in both of our kitchens for eleven years. I did my shopping during scales. When he moved out I was given a bottle of wine and the new people, who are as silent as fish, and I found that I no longer knew what time it was. I bought a recording of trombone music. It is not the same thing at all, since it contains no mistakes. We have never met for coffee, he and I, nor would it have occurred to us. But he rang me last week to say that he had finally got the high one."
+    },
+    {
+      "id": "B",
+      "heading": "Bashir",
+      "text": "There was a hedge between us, and it had been growing since before either of us was born. He said that it was his and that it was too high. I said that it was mine and that it was not. We both had lawyers. After two years it turned out to belong to the council, who came and cut it down in one morning, and there we stood, looking at each other. He was shorter than I had thought. \"Well,\" he said, \"you've got a nice lawn.\" We share a mower these days. I have calculated what the lawyers cost us, and I keep the figure in my wallet, and I take it out whenever I feel that I am in the right."
+    },
+    {
+      "id": "C",
+      "heading": "Colette",
+      "text": "I am ninety-one, and I had a system with the girl opposite. If my curtains were open by nine, all was well. We had never discussed it; I only knew because one day I overslept and there she was, hammering on my door in her pyjamas. After that I would sometimes open them and wave. She moved to Lyon in the spring for her work. She was very much worried about it, and left my telephone number with the whole staircase, so that I now receive eleven calls a day and have no peace whatever. I have told them that if my curtains are open by nine they may take it that I am alive, and that I shall be out."
+    },
+    {
+      "id": "D",
+      "heading": "Dov",
+      "text": "I moved in on a Saturday, and by Sunday there had been four cakes. I come from a big city, and my first thought was that they wanted something. I went on thinking so for months. I kept a list of who had given me what, so that I could pay it back exactly and owe nothing to anybody. My neighbour Ruta saw the list on the fridge, and I have seldom been so ashamed. She laughed until she had to sit down. Then she took a pen, crossed everything out, and wrote \"one snow shovel, Tuesday\". It had not even snowed yet. It did, on the Tuesday, and I went out and cleared the entire street."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "missed something that had once been annoying?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "After the trombonist left, Agathe 'no longer knew what time it was' and bought a recording.",
+        "cs": "Agathe se po trombonu začalo stýskat."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "keeps a reminder of a costly mistake?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Bashir keeps the cost of the lawyers in his wallet.",
+        "cs": "Bashir nosí v peněžence částku za právníky."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "was suspicious of kindness?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Dov's 'first thought was that they wanted something'.",
+        "cs": "Dov si myslel, že za dorty něco chtějí."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "learned by accident that someone was watching over them?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Colette 'only knew because one day I overslept'.",
+        "cs": "Colette to zjistila, když jednou zaspala."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "came to an arrangement in writing?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Agathe and the trombonist exchanged letters and agreed on a timetable.",
+        "cs": "Dohodli se dopisy na rozvrhu."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "finds the attention of others too much?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "She now receives 'eleven calls a day and has no peace whatever'.",
+        "cs": "Colette má jedenáct telefonátů denně a žádný klid."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "had been arguing about something that did not belong to either side?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The hedge 'turned out to belong to the council'.",
+        "cs": "Živý plot patřil obci."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "was embarrassed when a private note was discovered?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Ruta saw the list on the fridge: 'I have seldom been so ashamed.'",
+        "cs": "Ruta našla seznam na lednici."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "is still in touch with a former neighbour about shared interests from the past?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The trombonist rang 'to say that he had finally got the high one'.",
+        "cs": "Trombonista volal, že už zahraje vysoký tón."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "now shares equipment with someone they used to dislike?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Bashir and his neighbour 'share a mower these days'.",
+        "cs": "Sdílejí sekačku."
+      }
+    }
+  ]
+}

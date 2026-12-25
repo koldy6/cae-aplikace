@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-024",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who walks other people's dogs",
+  "topic": "work and animals",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Lottie Barnes, who used to be a banker and now walks dogs."
+    },
+    {
+      "speaker": "B",
+      "text": "Lottie, you had an office on the thirty-first floor. What do you miss?"
+    },
+    {
+      "speaker": "A",
+      "text": "The lift. I'm quite serious. I walk twenty kilometres a day. I miss having somewhere to put my coffee, too. I don't miss the view. In nine years I don't think that I looked out once."
+    },
+    {
+      "speaker": "B",
+      "text": "How did it come about?"
+    },
+    {
+      "speaker": "A",
+      "text": "I had a dog, Biscuit, and I never saw him. I was paying a student to walk him. One day I was ill, and I looked out of the window, and there they were in the park, the two of them, having the most wonderful time. I was jealous. I'd never been jealous of anyone in the bank."
+    },
+    {
+      "speaker": "A",
+      "text": "I worked out what I was paying her, and what I'd need, and I handed in my notice on the Monday."
+    },
+    {
+      "speaker": "B",
+      "text": "Did people understand?"
+    },
+    {
+      "speaker": "A",
+      "text": "My colleagues gave me a lead as a leaving present, and they thought that it was hilarious. Three of them are clients now. My father didn't speak of it. He'd say to his friends, \"Lottie's in animal logistics.\""
+    },
+    {
+      "speaker": "B",
+      "text": "What's the hardest part?"
+    },
+    {
+      "speaker": "A",
+      "text": "You're expecting me to say the weather, or the obvious thing with the bags. It's the keys. I've got forty-one sets of keys to people's homes. I see everything. I know who's stopped sleeping in the same room."
+    },
+    {
+      "speaker": "A",
+      "text": "I know who's lost his job and hasn't told his wife, because he's sitting there at eleven in the morning. And I've got to say, \"Lovely day,\" and take the dog."
+    },
+    {
+      "speaker": "B",
+      "text": "Have you ever said anything?"
+    },
+    {
+      "speaker": "A",
+      "text": "Once. An old man, Mr Pym. The dog was fat, and he was getting thinner. I said that I was a bit worried about the dog's diet. I said could he perhaps eat his own dinner, so as to set an example? He looked at me for a long time. He knew exactly what I meant. We have lunch on Fridays now."
+    },
+    {
+      "speaker": "B",
+      "text": "You could make a business of it. Employ people."
+    },
+    {
+      "speaker": "A",
+      "text": "I've had offers. My old boss made me one, funnily enough. I said no. I know where that road goes. In five years I'd be on the thirty-first floor again, with somebody else walking the dogs."
+    },
+    {
+      "speaker": "B",
+      "text": "And what have the dogs taught you?"
+    },
+    {
+      "speaker": "A",
+      "text": "I don't like that sort of question. They're dogs. But if you press me, they greet each other every morning as though it were the first time. Same dogs, same tree. I tried it on my sister. She asked if I wanted to borrow money."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Lottie suggest about her old office?",
+      "options": {
+        "A": "It was badly furnished.",
+        "B": "It was too high up for her.",
+        "C": "She was too busy to enjoy it.",
+        "D": "She would like to return to it."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'In nine years I don't think that I looked out once.'",
+        "cs": "Z okna se za devět let ani nepodívala."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What feeling made her change her career?",
+      "options": {
+        "A": "fear of illness",
+        "B": "envy",
+        "C": "boredom",
+        "D": "pity"
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I was jealous' of the student in the park with her dog.",
+        "cs": "Záviděla studentce, která venčila jejího psa."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "How did her father seem to regard her decision?",
+      "options": {
+        "A": "with pride",
+        "B": "with anger",
+        "C": "with great interest",
+        "D": "with some embarrassment"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "He told his friends that she was 'in animal logistics'.",
+        "cs": "Trochu se styděl, a tak to před přáteli přikrášlil."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does she find most difficult?",
+      "options": {
+        "A": "keeping what she sees to herself",
+        "B": "working in bad weather",
+        "C": "remembering which key is which",
+        "D": "cleaning up after the dogs"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "She knows people's secrets and has 'got to say, \"Lovely day,\" and take the dog'.",
+        "cs": "Ví o lidech hodně a musí mlčet."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why did she talk to Mr Pym about the dog's diet?",
+      "options": {
+        "A": "to be invited to lunch",
+        "B": "to criticise the way he treated the dog",
+        "C": "to encourage him to look after himself",
+        "D": "to sell him special food"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'The dog was fat, and he was getting thinner.' He understood 'exactly what I meant'.",
+        "cs": "Nepřímo ho pobídla, aby sám jedl."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does she not want to expand her business?",
+      "options": {
+        "A": "She cannot find reliable people.",
+        "B": "She does not want to work with her old boss.",
+        "C": "She does not need the money.",
+        "D": "She would have to give up what she enjoys."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "She would be 'on the thirty-first floor again, with somebody else walking the dogs'.",
+        "cs": "Skončila by zase v kanceláři a psy by venčil někdo jiný."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-016",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Reading on paper or on a screen",
+  "topic": "reading and technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "In our experiments, students who read a long text on paper remembered more of it than those who read it on a screen, and the difference was greatest when they were in a hurry. The reason seems to be that a page has a place. We recall that something stood at the bottom on the left; a text that scrolls is like a road without houses. I would therefore never give a child his first books on a tablet. For novels I have no such objection. I read them on a small grey screen myself, in bed, with the letters as large as I like, and I enjoy them exactly as much. People who tell you about the smell of paper are generally talking about their youth."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I am a publisher, and for fifteen years I have been told that the printed book is about to die. It is in excellent health. Electronic books reached a fifth of our sales, and there they stopped. I think I know why. A novel is not information. You live in it for a week, and you want it to have walls, a weight and a smell; I have tried to weep over a screen, and I cannot. Textbooks are another matter. Students need to search, to copy and to carry forty of them on a bus, and I can see no sign that they learn any less. If a school wishes to put all its books on a tablet, I say, let it, and let the children have their backs straight."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "My daughter has never been a reader. At ten she could not get through a page without sighing. Then somebody gave her a tablet on which the letters could be made larger and further apart, and on which a word that she did not know explained itself when she touched it, and she read eleven books in a summer. I am a teacher, and I know what the research on memory says, and I repeat it to my older pupils when they are preparing for an examination: print it out. But a child who does not read remembers nothing at all. As to whether she enjoys her stories less for having no paper to sniff, I asked her. She did not understand the question."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I moved house last year and carried ninety boxes of books up four flights of stairs, so I have had occasion to reflect on the advantages of electricity. And yet I would do it again. When I take down a novel that I read at twenty, there is a train ticket in it, and a coffee stain, and an angry remark in pencil by somebody who used to be me. No file will ever do that. I am a doctor, and at work I read only on screens, since what I need changes every month. I have noticed that I have to look the same thing up again and again. I used to think that I was growing old. A colleague of twenty-nine tells me that it is the same with her."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer disagrees with A about whether students learn equally well from a screen?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A found that paper is better for memory. B sees 'no sign that they learn any less'. C and D agree with A.",
+        "cs": "A: z papíru si pamatujeme víc. B rozdíl nevidí. C a D souhlasí s A."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's opinion about reading novels on a screen?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B wants a novel to have 'walls, a weight and a smell'. D says that 'no file will ever do that'. A and C find screens just as enjoyable.",
+        "cs": "B i D chtějí romány na papíře. A a C v tom rozdíl nevidí."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different view from A on whether electronic texts are suitable for young children?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A would 'never give a child his first books on a tablet'. C's daughter began to read thanks to one.",
+        "cs": "A by dětem tablet nedal(a), C díky němu dceru ke čtení přivedl(a). B mluví o školních učebnicích."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares C's view that people who praise the smell of paper are not saying anything important about reading?",
+      "answer": "A",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C's daughter 'did not understand the question' about sniffing paper. A thinks that such people are 'generally talking about their youth'.",
+        "cs": "A i C berou vůni papíru s ironií. Pro B a D je hmotná kniha důležitá."
+      }
+    }
+  ]
+}

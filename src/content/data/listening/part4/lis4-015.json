@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-015",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who learned a musical instrument",
+  "topic": "music",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "There was a piano in the hotel where I worked, and I cleaned round it for eight years. One night the bar was empty and I pressed a key. The manager came in. I thought that I'd be sacked. He said, \"If you're going to do that, do it properly.\""
+        },
+        {
+          "speaker": "A",
+          "text": "He pays for my lessons. I play on Thursdays, from nine to ten. I still do the floors, and I look at the thing quite differently when I'm underneath it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd got a speech problem after the stroke. I knew what I wanted to say, and it came out like gravel. The therapist had read that singing uses the other half of the brain. I can't sing. So she gave me a harmonica."
+        },
+        {
+          "speaker": "B",
+          "text": "I ordered a coffee last month in a whole sentence. The girl didn't notice anything, and I could have kissed her."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "It was to annoy my brother. He'd got the bedroom next door, and he'd told Mum about my boyfriend. I chose the drums."
+        },
+        {
+          "speaker": "A",
+          "text": "He moved out in the end, and I'd have stopped, only I'd got rather good. We've got a band. He plays the bass. He says that it's the only way of making me listen to him, because you can't drum if you don't."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "My grandfather's violin was in the loft, and nobody was allowed to sell it, and nobody would play it. It was like having a relation upstairs whom one doesn't mention."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not gifted. I've got the hands of a plumber, I am a plumber. My teacher says that I play as if I were looking for a leak. But I do half an hour every evening, and it isn't silent up there any more. I think that he'd put up with it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I was going to be on my own at a research station for seven months, and you were allowed one personal thing of up to five kilos. Everyone else had taken books. I took an accordion. I'd never touched one."
+        },
+        {
+          "speaker": "A",
+          "text": "There was nobody to hear me but the penguins. They came. I don't say that they liked it, but they came. When I got home, I played to people, and it wasn't the same. They clap at the end. A penguin just goes on looking."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker begin to play?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "There was an instrument in the family.",
+      "B": "They were encouraged by an employer.",
+      "C": "They had always dreamed of it.",
+      "D": "A friend needed another player.",
+      "E": "They expected to be alone.",
+      "F": "It was part of a treatment.",
+      "G": "They won an instrument in a competition.",
+      "H": "They wanted to irritate someone."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about playing now?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It has given them back an ability.",
+      "B": "They would like to earn money with it.",
+      "C": "They know that they have little talent.",
+      "D": "They have too little time to practise.",
+      "E": "It has improved a relationship.",
+      "F": "It has not changed their daily work.",
+      "G": "They preferred a different audience.",
+      "H": "They regret not starting earlier."
+    }
+  },
+  "answers1": [
+    "B",
+    "F",
+    "H",
+    "A",
+    "E"
+  ],
+  "answers2": [
+    "F",
+    "A",
+    "E",
+    "C",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "The hotel manager told her to 'do it properly' and pays for her lessons.",
+      "cs": "Povzbudil ji ředitel hotelu."
+    },
+    {
+      "en": "The therapist gave him a harmonica after his stroke.",
+      "cs": "Harmonika byla součástí léčby po mrtvici."
+    },
+    {
+      "en": "'It was to annoy my brother.'",
+      "cs": "Chtěla naštvat bratra."
+    },
+    {
+      "en": "His grandfather's violin was in the loft.",
+      "cs": "Na půdě byly dědovy housle."
+    },
+    {
+      "en": "She was going to be on her own for seven months.",
+      "cs": "Čekalo ji sedm měsíců o samotě."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I still do the floors.'",
+      "cs": "Dál uklízí podlahy."
+    },
+    {
+      "en": "He 'ordered a coffee last month in a whole sentence'.",
+      "cs": "Vrátila se mu řeč."
+    },
+    {
+      "en": "She and her brother now have a band.",
+      "cs": "S bratrem mají kapelu a naslouchají si."
+    },
+    {
+      "en": "'I'm not gifted. I've got the hands of a plumber.'",
+      "cs": "Ví, že nemá talent."
+    },
+    {
+      "en": "She liked the penguins better than people, who 'clap at the end'.",
+      "cs": "Radši hrála tučňákům."
+    }
+  ]
+}

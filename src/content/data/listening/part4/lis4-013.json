@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-013",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who work with children",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a children's librarian. My mother cleaned the library, and I used to wait for her under the big table with a book. Nobody else in my street had books. I owe that table everything."
+        },
+        {
+          "speaker": "A",
+          "text": "What gets me down is the forms. I've got to count how many children come in, and what for. There's no box for the boy who comes in because it's warm."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I drive the school bus. I'd been a long-distance driver, and I missed my own kids growing up. I came back once, and the little one asked my wife who I was. I handed in my notice that week."
+        },
+        {
+          "speaker": "B",
+          "text": "They're noisy, and there's gum on everything. But there's a girl who gets on every morning and tells me one fact. \"Snails can sleep for three years.\" I look forward to that more than my breakfast."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd trained as an actress, and I couldn't get any work, so I started doing the voices at a puppet theatre. It was only supposed to be until something turned up."
+        },
+        {
+          "speaker": "A",
+          "text": "You can't fool them. Grown-ups will clap out of politeness. If a four-year-old's bored, he gets up and goes. I've never had a director who's taught me so much. I turned down a film in the spring."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I teach swimming. When I was seven I fell off a pier, and a stranger jumped in with his hat on. I never found out his name."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm fifty-eight, and my knees aren't what they were, and I know that I ought to be stopping. I say so every June. And then in September there's a new lot of them, holding on to the side and looking at me, and I think, well, one more year."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a nurse on a children's ward. My best friend at school was ill for a long time. I used to visit her, and there was one nurse who always knocked, even on the curtain. I wanted to be that person."
+        },
+        {
+          "speaker": "A",
+          "text": "People say to me, \"I couldn't do it, it must be so sad.\" I wish that they wouldn't. They laugh more in there than you do in your office. If you feel sorry for them, they notice."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker choose the job?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "because they admired a person they had met",
+      "B": "to spend more time with their family",
+      "C": "because they could not find the work they wanted",
+      "D": "because a relative had suggested it",
+      "E": "because it was well paid",
+      "F": "to give others something they had enjoyed as a child",
+      "G": "because someone had once saved them",
+      "H": "because they had always loved teaching"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about the work?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They would like more support from parents.",
+      "B": "They find the noise unbearable.",
+      "C": "They respect the honesty of children.",
+      "D": "They are worried about the future of the job.",
+      "E": "They enjoy a daily conversation.",
+      "F": "They object to being pitied.",
+      "G": "They dislike the paperwork.",
+      "H": "They find it hard to give up."
+    }
+  },
+  "answers1": [
+    "F",
+    "B",
+    "C",
+    "G",
+    "A"
+  ],
+  "answers2": [
+    "G",
+    "E",
+    "C",
+    "H",
+    "F"
+  ],
+  "explanations1": [
+    {
+      "en": "She used to read under the library table: 'I owe that table everything.'",
+      "cs": "Chce dětem předat to, co jí dala knihovna."
+    },
+    {
+      "en": "'I missed my own kids growing up', so he gave up long-distance driving.",
+      "cs": "Chtěl být víc s vlastními dětmi."
+    },
+    {
+      "en": "As an actress she 'couldn't get any work'.",
+      "cs": "Nemohla najít práci jako herečka."
+    },
+    {
+      "en": "A stranger had rescued him from the sea when he was seven.",
+      "cs": "V sedmi letech ho zachránil neznámý muž."
+    },
+    {
+      "en": "She admired the nurse who 'always knocked'.",
+      "cs": "Obdivovala sestru, která vždy zaklepala."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'What gets me down is the forms.'",
+      "cs": "Vadí jí výkazy."
+    },
+    {
+      "en": "A girl tells him one fact every morning: 'I look forward to that more than my breakfast.'",
+      "cs": "Těší se na každodenní zajímavost od jedné dívky."
+    },
+    {
+      "en": "'You can't fool them ... If a four-year-old's bored, he gets up and goes.'",
+      "cs": "Děti nic nepředstírají."
+    },
+    {
+      "en": "He says every June that he ought to stop, and then goes on for 'one more year'.",
+      "cs": "Pořád nedokáže skončit."
+    },
+    {
+      "en": "She does not like it when people say how sad it must be.",
+      "cs": "Nechce lítost ostatních."
+    }
+  ]
+}

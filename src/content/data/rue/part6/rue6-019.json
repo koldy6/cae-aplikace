@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-019",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Working for free",
+  "topic": "work and careers",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Every summer my firm takes on four students for two months, and we do not pay them. I used to feel uneasy about this. Then I began asking them, a year later, what had become of them, and nearly all had found posts in the profession, usually through somebody they had met in our kitchen. No course could have given them that. It is often said that only the children of the rich can afford such an arrangement. It has not been my experience: of last year's four, two served in bars at night. Nor are they a bargain for us. An intern asks questions, breaks the copier and has to be looked after, and by the time he is any use it is September."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I did three unpaid internships, and I can describe the coffee machines of three famous companies in detail. What I learned about journalism would fit on a stamp. I could do it because my aunt had a sofa in the capital; my friend Lukas, who writes far better than I do, had no aunt, and he now sells insurance. That is how a profession comes to be filled with people who all went on the same holidays. The firms, meanwhile, had their archives sorted and their telephones answered for nothing. If the work needs doing, it should be paid for, and if it does not, it is a strange thing to ask of a graduate."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "The figures are not kind to unpaid placements. Graduates who have done a paid one receive more offers than those who have done none, while an unpaid one makes hardly any difference at all. Employers seem to suspect that what cost nothing was worth nothing. As to who takes them, the pattern could not be clearer: the lower the parents' income, the fewer the internships. I would hesitate, however, to describe employers as thieves. In small organisations supervising a beginner takes up more hours than the beginner gives back, and many would simply stop. A modest public grant, paid to the student and not to the firm, would solve most of this at a stroke."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "My theatre could not exist without people who work for nothing, and I am one of them. We are not being used; we know perfectly well what we are doing. A young man who has spent a month backstage with us has learned to hang a lamp, to keep his temper and to be on time, and I have seen those three things open a good many doors. But I will not pretend that everyone gets the chance. They come to us from the same five streets, with their packed lunches, and I have never yet had one whose mother cleaned offices. We ought to go and find them, and we ought to pay their fares."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from the others on whether unpaid work is mainly open to people from better-off families?",
+      "answer": "A",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "A says that this 'has not been my experience'. B, C and D all describe how poorer people are excluded.",
+        "cs": "A: jeho zkušenost to nepotvrzuje. B, C i D popisují, že na chudší se nedostane."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares D's opinion about whether unpaid placements help people to find a job?",
+      "answer": "A",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D has seen the skills 'open a good many doors'. A says that nearly all found posts. B and C see little effect.",
+        "cs": "A i D: praxe pomáhá najít práci. B a C v tom přínos nevidí."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares A's opinion about how much firms gain from interns?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A says that they are not 'a bargain'. C says that supervising takes 'more hours than the beginner gives back'.",
+        "cs": "A i C: zaučování stojí firmu víc, než jí přinese."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer disagrees with C about whether employers take unfair advantage of interns?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C would not call employers 'thieves'. B complains that firms had their work done 'for nothing'.",
+        "cs": "C zaměstnavatele hájí, B tvrdí, že získali práci zadarmo."
+      }
+    }
+  ]
+}

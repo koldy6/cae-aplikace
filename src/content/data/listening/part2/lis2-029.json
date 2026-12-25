@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-029",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: an underwater post office",
+  "topic": "travel and unusual jobs",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Kenny Amos talking about working in an underwater post office."
+    },
+    {
+      "speaker": "B",
+      "text": "Good evening, and it's lovely to be somewhere dry. I'm Kenny Amos. For six years I've been a postman at a depth of three metres."
+    },
+    {
+      "speaker": "B",
+      "text": "It's off a small island in the Pacific. There'd been a volcano, and the tourists had stopped coming, and somebody at the post office said, half asleep, that we should do something that nobody else had. I believe that he was thinking of a new stamp."
+    },
+    {
+      "speaker": "B",
+      "text": "You buy a special postcard on the beach. It's made of plastic. You write on it with an ordinary pencil, you take a deep breath, and you swim down to me. I'm sitting behind a counter. I hold up a flag, and that means that we're open."
+    },
+    {
+      "speaker": "B",
+      "text": "I can't use ink. We had to invent our own postmark. It's a sort of iron stamp that presses a pattern into the card. The collectors go mad for it."
+    },
+    {
+      "speaker": "B",
+      "text": "I was a fisherman, so the water wasn't new to me. What I couldn't get used to was sitting still. After an hour you're freezing, even there. We work for forty minutes, and then we change over."
+    },
+    {
+      "speaker": "B",
+      "text": "You'd think that sharks would be the trouble. They're very well behaved. It's the octopus. He lives under the counter, and he steals the pens. He's had eleven."
+    },
+    {
+      "speaker": "B",
+      "text": "We collect the letters at four o'clock, and they go by plane the next morning. They actually arrive faster than from the main office, because there are fewer of them. We've had over a hundred thousand."
+    },
+    {
+      "speaker": "B",
+      "text": "People write the strangest things when they know that they've only got one breath. They don't write about the weather. I'm not supposed to look, but one can't help it. A great many of them say \"sorry\". My favourite said, \"You were right about the shoes.\""
+    },
+    {
+      "speaker": "B",
+      "text": "We had a wedding down there in May. I was a witness, and I had to nod. The bride's father couldn't swim, so we lowered him in a sort of glass bell. He cried, and you should never cry in a diving mask. Remember that, if you come."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The post office was opened because a",
+      "after": "had kept tourists away.",
+      "answers": [
+        "volcano"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There'd been a volcano, and the tourists had stopped coming.'",
+        "cs": "Turisté přestali jezdit kvůli sopce."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Visitors write their cards with a",
+      "after": ".",
+      "answers": [
+        "pencil"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You write on it with an ordinary pencil.' Ink cannot be used.",
+        "cs": "Píše se tužkou, inkoust pod vodou nejde."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Kenny shows that the office is open by holding up a",
+      "after": ".",
+      "answers": [
+        "flag"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I hold up a flag, and that means that we're open.'",
+        "cs": "Když je otevřeno, zvedne vlajku."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Before this, Kenny used to be a",
+      "after": ".",
+      "answers": [
+        "fisherman"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I was a fisherman, so the water wasn't new to me.'",
+        "cs": "Dřív pracoval jako rybář."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Each person works underwater for",
+      "after": "minutes at a time.",
+      "answers": [
+        "forty",
+        "40"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'We work for forty minutes, and then we change over.'",
+        "cs": "Střídají se po 40 minutách."
+      }
+    },
+    {
+      "n": 6,
+      "before": "The animal that causes problems by stealing things is an",
+      "after": ".",
+      "answers": [
+        "octopus"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's the octopus ... he steals the pens.' The sharks behave well.",
+        "cs": "Propisky krade chobotnice; žraloci nezlobí."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The word that Kenny often notices on the cards is",
+      "after": ".",
+      "answers": [
+        "sorry"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'A great many of them say \"sorry\".'",
+        "cs": "Mnoho lidí píše 'sorry'."
+      }
+    },
+    {
+      "n": 8,
+      "before": "In May the post office was used for a",
+      "after": ".",
+      "answers": [
+        "wedding"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We had a wedding down there in May.'",
+        "cs": "V květnu se tam konala svatba."
+      }
+    }
+  ]
+}

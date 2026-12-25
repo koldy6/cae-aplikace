@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-025",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a lighthouse for sale, a choir audition, a parking ticket",
+  "topic": "property and people",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear an estate agent showing a lighthouse to a woman. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "How many steps did you say?"
+        },
+        {
+          "speaker": "B",
+          "text": "A hundred and forty-four. People buy it for the view, and I always tell them to think about their shopping."
+        },
+        {
+          "speaker": "A",
+          "text": "You're not very good at selling things, are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've sold this one three times. The last couple lasted for eight months. They hadn't considered the furniture. There isn't a straight wall in the place. They had a bookcase, and it stood in the middle of the room like a visitor."
+        },
+        {
+          "speaker": "A",
+          "text": "I haven't got any furniture. I've just got divorced."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah. Well, in that case. And how are your knees?"
+        },
+        {
+          "speaker": "A",
+          "text": "My knees are the only thing that he didn't complain about."
+        },
+        {
+          "speaker": "B",
+          "text": "Then let me show you the lamp room."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What was the previous owners' problem?",
+          "options": {
+            "A": "The rooms were too cold.",
+            "B": "Their belongings did not suit the building.",
+            "C": "There were too many visitors."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'They hadn't considered the furniture. There isn't a straight wall in the place.'",
+            "cs": "Nábytek se do kulatých místností nehodil."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What is unusual about the agent?",
+          "options": {
+            "A": "He refuses to show her every room.",
+            "B": "He lives in the lighthouse himself.",
+            "C": "He is open about the disadvantages."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "He tells people to think about the 144 steps and says why others left.",
+            "cs": "Otevřeně mluví o nevýhodách."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man talking to a friend after a choir audition. The friend speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you get in?"
+        },
+        {
+          "speaker": "B",
+          "text": "I did, which has rather ruined my plans."
+        },
+        {
+          "speaker": "A",
+          "text": "I thought that you wanted to!"
+        },
+        {
+          "speaker": "B",
+          "text": "I wanted to have tried. My wife's been on at me for years. \"You sing in the car, you ought to sing with other people.\" So I thought, I'll go along, I'll be dreadful, and that'll be the end of it. And the conductor stopped me after four bars, and I picked up my coat."
+        },
+        {
+          "speaker": "A",
+          "text": "And?"
+        },
+        {
+          "speaker": "B",
+          "text": "She said, \"Where have you been? We've got eleven sopranos and nobody at the bottom.\" I've never been needed by eleven sopranos before."
+        },
+        {
+          "speaker": "A",
+          "text": "So you're going?"
+        },
+        {
+          "speaker": "B",
+          "text": "Tuesday. I've bought a pencil. Apparently you need a pencil."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "Why did the man go to the audition?",
+          "options": {
+            "A": "to prove to his wife that he was not good enough",
+            "B": "to meet new people",
+            "C": "to become a professional singer"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I'll be dreadful, and that'll be the end of it.'",
+            "cs": "Doufal, že neuspěje a bude mít od manželky pokoj."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "How does he feel now?",
+          "options": {
+            "A": "annoyed with the conductor",
+            "B": "quietly pleased",
+            "C": "ashamed of his voice"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I've never been needed by eleven sopranos before.' He has already bought a pencil.",
+            "cs": "Těší ho, že ho potřebují."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a driver talking to a traffic warden. The driver speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I was gone for four minutes! I was buying a lemon."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. I waited for five. I gave you one extra because of the lemon."
+        },
+        {
+          "speaker": "B",
+          "text": "You saw me go in?"
+        },
+        {
+          "speaker": "A",
+          "text": "I see everything, sir. It's a very dull street. You always park here on a Thursday, and it's usually fish, isn't it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, yes. My mother-in-law comes."
+        },
+        {
+          "speaker": "A",
+          "text": "There's a space round the corner, behind the library, free for half an hour. Nobody knows about it. I put a note on your windscreen about it last week."
+        },
+        {
+          "speaker": "B",
+          "text": "I thought that was an advertisement. I threw it away."
+        },
+        {
+          "speaker": "A",
+          "text": "That's the trouble with being nice. I'm afraid that I've already printed this one. But I can tell you how to appeal. You've got a very good case, between you and me. The line's worn away."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What had the warden done the week before?",
+          "options": {
+            "A": "given the driver a fine",
+            "B": "spoken to his mother-in-law",
+            "C": "told him about a free place to park"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "She 'put a note on your windscreen about it last week'.",
+            "cs": "Dala mu za stěrač lístek o volném místě."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the warden do at the end?",
+          "options": {
+            "A": "helps the driver to avoid paying",
+            "B": "cancels the ticket",
+            "C": "asks him to move the car"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I can tell you how to appeal. You've got a very good case.'",
+            "cs": "Radí mu, jak se odvolat. Pokutu sama zrušit nemůže."
+          }
+        }
+      ]
+    }
+  ]
+}

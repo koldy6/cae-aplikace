@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-016",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The taste of water",
+  "topic": "work and senses",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There are about a hundred water sommeliers in the world, and Agneta Holm is tired of the jokes. She has heard the one about the empty glass. She has heard the one about the bathroom tap, and she would like it to be known that there is a good deal to be said for the bathroom tap. When I arrive at her tasting room in Gothenburg, a former bank with excellent light, she has put out nine identical glasses of what looks to me like nine glasses of the same thing.\n\nShe grew up on an island where drinking water came by boat. \"You don't become casual about it,\" she says. She studied chemistry, worked for a brewery, and one day was asked to find out why a beer which had sold well for fifty years had suddenly begun to taste of nothing. The recipe had not been touched. The brewery had merely switched from its own well to the town supply. Agneta spent six weeks proving something that her grandmother could have told them, and by the end of it she had lost her interest in beer.\n\nThe first three glasses defeat me. The fourth is different, although I could not tell you how, and I say so. This seems to please her. Beginners, she explains, reach for words too early. They have read somewhere that water can be \"crisp\", and from then on they taste the word and not the water. She makes her students hold each mouthful for ten seconds and then describe not the flavour but the shape. I feel ridiculous. I say that the fifth glass is round and that the seventh has corners. She turns over two cards. The fifth comes from sandstone and has almost no minerals in it; the seventh has passed through volcanic rock and is full of them. I am absurdly proud.\n\nWhat is all this for? The restaurants that employ her want a list of bottled waters to go with their wine, and she provides one, since it pays the rent. She does not hide the fact that she finds it silly to fly water across an ocean. Her real clients are towns. When a town changes its source or its pipes, people complain, and engineers, who have tested the water and found it perfectly safe, are inclined to think that the complaints are imaginary. Agneta sits down with the people who are complaining and asks them what shape it is. In one place forty households agreed, independently, that their water had become \"flat, with a thin edge\". It turned out to be a single valve, made of the wrong metal. It would not have hurt anyone. But they had been right.\n\nShe becomes heated only once, when I use the word \"luxury\". What she wants people to understand, she says, is how rare the ordinary thing is. There are two billion people who would not laugh at a clean tap. She has seen customers send back a bottle because it was not cold enough, in a town whose river had been too poisonous to swim in when their parents were young, and which had been cleaned, over thirty years, by people whose names nobody knew. She would like there to be a statue. She has written to the council about it twice.\n\nBefore I go, I ask her which water she drinks at home. She fills a glass from the tap in the corner and hands it to me, and I hold it in my mouth for ten seconds and look at the ceiling. It has no corners. It is, if anything, slightly sweet, and it reminds me of being thirsty as a child and drinking from my hands. I start to tell her this and stop. \"Go on,\" says Agneta. \"That's the first proper word you've used.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Agneta suggest about the water from the tap?",
+      "options": {
+        "A": "It is only fit for washing.",
+        "B": "It deserves more respect.",
+        "C": "It tastes the same everywhere.",
+        "D": "It is a subject for jokes."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'There is a good deal to be said for the bathroom tap', and later she drinks tap water herself.",
+        "cs": "'There is a good deal to be said for' = má to mnoho předností. Doma sama pije z kohoutku."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why did the beer lose its taste?",
+      "options": {
+        "A": "The brewery had changed the recipe.",
+        "B": "The well had become dirty.",
+        "C": "The water came from a different source.",
+        "D": "It had been stored for too long."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "The brewery had 'switched from its own well to the town supply'. The recipe was the same.",
+        "cs": "Recept zůstal, změnil se zdroj vody."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What mistake do beginners make, according to Agneta?",
+      "options": {
+        "A": "They drink too fast.",
+        "B": "They let familiar terms influence their judgement.",
+        "C": "They are afraid to say what they think.",
+        "D": "They compare too many samples."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "They 'taste the word and not the water'.",
+        "cs": "Ochutnávají naučené slovo ('crisp'), ne vodu."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How does Agneta feel about her work for restaurants?",
+      "options": {
+        "A": "She does it mainly for the money.",
+        "B": "She hopes to give it up soon.",
+        "C": "She believes that it protects the environment.",
+        "D": "She considers it more important than her work for towns."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "She provides the list 'since it pays the rent' and finds flying water across the ocean 'silly'.",
+        "cs": "Dělá to kvůli nájmu; dovážet vodu přes oceán jí připadá hloupé."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the example of the forty households show?",
+      "options": {
+        "A": "Engineers do not test water often enough.",
+        "B": "People easily imagine problems.",
+        "C": "The water was dangerous.",
+        "D": "Ordinary people can notice what tests miss."
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The engineers thought that the water was fine, but the households noticed the effect of one valve. 'They had been right.'",
+        "cs": "Domácnosti poznaly vadný ventil, který testy neodhalily. Voda nebyla nebezpečná."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Agneta mean by 'the first proper word' in the last line?",
+      "options": {
+        "A": "a technical term from chemistry",
+        "B": "the writer's description of the shape",
+        "C": "the honest personal memory",
+        "D": "the word 'sweet'"
+      },
+      "answer": "C",
+      "type": "reference",
+      "explanation": {
+        "en": "The writer began to describe drinking from cupped hands as a child, rather than using a learned word.",
+        "cs": "Myslí upřímnou osobní vzpomínku, ne naučené odborné slovo."
+      }
+    }
+  ]
+}

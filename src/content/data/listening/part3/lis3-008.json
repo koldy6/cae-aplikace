@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-008",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who runs a school for clowns",
+  "topic": "work and performance",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Bella Ferrara, who runs a school for clowns."
+    },
+    {
+      "speaker": "B",
+      "text": "Bella, you were a dentist until you were forty. What happened?"
+    },
+    {
+      "speaker": "A",
+      "text": "People always hope that I had some sort of crisis. I didn't. I went to an evening class because my friend had paid for it and then broken her leg. In the second lesson I had to walk across a room, and everybody laughed, and I hadn't done anything yet."
+    },
+    {
+      "speaker": "A",
+      "text": "I thought, I've spent fifteen years trying to stop people being afraid of me, and here's a quicker way."
+    },
+    {
+      "speaker": "B",
+      "text": "What do your students get wrong when they arrive?"
+    },
+    {
+      "speaker": "A",
+      "text": "They try to be funny. They come with jokes and enormous shoes. I take the shoes away. For the first month I don't let them do anything except fail. They have to come through a door and discover that there's nothing that they can do."
+    },
+    {
+      "speaker": "A",
+      "text": "It's horrible to watch, and then one day somebody stops hiding it, and it's the funniest thing in the world."
+    },
+    {
+      "speaker": "B",
+      "text": "Some people are frightened of clowns."
+    },
+    {
+      "speaker": "A",
+      "text": "I know, and I don't argue with them. I think that they're quite right. If you can't see a person's face, you can't tell what he wants. That's why we've given up the heavy make-up. We use a red nose and nothing else. It's the smallest mask that there is."
+    },
+    {
+      "speaker": "B",
+      "text": "Your graduates don't all go to the circus."
+    },
+    {
+      "speaker": "A",
+      "text": "Hardly any of them do. About half work in hospitals. And then there are the others. I've got a judge at the moment, and two people from a bank. The judge told me that she wanted to learn how to sit still while people were looking at her. I said that I'd never heard a better reason."
+    },
+    {
+      "speaker": "B",
+      "text": "Is it hard work in the hospitals?"
+    },
+    {
+      "speaker": "A",
+      "text": "It's hard in a way that you don't expect. You knock, and you ask if you may come in, and very often the child says no. That's the best part. All day long people come in and do things to that child, and nobody asks. So the clown's the one person who can be sent away."
+    },
+    {
+      "speaker": "A",
+      "text": "We train them to be sent away beautifully."
+    },
+    {
+      "speaker": "B",
+      "text": "And do you still perform yourself?"
+    },
+    {
+      "speaker": "A",
+      "text": "Once a year, on my birthday. I do the walk across the room, the same as in that first class. I've been working on it for twenty-two years. It used to take me a minute, and now it takes eleven. My husband says that I'm getting worse at it, and in my profession there's no higher praise."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did Bella first become interested in clowning?",
+      "options": {
+        "A": "She took the place of a friend.",
+        "B": "She wanted to change her career.",
+        "C": "She was tired of nervous patients.",
+        "D": "She saw a performance."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "Her friend 'had paid for it and then broken her leg'. She denies having had a crisis.",
+        "cs": "Šla místo kamarádky, která si zlomila nohu."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does she want new students to learn first?",
+      "options": {
+        "A": "to tell better jokes",
+        "B": "to wear the right costume",
+        "C": "to show that they are helpless",
+        "D": "to watch other performers"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "They must 'fail' and 'discover that there's nothing that they can do', until somebody 'stops hiding it'.",
+        "cs": "Mají se naučit nezakrývat bezradnost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does she say about people who are afraid of clowns?",
+      "options": {
+        "A": "They should attend a class.",
+        "B": "Their fear is understandable.",
+        "C": "They are influenced by films.",
+        "D": "They are fewer than in the past."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I think that they're quite right. If you can't see a person's face, you can't tell what he wants.'",
+        "cs": "Strach chápe: pod maskou není vidět obličej."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why did the judge join the school?",
+      "options": {
+        "A": "She wanted to change jobs.",
+        "B": "She wanted to work with children.",
+        "C": "She wanted to make her colleagues laugh.",
+        "D": "She wanted to feel at ease while being watched."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "She wanted 'to learn how to sit still while people were looking at her'.",
+        "cs": "Chtěla se naučit klidně sedět, když ji lidé sledují."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why is it good, in her opinion, when a child says no?",
+      "options": {
+        "A": "It shows that the child is getting better.",
+        "B": "It saves the clown time.",
+        "C": "It gives the child some control.",
+        "D": "It proves that the child is not shy."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "Other people do things to the child without asking; 'the clown's the one person who can be sent away'.",
+        "cs": "Dítě tím má aspoň nad něčím moc."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "How does Bella react to her husband's comment?",
+      "options": {
+        "A": "She is hurt by it.",
+        "B": "She takes it as a compliment.",
+        "C": "She thinks that he is joking.",
+        "D": "She agrees that she should stop."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'In my profession there's no higher praise.'",
+        "cs": "V jejím oboru je to největší pochvala."
+      }
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-021",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who fixed something themselves",
+  "topic": "home and skills",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "The washing machine. The man wanted ninety pounds just to come and look, and I'd got forty until the end of the month. So I turned it on its side, and a sock fell out. One sock!"
+        },
+        {
+          "speaker": "A",
+          "text": "I hadn't really mended it, I'd only let it breathe. But I went round for a week looking for something else to turn over. I felt as if I could have done the car."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "It was my grandmother's clock. Three shops had told me that it couldn't be done. They hadn't even opened it. The third one offered to buy the case off me."
+        },
+        {
+          "speaker": "B",
+          "text": "I did a course at night. It took me two winters. It goes now, and it loses about ten minutes a day. My wife would like me to have another look. I don't want to. My grandmother was always late."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "We were on an island, and the boat came on Fridays. It was a Saturday when my glasses broke. I can't see my own hand without them."
+        },
+        {
+          "speaker": "A",
+          "text": "I made a hinge out of a hairpin and a fish hook. I looked like a lunatic. I wore them for six days, and I got rather attached to them. When I got home I had them repaired properly, and nobody ever looked at me on the bus again."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "My son had put his foot through his bedroom door. He was fifteen, and we weren't speaking. I could have got a new one. I thought, no, he's going to help me."
+        },
+        {
+          "speaker": "B",
+          "text": "We didn't talk, not about that. \"Hold this. Pass me that.\" It took the whole of a Sunday. You can see exactly where it was. He's thirty now, with a boy of his own, and he's asked me if he can have the door."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd had a carpenter in to do the stairs, and they squeaked. He'd come back twice. He stood there with his arms folded and told me that he couldn't hear it."
+        },
+        {
+          "speaker": "A",
+          "text": "I bought a hammer. I put in one nail, and there was no more squeak, and there was water coming through the kitchen ceiling. He was very nice about it. He never mentioned the stairs. I'd have felt better if he had."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker do the repair themselves?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "They wanted to learn a trade.",
+      "B": "There was nobody else available.",
+      "C": "They were short of money.",
+      "D": "Professionals had refused to try.",
+      "E": "They were dissatisfied with the work of an expert.",
+      "F": "They had lost a bet.",
+      "G": "They were bored.",
+      "H": "They wanted to spend time with someone."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: How did each speaker feel about the result?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They are happy with its imperfection.",
+      "B": "It became valuable to someone else.",
+      "C": "They missed it when it was replaced.",
+      "D": "They were praised by an expert.",
+      "E": "It gave them confidence.",
+      "F": "They thought that it had taken too long.",
+      "G": "They were worried about safety.",
+      "H": "They were ashamed."
+    }
+  },
+  "answers1": [
+    "C",
+    "D",
+    "B",
+    "H",
+    "E"
+  ],
+  "answers2": [
+    "E",
+    "A",
+    "C",
+    "B",
+    "H"
+  ],
+  "explanations1": [
+    {
+      "en": "She had only forty pounds 'until the end of the month'.",
+      "cs": "Na opraváře neměla peníze."
+    },
+    {
+      "en": "Three shops told him 'that it couldn't be done'.",
+      "cs": "Hodináři to odmítli i zkusit."
+    },
+    {
+      "en": "On the island the boat only came on Fridays.",
+      "cs": "Na ostrově nikdo jiný nebyl."
+    },
+    {
+      "en": "He wanted his son to help him, although they were not speaking.",
+      "cs": "Chtěl být se synem."
+    },
+    {
+      "en": "The carpenter had come back twice and could not hear the squeak.",
+      "cs": "Nebyla spokojená s truhlářem."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I felt as if I could have done the car.'",
+      "cs": "Dodalo jí to sebevědomí."
+    },
+    {
+      "en": "The clock loses ten minutes a day, and 'my grandmother was always late'.",
+      "cs": "Nepřesnost hodin se mu líbí."
+    },
+    {
+      "en": "She 'got rather attached' to the odd glasses, and afterwards nobody looked at her.",
+      "cs": "Podivné brýle jí pak chyběly."
+    },
+    {
+      "en": "The son has 'asked me if he can have the door'.",
+      "cs": "Syn by dveře chtěl."
+    },
+    {
+      "en": "She caused a leak, and the carpenter was kind: 'I'd have felt better if he had' mentioned the stairs.",
+      "cs": "Provrtala trubku a styděla se."
+    }
+  ]
+}

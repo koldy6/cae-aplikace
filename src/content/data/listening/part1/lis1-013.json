@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-013",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a charity shop, a drone, a language exchange",
+  "topic": "community and technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two volunteers talking in a charity shop. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Where on earth do we put this? It's a stuffed owl."
+        },
+        {
+          "speaker": "A",
+          "text": "In the window. Trust me. The odder it is, the quicker it goes. What we can't get rid of is dinner plates."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd have thought that everybody needs plates."
+        },
+        {
+          "speaker": "A",
+          "text": "Everybody's got plates. They come in here to find something that they didn't know they wanted. I sold a wooden leg on Monday."
+        },
+        {
+          "speaker": "B",
+          "text": "To whom?"
+        },
+        {
+          "speaker": "A",
+          "text": "A dentist. He wanted it for his waiting room. You'll get used to it. I've been here for six years, and I only came because my doctor told me to get out of the house. I'd been retired for a month, and I was reorganising the spoons."
+        },
+        {
+          "speaker": "B",
+          "text": "I've done the spoons."
+        },
+        {
+          "speaker": "A",
+          "text": "There you are, then. You've come to the right place."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the woman say about selling things?",
+          "options": {
+            "A": "Useful objects sell best.",
+            "B": "Unusual objects sell best.",
+            "C": "Cheap objects sell best."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'The odder it is, the quicker it goes.'",
+            "cs": "Čím podivnější věc, tím rychleji se prodá."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why did the woman start working in the shop?",
+          "options": {
+            "A": "She was advised to be more active.",
+            "B": "She needed the money.",
+            "C": "She was looking for furniture."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'My doctor told me to get out of the house.'",
+            "cs": "Lékař jí poradil, ať není pořád doma."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a farmer being interviewed about using a drone. The interviewer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You're seventy-four, and you look for your sheep with a drone. How did that come about?"
+        },
+        {
+          "speaker": "B",
+          "text": "My knees came about. I used to walk the hill twice a day. Now I sit on the wall with this little thing, and I've counted them in ten minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "You must have been doubtful to begin with."
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. People think that farmers don't like new things. We've been buying new things for ten thousand years. It was the dog who was doubtful. He barked at it for a month, and then one morning he looked up, saw where it was going, and ran to the same place."
+        },
+        {
+          "speaker": "B",
+          "text": "He's worked out that it finds them for him."
+        },
+        {
+          "speaker": "A",
+          "text": "So everyone's happy."
+        },
+        {
+          "speaker": "B",
+          "text": "Except for me, a bit. I can see that they're all right. But I used to know what each one was thinking."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the farmer want to correct?",
+          "options": {
+            "A": "the view that sheep are stupid",
+            "B": "the belief that dogs are afraid of machines",
+            "C": "the idea that farmers dislike change"
+          },
+          "answer": "C",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'People think that farmers don't like new things. We've been buying new things for ten thousand years.'",
+            "cs": "Vyvrací představu, že farmáři nemají rádi novinky."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does he miss about the old way?",
+          "options": {
+            "A": "closeness to the animals",
+            "B": "the company of his dog",
+            "C": "the exercise"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I used to know what each one was thinking.'",
+            "cs": "Chybí mu blízký kontakt s ovcemi."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two people who meet to practise each other's languages. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You said \"I am boring\" again."
+        },
+        {
+          "speaker": "B",
+          "text": "But I am. The meeting was very long."
+        },
+        {
+          "speaker": "A",
+          "text": "You're bored. The meeting's boring. If you're boring, it's your friends who suffer."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah. So yesterday I told my boss that I was boring."
+        },
+        {
+          "speaker": "A",
+          "text": "And what did he say?"
+        },
+        {
+          "speaker": "B",
+          "text": "He said, \"Not at all,\" very kindly. Now I understand his face. You see, this is why I like coming here. In my class the teacher says, \"Good, good,\" to everybody. She's afraid that we'll stop talking if she corrects us."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, there's something in that."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps. But I'm forty-five. I'd rather be embarrassed on a Tuesday with you than for the rest of my life with everyone else."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the man complain about?",
+          "options": {
+            "A": "the length of his lessons",
+            "B": "the behaviour of his boss",
+            "C": "a lack of correction in his class"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'The teacher says, \"Good, good,\" to everybody.'",
+            "cs": "Učitelka studenty neopravuje."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "How does the man feel about being corrected by the woman?",
+          "options": {
+            "A": "discouraged",
+            "B": "grateful",
+            "C": "offended"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'This is why I like coming here.'",
+            "cs": "Je rád: raději trapas s ní než celý život."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-022",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Working for the weather",
+  "topic": "jobs and responsibility",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The telephone in Ida Nyström's office is red, not because it is important but because it was the last one in the shop. She is the person who decides whether the mountain road above our town is safe. Between November and April she gets up at three, drives to the top with a shovel, digs a hole in the snow, looks at the side of it, drives down again and writes one word on a board. The word is either \"open\" or \"closed\". Four thousand people a day drive to work, or do not, according to what she writes.\n\nWhat she looks for in the hole is layers. Every snowfall leaves its own, and between two of them, if the nights have been clear, there may be a sheet of crystals no thicker than a fingernail, on which everything above it is waiting to slide. One can test this with instruments, and she does. She also puts her hand flat against the snow and stands there. When I asked what she was feeling for, she said that if she knew that, they could replace her.\n\nThe word \"closed\" makes her unpopular. The hotel owners telephone; so does the man who runs the ski lift. She has been offered dinners, and once a small dog. They do not ask her to lie. They ask her whether she is quite sure, and that, she says, is worse, because she never is. If she closes the road on ten mornings and there is an avalanche on one of them, she has been wrong nine times, as they are happy to point out. She has tried to explain that this is not how it works. A smoke alarm that only rang when the house had burned down would have an excellent record.\n\nIn her second winter she wrote \"open\", and at twenty to eleven the slope above the third bend came down across both lanes. There was a gap in the traffic of about forty seconds, and it fell into the gap. No one was hurt. Nobody blamed her; the inquiry found that she had followed every rule, and it recommended her for a prize. She did not go to collect it. What she did was to drive up there every evening for a month and count the cars. I asked her why. \"To get the forty seconds the right size,\" she said.\n\nYou might think that such a person would be weighed down by it. I had expected somebody silent, with a face like a cliff. In fact Ida sings in the car, plays cards for money and is, as far as I can see, the calmest person in the valley. She has a rule. The decision is made at the hole and it is written on the board, and between the hole and the board she does not turn on the radio. After that it is done. She has met people, she says, who close the road and then lie awake wondering whether they ought to have opened it. They last about two winters. It is not that they care more. They have not understood that being unsure is the job.\n\nI went up with her on the last day of the season. The sun was out, the road was dry, and she dug her hole all the same. She looked, she put her hand against the snow, and she stood there for so long that I began to feel cold. I could see nothing wrong with it. \"No,\" she said at last, \"nor can I,\" and she filled in the hole, as carefully as if somebody were going to need it, and went down and wrote \"open\".",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does the writer mention the colour of the telephone?",
+      "options": {
+        "A": "to show that people expect the job to look more dramatic than it is",
+        "B": "to show how many emergencies there are",
+        "C": "to suggest that the office is badly equipped",
+        "D": "to explain how Ida receives warnings"
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "One expects a red emergency phone, but it 'was the last one in the shop'.",
+        "cs": "Červený telefon vypadá důležitě, ale byl jen poslední v obchodě: skutečnost je všednější."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Ida suggest when the writer asks what she is feeling for?",
+      "options": {
+        "A": "She does not want to reveal her method.",
+        "B": "Part of her skill cannot be put into words.",
+        "C": "The instruments are not working.",
+        "D": "She fears that she will lose her job."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'If she knew that, they could replace her.' It is experience that she cannot explain.",
+        "cs": "Kdyby to uměla popsat, mohl by ji nahradit přístroj: jde o nepopsatelnou zkušenost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Ida find hardest about the phone calls?",
+      "options": {
+        "A": "Callers offer her presents.",
+        "B": "Callers accuse her of lying.",
+        "C": "Callers remind her of her own uncertainty.",
+        "D": "Callers ring at night."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "They ask 'whether she is quite sure', and 'she never is'.",
+        "cs": "Ptají se, jestli si je jistá, a to ona nikdy není."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does Ida mean by 'to get the forty seconds the right size'?",
+      "options": {
+        "A": "She wanted to correct the report.",
+        "B": "She wanted to prove that the traffic was light.",
+        "C": "She was trying to forget the accident.",
+        "D": "She wanted to understand how close to disaster it had been."
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "She counted cars in order to know what the gap in the traffic meant.",
+        "cs": "Počítala auta, aby pochopila, jak málo chybělo k neštěstí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "According to Ida, why do some of her colleagues give up?",
+      "options": {
+        "A": "They cannot accept that doubt is part of the work.",
+        "B": "They care too much about other people.",
+        "C": "They make too many mistakes.",
+        "D": "They do not get enough sleep because of the early start."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'They have not understood that being unsure is the job.' It is 'not that they care more'.",
+        "cs": "Nepochopili, že nejistota k práci patří. Že by jim na lidech záleželo víc, Ida výslovně odmítá."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the final scene show about Ida?",
+      "options": {
+        "A": "She is nervous on the last day.",
+        "B": "She does her work thoroughly even when it seems unnecessary.",
+        "C": "She has found a hidden danger.",
+        "D": "She wants to impress the writer."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "The road is dry and the sun is out, but she digs and checks 'all the same'.",
+        "cs": "I za slunce a na suché silnici udělá vše stejně pečlivě."
+      }
+    }
+  ]
+}

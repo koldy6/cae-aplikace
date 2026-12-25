@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-012",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who collect something",
+  "topic": "hobbies",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "My son left home, and there was his bedroom, with nothing in it. I put one teapot on the shelf, so that it shouldn't look so bare. I've got four hundred."
+        },
+        {
+          "speaker": "A",
+          "text": "The insurance man came, and he said that the one with the crack was worth more than my car. I've stopped enjoying them, to be honest. I used to dust them and sing. Now I hold my breath."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I was a customs officer, and we used to take things off people at the airport. You're not allowed to keep them, of course. But I started to photograph the suitcases. The stickers, the string."
+        },
+        {
+          "speaker": "B",
+          "text": "I've got thirty years of them. What I like is that people write to me. A lady in Chile had seen her grandfather's case on my page. We've become quite a family, all over the world."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "It's sand. I know how that sounds. I had to give a talk at school when I was eleven, and I'd forgotten to prepare, and I'd got sand in my shoe. I talked for ten minutes and got the best mark of my life."
+        },
+        {
+          "speaker": "A",
+          "text": "I've got six hundred little bottles. My husband carries the rucksack. We've been to places that we'd never have dreamed of going to, just because the beach was a different colour."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "My doctor said that I'd got to find something that I could do sitting down. I'd had a heart attack at forty-four. I said, what, stamps? He said, \"Why not stamps?\""
+        },
+        {
+          "speaker": "B",
+          "text": "I'd laughed at people like that all my life. And now I'm up at midnight with a magnifying glass, and there's a tiny blue one from Mauritius, and I haven't thought about work for four hours. My blood pressure's what it was when I was twenty."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I inherited them. My uncle left me eleven thousand beer mats and not a penny. I was going to throw them out. I'd ordered the skip."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I turned one over, and there was a phone number on the back, and a name, and \"Ring me!\" He'd never told anyone about her. I look at the backs of all of them now. I'm finding out about a man whom I'd only ever seen at Christmas."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: How did each collection begin?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "because of a mistake in an order",
+      "B": "because of a school task",
+      "C": "on medical advice",
+      "D": "as a present from a friend",
+      "E": "as a way of making money",
+      "F": "as a way of filling an empty space",
+      "G": "as something left by a relative",
+      "H": "as a result of the speaker's job"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What effect has the collection had on each speaker?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It has made them anxious.",
+      "B": "It has cost them too much.",
+      "C": "It has led them to travel.",
+      "D": "It has helped them to understand someone.",
+      "E": "It has improved their health.",
+      "F": "It has caused problems at home.",
+      "G": "It has made them famous.",
+      "H": "It has brought them into contact with people."
+    }
+  },
+  "answers1": [
+    "F",
+    "H",
+    "B",
+    "C",
+    "G"
+  ],
+  "answers2": [
+    "A",
+    "H",
+    "C",
+    "E",
+    "D"
+  ],
+  "explanations1": [
+    {
+      "en": "Her son had left, and one teapot was meant to make his room look less bare.",
+      "cs": "Prázdný pokoj po synovi."
+    },
+    {
+      "en": "He was a customs officer at the airport.",
+      "cs": "Souvisí s jeho prací na letišti."
+    },
+    {
+      "en": "She had to give a talk at school and had sand in her shoe.",
+      "cs": "Referát ve škole."
+    },
+    {
+      "en": "After a heart attack his doctor told him to find a quiet hobby.",
+      "cs": "Radil mu to lékař."
+    },
+    {
+      "en": "Her uncle left her the beer mats.",
+      "cs": "Zdědila je po strýci."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "Since she knows their value she has 'stopped enjoying them'. 'Now I hold my breath.'",
+      "cs": "Od té doby, co zná cenu, se o ně bojí."
+    },
+    {
+      "en": "'We've become quite a family, all over the world.'",
+      "cs": "Píšou mu lidé z celého světa."
+    },
+    {
+      "en": "They have been to places 'that we'd never have dreamed of going to'.",
+      "cs": "Kvůli písku hodně cestují."
+    },
+    {
+      "en": "'My blood pressure's what it was when I was twenty.'",
+      "cs": "Zlepšil se mu tlak."
+    },
+    {
+      "en": "'I'm finding out about a man whom I'd only ever seen at Christmas.'",
+      "cs": "Poznává díky nim strýce."
+    }
+  ]
+}

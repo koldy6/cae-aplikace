@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-030",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four books about time",
+  "topic": "books",
+  "difficulty": 3,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The Hour Thief",
+      "text": "Lina Oberg sets out to discover who first decided that an hour should have sixty minutes, and she does not come back for four hundred pages. It is a magnificent journey, through Babylon, monasteries and railway stations, and she wears her learning like a light coat. I have only one reservation. She cannot leave a good story out, even when she has told us herself that it is probably untrue. I did not mind; a stricter reader would. The chapter on the towns that had their own time until the trains arrived is worth the price of the book, and I have read it aloud to three people, one of whom had asked me to stop."
+    },
+    {
+      "id": "B",
+      "heading": "Do It Now",
+      "text": "According to the cover, this volume will give you back two hours a day. Reading it took me six. There are eleven rules, each of them illustrated by a businessman called Dave, and the rules are perfectly sensible, and could have been printed on a mug. Mr Coyle writes in short sentences. Like this. I was ready to dismiss it altogether. In fairness I must report that I tried rule four, which is to answer no letters before noon, and that it has changed my mornings. I have given my copy away to a colleague who is always late. She has not found the time to open it."
+    },
+    {
+      "id": "C",
+      "heading": "A Slow Clock",
+      "text": "Tomasz Wilk spent a year in a cabin with a clock that struck only once a day, and he has written a hundred and ten pages about it. Hardly anything happens. A fox comes by. I was impatient for the first thirty pages, and I looked, I confess, to see how many there were left. After that something in my breathing changed. It is not a book to be read on a train or recommended to everybody, and anyone hoping for advice will be disappointed, for he offers none. He does not even claim that he was happy. The translation is so good that I forgot about it, until I noticed that I had been underlining the commas."
+    },
+    {
+      "id": "D",
+      "heading": "Why Birthdays Speed Up",
+      "text": "Everyone knows the feeling that the years go faster as we grow older. Dr Nandi, who works on memory, explains why, and does it so clearly that I kept on nodding. The brain measures time by what is new, she shows, and at fifty not much is. There are graphs, but they are kind ones. She describes her own experiments with a frankness that is rare in the field, including two that did not come off. The last part, in which she tells us what to do about it, seemed to me rather thin: take another way to work, learn the ukulele. But I did take another way to work. That was in March, and it feels like a long time ago."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "could have been much shorter?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "The rules 'could have been printed on a mug'.",
+        "cs": "Pravidla by se vešla na hrnek."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "contains stories that may not be accurate?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "She includes stories 'even when she has told us herself that it is probably untrue'.",
+        "cs": "Autorka uvádí i historky, které asi nejsou pravdivé."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "required some patience before the reviewer began to enjoy it?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'I was impatient for the first thirty pages.'",
+        "cs": "Prvních třicet stran byl recenzent netrpělivý."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "has an author who is open about unsuccessful work?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "She describes her experiments, 'including two that did not come off'.",
+        "cs": "Autorka přiznává i dva nezdařené pokusy."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "deliberately gives no practical suggestions?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Anyone hoping for advice will be disappointed, for he offers none.'",
+        "cs": "Kniha žádné rady nenabízí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "has a weak ending?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'The last part ... seemed to me rather thin.'",
+        "cs": "Poslední část je podle recenze slabá."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "proved more useful than the reviewer had expected?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "The reviewer was 'ready to dismiss it', but rule four 'has changed my mornings'.",
+        "cs": "Recenzent ji chtěl odepsat, ale čtvrté pravidlo mu pomohlo."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "has a chapter that the reviewer insisted on sharing?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The reviewer read it aloud 'to three people, one of whom had asked me to stop'.",
+        "cs": "Kapitolu o vlacích recenzent předčítal ostatním."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "presents scientific ideas in an easily understood way?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Dr Nandi explains 'so clearly that I kept on nodding'.",
+        "cs": "Dr. Nandi vysvětluje velmi srozumitelně."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "is praised for the quality of its language in English?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'The translation is so good that I forgot about it.'",
+        "cs": "Chválí se překlad."
+      }
+    }
+  ]
+}

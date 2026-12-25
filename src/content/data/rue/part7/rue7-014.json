@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-014",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A map of smells",
+  "topic": "science and the city",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There are several hundred maps of the city in the university library, and Nadia Ferrante can explain what is missing from every one of them. They show you how to get to the fish market. They do not show you that you could find it with your eyes shut.\n\n[[1]]\n\nThe ordinariness of that nose is important to her. People assume that she must be gifted, like the experts who are employed by perfume makers. She has been tested, and she is slightly below average. What she has is not talent but attention, and that, she insists, can be taught.\n\n[[2]]\n\nThe coins turn out to be the tram. It is the metal of the brakes, and it is strongest at the bottom of hills. On her map it appears as a thin blue line that runs right through the centre, and one could follow the whole network with it, stop by stop.\n\n[[3]]\n\nHung on the wall, the result looks less like a map than like the weather. The patches run into one another, and they are never quite in the same place twice, for which reason she has had to paint each district four times, once for every season.\n\n[[4]]\n\nThe council had had instruments nearby all along, and they had reported that the air was within the limits. So it was, on average, over a day. Nobody had thought to ask what it was like at ten to eight in the morning at a height of one metre twenty.\n\n[[5]]\n\nSuccess of this sort has brought her invitations from all over the world, and she has turned most of them down. She does not want to be the person who smells cities. She wants there to be somebody in each of them who does it, preferably somebody who has lived there for a long time.\n\n[[6]]\n\nI went back to my corner the next day by myself. I stood there for five minutes, and people walked round me. There was the dust, there was the bread, and there were the coins. And there was something else, faint and sweet, that I am still trying to place.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "It is a beautiful thing, but beauty was not the aim. Three years ago she laid her winter sheet on top of a plan of the city's schools, and noticed that four of them were sitting in the middle of the same grey cloud. It was the exhaust of buses waiting with their engines on."
+    },
+    {
+      "id": "B",
+      "text": "For the past six years she has been putting this right. Armed with a notebook, a set of small glass bottles and what she describes as a perfectly ordinary nose, she has been walking through the streets, one after another, and writing down what they smell of."
+    },
+    {
+      "id": "C",
+      "text": "This is because half of what we smell, she believes, is memory. When an old man told her that a certain courtyard smelled of oranges, she could find nothing there but damp. It turned out that a fruit seller had kept his boxes in it until 1961. She put it on the map, in a very pale orange."
+    },
+    {
+      "id": "D",
+      "text": "There are other colours for other families of smell. Green stands for plants, brown for food, and a rather unpleasant yellow for everything that people would prefer not to discuss. Each is mixed with water, so that it grows paler as the smell gets weaker."
+    },
+    {
+      "id": "E",
+      "text": "Dogs, of course, live in this world all the time. Their sense of smell is thought to be at least ten thousand times as sharp as ours, and the police have trained them to find not only drugs but also banknotes, mobile phones and certain diseases."
+    },
+    {
+      "id": "F",
+      "text": "She took the mayor there, at that hour, and asked him to kneel. The photograph was in all the papers. The bus stops have since been moved, and the mayor, who is a good sport, has the winter sheet hanging in his office."
+    },
+    {
+      "id": "G",
+      "text": "To prove it, she makes me stand at the corner of a street that I have walked along for ten years and tell her what is there. I say that there is nothing. She waits. After a minute there is warm dust; after two there is bread, and beneath the bread something sour, like old coins."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Putting this right' refers to what is missing from the maps. 'That nose' after the gap refers to her 'perfectly ordinary nose'.",
+        "cs": "'This' = to, co na mapách chybí. 'That nose' odkazuje na 'ordinary nose'."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'To prove it' refers to the claim that attention can be taught. 'The coins' after the gap picks up 'like old coins'.",
+        "cs": "'To prove it' = že se pozornost dá naučit. 'The coins' navazují na 'old coins'."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "D",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'Other colours' follows the 'thin blue line'. 'The result' is the finished painting.",
+        "cs": "'Other colours' navazuje na modrou linku. 'The result' = hotová malba."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Four of them were in the same grey cloud' of bus exhaust. 'Her winter sheet' refers to the four versions for the seasons. The council's instruments then measured the air.",
+        "cs": "'Winter sheet' = zimní verze mapy. Dál se mluví o kvalitě vzduchu."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'At that hour' is ten to eight, and the mayor kneels because of the height of one metre twenty. 'Success of this sort' follows.",
+        "cs": "'At that hour' = 7.50; klečí kvůli výšce 120 cm. 'Success of this sort' pak shrnuje výsledek."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "C",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'This is because' explains why a long-time resident is best: smell is half memory. Paragraph E, about dogs, is not needed.",
+        "cs": "'This is because' vysvětluje, proč má jít o místního. Odstavec E o psech je navíc."
+      }
+    }
+  ]
+}

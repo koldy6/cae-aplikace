@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-022",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a mountain hut, a typing error, a goldfish",
+  "topic": "work and animals",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a hiker talking to the woman who runs a mountain hut. The hiker speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Is that really the price of a cup of tea?"
+        },
+        {
+          "speaker": "A",
+          "text": "It is. Would you like to know what's in it? The water's from the snow. The gas came up on my back on Monday, and so did the milk, and so did the cup."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh. I hadn't thought of that."
+        },
+        {
+          "speaker": "A",
+          "text": "People don't. They think that there's a road round the back. There's a donkey, but he's retired."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll have two, then. And some cake."
+        },
+        {
+          "speaker": "A",
+          "text": "Now you're talking. And if you want to do me a favour, you can take that bag of rubbish down with you. I knock a pound off for that."
+        },
+        {
+          "speaker": "B",
+          "text": "Does anybody say no?"
+        },
+        {
+          "speaker": "A",
+          "text": "One gentleman did. He'd got a very clean jacket. It rained on him all the way down. I'm not saying that there's a connection."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Why does the woman describe how things reach the hut?",
+          "options": {
+            "A": "to justify the cost",
+            "B": "to ask for help with the cooking",
+            "C": "to complain about her health"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "The man has asked about the price, and she explains that everything is carried up.",
+            "cs": "Vysvětluje, proč je čaj drahý."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "How can visitors get a lower price?",
+          "options": {
+            "A": "by bringing their own cup",
+            "B": "by paying in advance",
+            "C": "by carrying something down"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'You can take that bag of rubbish down with you. I knock a pound off for that.'",
+            "cs": "Slevu dostane, kdo snese dolů odpadky."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two colleagues talking about a mistake. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Have you seen the poster? \"Free bear for every visitor.\" It should have been beer."
+        },
+        {
+          "speaker": "B",
+          "text": "I have. I've seen all nine hundred of them."
+        },
+        {
+          "speaker": "A",
+          "text": "How did it get through? There were five of us who checked it."
+        },
+        {
+          "speaker": "B",
+          "text": "That's how. Everybody thought that one of the other four would read it properly. I looked at the colours. You looked at the dates."
+        },
+        {
+          "speaker": "A",
+          "text": "I did. The dates are perfect."
+        },
+        {
+          "speaker": "B",
+          "text": "And here's the thing. We usually get about thirty people at the open day. We've had two hundred calls since this morning. The local radio wants to talk to somebody."
+        },
+        {
+          "speaker": "A",
+          "text": "You don't mean that we should leave them up?"
+        },
+        {
+          "speaker": "B",
+          "text": "I mean that I'm in no hurry to look for a ladder."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the man think caused the mistake?",
+          "options": {
+            "A": "Too few people checked the text.",
+            "B": "Each person relied on the others.",
+            "C": "The printer was careless."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'Everybody thought that one of the other four would read it properly.'",
+            "cs": "Každý spoléhal na ostatní."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What is the man's attitude to the posters?",
+          "options": {
+            "A": "He is ashamed to go on the radio.",
+            "B": "He wants to replace them at once.",
+            "C": "He sees an advantage in the mistake."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "They have had two hundred calls, and he is 'in no hurry to look for a ladder'.",
+            "cs": "Chyba přináší pozornost, takže nespěchá s odstraněním."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a father talking to a vet. The father speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I know that it's ridiculous. It's a goldfish. It cost two pounds."
+        },
+        {
+          "speaker": "A",
+          "text": "It isn't ridiculous. What seems to be the trouble?"
+        },
+        {
+          "speaker": "B",
+          "text": "He's swimming on his side. My daughter's five, and she's written him a card. I thought I'd just get another one while she's at school. They all look alike."
+        },
+        {
+          "speaker": "A",
+          "text": "You could. I've known people who are on their ninth. Children generally notice, you know, and then they wonder what else you haven't told them."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh. I hadn't looked at it like that."
+        },
+        {
+          "speaker": "A",
+          "text": "But let's not bury him yet. He's been overfed, that's all. Nothing for three days, and then one pea. Without the skin."
+        },
+        {
+          "speaker": "B",
+          "text": "One pea."
+        },
+        {
+          "speaker": "A",
+          "text": "And bring me the card. I'd like to put it up in the waiting room."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the vet warn the father about?",
+          "options": {
+            "A": "deceiving his daughter",
+            "B": "buying a fish that is too expensive",
+            "C": "leaving the fish alone"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "Children notice, 'and then they wonder what else you haven't told them'.",
+            "cs": "Varuje ho, aby dceru nepodváděl výměnou rybičky."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What is wrong with the fish?",
+          "options": {
+            "A": "It is very old.",
+            "B": "It has been given too much food.",
+            "C": "It has an infection."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'He's been overfed, that's all.'",
+            "cs": "Rybička je jen překrmená."
+          }
+        }
+      ]
+    }
+  ]
+}

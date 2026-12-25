@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-018",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Lessons from a slow computer",
+  "topic": "technology and life",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The computer on which I am writing this takes four minutes to start. I bought it eleven years ago from a man in a car park, and I have been told by experts, two of whom are my own children, that it is a danger to itself. It cannot show films. It cannot be spoken to. When I ask it to open more than three things at once it thinks about it, makes a noise like a small aeroplane, and closes all of them. I would not part with it for the world.\n\nI did not always feel this way. Until two years ago I had a splendid machine, thin as a biscuit, which was ready before I was. It was provided by the newspaper that employed me, and when the newspaper and I parted company it went back to them in a padded envelope. I took the old one down from the wardrobe as a temporary measure. I fully intended to replace it as soon as the first cheque arrived. The first cheque came and went on a roof.\n\nWhat happened in the meantime is that I got used to those four minutes. At first I sat and glared at the screen. Then I started to fill the kettle. By the end of the month I had discovered that if I stood at the window with a cup in my hand, while the thing groaned behind me, I generally knew by the time it was ready what I wanted to say. On the splendid machine I used to find that out by writing it, badly, several times. I timed myself, being a suspicious sort of person. A column that had taken me five hours was now taking three and a half.\n\nI mention this with some hesitation, since I know what company it puts me in. There is a whole industry devoted to praising slowness, and it produces a remarkable number of videos. I do not believe that old things are better. I had a tooth out in the spring, and I was delighted by how modern everything was. Nor do I imagine for a moment that a hospital, or a girl with an examination tomorrow, would be improved by a computer that needs a rest after every sentence. All I can say is that for my own particular work, which consists of having one idea a week, the machine had been going faster than the idea.\n\nThe engineers would say, and one of them has said it to me at some length, that nothing prevented me from standing at the window before. The fast machine did not chain me to the desk. That is true, and it is the sort of truth that is of no use to anybody. Nothing prevents us from eating one biscuit. A tool is not simply a thing that lets us do what we want. It leans on us, a little, all day long, in one direction, and we are not such upright creatures that we never lean back. The old computer leans towards the kettle. I am not claiming any virtue. I have merely moved house to a street with less traffic.\n\nIt will die, of course, probably in the middle of a word. My children have a plan for that day and have shown me pictures of it. I have asked only that it should be possible to set the new one so that it does nothing at all for four minutes after I switch it on. They looked into it. It can be done, it seems, although it is not easy, and my daughter had to write some special instructions. \"It'll be ready immediately,\" she told me. \"It'll just be pretending.\" I said that I knew the feeling.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What attitude to the old computer is expressed in the first paragraph?",
+      "options": {
+        "A": "embarrassment",
+        "B": "affection in spite of its faults",
+        "C": "anger at having been cheated",
+        "D": "surprise that it still works"
+      },
+      "answer": "B",
+      "type": "gist",
+      "explanation": {
+        "en": "After a list of its faults the writer says: 'I would not part with it for the world.'",
+        "cs": "Po výčtu vad přijde: 'I would not part with it for the world' = za nic bych ho nedal(a)."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why did the writer not buy a new computer at first?",
+      "options": {
+        "A": "The children advised against it.",
+        "B": "The newspaper had promised another one.",
+        "C": "The writer had already come to like the old one.",
+        "D": "The money was needed for something else."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "'The first cheque came and went on a roof', so the money was spent on repairs.",
+        "cs": "První výplata padla na opravu střechy."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What is the advantage of the four minutes for the writer?",
+      "options": {
+        "A": "They allow the writer to plan what to write.",
+        "B": "They make the writer drink more tea.",
+        "C": "They are a rest for the eyes.",
+        "D": "They leave time for correcting mistakes."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'I generally knew by the time it was ready what I wanted to say.'",
+        "cs": "Během čekání si autor(ka) rozmyslí, co chce napsat."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why does the writer mention the tooth?",
+      "options": {
+        "A": "to complain about medical costs",
+        "B": "to show that waiting can be painful",
+        "C": "to make clear that not everything old is better",
+        "D": "to explain why work was delayed"
+      },
+      "answer": "C",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "It supports 'I do not believe that old things are better'.",
+        "cs": "Příklad ukazuje, že autor(ka) moderní věci neodmítá."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the writer mean by saying that a tool 'leans on us'?",
+      "options": {
+        "A": "Tools become heavy with use.",
+        "B": "Tools influence our behaviour without our noticing.",
+        "C": "We depend on tools too much.",
+        "D": "Tools need regular care."
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "It pushes us 'a little, all day long, in one direction'.",
+        "cs": "Nástroj nás nenápadně tlačí určitým směrem: ovlivňuje naše chování."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the writer's last remark suggest?",
+      "options": {
+        "A": "The writer dislikes the new computer.",
+        "B": "The daughter has made a mistake.",
+        "C": "The writer does not trust the daughter.",
+        "D": "The writer sometimes only pretends not to be ready."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "'I said that I knew the feeling' compares the writer with a machine that pretends.",
+        "cs": "Vtip: autor(ka) taky občas jen něco předstírá, jako ten počítač."
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-013",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last lighthouse keeper",
+  "topic": "jobs that disappear",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For the first month, says Ewan Rourke, you listen to the sea. After that you listen to the light. It was turned by a clockwork mechanism the height of a man, and if the sound of it changed by the smallest amount in the middle of the night, he was out of bed before he knew that he was awake.\n\n[[1]]\n\nThat sleep was a complicated matter. There were three keepers on the rock, and they divided the night into watches of four hours. One slept, one cooked and one sat at the top of the tower. The next day they all moved round by one place.\n\n[[2]]\n\nOn that last point there is a story, naturally. One winter the relief boat could not land for twenty-three days, and the three of them were left with flour, onions and a drum of golden syrup. What they invented was eaten on the rock every Christmas afterwards, out of respect.\n\n[[3]]\n\nIn March 1994 a helicopter landed on the rock with two young engineers and a grey box. The box would do the work of three men. It would turn the lamp on at dusk, turn it off at dawn and telephone the mainland if anything went wrong.\n\n[[4]]\n\n\"I asked them who was going to look out of the window,\" he says. They were very kind about it. They explained that the box did not need to see. Ships had satellites now; hardly anybody used the light at all, except for a few fishermen, and it was kept on mainly for them.\n\n[[5]]\n\nThey were found in the end, cold and furious, by a ferry. Nobody blamed the box, and Ewan does not either. It did what it had been made for. He merely thinks that it is worth remembering, when a job is taken over by a machine, that the job may have been larger than its description.\n\n[[6]]\n\n\"All quiet,\" he tells his wife. She does not look up from her newspaper. \"Thank you, Ewan,\" she says.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "Such an arrangement demands a certain kind of person. You could not be a man who needed company, and you could not be a man who needed to be alone, since for eight weeks at a time you would have neither. Above all, you had to be able to eat what the others had cooked."
+    },
+    {
+      "id": "B",
+      "text": "With that he gets up and goes to the window, as he has done, I realise, about every ten minutes since I arrived. There is nothing to be seen but a grey sea and a grey sky and the place where they meet."
+    },
+    {
+      "id": "C",
+      "text": "It took them a day and a half to install it. Ewan made them tea. He bears them no grudge, he says, for they were pleasant lads, and one of them was sick with fright at the thought of the flight home. It was only when they had packed up their tools that something occurred to him."
+    },
+    {
+      "id": "D",
+      "text": "He demonstrates this for me by tapping on the kitchen table with a spoon: tick, and tick, and tick. It is thirty years since he last heard the real thing, and he can still do it, his wife assures me, in his sleep."
+    },
+    {
+      "id": "E",
+      "text": "The tower itself had been built in 1859 by a family of engineers who were famous for such work. Every stone was cut on the mainland, numbered, and put together in a field first, to make sure that it would fit, before being shipped out to the rock."
+    },
+    {
+      "id": "F",
+      "text": "I ask for the recipe. Ewan gives me a long look and says that some things ought to be allowed to die out. He says it lightly enough, but it brings us to the subject that I have come to talk about."
+    },
+    {
+      "id": "G",
+      "text": "He thought of that conversation eleven months later. A small boat with a broken engine had drifted past the rock in broad daylight, within shouting distance, with two people waving in it. The box recorded nothing unusual, because nothing unusual had happened to the lamp."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'This' refers to listening to the sound of the mechanism, which he imitates with a spoon. 'That sleep' after the gap picks up 'in his sleep'.",
+        "cs": "'Demonstrates this' = zvuk stroje. 'That sleep' za mezerou navazuje na 'in his sleep'."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Such an arrangement' is the system of three keepers and watches. 'On that last point' refers to eating what the others cooked.",
+        "cs": "'Such an arrangement' = střídání hlídek. 'That last point' = jíst, co uvařili ostatní."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The recipe' is the recipe for what they invented with flour, onions and syrup. 'The subject I have come to talk about' leads to 1994.",
+        "cs": "'The recipe' = jídlo z mouky, cibule a sirupu. Pak se přechází k hlavnímu tématu."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It took them a day and a half': 'them' are the engineers and 'it' is the box. 'I asked them' follows 'something occurred to him'.",
+        "cs": "'Them' = technici, 'it' = krabice. 'Something occurred to him' uvádí jeho otázku."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "chronology",
+      "explanation": {
+        "en": "'That conversation' is the one about the window. 'They were found in the end' refers to the two people in the boat.",
+        "cs": "'That conversation' = rozhovor o okně. 'They were found' = dva lidé v člunu."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'With that' follows his conclusion. 'All quiet' is what he reports after looking out of the window. Paragraph E, about the building of the tower, does not fit anywhere.",
+        "cs": "'All quiet' je hlášení po pohledu z okna. Odstavec E o stavbě věže je navíc."
+      }
+    }
+  ]
+}

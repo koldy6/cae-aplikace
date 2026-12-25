@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-023",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My life in other people's photographs",
+  "topic": "memory and identity",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "There is a photograph of a wedding in Lisbon, taken in 2003, in which I can be seen behind the bride's left ear, eating an ice cream. I do not know the bride. I was on my way to the post office. I should never have learned of my presence at this happy event if the bride's cousin had not, seventeen years later, married a friend of my sister's and shown her the album, and I have been trying ever since to decide why it disturbs me.\n\nIt is not vanity, or not only that. I look perfectly all right; it is a good ear. What strikes me is that the man with the ice cream has no idea. He has a look of private satisfaction, as one does when one is unobserved. He has just, though the photograph cannot know this, been told that his job is safe. In three weeks he will learn that it is not. And for seventeen years he has been standing there in a drawer in Setúbal, enjoying his ice cream among strangers, while I went on with the rest of it.\n\nOnce you have started to think about it, it is difficult to stop. I live near a famous fountain, and I cross the square in front of it twice a day. A mathematician of my acquaintance was kind enough to do the sum. Allowing for rain, he puts it at something over eleven thousand pictures, in the homes of people on every continent, in which I am walking from right to left with a bag, or, in the evening, from left to right without one. Taken together they must be the most complete record of my life that exists. It is considerably better than my diary. Nobody will ever see it, because nobody will ever know that it is there.\n\nMy daughter, who is nineteen, thinks that I am being old-fashioned, and she may well be right. She has grown up with the idea that somebody is always taking a picture, and she has a face for it, which she puts on without noticing, as my mother used to put on gloves. She pointed out, quite kindly, that a computer could now find every one of the eleven thousand if I cared to ask it. I had not thought of that. I noticed that I had been fond of the pictures for as long as they were lost, and that the moment they could be found I began to wonder whether there was anything one ought to do about them.\n\nI have come to think that the distinction matters more than we admit. To be seen by a stranger is one of the ordinary pleasures of a city, and half the reason for living in one. The stranger looks, forgets, and goes to lunch. To be recorded is not the same thing, but it was close enough, so long as the record was a shoebox in Osaka. What has changed is not the number of cameras. It is that the shoeboxes have begun to talk to one another. I do not wish to sound like a man on a mountain with a beard. I have a telephone, and I have photographed the fountain. But I looked at that picture again last week, and I found, behind a boy with a balloon, a woman crossing the square with a violin case and a face like thunder.\n\nI could not decide whether to keep it. In the end I did, though I have not shown it to anyone, and I have wished her, for what it is worth, a better afternoon. The bride's cousin has offered me a copy of the wedding. I asked her instead if she would be so good as to leave it where it was.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did the writer find out about the wedding photograph?",
+      "options": {
+        "A": "He remembered being there.",
+        "B": "He recognised the bride.",
+        "C": "A family connection led to it by chance.",
+        "D": "He was looking for it."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "The bride's cousin married a friend of his sister's and showed her the album.",
+        "cs": "Náhodou přes známou sestry, která viděla album."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What disturbs the writer about his picture?",
+      "options": {
+        "A": "He looks older than he had thought.",
+        "B": "The man in it is unaware of being watched and of what is to come.",
+        "C": "It was taken without the permission of the bride.",
+        "D": "He is eating while others are celebrating."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'The man with the ice cream has no idea.' He does not know about the camera or about losing his job.",
+        "cs": "Muž na fotce netuší, že ho někdo fotí, ani že přijde o práci."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does the writer compare the photographs with his diary?",
+      "options": {
+        "A": "to complain that he has no time to write",
+        "B": "to show that the diary is lost",
+        "C": "to prove that his life is dull",
+        "D": "to emphasise how much is recorded without his doing anything"
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The pictures by strangers are 'considerably better than my diary'.",
+        "cs": "Cizí fotky zachycují jeho život lépe než vlastní deník, aniž by něco dělal."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How did the daughter's remark affect the writer?",
+      "options": {
+        "A": "It made him less comfortable with the pictures.",
+        "B": "It persuaded him to search for them.",
+        "C": "It made him angry with her.",
+        "D": "It convinced him that he was old-fashioned."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "He had been fond of them 'as long as they were lost'. When they could be found, he began to worry.",
+        "cs": "Dokud byly ztracené, měl je rád; když se dají najít, znejistěl."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the writer mean by 'the shoeboxes have begun to talk to one another'?",
+      "options": {
+        "A": "People share memories more openly.",
+        "B": "Photographs are no longer printed.",
+        "C": "Separate private pictures can now be connected and searched.",
+        "D": "Tourists meet more often than before."
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "The number of cameras is not the problem. The pictures can now be linked by computers.",
+        "cs": "Dřív oddělené sbírky fotek se dnes dají propojit a prohledávat."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does the writer mention the woman with the violin case?",
+      "options": {
+        "A": "She was at the wedding as well.",
+        "B": "He realises that he has done the same to someone else.",
+        "C": "He hopes to meet her again.",
+        "D": "She had complained about being photographed."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "She is an unaware stranger in his picture, just as he was in the wedding picture.",
+        "cs": "Uvědomí si, že sám zachytil cizího člověka, který o tom neví."
+      }
+    }
+  ]
+}

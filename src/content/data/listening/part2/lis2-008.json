@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-008",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: training rescue dogs",
+  "topic": "animals and work",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Bridget Noon talking about training dogs for mountain rescue."
+    },
+    {
+      "speaker": "A",
+      "text": "Good evening. I'm Bridget Noon, and I train dogs to find people who are lost in the mountains. I wasn't looking for this work. I was a hairdresser, and I'd only gone along to a demonstration because my neighbour had a spare ticket."
+    },
+    {
+      "speaker": "A",
+      "text": "You'll want to know what sort of dog we use. People always say Saint Bernards, because of the pictures. They're far too heavy for a helicopter. Most of ours are collies, although the best that I ever had was a poodle."
+    },
+    {
+      "speaker": "A",
+      "text": "We don't choose them for their noses. All dogs have good noses. What I look for in a puppy is curiosity. I drop a bunch of keys on the floor behind him. If he runs away, he'll make a nice pet. If he comes to look, I'm interested."
+    },
+    {
+      "speaker": "A",
+      "text": "The training takes three years. It's all a game, from the first day to the last. We never use food as a reward, which surprises people. We use an old sock. He finds a person, and he gets his sock."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the hardest thing to teach isn't finding. It's barking. A dog who's found somebody is so happy that he forgets to tell us. We spend about half of our time on that."
+    },
+    {
+      "speaker": "A",
+      "text": "In the snow a good dog can do the work of twenty people. He'll search an area the size of a football pitch in about ten minutes, and it would take a team of us four hours."
+    },
+    {
+      "speaker": "A",
+      "text": "The weather that I dread isn't snow, and it isn't rain. It's fog. The dog works perfectly well in it, but I can't see where he is, and I have to trust a bell on his collar."
+    },
+    {
+      "speaker": "A",
+      "text": "They retire at ten. Most of them stay with their handlers. I've got two of them at home on the sofa. And if you'd like to help us, we don't need money as much as we need volunteers to hide. You lie in a hole for an hour with a flask of tea, and you get found. I can recommend it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Before she began this work, Bridget was a",
+      "after": ".",
+      "answers": [
+        "hairdresser"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I was a hairdresser.' The neighbour only had a spare ticket.",
+        "cs": "Byla kadeřnice, na ukázku šla náhodou."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Bridget says that her most successful dog was a",
+      "after": ".",
+      "answers": [
+        "poodle"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The best that I ever had was a poodle.' Most of the dogs are collies.",
+        "cs": "Nejlepší byl pudl. Kolií je jen nejvíc."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The quality that she looks for in a puppy is",
+      "after": ".",
+      "answers": [
+        "curiosity"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What I look for in a puppy is curiosity.'",
+        "cs": "Hledá zvědavost, ne dobrý čich."
+      }
+    },
+    {
+      "n": 4,
+      "before": "When a dog finds a person, it is given a",
+      "after": ".",
+      "answers": [
+        "sock",
+        "old sock"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We use an old sock.' They never use food.",
+        "cs": "Odměnou je stará ponožka, ne jídlo."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The most difficult thing to teach the dogs is",
+      "after": ".",
+      "answers": [
+        "barking",
+        "to bark"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The hardest thing to teach isn't finding. It's barking.'",
+        "cs": "Nejtěžší je naučit psa štěkat, když někoho najde."
+      }
+    },
+    {
+      "n": 6,
+      "before": "A dog can search an area the size of a football pitch in about",
+      "after": "minutes.",
+      "answers": [
+        "ten",
+        "10"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'In about ten minutes'. A team needs four hours.",
+        "cs": "Deset minut; lidem by to trvalo čtyři hodiny."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The kind of weather that Bridget fears most is",
+      "after": ".",
+      "answers": [
+        "fog"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'... isn't snow, and it isn't rain. It's fog.'",
+        "cs": "Nejhorší je mlha, protože psa nevidí."
+      }
+    },
+    {
+      "n": 8,
+      "before": "The organisation is looking for volunteers who are willing to",
+      "after": ".",
+      "answers": [
+        "hide"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We need volunteers to hide.'",
+        "cs": "Potřebují lidi, kteří se schovají a nechají se najít."
+      }
+    }
+  ]
+}

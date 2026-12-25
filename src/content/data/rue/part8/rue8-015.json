@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-015",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four city walks",
+  "topic": "travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The Walk of Closed Doors",
+      "text": "This tour, led by a retired locksmith, takes in fourteen buildings and does not go into any of them. It sounds perverse, and for the first ten minutes I wondered whether I might ask for my money back. Mr Fenn talks about doors: who was let in by the front, who had to use the side, and how you can tell from the wear on a step which house had the better parties. He has no notes and will not be hurried. Bring a hat, for there is no shelter anywhere on the route. By the end I was looking at my own front door as if it owed me an explanation, and I have since had the lock changed."
+    },
+    {
+      "id": "B",
+      "heading": "Hungry Harbour",
+      "text": "Seven stops and eleven dishes in three hours, and not one of them a restaurant. You eat standing up, in a fish shed, on a ferry, and in the kitchen of somebody's aunt. The guide, a former cook, is excellent company and has a voice that carries across water. The groups are too big. We were twenty-four, and those of us at the back were handed the last prawn with an apology on four occasions. It is not cheap either. I would nevertheless go again tomorrow for the aunt, who inspected me, decided that I was too thin, and gave me the recipe for her soup. The brochure does not mention that you should not have breakfast. I am mentioning it."
+    },
+    {
+      "id": "C",
+      "heading": "The City by Ear",
+      "text": "You are given a blindfold, a stick and a partner, and for ninety minutes you cross the busiest square in the city without seeing it. All of the guides are blind. Ours, a student named Jonah, was extremely funny and quite merciless. I had supposed that I would learn something about blindness. What I learned about was pigeons, wet stone, and my own cowardice. Several people took their blindfolds off half way, and nobody reproached them for it. It is unsuitable for small children, and you should book well in advance, since only six can go at a time. I had walked across that square every day for years. I could not have told you that it slopes."
+    },
+    {
+      "id": "D",
+      "heading": "Ghosts and Gaslight",
+      "text": "I have a weakness for this sort of thing, and I had been hoping for a pleasant shiver. The guide wore a cloak. He told us about a grey lady, a headless monk and a second grey lady, and it was evident that he had told it all the night before, and the night before that. In fairness, my nieces, who are eight and ten, were in heaven, and hid behind me from start to finish. It is short, it is cheap, and it ends beside an ice cream shop. The one moment that raised the hair on my neck was when a real caretaker opened a real gate and asked us what we thought we were doing."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "offers good value for families with children?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The nieces 'were in heaven', and the tour is short and cheap.",
+        "cs": "Neteře byly nadšené, prohlídka je krátká a levná."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "would be better with fewer participants?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'The groups are too big. We were twenty-four.'",
+        "cs": "Skupiny jsou moc velké."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "made the writer notice something unknown about a familiar place?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "The writer had crossed the square daily but did not know 'that it slopes'.",
+        "cs": "Autor(ka) nevěděl(a), že se známé náměstí svažuje."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "did not seem promising at the start?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'For the first ten minutes I wondered whether I might ask for my money back.'",
+        "cs": "Prvních deset minut autor(ka) uvažoval(a) o vrácení peněz."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "is led by someone who appears bored with the material?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'It was evident that he had told it all the night before, and the night before that.'",
+        "cs": "Průvodce zjevně omílá totéž každý večer."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "provides no protection from the weather?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There is no shelter anywhere on the route.'",
+        "cs": "Na trase se není kde schovat."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "should be reserved long before the date?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You should book well in advance, since only six can go at a time.'",
+        "cs": "Jen šest míst, rezervovat předem."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "leaves out useful information in its advertising?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The brochure does not mention that you should not have breakfast.'",
+        "cs": "Leták neříká, že nemáte snídat."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "taught the writer something about his or her own character?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "The writer learned about 'my own cowardice'.",
+        "cs": "Autor(ka) poznal(a) vlastní zbabělost."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "includes a visit to a private home?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "One stop is 'in the kitchen of somebody's aunt'.",
+        "cs": "Jedna zastávka je v kuchyni čísi tety."
+      }
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-024",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a new language, an old tree house, a cancelled flight",
+  "topic": "learning and travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man telling a colleague about learning Finnish. The colleague speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Fifteen cases! Why on earth would you choose Finnish?"
+        },
+        {
+          "speaker": "B",
+          "text": "Everybody asks that. They want to hear that there's a girlfriend. There isn't. I was bored on a train, and there was a Finnish newspaper on the seat, and I realised that I couldn't even tell which way up it was. I'd never been so completely stupid in my life. It was lovely."
+        },
+        {
+          "speaker": "A",
+          "text": "You enjoyed that?"
+        },
+        {
+          "speaker": "B",
+          "text": "At work I'm supposed to know everything. For one hour a week I'm allowed to know nothing at all. My teacher's eighty. When I get a sentence right, she hits the table."
+        },
+        {
+          "speaker": "A",
+          "text": "So when are you going there?"
+        },
+        {
+          "speaker": "B",
+          "text": "I hadn't thought of it. I'm not sure that I want to. They'd all be better at it than I am."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Why did the man start learning Finnish?",
+          "options": {
+            "A": "He has a Finnish girlfriend.",
+            "B": "He needed it for his work.",
+            "C": "He enjoyed the feeling of not knowing anything."
+          },
+          "answer": "C",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I'd never been so completely stupid in my life. It was lovely.'",
+            "cs": "Líbil se mu pocit, že vůbec nic neví."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does he say about visiting Finland?",
+          "options": {
+            "A": "He has already booked a flight.",
+            "B": "He is not especially keen.",
+            "C": "He cannot afford it."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'I'm not sure that I want to.'",
+            "cs": "Není si jistý, že tam chce."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a brother and sister, now grown up, talking about a tree house. The sister speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "It's smaller than I remembered. How did four of us get in there?"
+        },
+        {
+          "speaker": "B",
+          "text": "You were on the roof, mostly. As a guard."
+        },
+        {
+          "speaker": "A",
+          "text": "I was on the roof because you wouldn't let me in! I didn't know the password."
+        },
+        {
+          "speaker": "B",
+          "text": "You'd have known if you'd asked. We changed it to your name. We thought you'd guess."
+        },
+        {
+          "speaker": "A",
+          "text": "What? When?"
+        },
+        {
+          "speaker": "B",
+          "text": "The whole of that last summer. We used to sit in there and listen to you trying. \"Elephant.\" \"Cheese.\" Tom wanted to tell you, but we thought that it was funnier like that."
+        },
+        {
+          "speaker": "A",
+          "text": "Forty years, and nobody ever mentioned it."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm mentioning it now."
+        },
+        {
+          "speaker": "A",
+          "text": "Move over. I'm coming in."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the woman discover?",
+          "options": {
+            "A": "that her brothers had chosen her name as the password",
+            "B": "that the tree house was built for her",
+            "C": "that her brothers had been afraid of her"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'We changed it to your name. We thought you'd guess.'",
+            "cs": "Heslem bylo celé léto její jméno."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the woman feel at the end?",
+          "options": {
+            "A": "pleased and surprised",
+            "B": "sad about the state of the tree house",
+            "C": "still excluded"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'Forty years, and nobody ever mentioned it ... Move over. I'm coming in.'",
+            "cs": "Je překvapená a potěšená, leze dovnitř."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear an airline employee talking to a passenger. The passenger speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You've been standing here for five hours. Aren't you allowed a chair?"
+        },
+        {
+          "speaker": "B",
+          "text": "We are, but if I sit down people think that I've given up."
+        },
+        {
+          "speaker": "A",
+          "text": "That man was horrible to you."
+        },
+        {
+          "speaker": "B",
+          "text": "He's missing his daughter's birthday. He isn't shouting at me, he's shouting at the fog. I just happen to be standing in front of it. You're the first person who's asked how I am, by the way."
+        },
+        {
+          "speaker": "A",
+          "text": "I used to work in complaints, at the gas board. I know what it's like at half past four. Here, I've got two sandwiches."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not supposed to accept anything."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I'll leave it on the counter, and I'll complain if it isn't gone in ten minutes."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "How does the man explain the behaviour of the angry passenger?",
+          "options": {
+            "A": "He had been given wrong information.",
+            "B": "He was upset about something else.",
+            "C": "He was tired of standing."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'He isn't shouting at me, he's shouting at the fog.' The passenger is missing a birthday.",
+            "cs": "Cestující nekřičí na něj, ale na mlhu: přijde o dceřiny narozeniny."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "Why does the woman understand the man?",
+          "options": {
+            "A": "She has missed many flights.",
+            "B": "She has a son of his age.",
+            "C": "She has had a similar job."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'I used to work in complaints, at the gas board.'",
+            "cs": "Sama kdysi vyřizovala stížnosti."
+          }
+        }
+      ]
+    }
+  ]
+}

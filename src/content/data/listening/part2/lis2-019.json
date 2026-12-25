@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-019",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: cooking on an expedition ship",
+  "topic": "food and travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Luca Morra talking about being a cook on a research ship."
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you for having me. I'm Luca Morra, and I cook for fifty-six people on a ship that goes to the Arctic. The scientists change. I don't."
+    },
+    {
+      "speaker": "B",
+      "text": "I trained in a grand hotel, and I hated it. Nobody ever saw me. I answered an advertisement that said \"cook wanted, must not mind movement\", and I supposed that it meant a train."
+    },
+    {
+      "speaker": "B",
+      "text": "The first thing that you learn is that everything's tied down. My soup pots have got little fences round them. And I never fill anything more than two thirds full. I learned that with forty litres of tomato sauce."
+    },
+    {
+      "speaker": "B",
+      "text": "We're away for ten weeks without a shop. The fresh salad lasts for eleven days. Potatoes and cabbages go on for ever. What people miss most isn't meat, and it isn't chocolate, we've got a cupboard full of that. It's bananas. I've seen a professor cry over a picture of one."
+    },
+    {
+      "speaker": "B",
+      "text": "I bake every night, between two and five. I could do it by day, but the smell gets into the cabins. If they wake up to it, I've got a happy ship. It costs me my sleep, and it's worth it."
+    },
+    {
+      "speaker": "B",
+      "text": "You might think that the worst thing is a storm. In a storm hardly anybody eats, and I can read a book. The worst thing is when the experiments are going badly. They come in, and they don't talk. On those days I make pancakes. It isn't on the menu. They know what it means."
+    },
+    {
+      "speaker": "B",
+      "text": "We always celebrate the middle of the voyage. There's a dinner, and everybody's got to wear a tie. They don't bring one, naturally, so they make them, out of maps, or cable, or, one year, bacon."
+    },
+    {
+      "speaker": "B",
+      "text": "What have I learned? That people will tell a cook what they won't tell a captain. I've heard about divorces while I was peeling carrots. I never pass anything on. I just give them something to chop."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm retiring next year. They've asked me to write down my recipes. I've told them that there's only one that matters. Have the light on, and the door open."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Luca did not enjoy his earlier job in a",
+      "after": ".",
+      "answers": [
+        "hotel",
+        "grand hotel"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I trained in a grand hotel, and I hated it.'",
+        "cs": "Vyučil se v hotelu a nesnášel to."
+      }
+    },
+    {
+      "n": 2,
+      "before": "When he read the advertisement, Luca thought that the job was on a",
+      "after": ".",
+      "answers": [
+        "train"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I supposed that it meant a train.'",
+        "cs": "Myslel, že půjde o vlak."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Fresh salad is available for the first",
+      "after": "days of the voyage.",
+      "answers": [
+        "eleven",
+        "11"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'The fresh salad lasts for eleven days.'",
+        "cs": "Čerstvý salát vydrží 11 dní."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The food that people miss most is",
+      "after": ".",
+      "answers": [
+        "bananas",
+        "banana"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's bananas.' Not meat or chocolate.",
+        "cs": "Nejvíc chybějí banány."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Luca bakes at night so that people wake up to the",
+      "after": "of bread.",
+      "answers": [
+        "smell"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The smell gets into the cabins. If they wake up to it, I've got a happy ship.'",
+        "cs": "Peče v noci, aby je vzbudila vůně."
+      }
+    },
+    {
+      "n": 6,
+      "before": "When the scientists are unhappy with their results, he makes",
+      "after": ".",
+      "answers": [
+        "pancakes"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'On those days I make pancakes.'",
+        "cs": "Když se nedaří pokusy, dělá palačinky."
+      }
+    },
+    {
+      "n": 7,
+      "before": "At the special dinner, everybody has to wear a",
+      "after": ".",
+      "answers": [
+        "tie"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Everybody's got to wear a tie', even if it is made of maps.",
+        "cs": "Na slavnostní večeři musí mít každý kravatu."
+      }
+    },
+    {
+      "n": 8,
+      "before": "When people talk about their problems, Luca gives them something to",
+      "after": ".",
+      "answers": [
+        "chop"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I just give them something to chop.'",
+        "cs": "Dá jim něco krájet."
+      }
+    }
+  ]
+}

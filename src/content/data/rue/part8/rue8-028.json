@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-028",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four approaches to raising money",
+  "topic": "charity and society",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The silent auction of skills",
+      "text": "Our village needed a playground, and nobody had anything left to sell. So we auctioned what we could do. The baker offered a night in the bakery, a retired pilot offered to explain clouds, and a girl of ten put herself down for \"listening, one hour\". She fetched the highest price of the evening. The bidding was done on slips of paper, which spared the poorer among us any embarrassment. It took a great deal of organising, and I would warn others that some people are too modest to believe that they can do anything. I had to go from door to door. The playground was opened in May. The clouds were wonderful."
+    },
+    {
+      "id": "B",
+      "heading": "The sponsored nothing",
+      "text": "We wrote to four thousand people and invited them not to come. There would be no dinner, we explained, no speeches and no raffle; they would not have to find a babysitter or be polite to my husband. All we asked for was what they would have spent on the taxi. It was the most successful appeal in our history. It cost us the stamps. I suspect that it will not work twice, since a joke does not. A few of our older supporters were hurt, because they had been looking forward to the dinner, and we have since given a small one just for them. They were, I must say, charged for the taxi."
+    },
+    {
+      "id": "C",
+      "heading": "The thousand-kilometre piano",
+      "text": "My brother pushed a piano from one end of the country to the other and played it wherever he stopped. He had not thought about hills. He lost eleven kilos and two fingernails, he was on television four times, and we raised enough for the hospice to run for a year. I drove the van. I would like to say, on behalf of all those who drive vans, that these adventures rest on somebody who books the rooms. The newspapers gave the money less room than the fingernails. All the same, letters still come from people who had stood at a crossroads somewhere with their shopping and heard Chopin."
+    },
+    {
+      "id": "D",
+      "heading": "The penny jar",
+      "text": "Every classroom in our school has a jar, and at the end of the week it is weighed, not counted. That is all there is to it. The children do not know who has put in what, and the teachers have strict instructions not to praise anybody. In nine years it has paid for eleven wells. The amounts are small, and grown-ups with ideas are for ever trying to persuade us to add a prize, or a chart, or a race between the classes. We tried a chart in the second year. Two boys emptied their mother's purse. We took it down again, and what the jars lost in weight they gained in peace."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "collected money by promising that there would be no event?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We wrote to four thousand people and invited them not to come.'",
+        "cs": "Pozvali lidi, aby 'nepřišli'."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "includes a complaint that some of the work is not noticed?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "The writer speaks 'on behalf of all those who drive vans'.",
+        "cs": "Autor(ka) připomíná práci toho, kdo řídí dodávku."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "deliberately avoids competition?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "They refuse 'a prize, or a chart, or a race between the classes'.",
+        "cs": "Odmítají ceny, tabulky i soutěže."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "found that some people underestimated themselves?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Some people are too modest to believe that they can do anything.'",
+        "cs": "Někteří lidé nevěřili, že něco umějí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "is unlikely to be equally successful a second time?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'I suspect that it will not work twice, since a joke does not.'",
+        "cs": "Vtip napodruhé nefunguje."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "dropped an idea after it had led to dishonest behaviour?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "After the chart 'two boys emptied their mother's purse', so it was taken down.",
+        "cs": "Kvůli tabulce kluci vybrali mámě peněženku."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "attracted a lot of attention from the media?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The brother 'was on television four times'.",
+        "cs": "Bratr byl čtyřikrát v televizi."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "protected the feelings of people with little money?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Bids on slips of paper 'spared the poorer among us any embarrassment'.",
+        "cs": "Lístečky ušetřily chudší rozpaků."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "later did something special for those who had been disappointed?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The older supporters were given 'a small' dinner.",
+        "cs": "Pro zklamané starší příznivce uspořádali malou večeři."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "was physically demanding?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The brother 'lost eleven kilos and two fingernails'.",
+        "cs": "Tlačit klavír stálo bratra 11 kilo."
+      }
+    }
+  ]
+}

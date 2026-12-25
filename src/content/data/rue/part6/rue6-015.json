@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-015",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Should museums return objects?",
+  "topic": "culture and politics",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "The mask on my grandfather's wall was bought for a bottle of gin, and my family sent it back last year. Museums could learn from us. Where an object was plainly stolen, there is nothing to discuss, and the talk of \"complicated legal questions\" is a way of waiting until the people who are asking have grown tired. I have heard it said that the objects are safer here. That was always an arrogant argument, and since the fire in one of our own great museums it has been a comic one. Nor do I believe that our galleries will be empty. A museum that owns eighty thousand things and shows eight hundred can hardly claim that it is being robbed. What it will lose is a certain idea of itself, and it will be better off without it."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Every case is different, and those who demand a simple rule have usually not read the files. Some things were looted, others were bought, and a good many were presents, given by people who knew quite well what they were doing. I have spent eleven years on the history of a single drum. This is not a tactic; it is what respect looks like. I am in favour of returning what was taken by force, and I have carried two such objects home myself. I must admit that one of them has since been damaged by damp, for want of a proper building, and that nobody was willing to talk about it. I felt no triumph at that. I merely think that when we return an object we should offer to help to look after it."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "What troubles me about this debate is that it is conducted entirely in terms of ownership, as if a statue were a bicycle. The great museums allow a child from a poor suburb to see Egypt, Benin and China in one wet afternoon, free of charge. Send everything home, and each nation will be left staring at its own reflection. I am not blind to the way in which many of these things were acquired, and it was often disgraceful. But the wrong cannot be undone by a lorry. And one must be allowed to ask what will become of them. In some cases there is neither the money nor the peace that is needed to preserve them, and an object that has survived for two thousand years deserves better than to be the victim of our bad conscience."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "We asked for our king's stool for sixty years. The letters that came back were very courteous, and each of them mentioned further research. When it was finally returned, eleven thousand people came to see it on the first day, and old men took off their shoes. I wish that those who speak of \"universal museums\" had been there. Our young people had never seen it, because a ticket to Europe costs two years' wages; for whom, then, was it universal? People ask me whether we have the right equipment. We have, as it happens. But suppose that we had not. If I steal your watch, I cannot refuse to give it back on the grounds that you might drop it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares D's opinion about the reason why museums say that more research is needed?",
+      "answer": "A",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D's letters 'mentioned further research' for sixty years. A calls such talk 'a way of waiting'. B insists that research is 'not a tactic'.",
+        "cs": "A i D v tom vidí zdržování. B výslovně tvrdí, že o taktiku nejde."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares C's concern about the conditions in which returned objects are kept?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C fears that there is no money to preserve them. B describes an object 'damaged by damp'. A and D reject the argument.",
+        "cs": "B i C se obávají o stav vrácených předmětů. A a D tento argument odmítají."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different opinion from C about whether large museums make world culture available to everybody?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C praises them for showing the world to a poor child. D asks: 'For whom, then, was it universal?'",
+        "cs": "C chválí dostupnost, D namítá, že letenka stojí dva roční platy."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer, unlike the others, does not support returning objects that were taken by force?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C admits the wrong but says that it 'cannot be undone by a lorry'. A, B and D are in favour of returning such objects.",
+        "cs": "C: křivdu nelze odčinit náklaďákem. A, B i D vracení ukradených věcí podporují."
+      }
+    }
+  ]
+}

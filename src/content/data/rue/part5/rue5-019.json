@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-019",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The garden that nobody planned",
+  "topic": "cities and nature",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the autumn of 1987 a department store in the centre of our city burned down, and for reasons to do with lawyers nobody was allowed to build anything in its place. A fence was put up. For the first year there was nothing to be seen through it but bricks. In the second summer the bricks turned purple.\n\nThe purple belonged to a plant called rosebay, which likes burnt ground and had been waiting for some, in the form of seeds, for longer than the store had existed. After it came butterflies, and after them a man called Desmond Achebe, who taught biology at a school two streets away and had been looking for somewhere to take his classes. He cut a hole in the fence. He has told me that this was the only crime he has ever committed, and he has also told me that there were several holes, so I leave the matter open. What is certain is that between 1989 and 2016 he and his pupils wrote down everything that grew, crept or flew on a piece of land the size of a football pitch, and that they arrived at a total of one thousand, one hundred and six.\n\nIt is a number that makes botanists sit up. The city's official park, which is forty times as large and has eleven gardeners, has fewer than four hundred. Desmond is careful not to be rude about the park. People need grass to lie on, he says, and roses to be photographed with. But a park is a set of decisions, and a decision is mostly a way of keeping things out. On the site of the store nobody had decided anything. The cellar had filled with water, so there were newts; a wall had stayed warm, so there was a fig tree, grown, he believes, from somebody's lunch.\n\nIn 2016 the lawyers finished. The new owner wished to build flats, and, being no fool, announced that there would also be a garden. The drawings showed smooth lawns, benches and what appeared to be the same tree eleven times. Desmond expected the usual battle and was preparing for it, when something unusual happened. The owner's architect, a young woman with a cold, asked whether she might see the list. She read it on the pavement from beginning to end. Then she asked him how one would go about designing a place like that, and he had to tell her that one could not.\n\n\"That's the joke,\" he says. \"The one thing you couldn't do was plan it.\" What the two of them worked out, over a winter of arguments, was how to leave things alone on purpose, which is far more difficult than it sounds. A third of the land has been kept as it was. Nobody waters it or weeds it. There is a path round the edge, because it was found that people will put up with almost any amount of mess as long as there is a neat line around it; without the line they telephone the council. The residents were suspicious for a year. Now they have a waiting list for the flats on the untidy side.\n\nI walked round with him last June. He is retired, and he has a key, which he says has taken some of the pleasure out of it. The rosebay has almost gone. It needs burnt ground, and other things have pushed it out, as they were bound to. I asked him if he was sorry. He pointed at the roof of the new building, where the wind had blown a little dust into a corner and something small and green, which certainly had not been in the drawings, was coming up. \"Eleven hundred and seven,\" he said, and felt in his pocket for a pencil.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why was the site left empty for so long?",
+      "options": {
+        "A": "It was too dangerous to enter.",
+        "B": "A teacher wanted to protect it.",
+        "C": "There was a legal dispute.",
+        "D": "The city planned to build a park."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "It was 'for reasons to do with lawyers', and in 2016 'the lawyers finished'.",
+        "cs": "Důvodem byl právní spor ('to do with lawyers')."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the writer suggest about Desmond's story of the fence?",
+      "options": {
+        "A": "It may not be entirely true.",
+        "B": "It shows that he is dishonest by nature.",
+        "C": "It should have been reported.",
+        "D": "It was invented by his pupils."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "He says that it was his 'only crime', but also that 'there were several holes, so I leave the matter open'.",
+        "cs": "Tvrdí, že šlo o jediný zločin, ale děr bylo víc; autor(ka) to s úsměvem nechává otevřené."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Desmond mean when he says that a park is 'a set of decisions'?",
+      "options": {
+        "A": "It is expensive to run.",
+        "B": "Its designers choose what is allowed to grow there.",
+        "C": "It is the result of political debate.",
+        "D": "It takes a long time to create."
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'A decision is mostly a way of keeping things out.'",
+        "cs": "Kdo park navrhuje, určuje, co tam růst smí a co ne."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What was unusual about the architect's behaviour?",
+      "options": {
+        "A": "She refused to work for the owner.",
+        "B": "She already knew the site.",
+        "C": "She wanted a larger garden.",
+        "D": "She showed interest in what was already there."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "She read the whole list and asked how to design 'a place like that'. Desmond had expected a battle.",
+        "cs": "Místo boje si přečetla celý seznam a zajímala se, co tam už žije."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What is the purpose of the path?",
+      "options": {
+        "A": "It makes the wild area acceptable to people.",
+        "B": "It protects the plants from animals.",
+        "C": "It leads residents to their flats.",
+        "D": "It keeps visitors out."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "People accept mess 'as long as there is a neat line around it'.",
+        "cs": "Lidé nepořádek snesou, když je kolem něj upravená linka."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does the ending suggest about Desmond?",
+      "options": {
+        "A": "He regrets that the flats were built.",
+        "B": "He would like to return to teaching.",
+        "C": "He accepts change and still enjoys discovering things.",
+        "D": "He plans to clear the roof."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "He is not sorry about the rosebay but at once adds a new plant to his list.",
+        "cs": "Zánik vrbovky ho nemrzí a hned si s radostí připisuje další rostlinu."
+      }
+    }
+  ]
+}

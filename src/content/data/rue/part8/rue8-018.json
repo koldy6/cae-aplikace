@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-018",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Small shops that survived",
+  "topic": "business",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The button shop",
+      "text": "Adela Kern sells nothing but buttons, eleven thousand sorts, in a room as narrow as a tram. Her grandfather had simply bought too many in 1938. When the department stores opened she was advised to add scarves, then candles, then a coffee machine, and she declined all three. \"If you sell everything, people have to like you,\" she says. \"If you sell buttons, they only have to need one.\" She has no website. Film companies find her all the same, and one of them bought a whole drawer last year, for soldiers. She was pleased with the money, and put out for a week, because there is now a gap on the shelf at the level of her eyes."
+    },
+    {
+      "id": "B",
+      "heading": "The map shop",
+      "text": "Everyone told Ruben Salo that the telephone would kill him, and for three years it looked as if everyone was right. He had given notice on the lease. Then he observed that the few customers who still came in did not want to find their way. They wanted to hang something up. So he turned the shop round: out went the road atlases, in came the framer's table, and these days he prints the street where you were born, as it was in the year when you were born. He misses the walkers a little, with their wet boots. They used to spread everything on the floor and stay for an hour. They hardly ever bought anything, he admits."
+    },
+    {
+      "id": "C",
+      "heading": "The night bakery",
+      "text": "Three sisters run it, and it opens at ten in the evening. They had not planned to. A pipe had burst, the ovens were not repaired until nine at night, and rather than throw away the dough they baked it and opened the door. Nurses came, and taxi drivers, and a person in tears. They never went back to mornings. The council took them to court over the hours, and four hundred customers signed a letter, one of them the judge's own son, as it later turned out. The eldest would like to open a second shop across the river. The other two will not hear of it. They have discussed it, she says, until the bread burned."
+    },
+    {
+      "id": "D",
+      "heading": "The umbrella hospital",
+      "text": "You leave it on Monday and get it back on Thursday, with a note of what was wrong. Hugo Prins took over from the man who had taught him, and who still comes in to tell him that he is doing it badly. A repair costs more than a new umbrella from the station, and Hugo tells people so before he starts, since he would sooner lose a customer than have one feel cheated. Most of them stay. He puts it down to anger: they are tired of things that die in the first wind. Business is excellent in October and dreadful in June. In June he makes kites, which are, he points out, umbrellas with ambition."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "came about in its present form as the result of an accident?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "A pipe burst, so the sisters baked at night.",
+        "cs": "Prasklo potrubí, a tak se peklo v noci."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "survived by discovering what customers really wanted?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Ruben noticed that people 'wanted to hang something up'.",
+        "cs": "Ruben zjistil, že lidé chtějí mapu na zeď."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "is run by someone who rejected advice to offer other goods?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Adela 'declined all three' suggestions.",
+        "cs": "Adela odmítla šátky, svíčky i kávovar."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "warns customers that they are not making a saving?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Hugo tells people that a repair 'costs more than a new umbrella'.",
+        "cs": "Hugo předem řekne, že oprava je dražší než nový deštník."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "is the subject of a disagreement about the future?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The eldest sister wants a second shop; 'the other two will not hear of it'.",
+        "cs": "Sestry se neshodnou na druhé pobočce."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "is run by someone who was not entirely happy about a large order?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Adela was 'put out for a week' because of the gap on the shelf.",
+        "cs": "Adele vadila mezera v regálu."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "depends strongly on the time of year?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Business is excellent in October and dreadful in June.'",
+        "cs": "V říjnu se daří, v červnu ne."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "came close to shutting down?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Ruben 'had given notice on the lease'.",
+        "cs": "Ruben už vypověděl nájem."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "won public support in a legal dispute?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Four hundred customers signed a letter' when the council went to court.",
+        "cs": "Zákazníci podepsali dopis na podporu."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "is regularly visited by a critical former teacher?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The man who taught Hugo 'still comes in to tell him that he is doing it badly'.",
+        "cs": "Bývalý učitel Huga chodí kritizovat."
+      }
+    }
+  ]
+}

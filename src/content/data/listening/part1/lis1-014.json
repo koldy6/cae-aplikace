@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-014",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a hotel, a school reunion, a beehive",
+  "topic": "travel, memories and nature",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a guest talking to a hotel receptionist. The guest speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid it's about my room. There's a lovely view, and the bed's fine. But there's a clock on the wall that ticks like a hammer."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah. You're in number nine. I'm so sorry. Most people simply put it in the wardrobe."
+        },
+        {
+          "speaker": "A",
+          "text": "I tried. It ticks louder in there."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd offer you another room, but we're full. What I can do is take it away. The only thing is, it's rather old, and the owner's fond of it. It was his mother's. She wound it every night until she died."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh. Now I feel terrible."
+        },
+        {
+          "speaker": "B",
+          "text": "Please don't. Between ourselves, he sleeps on the other side of the building. I'll come up and get it, and I'll bring you a pot of tea."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What is the guest's problem?",
+          "options": {
+            "A": "the lack of a view",
+            "B": "the size of the bed",
+            "C": "a noise in the room"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "A clock on the wall 'ticks like a hammer'.",
+            "cs": "Vadí jí hlasité tikání hodin."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does the receptionist offer to do?",
+          "options": {
+            "A": "find a different room",
+            "B": "remove an object",
+            "C": "speak to the owner"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "The hotel is full, so he will 'take it away'.",
+            "cs": "Hotel je plný; odnese hodiny."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends talking after a school reunion. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I nearly didn't go. I spent the whole afternoon looking for an excuse."
+        },
+        {
+          "speaker": "A",
+          "text": "And then you were the last to leave."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I'd expected everyone to talk about their cars. And there was Peter Sands, who used to put my bag on the roof, and he came straight across the room and said that he'd been wanting to apologise for thirty years."
+        },
+        {
+          "speaker": "A",
+          "text": "Good heavens. What did you say?"
+        },
+        {
+          "speaker": "B",
+          "text": "I said that I didn't remember. Which was a lie. I could have told him the dates."
+        },
+        {
+          "speaker": "A",
+          "text": "Why did you lie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because he looked so frightened. And do you know, the moment I'd said it, it was nearly true. We're going fishing in May. I can't stand fishing."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "How did the man feel before the reunion?",
+          "options": {
+            "A": "reluctant",
+            "B": "excited",
+            "C": "indifferent"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I nearly didn't go. I spent the whole afternoon looking for an excuse.'",
+            "cs": "Moc se mu nechtělo."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Why did the man not tell Peter the truth?",
+          "options": {
+            "A": "He wanted to be kind.",
+            "B": "He had really forgotten.",
+            "C": "He was still angry."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "He lied 'because he looked so frightened'.",
+            "cs": "Petr vypadal vyděšeně, a tak mu to ulehčil."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a beekeeper talking to a visitor. The visitor speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Aren't you going to put your gloves on?"
+        },
+        {
+          "speaker": "B",
+          "text": "I never do. If I wear gloves I get clumsy, and if I get clumsy they get cross. This way we're both careful."
+        },
+        {
+          "speaker": "A",
+          "text": "And you're never stung?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, most weeks. It's how I know that I've been rude. Look, come round to this side. You're standing in their front door."
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry! There's so many of them. Which one's the queen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Everybody asks that. She's the least interesting person in there. She doesn't rule anything, you know. She lays eggs, and they move her about like a piece of furniture. It's the old ones that you should watch, the ones with the torn wings. They're the only ones that are allowed out."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why does the man not wear gloves?",
+          "options": {
+            "A": "They are too warm.",
+            "B": "They make his movements less precise.",
+            "C": "They frighten the bees."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'If I wear gloves I get clumsy, and if I get clumsy they get cross.'",
+            "cs": "V rukavicích je nešikovný."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does he say about the queen?",
+          "options": {
+            "A": "She is more dangerous than the others.",
+            "B": "She is difficult to find.",
+            "C": "Her role is often misunderstood."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "People think that she is important, but 'she doesn't rule anything'.",
+            "cs": "Lidé si myslí, že vládne; ve skutečnosti ne."
+          }
+        }
+      ]
+    }
+  ]
+}

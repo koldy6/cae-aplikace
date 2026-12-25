@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-010",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who photographs empty places",
+  "topic": "art and travel",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Magnus Eide, a photographer who takes pictures of places without people."
+    },
+    {
+      "speaker": "A",
+      "text": "Magnus, your new book has two hundred photographs, and there isn't a single person in it. Don't you like people?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm extremely fond of them. That's the reason. If I put a man in a waiting room, you look at the man. You wonder about his hat. If I take him out, you see the chair, and that somebody's worn a hole in the arm of it, and you start to think about everybody who's ever waited there."
+    },
+    {
+      "speaker": "B",
+      "text": "There are more people in my pictures than in anyone's."
+    },
+    {
+      "speaker": "A",
+      "text": "Did you begin like that?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, I used to photograph weddings. Eleven years, nearly every Saturday. And I noticed that the pictures that I kept for myself were always the ones that I'd taken after everybody had left. The tables, the shoes under the tables. The brides never asked for those. One did, after her divorce."
+    },
+    {
+      "speaker": "B",
+      "text": "She said that it was the only honest one."
+    },
+    {
+      "speaker": "A",
+      "text": "How do you find your places?"
+    },
+    {
+      "speaker": "B",
+      "text": "I don't look for ruins. There's a fashion for that, and I've nothing against it, but it's too easy. Everything looks deep if it's got moss on it. I want places that were used this morning. A school in August. A swimming pool at six o'clock."
+    },
+    {
+      "speaker": "B",
+      "text": "They haven't been abandoned, they're holding their breath."
+    },
+    {
+      "speaker": "A",
+      "text": "Technically, it must be simple. Nobody moves."
+    },
+    {
+      "speaker": "B",
+      "text": "That's what my students say. The light moves. I might stay in a room for nine hours, and in most of them nothing happens at all. Then at twenty to four the sun comes through a door, and it lands on a cup. I've got about a minute. I'm not a patient man, by the way. My wife will tell you."
+    },
+    {
+      "speaker": "B",
+      "text": "I just can't bear the thought of having left at half past three."
+    },
+    {
+      "speaker": "A",
+      "text": "During the epidemic, everybody was taking your kind of picture."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, all at once the whole world looked like my book, and my publisher was delighted. I didn't take any. I had my camera, and I had permission, and I stood in the middle of the biggest square in Oslo, and I went home again. Those places weren't resting. They were frightened."
+    },
+    {
+      "speaker": "B",
+      "text": "It wasn't my subject."
+    },
+    {
+      "speaker": "A",
+      "text": "And what are you working on now?"
+    },
+    {
+      "speaker": "B",
+      "text": "You'll laugh. A football stadium, with eighty thousand people in it. I've been going there every other Sunday. I photograph the one seat that's empty. There always is one, even when it's sold out. I ask the neighbours about it. Sometimes he's only got a cold."
+    },
+    {
+      "speaker": "B",
+      "text": "And sometimes they've gone on buying the ticket, for years, for somebody who isn't coming back."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does Magnus leave people out of his photographs?",
+      "options": {
+        "A": "He finds them hard to work with.",
+        "B": "He wants viewers to imagine them.",
+        "C": "He wants to protect their privacy.",
+        "D": "He thinks that rooms are more beautiful."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "Without a man in it, 'you start to think about everybody who's ever waited there'.",
+        "cs": "Bez lidí si je divák sám představí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does he say about the photographs he kept from weddings?",
+      "options": {
+        "A": "They were spoiled by the brides.",
+        "B": "They were the most popular.",
+        "C": "They were taken before the guests arrived.",
+        "D": "They showed what was left behind."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "They were taken 'after everybody had left': the tables, and the shoes under them.",
+        "cs": "Fotil stoly a boty, když už všichni odešli."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What is his opinion of pictures of ruins?",
+      "options": {
+        "A": "They achieve their effect too easily.",
+        "B": "They are dangerous to take.",
+        "C": "They are disrespectful.",
+        "D": "They are no longer fashionable."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It's too easy. Everything looks deep if it's got moss on it.'",
+        "cs": "Podle něj působí hluboce příliš lacině."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What keeps him in a room for many hours?",
+      "options": {
+        "A": "his calm character",
+        "B": "the advice of his wife",
+        "C": "the fear of missing the right moment",
+        "D": "technical problems"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'I just can't bear the thought of having left at half past three.' He is not patient.",
+        "cs": "Bojí se, že by odešel těsně před správnou chvílí. Trpělivý není."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why did he not take photographs during the epidemic?",
+      "options": {
+        "A": "He was not allowed to.",
+        "B": "The mood of the places was wrong for him.",
+        "C": "He was ill himself.",
+        "D": "Too many others were doing it."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'Those places weren't resting. They were frightened. It wasn't my subject.' He had permission.",
+        "cs": "Místa neodpočívala, byla vyděšená. Povolení měl."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What has he discovered in the stadium?",
+      "options": {
+        "A": "People prefer to sit alone.",
+        "B": "Some seats are never sold.",
+        "C": "Some seats are kept for a person who has died.",
+        "D": "Neighbours do not know each other."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "Some go on buying the ticket 'for somebody who isn't coming back'.",
+        "cs": "Někteří dál kupují lístek za toho, kdo už nepřijde."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-029",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Apps that measure your sleep",
+  "topic": "health and technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "A patient came to me last spring in despair because her watch had told her that she slept badly. I asked how she felt in the mornings. Splendid, she said, until she looked at it. We now have a name for this; it is an illness that did not exist before the cure for it was sold. These devices guess at sleep from the movements of your wrist, and in our laboratory, compared with proper equipment, they are wrong about its stages nearly half of the time. I tell my patients to put them into a drawer for a month. Most of them sleep better by the weekend. The body has been managing this without advice for some time."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I drive a lorry, and I used to say that five hours were enough for me. I would have sworn to it. Then my daughter gave me one of those bracelets. It showed me, in red, week after week, what five hours were doing, and how much worse it was after a beer. I do not care whether it is right to the minute. My bathroom scales are not right either. I go to bed at ten now, I have lost the headache that I had thought was simply my head, and my boss has bought the bracelets for all of us. I was not so happy about that. What I do at night is no business of his."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "The most interesting thing about a sleep tracker is where the information goes. I am a lawyer, and I have read the conditions, which take longer than a night's sleep. Your data may be shared with \"partners\". It is not hard to think who might like to know that you were awake at four every morning in March: an insurer, an employer, the other side in a divorce. I cannot judge the accuracy, but I observe that the makers describe it in their advertising as medical and in their conditions as entertainment. My sister swears by hers, and I must admit that she looks ten years younger. I merely wish that she would read page thirty-one."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "When we studied three thousand users for a year, we found something that neither the enthusiasts nor the critics had predicted. For most people nothing happened at all. They looked at the graph for six weeks, and then the thing went into the drawer by itself. Among those who had slept too little out of pure habit, there was a real improvement. And among those who were anxious to begin with, it did harm: they lay awake worrying about being awake. The measurements are crude, but it hardly matters, for it is not the figure that acts on us but the looking. My advice is to ask yourself which kind of person you are, before you ask the watch."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares B's attitude to the accuracy of the devices?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B does 'not care whether it is right to the minute'. D says that 'it hardly matters'. For A it is a serious failing.",
+        "cs": "B i D: nepřesnost nevadí. Pro A je to důvod k odmítnutí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's belief that the devices can make some people sleep worse?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A describes the patient who was well until she looked. D says that anxious users 'lay awake worrying about being awake'.",
+        "cs": "A i D: úzkostlivým lidem to spánek zhorší."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares B's concern about who sees the information?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: it is 'no business of' the boss. C worries about insurers and employers.",
+        "cs": "B i C: data o spánku nemají vidět jiní."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer does not mention any person whom the devices have helped?",
+      "answer": "A",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B, C (the sister) and D (one group of users) all mention people who benefited. A does not.",
+        "cs": "B, C (sestra) i D (část uživatelů) přínos zmiňují, A ne."
+      }
+    }
+  ]
+}

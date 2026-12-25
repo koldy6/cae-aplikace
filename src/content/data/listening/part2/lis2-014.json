@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-014",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: organising a village festival",
+  "topic": "events and community",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Jo Pickering talking about a festival."
+    },
+    {
+      "speaker": "A",
+      "text": "Hello. I'm Jo Pickering, and I've been running our village festival for nine years. It's in honour of the onion. People drive for hours, and most of them think that it's a joke until they get here."
+    },
+    {
+      "speaker": "A",
+      "text": "It began because of a bridge. Ours had been washed away by a flood, and we needed money to rebuild it. Somebody said that all we had was onions. So we sold onion soup in the churchyard, and by Sunday evening we'd got a third of the bridge."
+    },
+    {
+      "speaker": "A",
+      "text": "These days we get about twelve thousand visitors, which isn't bad for a village of four hundred. The question isn't where to put the people. It's where to put the cars. Three farmers lend us their fields, and we pay them in soup."
+    },
+    {
+      "speaker": "A",
+      "text": "The heart of it all is the race. You run two hundred metres with an onion on a spoon, and that sounds easy until I tell you that you've been peeling for a quarter of an hour beforehand, and you can't see a thing."
+    },
+    {
+      "speaker": "A",
+      "text": "If you're planning something like this yourselves, here's what I've learned. Don't start with a stage or a logo. Start with toilets. If those are right, people forgive you everything. In our second year we had four, and I still dream about it."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, you must have insurance. I thought that it was a waste of money, and then a tent blew on to a police car."
+    },
+    {
+      "speaker": "A",
+      "text": "And thank people. I write to every single helper by hand. It takes me all of October. I used to do it by email, and I lost about a quarter of them every year, and since I've been writing letters I've hardly lost one."
+    },
+    {
+      "speaker": "A",
+      "text": "What's my best moment? It isn't the race, and it isn't the fireworks, though they're lovely. It's the Monday morning. The whole village comes out with buckets to clean up, and there's nobody there but us, and we all smell. This year it's on the second weekend of September."
+    },
+    {
+      "speaker": "A",
+      "text": "Bring a handkerchief."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The first festival was held in order to pay for a new",
+      "after": ".",
+      "answers": [
+        "bridge"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We needed money to rebuild it.' The bridge had been washed away.",
+        "cs": "Vybírali na most, který vzala povodeň."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The main problem nowadays is finding space for",
+      "after": ".",
+      "answers": [
+        "cars",
+        "the cars"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's where to put the cars.'",
+        "cs": "Problém není s lidmi, ale kam s auty."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The farmers who help are paid with",
+      "after": ".",
+      "answers": [
+        "soup",
+        "onion soup"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We pay them in soup.'",
+        "cs": "Farmářům platí polévkou."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Before the race, people have to spend a quarter of an hour",
+      "after": "onions.",
+      "answers": [
+        "peeling"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You've been peeling for a quarter of an hour beforehand.'",
+        "cs": "Před závodem čtvrt hodiny loupou cibuli."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Jo advises organisers to think first about",
+      "after": ".",
+      "answers": [
+        "toilets",
+        "the toilets"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Start with toilets.' Not a stage or a logo.",
+        "cs": "Nejdůležitější jsou záchody."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Jo learned from an accident with a tent that it is necessary to have",
+      "after": ".",
+      "answers": [
+        "insurance"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You must have insurance ... a tent blew on to a police car.'",
+        "cs": "Je třeba pojištění."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Jo thanks each helper by writing a",
+      "after": ".",
+      "answers": [
+        "letter"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I write to every single helper by hand ... since I've been writing letters I've hardly lost one.'",
+        "cs": "Píše ručně dopisy, ne e-maily."
+      }
+    },
+    {
+      "n": 8,
+      "before": "The part of the festival that Jo likes best is",
+      "after": ".",
+      "answers": [
+        "monday morning",
+        "the monday morning",
+        "monday"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's the Monday morning', when the village cleans up.",
+        "cs": "Nejradši má pondělní ráno a společný úklid."
+      }
+    }
+  ]
+}

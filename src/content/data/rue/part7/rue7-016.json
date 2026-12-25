@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-016",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The orchestra of broken instruments",
+  "topic": "music and community",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the basement of the education office in our city there is a room without a number. The door sticks. When Rosa Lindqvist, who had been a music teacher for all of three weeks, finally pushed it open in search of a chair, something on the other side fell over with a long, sad note.\n\n[[1]]\n\nThe word was \"broken\". There was no money to repair them and there was a rule against throwing them away, and so they had been carried down here for forty years. Meanwhile, as Rosa knew better than most, there were eleven children in her class for every violin.\n\n[[2]]\n\nWhat came out was not a note, exactly. It was more like a door in a haunted house. But it was, she noticed, a very good door. And it struck her that there was nobody in the world who knew how to play a trumpet without valves, for the simple reason that nobody had ever wanted to.\n\n[[3]]\n\nBy the spring he had finished forty minutes of music for four hundred broken instruments. A violin with a single string plays a single note, but it plays it at the right moment. The clarinets with no mouthpieces are blown across, like bottles. The cello that fell over has a solo.\n\n[[4]]\n\nThe first rehearsal, Rosa says, was the only time that she has ever seen professionals and beginners start from exactly the same place. The leader of the violins had one string. So did the woman beside her, who drove a taxi. For once, practice had given nobody an advantage.\n\n[[5]]\n\nSome were eight euros and some were three hundred. An old man stood for a long time in front of a drum and then asked if he could pay for the dentist's trombone as well. By midnight there was not a label left, and three people were arguing, politely, over the cello.\n\n[[6]]\n\n\"The thing is,\" she said, \"we can never play it again. It was written for things that don't exist any more.\" The composer has kept the score. He has also kept one trumpet, without valves, which was somehow overlooked, and which he denies having.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "The concert was held in a disused power station, because no hall was big enough. Afterwards the audience were invited to walk round and look at the labels, and it was then that the real purpose of the evening became clear. On the back of each was a price: what it would cost to mend that one instrument."
+    },
+    {
+      "id": "B",
+      "text": "Neither had anyone written anything for it. That was a problem which she took to a composer she knew slightly, a quiet man who wrote music for television. She invited him down to the basement on the pretext of needing help with a cupboard. He came out four hours later, covered in dust."
+    },
+    {
+      "id": "C",
+      "text": "It was a cello, or most of one. Behind it, in piles that reached the ceiling, were trumpets, violins, clarinets and drums, more than fifteen hundred of them in all. Every one had come from a school, and every one had a label tied to it on which somebody had written the same word."
+    },
+    {
+      "id": "D",
+      "text": "Learning an instrument is known to have a number of benefits. Children who play regularly tend to have better memories, and some researchers claim that they do better at mathematics too, although others believe that the effect has been exaggerated."
+    },
+    {
+      "id": "E",
+      "text": "In the course of the following year the instruments were repaired, one after another, and went back to the schools. The room in the basement has been given a number, and it contains chairs. All of this is exactly as it should be, and yet, when I congratulated Rosa on it, she hesitated."
+    },
+    {
+      "id": "F",
+      "text": "She did the sum on the back of one of the labels. To put them all in order would cost more than her school spent in two years. She could have shut the door again, and she admits that she thought of it. What she did was to pick up a trumpet with no valves and blow."
+    },
+    {
+      "id": "G",
+      "text": "Finding the players was easier than anyone had expected. An advertisement asked for people of any age, \"with or without experience\", and nine hundred replied. There were members of the city's orchestra among them, and there was a boy of nine, and a dentist who had not touched a trombone since his wedding."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It was a cello' explains what fell over. 'The word' after the gap refers to the word on the labels.",
+        "cs": "'It was a cello' = to, co spadlo. 'The word' odkazuje na nápis na štítku."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The labels' and 'put them all in order' refer to the broken instruments. 'What came out' follows blowing into the trumpet.",
+        "cs": "'One of the labels', 'them' = rozbité nástroje. 'What came out' = zvuk trubky."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Neither had anyone written anything for it' continues 'nobody had ever wanted to'. 'He' after the gap is the composer.",
+        "cs": "'Neither had anyone...' navazuje na 'nobody had ever wanted to'. 'He' = skladatel."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'Finding the players' comes after the music was finished, and 'the dentist', 'members of the orchestra' lead to 'professionals and beginners'.",
+        "cs": "Po dokončení skladby se hledají hráči; za mezerou 'professionals and beginners'."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "type": "chronology",
+      "explanation": {
+        "en": "After the first rehearsal comes the concert. 'Some were eight euros' refers to the prices on the labels.",
+        "cs": "Po zkoušce následuje koncert. 'Some were eight euros' = ceny na štítcích."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "E",
+      "type": "chronology",
+      "explanation": {
+        "en": "'In the course of the following year' follows the concert. 'The thing is' is what Rosa says after she 'hesitated'. Paragraph D, about the benefits of music, does not fit.",
+        "cs": "'She hesitated' uvádí její větu 'The thing is'. Odstavec D o přínosech hudby je navíc."
+      }
+    }
+  ]
+}

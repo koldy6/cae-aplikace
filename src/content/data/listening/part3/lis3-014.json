@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-014",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A brother and sister on running a family restaurant",
+  "topic": "food and family",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear Rita and her brother Marco talking on the radio about the restaurant that they took over from their parents."
+    },
+    {
+      "speaker": "B",
+      "text": "People think that we inherited a restaurant. What we inherited was a menu with ninety-four dishes on it."
+    },
+    {
+      "speaker": "A",
+      "text": "And a cook who was the only one who knew how to make eighty of them. That was Mum."
+    },
+    {
+      "speaker": "B",
+      "text": "I wanted to change everything at once. I'd worked in Copenhagen, I'd got tattoos. I cut the menu to nine on the first Monday."
+    },
+    {
+      "speaker": "A",
+      "text": "And by the Friday you'd put the lasagne back."
+    },
+    {
+      "speaker": "B",
+      "text": "By the Wednesday. It wasn't the customers who frightened me. They grumbled, but they'd have got used to it. It was Dad. He came in at noon, as he does every day, and sat at his table, and read the menu. And he folded it up very carefully and said, \"It's very clean.\" I'd rather he'd shouted."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd told you to talk to him first. You said that I was being sentimental."
+    },
+    {
+      "speaker": "B",
+      "text": "You were. You were also right."
+    },
+    {
+      "speaker": "A",
+      "text": "What I wanted to change was something else. I'd grown up under those tables. I did my homework in the storeroom, and I never once saw my parents sit down together for a meal. I said that I'd come back on one condition, and it was that we'd close on Sundays."
+    },
+    {
+      "speaker": "A",
+      "text": "The bank thought that I was out of my mind. Sunday was a third of our income."
+    },
+    {
+      "speaker": "B",
+      "text": "I thought so, too. I'd like that to be on the record."
+    },
+    {
+      "speaker": "A",
+      "text": "We lost money for seven months. And then a funny thing happened. We'd had such trouble finding waiters, like everybody else. And they started coming to us. They'd heard about the Sundays. We've got the same six people that we had four years ago. Nobody in this street can say that."
+    },
+    {
+      "speaker": "B",
+      "text": "What do we fight about these days?"
+    },
+    {
+      "speaker": "A",
+      "text": "The music. And your photographs. He photographs everything before it goes out."
+    },
+    {
+      "speaker": "B",
+      "text": "It brings people in!"
+    },
+    {
+      "speaker": "A",
+      "text": "It brings them in, and then they photograph it as well, and by the time they've finished it's cold. Then they send it back."
+    },
+    {
+      "speaker": "B",
+      "text": "She's got a point there. I've cut it down to one dish a day."
+    },
+    {
+      "speaker": "A",
+      "text": "And Mum?"
+    },
+    {
+      "speaker": "B",
+      "text": "She's meant to be retired. She comes in on Tuesdays, \"to say hello\", and at the end of it there are forty litres of sauce. We've stopped arguing. The truth is that I've tried to write that recipe down eleven times, and it's never the same. I stood behind her with scales."
+    },
+    {
+      "speaker": "B",
+      "text": "She said, \"You're looking at my hands. Look at the sauce.\""
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Marco say about his first new menu?",
+      "options": {
+        "A": "The customers refused to accept it.",
+        "B": "It was designed by his sister.",
+        "C": "He kept it for only a few days.",
+        "D": "It contained too many dishes."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "He put the lasagne back 'by the Wednesday'.",
+        "cs": "Nový jídelníček vydržel jen pár dní."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How did Marco feel about his father's comment?",
+      "options": {
+        "A": "He was proud of it.",
+        "B": "He understood that his father was hurt.",
+        "C": "He thought that it was unfair.",
+        "D": "He did not take it seriously."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It's very clean' was a polite sign of disappointment. 'I'd rather he'd shouted.'",
+        "cs": "Pochopil, že otce zranil; raději by, kdyby křičel."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why did Rita insist on closing on Sundays?",
+      "options": {
+        "A": "The restaurant was losing money.",
+        "B": "There were not enough waiters.",
+        "C": "The bank had recommended it.",
+        "D": "She wanted the family to have time together."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "She 'never once saw my parents sit down together for a meal'.",
+        "cs": "Chtěla čas pro rodinu, který jako dítě nezažila."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What was the unexpected result of this decision?",
+      "options": {
+        "A": "It became easier to find and keep staff.",
+        "B": "Other restaurants did the same.",
+        "C": "They got more customers on Saturdays.",
+        "D": "Income rose immediately."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "Waiters 'started coming to us', and they have 'the same six people' as four years ago.",
+        "cs": "Našli a udrželi si personál."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Rita dislike about the photographs?",
+      "options": {
+        "A": "They attract the wrong people.",
+        "B": "They look unprofessional.",
+        "C": "They make the food go cold.",
+        "D": "They take up space on the phone."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'By the time they've finished it's cold. Then they send it back.'",
+        "cs": "Než se vyfotí, jídlo vystydne."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Marco's story about the sauce show?",
+      "options": {
+        "A": "His mother does not want to help.",
+        "B": "His scales are not exact.",
+        "C": "The recipe has been lost.",
+        "D": "Some skills cannot be learned from a recipe."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "He has written it down eleven times, 'and it's never the same'.",
+        "cs": "Některé věci se z receptu naučit nedají."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-013",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Tipping in restaurants",
+  "topic": "money and customs",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "I waited tables for nine years, and I can tell you exactly what a tip rewards: a sunny day, a pretty face and a customer who has just been promoted. The quality of the service comes a poor fourth. On a wet Monday I was as good at my job as on a Friday night, and I went home with a third of the money. It is a humiliating way of being paid, too, since it obliges grown men and women to flirt for their rent. Let the price on the menu be the price, and let it include a decent wage. Prices would go up a little, and customers would grumble for a month. I am told that tourists would be confused. They would be relieved. I have never met a visitor who enjoyed doing sums on a napkin."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Abolishing tips sounds noble until you ask the people who receive them. When I stopped the practice in my own restaurant and raised wages, my three best waiters left within the month, because they had been earning more before. They took pride in it. A tip said that somebody had noticed the extra trouble that they took, and in my experience customers do notice. Those who remained were pleasant and, I am sorry to say, slightly slower. My foreign guests, meanwhile, went on leaving coins under the plate, since nobody can be prevented from being generous. I brought the old system back after a year. I do not claim that it is perfect, and visitors do find our customs bewildering; there ought at least to be a line on the menu to explain what is expected."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "As an economist I am often asked whether tipping improves service. The evidence is clear and rather dull. The size of a tip has almost nothing to do with how well one has been served and a great deal to do with habit. We tip because we would be embarrassed not to. It follows that taking tips away would not make waiters worse at their work. What it would do is to make prices honest, and I am in favour of that. But I should warn those who expect gratitude from the staff. In the places that have made the change, the highest earners lost money and resented it, and only the kitchen, which had never seen a coin, was pleased. Any reform should begin by asking who is going to pay for it."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I travel for a living, and I have insulted people on four continents by leaving too little, too much or, in one unforgettable case, anything at all. There is no other area of life in which we expect a stranger to guess the price of what he has just bought. For that reason alone I should be delighted to see the custom disappear. I do not accept that waiters would stop trying. In Japan, where a tip will be politely run after you and returned, I have had the best service of my life. People do a job well because it is their job. And surely it is healthier for those who do it to know on the first of the month what they will have on the thirty-first."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from the others about whether tips reflect the quality of service?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B: customers 'do notice' the extra trouble. A, C and D see no real link between tips and good service.",
+        "cs": "B: hosté si snahy všimnou. A, C i D souvislost mezi spropitným a kvalitou popírají."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's view of how the best-paid waiters react when tips are abolished?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B's three best waiters left. C says that 'the highest earners lost money and resented it'.",
+        "cs": "B i C: nejlépe vydělávající číšníci změnu nesli špatně."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer uses an experience abroad to express a different view from B on how waiters work when there are no tips?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B found the staff 'slightly slower'. D does 'not accept that waiters would stop trying' and gives the example of Japan.",
+        "cs": "B: obsluha byla o něco pomalejší. D nevěří, že by se číšníci přestali snažit (příklad Japonska)."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares D's view that waiters would benefit from a predictable income?",
+      "answer": "A",
+      "type": "shares-view",
+      "explanation": {
+        "en": "D: it is healthier 'to know on the first of the month what they will have on the thirty-first'. A complains that income depended on the weather and wants 'a decent wage'.",
+        "cs": "A i D chtějí pro číšníky stálý, předvídatelný plat."
+      }
+    }
+  ]
+}

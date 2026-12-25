@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-014",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The worst advice I ever took",
+  "topic": "advice and choices",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Imogen",
+      "text": "\"Never apologise,\" my first boss told me. \"It shows weakness.\" She was a splendid woman with a corner office, and I was twenty-three. I followed the rule for six years. I would explain, I would regret the situation, and I would point out what others might have done, and I watched my colleagues' faces close like shops. Then I sent four hundred invitations out with the wrong date. I heard myself say, \"I'm sorry, that was my fault,\" and the room, instead of falling on me, simply got on with putting it right. I met her again at her retirement party. She told me that she had never really believed it. Someone had said it to her when she was twenty-three."
+    },
+    {
+      "id": "B",
+      "heading": "Rafael",
+      "text": "My father was a cautious man, and he told me to buy a flat as soon as I could, since prices only ever went up. I bought one in 2007. I shall not trouble you with what happened next. For eleven years I owned something that was worth less than I owed on it, in a town where I no longer had a job, and I drove two hours each way to a different one. I used the time to learn Italian from recordings. That is why I am speaking to you from Bologna. My father has never mentioned it, but whenever I visit he fills up my car. I would not say that he was wrong, exactly. He was right about 1974."
+    },
+    {
+      "id": "C",
+      "heading": "Joy",
+      "text": "Every book said that I should follow my passion. I had one: I baked. So I left the bank, borrowed from two aunts and opened a cake shop, and within a year I could not look at an egg. Nobody had warned me that if you do what you love for fourteen hours a day, you will need something else to love. I sold it to my assistant, who had no passion at all but a great gift for ordering flour, and it is doing very well. I went back to the bank. On Saturday mornings I bake one cake, for nobody in particular, and I would like to see the book that tells people to do that."
+    },
+    {
+      "id": "D",
+      "heading": "Anselm",
+      "text": "I had a sore back, and a man on a train told me to sleep on the floor. I do not know why I believed him. I think it was his briefcase. I slept on the floor for five weeks, and after that I could not get up off it, and my neighbour had to climb in through the window. The doctor who saw me asked who had recommended this, and when I described him she began to laugh. It was, I am sorry to say, her brother. He sells beds. I have since made it a principle to ask people what they do for a living before I listen to them. I married the doctor, by the way, so I cannot really complain."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "later learned that the person giving the advice had been doubtful about it?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Imogen's boss 'had never really believed it'.",
+        "cs": "Šéfka přiznala, že tomu sama nikdy nevěřila."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "thinks that the advice had been true at an earlier time?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Rafael: 'He was right about 1974.'",
+        "cs": "Rafael: otec měl pravdu, ale pro rok 1974."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "lost pleasure in a favourite activity?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Joy 'could not look at an egg' within a year.",
+        "cs": "Joy po roce nemohla vidět ani vejce."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "was influenced by the appearance of the person?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Anselm: 'I think it was his briefcase.'",
+        "cs": "Anselma přesvědčil kufřík."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "made good use of an inconvenient situation?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Rafael learned Italian during the long drives.",
+        "cs": "Rafael se při dojíždění naučil italsky."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "was surprised by the reaction to an admission?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "When Imogen said that it was her fault, 'the room, instead of falling on me, simply got on with putting it right'.",
+        "cs": "Imogen čekala útok, ale kolegové prostě začali chybu řešit."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "returned to a former employer?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Joy 'went back to the bank'.",
+        "cs": "Joy se vrátila do banky."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "has a new rule about whom to trust?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Anselm asks people 'what they do for a living' before listening to them.",
+        "cs": "Anselm se nejdřív ptá, čím se dotyčný živí."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "senses that the person who gave the advice feels guilty?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Rafael's father 'has never mentioned it', but he always fills up the car.",
+        "cs": "Otec o tom nemluví, ale vždy mu natankuje."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "believes that common advice ignores the need for balance?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Joy: 'you will need something else to love', and no book had warned her.",
+        "cs": "Joy: příručky neříkají, že člověk potřebuje i něco jiného."
+      }
+    }
+  ]
+}

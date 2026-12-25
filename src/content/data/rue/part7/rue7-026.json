@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-026",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A holiday in my own street",
+  "topic": "travel and attention",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The travel agent was sympathetic, but there was nothing to be done. The airline had gone bankrupt at four that morning. We had two weeks' leave, three packed suitcases, a nine-year-old in a sun hat, and nowhere on earth to go.\n\n[[1]]\n\nWe looked at each other. I believe that my wife would have refused if she had not been so tired. As it was, she laid down a condition. If we were going to do this, we would do it properly: no washing, no post, no telephone, and nobody was to mend anything.\n\n[[2]]\n\nHe took it very well. In all the eleven years that I had been buying newspapers from him we had exchanged, I would guess, four sentences. Now he came out from behind the counter and drew us a map on the back of a receipt. He put a cross on it and told us to be there by six.\n\n[[3]]\n\nWe went back every evening. We were not the only ones, for there was an old lady with a folding chair, and two brothers who fished for things that they always threw back, and by the end of the first week we were being greeted as regulars. \"On holiday?\" the old lady asked. We said that we were. \"Lovely time of year for it,\" she said.\n\n[[4]]\n\nOne of them reached my own office, where it was put up on the board between Crete and Thailand. I found it there when I went back to work, and I must admit that I stood in front of it for a while. It was the only one of the three on which anybody had written more than a line.\n\n[[5]]\n\nIt wore off, naturally. By November the third drawer was stuck again and I was walking past the newsagent's with my head down. One cannot be a tourist all the time; somebody has to do the washing. But we have made it a rule to spend three days a year there, always in June.\n\n[[6]]\n\n\"Will there be a heron?\" he said. My wife began to gather up the brochures. I went to look for the sun hat.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "At the place that he had marked there was a wall, and behind the wall, it turned out, a canal. We had lived two hundred metres from it without ever suspecting anything. At six o'clock precisely a heron came down out of the sky and landed on a supermarket trolley, and stood there like a bishop."
+    },
+    {
+      "id": "B",
+      "text": "That was in fact the difference. In other years I have come home with six hundred pictures and a vague memory of queues. This time I had taken none at all. I had assumed that I could come back whenever I liked, and in consequence I had looked at everything as though I could not."
+    },
+    {
+      "id": "C",
+      "text": "The grey heron is a patient hunter. It may stand without moving for up to an hour before it strikes, and in recent years it has become a common sight in European cities, where it has lost much of its natural fear of human beings."
+    },
+    {
+      "id": "D",
+      "text": "So we unpacked in our own bedroom as if it belonged to strangers. We remarked on the curtains. We found that the people who lived there had a great many books, and evidently never opened the third drawer in the kitchen. We ate out, because one does, and in the morning we asked at the newsagent's what there was to see."
+    },
+    {
+      "id": "E",
+      "text": "The airline eventually paid us back. We talked about Portugal, and spread out the brochures on the table, and my son, who was ten by that time, listened with great politeness. When we had finished, he asked just one question."
+    },
+    {
+      "id": "F",
+      "text": "It was the nine-year-old who saw the way out. He had been promised a holiday, he said, and nobody had told him that it had to be far away. We could simply go home and be tourists there. He seemed to think that the matter was settled, and he put on his sunglasses."
+    },
+    {
+      "id": "G",
+      "text": "It was, too. I sent postcards. The post office had only one design, with a picture of the town hall in 1987, and I bought all nine of them. I wrote to my colleagues that the natives were friendly and the food was interesting, and that we were thinking of coming again."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'The nine-year-old' was mentioned just before. 'We looked at each other' reacts to his suggestion.",
+        "cs": "'The nine-year-old' se opakuje. 'We looked at each other' = reakce na jeho nápad."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "D",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'So we unpacked' follows the decision. 'He took it very well' refers to the newsagent.",
+        "cs": "'So' = po rozhodnutí. 'He' za mezerou = trafikant."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The place that he had marked' refers to the cross on the map. 'We went back every evening' refers to the canal.",
+        "cs": "'Marked' = křížek na mapě. 'We went back' = ke kanálu."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It was, too' agrees with 'Lovely time of year for it'. 'One of them' after the gap is one of the postcards.",
+        "cs": "'It was, too' souhlasí s větou staré paní. 'One of them' = pohled."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "B",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'That was in fact the difference' follows the longer message. 'It wore off' refers to this way of looking.",
+        "cs": "'That was the difference' rozvíjí předchozí. 'It wore off' = nové vidění vyprchalo."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "E",
+      "type": "chronology",
+      "explanation": {
+        "en": "'My son ... asked just one question' leads to 'Will there be a heron?' Paragraph C, about herons in general, is not needed.",
+        "cs": "'One question' → 'Will there be a heron?' Odstavec C o volavkách obecně je navíc."
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-017",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Why I gave up my sense of direction",
+  "topic": "technology and the mind",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "Last winter I got lost in the town where I have lived for nineteen years. I was four streets from home. The battery of my telephone had died, it was dark, and I stood on a corner and realised that I had not the faintest idea which way to turn.\n\n[[1]]\n\nA psychologist whom I consulted told me that he had not gone anywhere. He had merely stopped being used. There is a part of the brain, about the size of your little finger, in which we build our maps, and it behaves in many ways like a muscle.\n\n[[2]]\n\nWhat happens in the opposite case was less well known, and it is not very comforting. People who always follow a voice were asked, at the end of a journey, to draw the way that they had come. They left out not only turnings but bridges, a cathedral and, in one instance, the sea.\n\n[[3]]\n\nI decided to put this to the test on myself. For three months I would leave the telephone in my pocket. I was allowed to look at a map before I set out, for as long as I pleased, and I was allowed to ask people. I was not allowed to be told.\n\n[[4]]\n\nBut somewhere in the second month a change took place. I noticed that I was looking at things, at a green roof or a crooked chimney, and storing them away. Streets that I had thought of as separate places began to join up behind the houses. One evening I took a short cut, and it was one.\n\n[[5]]\n\nThe three months ended in April. I had my brain scanned, at some expense, and I am sorry to report that my little finger is exactly the size that it was before. The psychologist said that he would have been astonished by anything else. One would need the four years and the taxi.\n\n[[6]]\n\nYesterday a young man stopped me on that very corner and held out a dead telephone. I told him the way: left at the green roof, and then keep the chimney behind you. He looked at me as if I had spoken in Latin. So we went together.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "It is not that the voice makes us stupid. It asks a different question, that is all. Someone with a map has to keep asking himself where he is. Someone with a voice needs to know only what comes next, and once he has done it he may safely forget it, and he does."
+    },
+    {
+      "id": "B",
+      "text": "I cannot easily describe the pleasure of that. It was like finding out that two of your friends have known each other for years. The town had stopped being a list and become a place, with a front and a back, and I was somewhere in it."
+    },
+    {
+      "id": "C",
+      "text": "The best evidence for this comes from London, whose taxi drivers have to learn twenty-five thousand streets by heart before they receive a licence. It takes them about four years. When their brains were scanned, that small finger was found to have grown, and it had gone on growing with every year on the road."
+    },
+    {
+      "id": "D",
+      "text": "Satellite navigation was developed for military purposes in the 1970s. It relies on a network of some thirty satellites, each of which sends out a signal with the exact time, and it was opened to civilian users in the following decade."
+    },
+    {
+      "id": "E",
+      "text": "I found that I did not greatly mind. I still use the voice when I am in a hurry, and I am grateful to it. But I turn it off for the last ten minutes, as one gets off a bus a stop early for the sake of the walk, and I try to work out where I am."
+    },
+    {
+      "id": "F",
+      "text": "I got home, in the end, by following a woman with a dog. But I was shaken. I had always thought of myself as someone who knew his way about, and as a student I had crossed half of Asia with a page torn out of an atlas. I wanted to know where that person had gone."
+    },
+    {
+      "id": "G",
+      "text": "The first few weeks were humiliating. I was late for everything. I arrived at a birthday party as the candles were being lit for the second time, and I saw a good deal of an industrial estate that I should have been happy never to see at all. My wife began to give me the wrong time on purpose."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I got home, in the end' follows being lost. 'He had not gone anywhere' after the gap answers 'where that person had gone'.",
+        "cs": "'He had not gone anywhere' odpovídá na 'where that person had gone'."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Evidence for this' refers to the brain area behaving 'like a muscle'. 'The opposite case' after the gap contrasts with taxi drivers.",
+        "cs": "'This' = mozek funguje jako sval. 'The opposite case' = opak taxikářů."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'It is not that the voice makes us stupid' reacts to the poor drawings. 'Put this to the test' refers to the idea.",
+        "cs": "Reaguje na výsledky lidí, kteří poslouchají navigaci. 'Put this to the test' navazuje."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "type": "chronology",
+      "explanation": {
+        "en": "'The first few weeks' begins the three months. 'But somewhere in the second month' contrasts with it.",
+        "cs": "'The first few weeks' → 'in the second month': časová posloupnost."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The pleasure of that' refers to the short cut that worked.",
+        "cs": "'That' = radost ze zkratky, která vyšla."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "E",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'I did not greatly mind' reacts to the result of the scan. 'He turns the voice off' and still knows the town. Paragraph D, about satellites, does not fit.",
+        "cs": "'I did not greatly mind' reaguje na výsledek skenu. Odstavec D o satelitech je navíc."
+      }
+    }
+  ]
+}

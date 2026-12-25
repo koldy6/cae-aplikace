@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-024",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: saving old apple trees",
+  "topic": "nature and food",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Winifred Hale talking about rare apples."
+    },
+    {
+      "speaker": "A",
+      "text": "Good morning. I'm Winifred Hale, and I look for apples. Not in shops. There, you'll find about eight kinds. In my grandmother's day this country had more than two thousand."
+    },
+    {
+      "speaker": "A",
+      "text": "I was a tax inspector for thirty years. It was excellent training. You learn to knock on doors, and to wait, and not to mind when people are rude."
+    },
+    {
+      "speaker": "A",
+      "text": "It began with a pie. My mother used to talk about an apple called the Slack Girl, that she'd had as a child, and she said that nothing had ever tasted like it. I found it eleven years after she'd died. It was behind a petrol station."
+    },
+    {
+      "speaker": "A",
+      "text": "How do you find a lost apple? You don't start in an orchard. I start with old maps, which show every single tree. Then I look for places that nobody's had the money to tidy up. Railway lines are the best. People ate an apple on the train and threw the core out of the window."
+    },
+    {
+      "speaker": "A",
+      "text": "And how do I know what I've got? I don't go by the colour, because that changes with the sun. I cut it in half and look at the seeds. Then I go to a set of paintings from the 1880s, done by two sisters, who painted every apple in the county with all its spots."
+    },
+    {
+      "speaker": "A",
+      "text": "If it's a real one, I take a twig, no longer than a pencil, and join it on to a young tree. It has to be done in February, when everything's asleep. My fingers are blue."
+    },
+    {
+      "speaker": "A",
+      "text": "So far, I've brought back thirty-one. I keep two trees of each, and I never keep them in the same place. That's because of fire. I lost nine kinds in one night in 2011."
+    },
+    {
+      "speaker": "A",
+      "text": "Why does it matter? It isn't only the flavour. Some of those old trees don't mind drought, and we're going to need that. And I'll tell you what else. An apple that keeps until May meant that a family had something sweet when there was nothing. I think that we ought to say thank you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "In her former job, Winifred was a tax",
+      "after": ".",
+      "answers": [
+        "inspector"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I was a tax inspector for thirty years.'",
+        "cs": "Byla daňová inspektorka."
+      }
+    },
+    {
+      "n": 2,
+      "before": "She found her mother's favourite apple behind a",
+      "after": ".",
+      "answers": [
+        "petrol station"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It was behind a petrol station.'",
+        "cs": "Našla ho za benzinovou pumpou."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Winifred begins each search by looking at old",
+      "after": ".",
+      "answers": [
+        "maps"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I start with old maps, which show every single tree.'",
+        "cs": "Začíná u starých map."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The best places to find lost apples are",
+      "after": ".",
+      "answers": [
+        "railway lines",
+        "railways",
+        "railway"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Railway lines are the best.'",
+        "cs": "Nejlepší jsou okolí železničních tratí."
+      }
+    },
+    {
+      "n": 5,
+      "before": "To identify an apple, she examines its",
+      "after": ".",
+      "answers": [
+        "seeds"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I cut it in half and look at the seeds.' The colour is unreliable.",
+        "cs": "Podle jader, ne podle barvy."
+      }
+    },
+    {
+      "n": 6,
+      "before": "The apples in the paintings were recorded by two",
+      "after": ".",
+      "answers": [
+        "sisters"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Done by two sisters, who painted every apple in the county.'",
+        "cs": "Jablka namalovaly dvě sestry."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Winifred keeps her trees in different places in case there is a",
+      "after": ".",
+      "answers": [
+        "fire"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'That's because of fire. I lost nine kinds in one night.'",
+        "cs": "Kvůli nebezpečí požáru."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Some of the old trees may be valuable because they can survive",
+      "after": ".",
+      "answers": [
+        "drought"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Some of those old trees don't mind drought.'",
+        "cs": "Některé staré odrůdy snesou sucho."
+      }
+    }
+  ]
+}

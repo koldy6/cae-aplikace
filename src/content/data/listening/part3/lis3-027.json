@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-027",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who sails without an engine",
+  "topic": "transport and environment",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Captain Moira Quist, who transports goods by sailing ship."
+    },
+    {
+      "speaker": "B",
+      "text": "Captain Quist, your ship carries coffee and wine across the Atlantic, and it hasn't got an engine. Is it a business or a protest?"
+    },
+    {
+      "speaker": "A",
+      "text": "It began as a protest and it nearly died of it. For two years we had wonderful articles and no cargo. Then somebody at a coffee company told me that he didn't need another good cause, he needed a date."
+    },
+    {
+      "speaker": "A",
+      "text": "So I stopped talking about whales, and I learned to say, \"Between the ninth and the fourteenth.\""
+    },
+    {
+      "speaker": "B",
+      "text": "That's still five days."
+    },
+    {
+      "speaker": "A",
+      "text": "It is, and I tell them why. They've got used to it. A big ship says, \"The tenth\", and it comes on the sixteenth, and nobody apologises."
+    },
+    {
+      "speaker": "B",
+      "text": "You were an officer on one of those big ships."
+    },
+    {
+      "speaker": "A",
+      "text": "For twelve years. Four hundred metres long, and twenty-two people. You could go for a week and not smell the sea. What decided me was a very small thing. We'd been ordered to go at full speed for nine days, and when we got there we waited outside the harbour for eleven."
+    },
+    {
+      "speaker": "A",
+      "text": "We'd burned two thousand tons for that. I asked the company why, and they said that it was in the contract."
+    },
+    {
+      "speaker": "B",
+      "text": "How do you find your crew?"
+    },
+    {
+      "speaker": "A",
+      "text": "They find me. I've got a doctor, and a man who used to design aeroplanes. The trouble is that they come for the sunsets. I put them on the night watch in the North Sea first, in February. If they're still speaking to me after that, I take them to the Caribbean."
+    },
+    {
+      "speaker": "B",
+      "text": "Critics say that it'll never matter. You carry in a year what a container ship carries in a few minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "They've done their sums correctly. I'm not going to replace anybody. But last spring three engineers from one of the largest companies in the world came with us as far as Lisbon. They were terribly seasick, and they measured everything. They're putting sails on two of their ships."
+    },
+    {
+      "speaker": "A",
+      "text": "They won't look like mine, they look like aeroplane wings. I don't care what they look like."
+    },
+    {
+      "speaker": "B",
+      "text": "What does a bottle of wine cost, when you've brought it over?"
+    },
+    {
+      "speaker": "A",
+      "text": "About three euros more. People ask if you can taste the difference. I've been told to say yes. The truth is that you can't. But you'll read the label, and then you'll tell somebody at the table about it, and I've had whole evenings described to me that began with that label."
+    },
+    {
+      "speaker": "A",
+      "text": "That's what they're paying for, I think. It isn't the wine. It's having something to say."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What helped the company to survive?",
+      "options": {
+        "A": "lowering its prices",
+        "B": "getting more attention from the press",
+        "C": "receiving support from environmental groups",
+        "D": "offering reliable information about arrival times"
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "A customer told her that he 'needed a date', so she began to promise one.",
+        "cs": "Zákazník nechtěl ideály, ale termín."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why does she describe the nine days at full speed?",
+      "options": {
+        "A": "to show how powerful the ship was",
+        "B": "to give an example of senseless waste",
+        "C": "to complain about the working hours",
+        "D": "to explain why the goods were late"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "They burned two thousand tons of fuel and then waited for eleven days.",
+        "cs": "Příklad nesmyslného plýtvání palivem."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "How does she test new members of her crew?",
+      "options": {
+        "A": "She asks about their former jobs.",
+        "B": "She lets them talk to a doctor.",
+        "C": "She gives them an unpleasant task at the start.",
+        "D": "She takes them to the Caribbean."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'I put them on the night watch in the North Sea first, in February.'",
+        "cs": "Začínají noční hlídkou v únoru na Severním moři."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How does she respond to the criticism that her work is unimportant?",
+      "options": {
+        "A": "She points out that it has influenced others.",
+        "B": "She plans to buy a larger ship.",
+        "C": "She thinks that critics are jealous.",
+        "D": "She says that the figures are wrong."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'm not going to replace anybody', but engineers of a large company are now putting sails on their ships.",
+        "cs": "Čísla uznává, ale inspirovala velkou firmu."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does she say about the engineers' ships?",
+      "options": {
+        "A": "They are ugly.",
+        "B": "They are copies of her own.",
+        "C": "They will not be fast enough.",
+        "D": "Their appearance does not matter to her."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I don't care what they look like.'",
+        "cs": "Na vzhledu jí nezáleží."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What do customers really pay for, in her opinion?",
+      "options": {
+        "A": "a story to tell",
+        "B": "a clean conscience",
+        "C": "a better taste",
+        "D": "a beautiful label"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It isn't the wine. It's having something to say.'",
+        "cs": "Platí za to, že mají o čem vyprávět."
+      }
+    }
+  ]
+}

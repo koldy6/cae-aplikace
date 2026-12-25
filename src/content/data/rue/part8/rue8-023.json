@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-023",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The best meal of my life",
+  "topic": "food",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Orla",
+      "text": "It was a boiled potato. We had been lost on the mountain for two days, and the shepherd who found us had a pot and no conversation. He put salt in my palm. I have eaten in places since where they bring you a stool for your handbag, and I have been perfectly happy there, but I have never again been able to taste every single corner of a thing. I tried to repeat it at home. I bought the same sort, and I walked round the park until I was tired. My husband asked whether anything was the matter. You cannot order it, that is the trouble. You would have to order the two days."
+    },
+    {
+      "id": "B",
+      "heading": "Lorenzo",
+      "text": "I am a restaurant critic, and I am supposed to name somewhere with a view. It was in a hospital canteen. My daughter had been born at four in the morning, and at six they opened the shutters, and there was lasagne from the day before. As a professional I can tell you that it was dry at the edges and that the cheese was a disgrace. I had two portions. I have often been asked if that does not make nonsense of my job. I think that it does, a little. I give a place stars for its fish, and for all I know the people at the next table have just been told something that would make gravel delicious."
+    },
+    {
+      "id": "C",
+      "heading": "Beatriz",
+      "text": "My grandmother's rice, on an ordinary Wednesday. There was no occasion. I was thirty, I had driven down to talk her into moving to a home, and I had the brochure in my bag. She put the plate in front of me and stood behind my chair, as she always did, to see if I would finish. Something made me ask how she did it, and I wrote it down on the only paper I had. She lived for another nine years in her own kitchen. I cook it on Wednesdays. The recipe is on the back of the brochure, right across a photograph of a very clean corridor. It has never turned out quite the same, and my children prefer mine."
+    },
+    {
+      "id": "D",
+      "heading": "Teodor",
+      "text": "There were nineteen courses, and I had saved up for a year. I know that one ought not to say so. One ought to say that it was a sardine on a beach. But a man had thought about what I was to feel at ten past nine, and at ten past nine I felt it. There was a spoon of something that tasted exactly like the cellar at my primary school, and I had to put my napkin over my face. I am a bus driver. I went by myself, since I could not afford it for two, and the waiter, who had noticed, brought me each dish as if it were a secret. I did not eat for the whole of the next day. I did not want anything to get in the way."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "expects others to disapprove of the choice?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Teodor: 'I know that one ought not to say so. One ought to say that it was a sardine on a beach.'",
+        "cs": "Teodor ví, že se 'sluší' říct něco prostého."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "failed to recreate the experience?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Orla bought the same potatoes and walked round the park, but 'you cannot order it'.",
+        "cs": "Orla se to pokusila doma zopakovat, marně."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "admits that the food itself was poor?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Lorenzo: 'dry at the edges' and 'the cheese was a disgrace'.",
+        "cs": "Lorenzo přiznává, že lasagne byly špatné."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "changed a plan because of the meal?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Beatriz had come to move her grandmother to a home, but she stayed 'in her own kitchen'.",
+        "cs": "Beatriz chtěla babičku přesvědčit k přestěhování, ale nechala toho."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "was reminded of childhood?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Something 'tasted exactly like the cellar at my primary school'.",
+        "cs": "Teodorovi chuť připomněla sklep ve škole."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "was led to question the value of their work?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Lorenzo thinks that it makes 'nonsense' of his job, 'a little'.",
+        "cs": "Lorenzo zpochybňuje smysl hodnocení restaurací."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "believes that hardship made the food taste better?",
+      "answer": "A",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "'You would have to order the two days' spent lost on the mountain.",
+        "cs": "Orla: chuť dělaly ty dva dny bloudění."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "prepares the same dish regularly?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Beatriz cooks it 'on Wednesdays'.",
+        "cs": "Beatriz ji vaří každou středu."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "was given special attention by the staff?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The waiter 'brought me each dish as if it were a secret'.",
+        "cs": "Číšník se Teodorovi věnoval, protože byl sám."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "has a family that likes a different version better?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My children prefer mine.'",
+        "cs": "Dětem víc chutná její verze."
+      }
+    }
+  ]
+}

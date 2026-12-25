@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-013",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four unusual collections",
+  "topic": "hobbies",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Birgit collects sugar packets",
+      "text": "It began on a wet afternoon in a motorway cafe, when I was seven and had to be kept quiet. I have forty-one thousand now. People smile, and then they find the packet from the hotel in which they spent their honeymoon, and they stop smiling and ask if they may hold it. I have never paid for one. That is the rule that I made when others started to buy and sell them on the internet, and it has cost me some beautiful pieces from the 1930s. The sugar itself has to be taken out, because of ants, which I learned in 1994 in the worst way imaginable. My daughters have divided up the furniture already. Neither has mentioned the packets."
+    },
+    {
+      "id": "B",
+      "heading": "Olu collects lost gloves",
+      "text": "I pick up only single ones, from the pavement, and never before they have been lying there for a day. I think of it as a kind of patience. I note down the street and the date, wash them and hang them on a line that goes twice round my studio. I am an artist, but I would not call this art; a gallery wanted to show them, and I said no, since they are not mine to show. Eleven have gone home. A woman saw her father's glove on my wall, a brown leather one, and took it down without asking. He had died that spring. She had kept the other, though she had not known what for."
+    },
+    {
+      "id": "C",
+      "heading": "Carlos collects mistakes",
+      "text": "I was a proofreader for a newspaper, and it was my job to make them disappear. For every one that I caught, another got through, and I started to cut those out in order to punish myself. \"The bride wore her mother's horse.\" I have two thousand, in albums. After a while I noticed that I was looking forward to them. My wife says that I became a nicer man at about the same time, and I would not be surprised. I read them aloud to my old colleagues once a year, over dinner, and we laugh until the waiter comes. Nowadays the machine corrects everything. The albums have hardly grown since 2015, and the papers, if I may say so, have become duller."
+    },
+    {
+      "id": "D",
+      "heading": "Freya collects sounds",
+      "text": "I have a lock on a canal, a school bell, and the last night of a paper mill. What interests me is whatever is just about to stop. I had not planned it like that. I had recorded my grandmother's coffee grinder for a school project, and a year later the grinder was gone, and so was she, and I found that it was the one thing of hers I could not bear to lend. Universities ask me for copies now, and I give them gladly. I spend all of my holidays on it, and most of my money. The hardest to get was silence. It took me nine nights in a snowed-in valley, and at the very end of it one can just hear my stomach."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "began as a way of reminding themselves of their failures?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Carlos cut the mistakes out 'in order to punish myself'.",
+        "cs": "Carlos chyby vystřihoval jako trest pro sebe."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "refuses to spend money on the collection?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Birgit: 'I have never paid for one. That is the rule that I made.'",
+        "cs": "Birgit za sáček nikdy nezaplatila: její pravidlo."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "has returned some of the items?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Olu: 'Eleven have gone home.'",
+        "cs": "Olu: jedenáct rukavic se vrátilo majitelům."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "concentrates on things that will soon no longer exist?",
+      "answer": "D",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Freya is interested in 'whatever is just about to stop'.",
+        "cs": "Freyu zajímá to, co brzy zmizí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "regrets a change brought about by technology?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Carlos: 'Nowadays the machine corrects everything ... the papers have become duller.'",
+        "cs": "Carlos: stroj vše opraví a noviny jsou nudnější."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "suspects that nobody will want the collection later?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Birgit's daughters divided the furniture, but 'neither has mentioned the packets'.",
+        "cs": "Dcery si rozdělily nábytek, o sáčcích se žádná nezmínila."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "turned down an offer to exhibit the items?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "A gallery wanted to show the gloves, and Olu 'said no'.",
+        "cs": "Olu odmítl(a) nabídku galerie."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "had to make a great effort to obtain one particular item?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Silence took Freya 'nine nights in a snowed-in valley'.",
+        "cs": "Ticho stálo Freyu devět nocí."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "was changed for the better by the hobby?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Carlos's wife says that he 'became a nicer man at about the same time'.",
+        "cs": "Podle manželky se z Carlose stal milejší člověk."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "waits before adding something to the collection?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Olu takes gloves 'never before they have been lying there for a day'.",
+        "cs": "Olu rukavici nesebere dřív než po dni."
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-018",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: the work of a storm chaser",
+  "topic": "weather and science",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Rosie Calder talking about following storms."
+    },
+    {
+      "speaker": "A",
+      "text": "Good evening. I'm Rosie Calder, and I spend every May driving towards the thing that everybody else is driving away from. I'd like to begin with the film. You'll have seen it. We don't shout like that, and nobody's ever thrown a computer into a tornado."
+    },
+    {
+      "speaker": "A",
+      "text": "Most of what we do is waiting. Out of ten days, there'll be nine of sitting at a petrol station and eating crisps. My mother thinks that it's dangerous. It's my diet that's dangerous."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm not in it for the photographs. I measure hail. When I started, nobody could say how big it was at the heart of a storm, because it melts before you can pick it up. So I built a sort of table, with a soft top, and the hailstones leave a mark in it. I got the idea from my dentist."
+    },
+    {
+      "speaker": "A",
+      "text": "What are the real risks? Lightning's one, and you learn to stay in the car. But what's actually killed people whom I knew is traffic. You get two hundred cars on one small road, and they're all looking at the sky."
+    },
+    {
+      "speaker": "A",
+      "text": "There's a sign that I trust more than any computer, and that's the birds. When they stop singing, we go. There's a green light as well, and people talk a lot about that, but I've seen green skies with nothing in them."
+    },
+    {
+      "speaker": "A",
+      "text": "The largest hailstone that I've measured was the size of a melon. It went through the roof of a barn. I've got it at home in the freezer, next to the peas."
+    },
+    {
+      "speaker": "A",
+      "text": "What does it all lead to? Better warnings. When I began, a town had about five minutes. Now it's thirteen. That doesn't sound like much. It's enough to get a school into a cellar."
+    },
+    {
+      "speaker": "A",
+      "text": "What nobody prepares you for is afterwards. You come into a street where there's one house standing. I used to drive on to the next storm. I don't now. I've always got water in the back, and work gloves, and I stay until it's dark."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Rosie says that the most dangerous thing about her work is her",
+      "after": ".",
+      "answers": [
+        "diet"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's my diet that's dangerous.' It is a joke about eating crisps.",
+        "cs": "Vtipkuje, že nejnebezpečnější je její strava."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Rosie studies the size of",
+      "after": ".",
+      "answers": [
+        "hail",
+        "hailstones"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I measure hail.'",
+        "cs": "Měří velikost krup."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The idea for her equipment came from her",
+      "after": ".",
+      "answers": [
+        "dentist"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I got the idea from my dentist.' The soft top takes an impression.",
+        "cs": "Nápad s otiskem jí vnukl zubař."
+      }
+    },
+    {
+      "n": 4,
+      "before": "People she knew have died because of",
+      "after": ".",
+      "answers": [
+        "traffic",
+        "the traffic"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What's actually killed people whom I knew is traffic.'",
+        "cs": "Lidé umírali kvůli dopravě, ne blesku."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The sign that Rosie relies on is the silence of the",
+      "after": ".",
+      "answers": [
+        "birds"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'When they stop singing, we go.' She does not trust green skies.",
+        "cs": "Věří tomu, když utichnou ptáci."
+      }
+    },
+    {
+      "n": 6,
+      "before": "She keeps a hailstone the size of a",
+      "after": "in her freezer.",
+      "answers": [
+        "melon"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The largest hailstone that I've measured was the size of a melon.'",
+        "cs": "Kroupa byla velká jako meloun."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Towns now receive a warning about",
+      "after": "minutes before a storm.",
+      "answers": [
+        "thirteen",
+        "13"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'A town had about five minutes. Now it's thirteen.'",
+        "cs": "Dřív 5 minut, dnes 13."
+      }
+    },
+    {
+      "n": 8,
+      "before": "For the time after a storm, she always carries water and",
+      "after": ".",
+      "answers": [
+        "work gloves",
+        "gloves"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I've always got water in the back, and work gloves.'",
+        "cs": "Vozí vodu a pracovní rukavice."
+      }
+    }
+  ]
+}

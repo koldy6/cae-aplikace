@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-008",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who took up running",
+  "topic": "sport and health",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I couldn't get up the stairs at my daughter's school. It was parents' evening, and I had to stop on the second floor and pretend to look at the paintings. She saw me. She was nine, and she waited with me and didn't say anything."
+        },
+        {
+          "speaker": "A",
+          "text": "I started that week. What nobody tells you is how well you sleep. I'd been lying awake for years, listening to the clock. Now I put my head down and it's morning."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "There was a poster at work, and they needed one more name, or the company couldn't enter a team. I'm the sort of person who can't bear an empty line on a list. So I signed, and then I went and bought shoes."
+        },
+        {
+          "speaker": "B",
+          "text": "I came last. But I'd worked in that building for six years, and I'd only ever talked to three people. I know everybody now. The man from accounts was sick on my foot, and we've been to his wedding."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "My dog was the one who needed it, to be honest. The vet put him on the scales and gave me a look. He said twenty minutes a day, and faster than you're going now."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd always gone the same way to work, by bus. I'd no idea that there was a canal, or an old brick factory with trees growing out of the roof. I've lived here since I was born, and I feel as if I'd moved."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "It was after the divorce. I wasn't running to anywhere, I just couldn't sit in that kitchen. I'd put my coat on at ten at night and go. Then I got rid of the coat."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a man who's always had a radio on. Out there it's only my own feet. Most of the decisions that I've made this year, the good ones anyway, I've made somewhere round the fifth kilometre. My head gets tidied up."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd read a book by a Japanese novelist, and he makes it sound like prayer. I finished it at midnight, and I was out on the street at six in my gardening trousers."
+        },
+        {
+          "speaker": "A",
+          "text": "It wasn't a bit like prayer. But I'll tell you what. I'd never finished anything in my life. There's half a boat in my garage. And in October I ran the whole ten kilometres, and I've got a piece of paper to prove it. I went home and looked at the boat."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What made each speaker start running?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "advice from a doctor",
+      "B": "something that they had read",
+      "C": "the wish to lose weight",
+      "D": "problems in their private life",
+      "E": "an embarrassing experience",
+      "F": "a need to help their colleagues",
+      "G": "a pet's health",
+      "H": "a bet with a friend"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What benefit does each speaker mention?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "getting to know their surroundings",
+      "B": "saving money",
+      "C": "sleeping better",
+      "D": "having time to think",
+      "E": "eating more healthily",
+      "F": "making friends",
+      "G": "a sense of achievement",
+      "H": "looking younger"
+    }
+  },
+  "answers1": [
+    "E",
+    "F",
+    "G",
+    "D",
+    "B"
+  ],
+  "answers2": [
+    "C",
+    "F",
+    "A",
+    "D",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "She had to stop on the stairs at her daughter's school and pretended to look at the paintings.",
+      "cs": "Zadýchala se na schodech ve škole před dcerou."
+    },
+    {
+      "en": "The company needed one more name to enter a team.",
+      "cs": "Firmě chyběl jeden člověk do týmu."
+    },
+    {
+      "en": "The vet said that the dog needed more exercise.",
+      "cs": "Pohyb potřeboval pes; radil veterinář, ne lékař."
+    },
+    {
+      "en": "'It was after the divorce ... I just couldn't sit in that kitchen.'",
+      "cs": "Začal po rozvodu."
+    },
+    {
+      "en": "She had read a book by a Japanese novelist.",
+      "cs": "Přečetla knihu japonského spisovatele."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'Now I put my head down and it's morning.'",
+      "cs": "Konečně dobře spí."
+    },
+    {
+      "en": "'I know everybody now', after six years of talking to only three people.",
+      "cs": "Poznal lidi z práce."
+    },
+    {
+      "en": "She discovered a canal and an old factory: 'I feel as if I'd moved.'",
+      "cs": "Objevila místa ve vlastním městě."
+    },
+    {
+      "en": "He makes his decisions while running: 'My head gets tidied up.'",
+      "cs": "Při běhu si utřídí myšlenky."
+    },
+    {
+      "en": "'I'd never finished anything in my life', but she ran the whole ten kilometres.",
+      "cs": "Poprvé v životě něco dokončila."
+    }
+  ]
+}

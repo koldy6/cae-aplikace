@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-021",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a railway announcer, a borrowed car, a diet",
+  "topic": "daily life",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman talking about her work as a railway announcer. An interviewer speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "So yours is the voice that tells us we're late."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid so. I recorded it all in one week, eleven years ago. Every number, every town. I had to say \"sorry\" in forty different ways."
+        },
+        {
+          "speaker": "B",
+          "text": "Do people recognise you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Only when I apologise. I bumped into a man at the supermarket, I said sorry, and he looked at his watch."
+        },
+        {
+          "speaker": "B",
+          "text": "Is it odd to hear yourself?"
+        },
+        {
+          "speaker": "A",
+          "text": "I used to put my fingers in my ears. Then my mother moved into a home near the station. She can't always remember who I am when I visit. But the nurse told me that when the window's open and the voice comes on, she looks up and says, \"That's my girl.\" So now I don't mind being late."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "When do strangers recognise the woman?",
+          "options": {
+            "A": "when she gives her name",
+            "B": "when she is at the station",
+            "C": "when she says sorry"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'Only when I apologise.'",
+            "cs": "Poznají ji, jen když se omlouvá."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why have her feelings about the recording changed?",
+          "options": {
+            "A": "It gives pleasure to her mother.",
+            "B": "It has made her famous.",
+            "C": "She has recorded a new version."
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "Her mother hears the voice and says: 'That's my girl.'",
+            "cs": "Maminka ji podle hlasu pozná."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends talking about a car. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Now, before I give you the keys, there are one or two things. She doesn't like second gear."
+        },
+        {
+          "speaker": "B",
+          "text": "She doesn't like it?"
+        },
+        {
+          "speaker": "A",
+          "text": "You go from first to third and hope. And the left-hand door opens only from outside, so you'll have to be polite to somebody."
+        },
+        {
+          "speaker": "B",
+          "text": "Is it safe?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's passed every test. The brakes are perfect, I wouldn't lend it to you otherwise. It's just got opinions. Oh, and if it rains, there's an umbrella on the back seat."
+        },
+        {
+          "speaker": "B",
+          "text": "For when I get out?"
+        },
+        {
+          "speaker": "A",
+          "text": "No."
+        },
+        {
+          "speaker": "B",
+          "text": "You know, I could hire one."
+        },
+        {
+          "speaker": "A",
+          "text": "You could. But you'd forget it in a week. I went on my honeymoon in this car, and I can't tell you a thing about the hotel."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the woman say about the car?",
+          "options": {
+            "A": "It ought to be sold.",
+            "B": "It has faults but is not dangerous.",
+            "C": "It needs new brakes."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'It's passed every test. The brakes are perfect.'",
+            "cs": "Má mouchy, ale je bezpečné."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Why does she mention her honeymoon?",
+          "options": {
+            "A": "to suggest that the car makes a journey memorable",
+            "B": "to explain how old the car is",
+            "C": "to recommend a hotel"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "A hired car he would forget within a week, but she still remembers the journey in this one.",
+            "cs": "Naznačuje, že s tímto autem na cestu nezapomene."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man talking to his doctor. The doctor speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You've lost six kilos since the spring. Whatever you're doing, carry on."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not doing anything. That's what's so strange. I haven't given up a single thing."
+        },
+        {
+          "speaker": "A",
+          "text": "Something must have changed."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, my daughter's left home, and she took the car. And I eat at the table now, because she took the television as well."
+        },
+        {
+          "speaker": "A",
+          "text": "I've been telling you for five years to walk more and to stop eating in front of a screen."
+        },
+        {
+          "speaker": "B",
+          "text": "You have, yes."
+        },
+        {
+          "speaker": "A",
+          "text": "And you didn't."
+        },
+        {
+          "speaker": "B",
+          "text": "You never took the television away."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll put that in my notes. I've got forty patients who'd benefit from your daughter."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "How has the man lost weight?",
+          "options": {
+            "A": "He has followed the advice of the doctor.",
+            "B": "He has been on a strict diet.",
+            "C": "His habits have changed because of his circumstances."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "His daughter took the car and the television, so he walks and eats at the table.",
+            "cs": "Zhubl, protože dcera odvezla auto a televizi, ne díky radám."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What is the doctor's reaction?",
+          "options": {
+            "A": "worried",
+            "B": "amused",
+            "C": "offended"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I've got forty patients who'd benefit from your daughter.'",
+            "cs": "Lékařku to pobaví."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-022",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two neighbours on turning a car park into a garden",
+  "topic": "community and city",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two neighbours, Bernice and Hal, talking about a garden that they made on an old car park."
+    },
+    {
+      "speaker": "B",
+      "text": "Tell them about the first meeting, Bernice."
+    },
+    {
+      "speaker": "A",
+      "text": "There were forty people in my living room, and thirty-nine of them had come to say no."
+    },
+    {
+      "speaker": "B",
+      "text": "I was one of the thirty-nine. I'd got a car. I'd paid for a space for eleven years. I'd written a speech."
+    },
+    {
+      "speaker": "A",
+      "text": "He read it, too. It had footnotes."
+    },
+    {
+      "speaker": "B",
+      "text": "What changed my mind wasn't an argument. You didn't argue with me at all. You asked if I'd count how many cars were on it at night. I thought, right, I'll show her. I stood at my window for two weeks with a notebook. It's got sixty spaces, and there were never more than nineteen."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd counted already, you know."
+    },
+    {
+      "speaker": "B",
+      "text": "I found that out much later."
+    },
+    {
+      "speaker": "A",
+      "text": "I thought that you'd believe it if you'd done it yourself."
+    },
+    {
+      "speaker": "B",
+      "text": "The council was the next thing. I'd expected them to be against it, and they weren't. They were in favour, and that was far worse. They sent us a plan with a fountain."
+    },
+    {
+      "speaker": "A",
+      "text": "They wanted something finished that they could open with a ribbon. We wanted to break up the ground and see who came. I told the young man that if you give people a garden, they'll complain about it, and if you give them a spade, they'll look after it."
+    },
+    {
+      "speaker": "B",
+      "text": "The asphalt was my department. I'd thought two weekends. It took us from March till August. We had a professor of law with a pickaxe."
+    },
+    {
+      "speaker": "A",
+      "text": "What I hadn't expected was the teenagers. They used to sit on the wall and make remarks. I was rather afraid of them, I don't mind saying. One night somebody pulled up all of the beans. I was sure that it was them."
+    },
+    {
+      "speaker": "A",
+      "text": "I was on my way to tell them so, and I met them coming the other way with a torch. They'd been following a rabbit."
+    },
+    {
+      "speaker": "B",
+      "text": "They've got the key now."
+    },
+    {
+      "speaker": "A",
+      "text": "They've got the key, and I've stopped being sure of things."
+    },
+    {
+      "speaker": "B",
+      "text": "It isn't paradise. We've got rats. We had a dreadful row about chickens."
+    },
+    {
+      "speaker": "A",
+      "text": "You were in favour."
+    },
+    {
+      "speaker": "B",
+      "text": "I was in favour of eggs. What I like is that I know what everybody's called. I'd lived there for eleven years, and I used to nod."
+    },
+    {
+      "speaker": "A",
+      "text": "And where do you park?"
+    },
+    {
+      "speaker": "B",
+      "text": "Four streets away. I walk past it every evening on my way home, and it generally takes me an hour and a half."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What was Hal's position at the first meeting?",
+      "options": {
+        "A": "He wanted a larger car park.",
+        "B": "He had not made up his mind.",
+        "C": "He supported Bernice.",
+        "D": "He opposed the plan."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'I was one of the thirty-nine' who had come to say no.",
+        "cs": "Byl proti, měl i připravený projev."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why did Bernice ask Hal to count the cars?",
+      "options": {
+        "A": "She did not have time.",
+        "B": "She wanted him to convince himself.",
+        "C": "She did not know the number.",
+        "D": "She needed figures for the council."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'I thought that you'd believe it if you'd done it yourself.' She had already counted.",
+        "cs": "Chtěla, aby na to přišel sám. Čísla znala."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What was the problem with the council?",
+      "options": {
+        "A": "It refused to give permission.",
+        "B": "It worked too slowly.",
+        "C": "It wanted a different kind of garden.",
+        "D": "It asked for money."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "They wanted 'something finished', with a fountain and a ribbon.",
+        "cs": "Radnice chtěla hotový park s fontánou."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What did Bernice discover about the teenagers?",
+      "options": {
+        "A": "They were not guilty.",
+        "B": "They wanted a place of their own.",
+        "C": "They were afraid of her.",
+        "D": "They had destroyed the plants."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "She was sure that they had pulled up the beans, but it was a rabbit.",
+        "cs": "Fazole zničil králík, ne oni."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Hal value most about the garden?",
+      "options": {
+        "A": "the fresh food",
+        "B": "the exercise",
+        "C": "the peace and quiet",
+        "D": "getting to know people"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'What I like is that I know what everybody's called.'",
+        "cs": "Zná teď sousedy jménem."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Hal imply at the end?",
+      "options": {
+        "A": "He stops to spend time in the garden.",
+        "B": "He regrets giving up his space.",
+        "C": "He walks very slowly.",
+        "D": "He is looking for a closer place to park."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "The walk past the garden 'generally takes me an hour and a half'.",
+        "cs": "Cestou domů se v zahradě vždycky zdrží."
+      }
+    }
+  ]
+}

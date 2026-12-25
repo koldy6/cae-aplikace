@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-025",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The forger who confessed",
+  "topic": "art and crime",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "In the spring of 2002 a man in a cardigan walked into a police station in the north of England and said that he would like to report himself. He had been painting other people's pictures for nineteen years, he explained, and nobody had noticed, and he was beginning to find it lonely.\n\n[[1]]\n\nIt was passed from one desk to another for most of the summer. The police were short of people, and no crime had been reported. The galleries, when they were finally asked, replied that they had every confidence in their collections. One of them threatened to take the man in the cardigan to court.\n\n[[2]]\n\nHe speaks of them in this way still, as one might of colleagues. One was generous with paint and mean with light. Another could not do hands, and Pell used to feel it as a personal kindness when he helped him out. He never copied an existing picture. He painted those that they had not had time for.\n\n[[3]]\n\nIn the end it was Pell who had to prove it. He asked for a brush, some paint and a chair, and in a small room, in front of two professors and a lawyer, he produced a harbour in four hours. The professors watched the light arrive on the water. One of them, it is said, had to go outside.\n\n[[4]]\n\nThey could not take down all of them, however. Pell's list had a hundred and twenty titles on it, and only eighty-four have ever been found. He has been asked about the others by a number of people, some of them very polite and very rich. He tells them that his memory is not what it was.\n\n[[5]]\n\nHe thanked me and stood looking at it for a time. The trouble was, he said, that he had no idea what this fellow was after. With the others he had always known within a day or two. He had been working on John Pell for fifteen years and could not get him to say a word.\n\n[[6]]\n\nI looked at the label and then I looked at the hands of the little man in the boat. They were beautifully done. I thought of telling somebody, and then I went and had a cup of tea.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "This was not at all what he had expected. John Pell had been an art teacher until his school closed. He had painted the first of them for a joke, and sold it to a dealer who did not ask any questions, and he had gone on because it paid the rent and because, as he put it, the dead men were such good company."
+    },
+    {
+      "id": "B",
+      "text": "I have thought about that remark in a good many museums since. Last month I was in one of the large ones, in front of a harbour, among a crowd of people with headphones. It was a wonderful thing. The light was just arriving on the water."
+    },
+    {
+      "id": "C",
+      "text": "That, as it turned out, was what gave the experts such trouble. A copy can be laid beside the original. But how do you prove that a man did not paint, on some free afternoon in 1911, a view of a harbour which looks exactly as he would have painted it? The pigments were right. The canvas was old. The feeling was right, too."
+    },
+    {
+      "id": "D",
+      "text": "Forgery is as old as the art market itself. The young Michelangelo is said to have buried a sleeping Cupid in acid earth, in order to make it look ancient, and to have sold it to a cardinal, who was so impressed that he became a patron."
+    },
+    {
+      "id": "E",
+      "text": "The sergeant asked if he had been drinking. He had not. He had brought with him, in a supermarket bag, a list of a hundred and twenty works in the style of eleven different artists, together with the names of the galleries in which they could be seen."
+    },
+    {
+      "id": "F",
+      "text": "I asked him about them, too, when I went to visit him. He lives by the sea now and paints under his own name, small pictures of boats, which sell for about the price of the frame. There was one on the easel. I said, quite truthfully, that I liked it."
+    },
+    {
+      "id": "G",
+      "text": "The trial was short. He was given two years, of which he served ten months, and he spent them teaching drawing to burglars. Meanwhile the galleries had begun, one by one and without any announcement, to take things down from their walls."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The sergeant' belongs to the police station. 'It was passed from one desk to another' refers to the list.",
+        "cs": "'The sergeant' = policejní stanice. 'It' za mezerou = seznam."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Not at all what he had expected' reacts to being ignored. 'He speaks of them in this way' refers to the dead painters as 'good company'.",
+        "cs": "Reakce na nezájem. 'Them' za mezerou = mrtví malíři."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'That' refers to painting pictures that had never existed. 'It was Pell who had to prove it' follows the question 'How do you prove...?'",
+        "cs": "'That' = maloval neexistující obrazy. 'Prove it' navazuje na otázku."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "type": "chronology",
+      "explanation": {
+        "en": "The trial follows the proof. 'They could not take down all of them' refers to 'take things down from their walls'.",
+        "cs": "Po důkazu přijde soud. 'Take down' se za mezerou opakuje."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I asked him about them, too' continues 'He has been asked about the others'. 'He thanked me' answers 'I liked it'.",
+        "cs": "'Too' navazuje na předchozí dotazy. 'He thanked me' reaguje na pochvalu."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'That remark' is his remark about himself. 'The label' and 'the little man in the boat' belong to the picture of the harbour. Paragraph D, about Michelangelo, does not fit.",
+        "cs": "'That remark' = poznámka o sobě samém. 'The label' = obraz přístavu. Odstavec D o Michelangelovi je navíc."
+      }
+    }
+  ]
+}

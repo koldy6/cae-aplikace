@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-030",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The library of things",
+  "topic": "sharing and ownership",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The average electric drill, I once read, is used for thirteen minutes in the whole of its life. I looked at mine, which was hanging in the cellar in its original box. I had used it for four. It struck me that there were sixty flats in our building, and in all likelihood sixty drills.\n\n[[1]]\n\nThe question mark was a widower from the second floor, Mr Osei. He did not know what the thing was. He had found it among his wife's belongings, and it had a handle and eleven small wheels. Would anybody care to look at it? Nine people came. It was for making pasta, and we stayed until midnight.\n\n[[2]]\n\nI was warned about this by practically everyone. People would steal, I was told, and they would break things and say nothing. My brother, who is in insurance, gave it three months. I had no answer to him. I simply had a cellar full of other people's possessions and a rather bad feeling in my stomach.\n\n[[3]]\n\nI believe that I know why. When you hire a machine from a firm, you have paid for the right to be careless with it. But the hedge trimmer is Mrs Novak's, and you are going to meet Mrs Novak in the lift. There is no contract in the world, my brother has conceded, that is as strict as that lift.\n\n[[4]]\n\nThere are nine of those, incidentally. One learns a lot about people from the things that they give away: bread machines in February, guitars in the autumn. Mr Osei, who has become our librarian, calls it the museum of good intentions. He dusts them on Fridays. He says that somebody ought to.\n\n[[5]]\n\nThey were married in the courtyard last summer. The tables came from the library, and so did the glasses, the lights and the loudspeaker. When it was all over I found that I was standing in the dark, on the very long ladder, taking down a string of lamps, and I thought about the thirteen minutes.\n\n[[6]]\n\nThe bride's bread machine arrived on the shelves in the first week of February. She had written a note to go with it. \"Used for about thirteen minutes,\" it said. \"Works perfectly.\"",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "He has joined, by the way. He lives four streets off, and so do a good many of our members by this time, for we have had to open the door to the neighbourhood. There are three hundred households. There is a waiting list for the pressure washer in April, and nobody at all has ever asked for the exercise bicycle."
+    },
+    {
+      "id": "B",
+      "text": "In four years two things have disappeared: a torch and a fish kettle. The torch came back. A good deal has been broken, of course, but what happens then is not what my brother had foreseen. It is returned with a note, and as a rule it has been mended, sometimes rather better than it was before."
+    },
+    {
+      "id": "C",
+      "text": "Since then I have done the calculation again, with the help of the notebook. My drill has been out four hundred and six times. It has been to places where I have never been. It has hung a mirror for a dancer and has put up the shelves in a nursery, and it is on its third box."
+    },
+    {
+      "id": "D",
+      "text": "I put up a notice in the lift. It said that anyone who wanted to borrow mine was welcome to it, and that I was looking, for my part, for a very long ladder. By the next evening somebody had written underneath: \"Ladder, 4th floor.\" Below that there was a tent, a sewing machine and a question mark."
+    },
+    {
+      "id": "E",
+      "text": "He also keeps the notebook, and he reads it as other people read novels. He pointed out to me that a certain gentleman from number eleven had borrowed the pasta machine every Thursday for six weeks, and that a certain lady from number four had always happened to be the one who returned it."
+    },
+    {
+      "id": "F",
+      "text": "The first public libraries as we know them were opened in the middle of the nineteenth century. Many people were against them, fearing that workers would be led astray by novels, and that books which passed through many hands would spread disease."
+    },
+    {
+      "id": "G",
+      "text": "So the library was founded, although we did not call it that until later. We cleared out the old laundry in the basement and put up shelves. Everything had its number, and there was a school notebook on a string in which you wrote down what you had taken. There were no fees and there were no fines."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Mine' refers to the drill. 'The question mark' after the gap picks up the last words of the notice.",
+        "cs": "'Mine' = vrtačka. 'The question mark' opakuje konec odstavce."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "type": "chronology",
+      "explanation": {
+        "en": "'So the library was founded' follows the evening. 'I was warned about this' refers to having no fees or fines.",
+        "cs": "'So' = po společném večeru. 'This' = žádné poplatky ani pokuty."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'In four years' shows how the warnings turned out. 'I know why' explains why people mend things.",
+        "cs": "Ukazuje, jak varování dopadlo. 'I know why' vysvětluje, proč lidé věci opravují."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He has joined' refers to the brother. 'Nine of those' refers to exercise bicycles.",
+        "cs": "'He' = bratr. 'Those' = rotopedy."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He also keeps the notebook' refers to Mr Osei. 'They were married' refers to the gentleman and the lady.",
+        "cs": "'He' = pan Osei. 'They' = pán a paní ze sešitu."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "C",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'Done the calculation again' refers to 'the thirteen minutes'. Paragraph F, about public libraries, does not fit.",
+        "cs": "'The calculation' = oněch třináct minut. Odstavec F o veřejných knihovnách je navíc."
+      }
+    }
+  ]
+}

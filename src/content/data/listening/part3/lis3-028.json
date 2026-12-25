@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-028",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two colleagues on working in a call centre for lonely people",
+  "topic": "society and work",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two volunteers, Paulette and Ivor, talking about a telephone line for lonely people."
+    },
+    {
+      "speaker": "B",
+      "text": "What did you think that it would be like, before you started?"
+    },
+    {
+      "speaker": "A",
+      "text": "I thought that I'd be giving advice. I was a head teacher, I can't help it. In the training they put a biscuit in front of us, and every time that we said, \"Have you tried?\" we had to give it back. I went home hungry for three weeks."
+    },
+    {
+      "speaker": "B",
+      "text": "I was the opposite. I was afraid of the silences. I drove a tram for thirty years, nobody's allowed to talk to you. My first caller didn't say a word for four minutes. I could hear a clock. I said, \"I've got one of those.\" And he laughed."
+    },
+    {
+      "speaker": "A",
+      "text": "Who calls you? I get a lot of men."
+    },
+    {
+      "speaker": "B",
+      "text": "I get everyone. People think that it's all old ladies. I had a student last night who's got nine hundred friends on the internet, and she'd rung because she'd burnt her toast and there was nobody to tell."
+    },
+    {
+      "speaker": "A",
+      "text": "That's it exactly. They don't ring about the big things. For the big things there's always someone. It's the toast."
+    },
+    {
+      "speaker": "B",
+      "text": "Do you ever get angry with them?"
+    },
+    {
+      "speaker": "A",
+      "text": "I shouldn't say so, but I do. There's a gentleman who rings every Tuesday to tell me what's wrong with his daughter. For a year I made noises. And then one evening I forgot about the biscuit, and I said, \"What would she tell me about you?\" I thought, now I've done it, he'll complain."
+    },
+    {
+      "speaker": "A",
+      "text": "He rang the next week and said that he'd asked her."
+    },
+    {
+      "speaker": "B",
+      "text": "Good heavens. What did she say?"
+    },
+    {
+      "speaker": "A",
+      "text": "That he never asks her anything."
+    },
+    {
+      "speaker": "B",
+      "text": "We're not supposed to find out what happens to them. That's what I find hardest. There was a woman whom I spoke to every night for a month. Then nothing. I look at the phone. I know that it may be good news. If it's working, they stop calling."
+    },
+    {
+      "speaker": "A",
+      "text": "You told me that yourself, when I lost my first one."
+    },
+    {
+      "speaker": "B",
+      "text": "Did I? It's good advice. I ought to have had to give back the biscuit."
+    },
+    {
+      "speaker": "A",
+      "text": "Has it changed you?"
+    },
+    {
+      "speaker": "B",
+      "text": "I live alone, you know. I've never told them that here. I used to come home and switch the radio on. Now I take the long way round and talk to the man who sells the newspapers. I burnt my toast on Sunday, and I went up and told the neighbours."
+    },
+    {
+      "speaker": "A",
+      "text": "You could have rung me."
+    },
+    {
+      "speaker": "B",
+      "text": "It was half past six in the morning, Paulette."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd have been up."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What was difficult for Paulette in the training?",
+      "options": {
+        "A": "learning not to tell people what to do",
+        "B": "learning to be quiet for a long time",
+        "C": "working in the evening",
+        "D": "accepting criticism from others"
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "Whenever she gave advice ('Have you tried?'), she had to give back the biscuit.",
+        "cs": "Musela se odnaučit radit."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why does Ivor tell the story about the clock?",
+      "options": {
+        "A": "to explain why he was late",
+        "B": "to complain about a difficult caller",
+        "C": "to show how a small remark can help",
+        "D": "to prove that silence is useless"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "After four minutes of silence, 'I've got one of those' made the caller laugh.",
+        "cs": "Drobná poznámka prolomila ticho."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What do they agree about?",
+      "options": {
+        "A": "Most callers are elderly.",
+        "B": "People ring because they miss sharing small things.",
+        "C": "People ring because of a crisis.",
+        "D": "Most callers have no friends."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They don't ring about the big things ... It's the toast.'",
+        "cs": "Lidem chybí někdo, komu říct maličkosti."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What was the result of Paulette's question to the gentleman?",
+      "options": {
+        "A": "He stopped calling.",
+        "B": "He complained about her.",
+        "C": "He became angry.",
+        "D": "He talked to his daughter."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'He rang the next week and said that he'd asked her.'",
+        "cs": "Zeptal se dcery, co si o něm myslí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Ivor find hardest?",
+      "options": {
+        "A": "working at night",
+        "B": "hearing the same stories",
+        "C": "not knowing how things turn out",
+        "D": "keeping secrets"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'We're not supposed to find out what happens to them. That's what I find hardest.'",
+        "cs": "Neví, jak to s lidmi dopadne."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "How has the work affected Ivor?",
+      "options": {
+        "A": "He listens to the radio more.",
+        "B": "He makes more contact with people around him.",
+        "C": "He has decided to move.",
+        "D": "He has become tired of company."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "He talks to the newspaper seller and went up to tell the neighbours.",
+        "cs": "Víc mluví s lidmi kolem sebe."
+      }
+    }
+  ]
+}

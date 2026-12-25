@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-012",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who swims in ice",
+  "topic": "sport and science",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Kirsten Dahl, a swimmer who also does research on cold water."
+    },
+    {
+      "speaker": "B",
+      "text": "Kirsten, you swam a kilometre in water of one degree. Everybody listening will want to ask why."
+    },
+    {
+      "speaker": "A",
+      "text": "I always say that it's very quiet in there. That's true, and it isn't an answer. I started because I'd been told that I couldn't. I'd had a knee operation, and the surgeon said, no running, no skiing. He never said anything about ice. I don't suppose that it had occurred to him."
+    },
+    {
+      "speaker": "B",
+      "text": "What happens to the body?"
+    },
+    {
+      "speaker": "A",
+      "text": "For the first minute you can't breathe properly. That's what kills people, not the cold itself. They fall in, they gasp, and they swallow water. If you know that it'll be over in sixty seconds, you can wait for it to pass, as you'd wait for a noisy lorry. I teach that to fishermen now."
+    },
+    {
+      "speaker": "A",
+      "text": "It's the most useful thing that I've ever done."
+    },
+    {
+      "speaker": "B",
+      "text": "You're a scientist as well. Is it as healthy as people claim?"
+    },
+    {
+      "speaker": "A",
+      "text": "I wish I could say yes. I read that it cures depression, that it makes you thin, that you'll never have a cold again. We've studied three hundred swimmers for six years, and they do have fewer colds. But they're also the sort of people who eat vegetables and have friends."
+    },
+    {
+      "speaker": "A",
+      "text": "I can't tell you which it is. I've said so in public, and I've had some rather warm letters."
+    },
+    {
+      "speaker": "B",
+      "text": "What's the most common mistake?"
+    },
+    {
+      "speaker": "A",
+      "text": "Staying in too long, everyone thinks. No, it's what they do afterwards. They run to a hot shower. Your blood's cold in your arms and legs, and if you warm those up quickly, it all rushes back to the heart. I've seen a strong young man go down like a tree in the changing room."
+    },
+    {
+      "speaker": "A",
+      "text": "Get dressed, drink something warm, and walk about. It's very dull advice."
+    },
+    {
+      "speaker": "B",
+      "text": "Do you ever feel afraid?"
+    },
+    {
+      "speaker": "A",
+      "text": "Every time, on the steps. I'd stop if I didn't. There was one winter when I felt nothing at all, I just walked in, and my friend Anna pulled me out by the hair. She'd seen that I was swimming in a circle. I hadn't noticed."
+    },
+    {
+      "speaker": "A",
+      "text": "Since then I've never gone in unless she's there, and I've never gone in without being scared."
+    },
+    {
+      "speaker": "B",
+      "text": "What would you say to somebody who'd like to try?"
+    },
+    {
+      "speaker": "A",
+      "text": "Start in August. I mean it. Go in every week and don't stop when the leaves fall. The water will get colder so slowly that you'll hardly be offended. The people who begin on New Year's Day, with a hat and a camera, I see them once."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why did Kirsten take up swimming in icy water?",
+      "options": {
+        "A": "A doctor had recommended it.",
+        "B": "She wanted to do research.",
+        "C": "She was looking for silence.",
+        "D": "Other sports had been forbidden to her."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "After her operation the surgeon said 'no running, no skiing'. Nobody had mentioned ice.",
+        "cs": "Po operaci nesměla běhat ani lyžovat."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does she teach fishermen?",
+      "options": {
+        "A": "how to swim faster",
+        "B": "how to survive the first moments in cold water",
+        "C": "how to get used to low temperatures",
+        "D": "how to rescue others"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "They learn to wait until the first minute, when 'you can't breathe properly', is over.",
+        "cs": "Učí je přečkat první minutu, kdy člověk lapá po dechu."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Kirsten say about the health benefits?",
+      "options": {
+        "A": "They exist only for young people.",
+        "B": "They are greater than expected.",
+        "C": "The evidence is not clear enough.",
+        "D": "They have been proved by her study."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "The swimmers have fewer colds, but they also live healthily: 'I can't tell you which it is.'",
+        "cs": "Není jasné, zda je to vodou, nebo zdravým životem."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "According to Kirsten, what do people often do wrong?",
+      "options": {
+        "A": "They warm themselves too quickly.",
+        "B": "They eat before they swim.",
+        "C": "They drink something hot.",
+        "D": "They stay in the water too long."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'They run to a hot shower', which is dangerous for the heart.",
+        "cs": "Běží rovnou pod horkou sprchu."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How does she regard fear?",
+      "options": {
+        "A": "as a sign of weakness",
+        "B": "as a problem for beginners",
+        "C": "as something she has overcome",
+        "D": "as something useful"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'd stop if I didn't.' When she felt nothing, she got into danger.",
+        "cs": "Strach je potřebný: když ho neměla, málem se utopila."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does she advise beginners to do?",
+      "options": {
+        "A": "to begin in the warm season",
+        "B": "to buy the right equipment",
+        "C": "to start on New Year's Day",
+        "D": "to swim with a camera"
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "'Start in August ... and don't stop when the leaves fall.'",
+        "cs": "Začít v srpnu a přivykat postupně."
+      }
+    }
+  ]
+}

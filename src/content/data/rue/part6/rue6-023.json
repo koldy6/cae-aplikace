@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-023",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Should we live to 120?",
+  "topic": "science and society",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Research into ageing has moved from the edge of science to its centre in a single generation. In mice we can already add a third to the span of life, and the animals are not merely old for longer; they run about. I see no reason of principle why it should not work in us. People ask me what everyone would do with all those years, as though boredom were worse than death. They would do what they do now, and have time to do it properly. A society of healthy centenarians would be a society in which people worked until ninety because they wished to. The young need not worry. The amount of work in the world is not fixed."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I have been a geriatrician for thirty-five years, and I wish that my colleagues in the laboratories would spend a week on my ward. Mice do not have grandchildren whose names they forget. Of the years that medicine has added to our lives so far, a good part have been bad ones, and I see nothing in the present results that convinces me that the next ones will be different. That is where I would put the money: not more life, but less misery at the end of it. As for how people would fill the time, I am not concerned. My healthy patients of ninety-five are never bored. It is those who are ill for whom the afternoon is long."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "Suppose that it succeeds. Who will get it? Every improvement in medicine has gone first to those who could pay, and there it has stayed for a long time. I can picture a world in which the owners of the companies are a hundred and thirty, and have not the slightest intention of retiring, while their employees die at seventy-five. Nobody can tell a young person that this will not concern him. He would be waiting for his chance until his hair was white. I am prepared to believe the biologists when they say that those extra years would be healthy. It is exactly what alarms me. A tyrant used at least to grow old."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "A story needs an ending. I have written eleven novels, and I know that what gives a scene its weight is that there are not many pages left. We love, we hurry and we forgive one another because the evening is coming. Give us another fifty years and we shall put off everything, as my son puts off his essays. I do not think that we would be happier. I think that we would be bored in better health. My objection has nothing to do with who could afford it; if it were handed out free on every corner, I should feel just the same. I say this at seventy-nine, with a bad heart, and my doctor finds it very entertaining."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from A about whether extra years of life are likely to be healthy ones?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A's mice 'run about'. B sees 'nothing' to convince him or her that the next years will be better. C and D accept that they would be healthy.",
+        "cs": "A i C a D počítají se zdravými roky, B o tom pochybuje."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion that people would have no difficulty in filling a longer life?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A: 'They would do what they do now.' B: 'My healthy patients of ninety-five are never bored.' D thinks the opposite.",
+        "cs": "A i B: zdraví lidé se nenudí. D si myslí opak."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with A about the consequences for younger people's careers?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A says that the young 'need not worry'. C says that they would wait for a chance until their hair 'was white'.",
+        "cs": "A: mladí se bát nemusí. C: na příležitost by čekali do šedin."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer, unlike C, says that equal access to the treatment would not change his or her opinion?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C's objection is that only the rich would get it. D would 'feel just the same' if it were free.",
+        "cs": "C vadí nerovnost. D by byl(a) proti, i kdyby to bylo zdarma."
+      }
+    }
+  ]
+}

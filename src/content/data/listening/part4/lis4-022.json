@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-022",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people talking about a photograph",
+  "topic": "memories",
+  "difficulty": 3,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "It's me at four, on a donkey, and I'm screaming. My mother had it on the piano for years, because she thought that I was laughing. I never had the heart to tell her."
+        },
+        {
+          "speaker": "B",
+          "text": "She died in the spring, and I was going through things with my brother. He said, \"You always hated that one.\" He'd known. The whole family had known, and she'd known as well. She'd put it there to tease me. I've got it on my own piano now."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "There are two people in it, dancing in a kitchen, and I don't know who they are. I bought it for the frame. I'd got the scissors in my hand."
+        },
+        {
+          "speaker": "A",
+          "text": "She's got an apron on, and he's still wearing his hat, so he must have just come in. I've had it over the sink for eleven years. When my marriage was going wrong, I used to look at that hat. I'm not going to tell you what I decided."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I took it myself, with my thumb over half of it. What's left is the corner of a tent and my best friend's elbow. We were on top of the highest mountain in Africa."
+        },
+        {
+          "speaker": "B",
+          "text": "He had a proper camera. He's got forty lovely ones, with the sunrise. I've seen them, and I can't remember being there. I look at that elbow, and my feet are cold."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "It was in a newspaper. I was nineteen, there was a demonstration, and I'm shouting at a policeman. They still use it. It's been on a book. My grandchildren had it at school."
+        },
+        {
+          "speaker": "A",
+          "text": "What they don't know is that I was telling him that he'd dropped his glove. I've thought of writing to somebody. But it's done so much good, that picture. I just wish they'd let me grow old like everybody else."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "My wife took it, on an ordinary Tuesday. I'm asleep on the sofa with my mouth open and the baby on my chest. I told her to get rid of it. I'd got a position to think of."
+        },
+        {
+          "speaker": "B",
+          "text": "She put it in my wallet instead. I had a rather unpleasant meeting last year, there were people shouting. I was looking for a business card. I put it on the table by mistake. Nobody shouted after that. I leave it out on purpose now."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What is special about each photograph?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "It was found in a book.",
+      "B": "It was taken by a famous person.",
+      "C": "Its meaning had been misunderstood by the speaker.",
+      "D": "It has been stolen.",
+      "E": "It gives the wrong impression to the public.",
+      "F": "It is technically bad.",
+      "G": "It was at first unwelcome.",
+      "H": "It shows strangers."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What role does the photograph play for each speaker?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It earns them money.",
+      "B": "It brings back physical sensations.",
+      "C": "It reminds them of a private joke.",
+      "D": "It is a present for their children.",
+      "E": "It helps them in their work.",
+      "F": "It has influenced an important choice.",
+      "G": "It prevents them from leaving the past behind.",
+      "H": "It makes them angry."
+    }
+  },
+  "answers1": [
+    "C",
+    "H",
+    "F",
+    "E",
+    "G"
+  ],
+  "answers2": [
+    "C",
+    "F",
+    "B",
+    "G",
+    "E"
+  ],
+  "explanations1": [
+    {
+      "en": "He thought that his mother did not know he was screaming, but 'she'd known as well'.",
+      "cs": "Myslel, že máma neví, že na fotce křičí; věděla to."
+    },
+    {
+      "en": "'I don't know who they are.'",
+      "cs": "Na fotce jsou neznámí lidé."
+    },
+    {
+      "en": "His thumb covers half of the picture.",
+      "cs": "Palec zakrývá půl snímku."
+    },
+    {
+      "en": "She was not protesting but telling the policeman 'that he'd dropped his glove'.",
+      "cs": "Policistu jen upozorňovala na rukavici."
+    },
+    {
+      "en": "'I told her to get rid of it.'",
+      "cs": "Zprvu ji chtěl vyhodit."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "His mother had put it there 'to tease me'.",
+      "cs": "Připomíná mu matčin žert."
+    },
+    {
+      "en": "When her marriage was going wrong, she looked at it and 'decided'.",
+      "cs": "Ovlivnila její rozhodnutí o manželství."
+    },
+    {
+      "en": "'I look at that elbow, and my feet are cold.'",
+      "cs": "Vrací se mu tělesný pocit zimy."
+    },
+    {
+      "en": "'I just wish they'd let me grow old like everybody else.'",
+      "cs": "Pro ostatní zůstává navždy devatenáctiletá."
+    },
+    {
+      "en": "In a difficult meeting it calmed people, so he leaves it out 'on purpose now'.",
+      "cs": "Uklidňuje napjatá jednání."
+    }
+  ]
+}

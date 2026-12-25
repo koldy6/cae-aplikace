@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-011",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two teachers on a school without homework",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two teachers, Miriam and Alan, talking about their school, which stopped giving homework a year ago."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, Miriam, it's a year. You voted for it and I voted against. Shall we be honest?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let's. I'll begin with something that I got wrong. I'd imagined that they'd all be climbing trees. In the first term they were simply on their phones for two more hours. I had a mother who rang me up in tears."
+    },
+    {
+      "speaker": "B",
+      "text": "I heard about that. I didn't say anything."
+    },
+    {
+      "speaker": "A",
+      "text": "You did, Alan. You said, \"I'm not saying anything,\" very loudly, in the staff room."
+    },
+    {
+      "speaker": "B",
+      "text": "Perhaps I did. All right, my turn. I'd expected the results to fall, and they haven't. They haven't gone up, either, but I'd have put money on it. I taught mathematics for twenty-six years in the belief that it was those ten problems every evening that did it."
+    },
+    {
+      "speaker": "A",
+      "text": "And it wasn't?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not for most of them. What I hadn't seen, and I'm not proud of it, is who'd been doing the homework. I knew that a few parents helped. I'd no idea that in some houses there was a father sitting up until midnight. I'd been giving marks to accountants."
+    },
+    {
+      "speaker": "A",
+      "text": "That was my reason for wanting it, really. It wasn't about stress, whatever the newspapers wrote. There's a boy in my class who shares a room with three little brothers. His homework was always done on the bus. We were marking his flat."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll give you that. Where I still disagree is with the older ones. When they get to university, nobody's going to sit next to them. They've got to learn to work on their own, and I don't see where they're learning it."
+    },
+    {
+      "speaker": "A",
+      "text": "I don't either. I've been thinking about that. What about giving them a room, here, from three to five? No teacher telling them what to do, but somebody at the back, if they're stuck."
+    },
+    {
+      "speaker": "B",
+      "text": "You mean homework at school."
+    },
+    {
+      "speaker": "A",
+      "text": "I wouldn't put that on the poster."
+    },
+    {
+      "speaker": "B",
+      "text": "And who'd sit at the back? You know what they'll say about paying for it."
+    },
+    {
+      "speaker": "A",
+      "text": "I thought you might. You're always here till five in any case. You say that it's the marking, but I've seen you doing the crossword."
+    },
+    {
+      "speaker": "B",
+      "text": "Have you spoken to the head?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not yet. If it comes from me, it's another of Miriam's experiments. If it came from you, they'd fall off their chairs."
+    },
+    {
+      "speaker": "B",
+      "text": "So that's why you bought me a coffee."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What did Miriam not foresee?",
+      "options": {
+        "A": "Parents would support the change.",
+        "B": "Results would get worse.",
+        "C": "Children would spend the time on their phones.",
+        "D": "Pupils would ask for homework."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "She had 'imagined that they'd all be climbing trees', but they were on their phones.",
+        "cs": "Nečekala, že děti budou víc na mobilu."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Alan admit about the results?",
+      "options": {
+        "A": "They surprised him.",
+        "B": "They confirmed his fears.",
+        "C": "They are not reliable.",
+        "D": "They have clearly improved."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'd expected the results to fall, and they haven't ... I'd have put money on it.'",
+        "cs": "Čekal zhoršení, které nepřišlo."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Alan mean by \"I'd been giving marks to accountants\"?",
+      "options": {
+        "A": "His pupils were very good at mathematics.",
+        "B": "He prefers teaching adults.",
+        "C": "The marks were calculated wrongly.",
+        "D": "Many parents had been doing the work."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'In some houses there was a father sitting up until midnight.'",
+        "cs": "Úkoly dělali rodiče (třeba účetní), ne žáci."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What was Miriam's main reason for supporting the change?",
+      "options": {
+        "A": "to reduce stress",
+        "B": "to be fair to children with difficult conditions at home",
+        "C": "to please the newspapers",
+        "D": "to save teachers time"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "She speaks of a boy who shares a room with three brothers: 'We were marking his flat.' It 'wasn't about stress'.",
+        "cs": "Šlo jí o spravedlnost vůči dětem s horšími podmínkami, ne o stres."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What do they agree about?",
+      "options": {
+        "A": "Older pupils need to learn to work independently.",
+        "B": "Homework should be brought back for everyone.",
+        "C": "University is not suitable for all.",
+        "D": "Parents ought to help less."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "Alan says that they must 'learn to work on their own', and Miriam doesn't see where they are learning it 'either'.",
+        "cs": "Oba si myslí, že se starší mají naučit pracovat samostatně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Miriam want Alan to do?",
+      "options": {
+        "A": "mark more work",
+        "B": "stop doing crosswords",
+        "C": "design a poster",
+        "D": "put an idea to the head teacher"
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "'If it came from you, they'd fall off their chairs.'",
+        "cs": "Chce, aby návrh přednesl řediteli on."
+      }
+    }
+  ]
+}

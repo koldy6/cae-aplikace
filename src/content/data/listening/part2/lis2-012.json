@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-012",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: looking after a historic garden maze",
+  "topic": "gardens and history",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Harriet Voss talking about a maze."
+    },
+    {
+      "speaker": "A",
+      "text": "Good morning, and well done for finding me. I'm Harriet Voss, and I look after the maze. It was planted in 1702, and it's made of yew. Originally it was another plant, but that one couldn't stand the visitors."
+    },
+    {
+      "speaker": "A",
+      "text": "There are eight hundred metres of path. If you made no mistakes at all, you'd be in the middle in six minutes. The average is forty-five, and our record is held by a professor of mathematics, who took four hours."
+    },
+    {
+      "speaker": "A",
+      "text": "People think that mazes were meant for lovers. That may be so. But the man who paid for this one was a bishop, and he used to walk it on his knees. He'd had it planted as a kind of prayer."
+    },
+    {
+      "speaker": "A",
+      "text": "My work is chiefly cutting. We do it once a year, in August, and there are only two of us. I'm often asked about machines. We use hand shears, because a machine tears the leaves, and they go brown."
+    },
+    {
+      "speaker": "A",
+      "text": "What do I find in there? Hats, telephones, one engagement ring. But the thing that I find most often, by far, is single shoes, and children's ones at that. I can't explain it."
+    },
+    {
+      "speaker": "A",
+      "text": "And yes, people do get lost. We used to have a man on a ladder who shouted directions. He retired. Now, if you've had enough, you hold up an umbrella. There's one at every bench. I see it from my office, and I come and get you."
+    },
+    {
+      "speaker": "A",
+      "text": "The real danger to the maze isn't disease, although we watch for that. It's shortcuts. People get impatient and push through the hedge, and a gap like that takes twelve years to grow back."
+    },
+    {
+      "speaker": "A",
+      "text": "Is there a trick? There is. You put your left hand on the hedge and never take it off. It's slow, and it's rather dull, but it always works. And what's in the middle? I never tell. I'll say only that people laugh when they see it, and then they generally sit down."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The maze is made of a plant called",
+      "after": ".",
+      "answers": [
+        "yew"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's made of yew.'",
+        "cs": "Bludiště je z tisu."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The slowest visitor so far was a professor of",
+      "after": ".",
+      "answers": [
+        "mathematics",
+        "maths"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Our record is held by a professor of mathematics, who took four hours.'",
+        "cs": "Rekord (4 hodiny) drží profesor matematiky."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The maze was originally created for a",
+      "after": ".",
+      "answers": [
+        "bishop"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The man who paid for this one was a bishop.'",
+        "cs": "Bludiště si dal vysadit biskup."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Machines are not used because they damage the",
+      "after": ".",
+      "answers": [
+        "leaves"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'A machine tears the leaves, and they go brown.'",
+        "cs": "Stroj trhá listy a ty hnědnou."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The objects that Harriet finds most often are",
+      "after": ".",
+      "answers": [
+        "shoes",
+        "children's shoes",
+        "single shoes"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The thing that I find most often, by far, is single shoes.'",
+        "cs": "Nejčastěji nachází jednotlivé (dětské) boty."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Visitors who want to be fetched should hold up an",
+      "after": ".",
+      "answers": [
+        "umbrella"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You hold up an umbrella. There's one at every bench.'",
+        "cs": "Kdo chce ven, zvedne deštník."
+      }
+    },
+    {
+      "n": 7,
+      "before": "What Harriet worries about most is people who take",
+      "after": ".",
+      "answers": [
+        "shortcuts",
+        "short cuts"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The real danger ... It's shortcuts.' Disease is less serious.",
+        "cs": "Největší škodu dělají zkratky skrz živý plot."
+      }
+    },
+    {
+      "n": 8,
+      "before": "To be sure of reaching the centre, you should keep your",
+      "after": "on the hedge.",
+      "answers": [
+        "left hand"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You put your left hand on the hedge and never take it off.'",
+        "cs": "Trik: levou ruku držet stále na živém plotu."
+      }
+    }
+  ]
+}

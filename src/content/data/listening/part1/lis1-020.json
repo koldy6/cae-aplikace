@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-020",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a haircut, a fossil, a farewell party",
+  "topic": "conversations at work",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a hairdresser talking to a customer. The customer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Just the ends, please. As always."
+        },
+        {
+          "speaker": "B",
+          "text": "As always. You know, you've been coming to me for twelve years, and you bring me a photograph every time and then say, \"Just the ends.\""
+        },
+        {
+          "speaker": "A",
+          "text": "Do I?"
+        },
+        {
+          "speaker": "B",
+          "text": "There was one with a fringe in March. You left it on the shelf. I kept it, look."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh dear. I suppose I lose my nerve when I see the scissors."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not trying to sell you anything. The ends are the same price. I only want you to know that hair's the one thing in the world you can get wrong and it comes right by itself."
+        },
+        {
+          "speaker": "A",
+          "text": "That's quite deep for a Tuesday. Go on, then. The fringe. No, wait. Yes. Don't tell me when you start."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What has the hairdresser noticed about the customer?",
+          "options": {
+            "A": "She often changes her mind afterwards.",
+            "B": "She never does what she would really like.",
+            "C": "She comes less often than before."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "She brings a photograph every time and then says: 'Just the ends.'",
+            "cs": "Nosí fotky účesů, ale pak nenajde odvahu."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why does he say that hair comes right by itself?",
+          "options": {
+            "A": "to recommend a product",
+            "B": "to explain a mistake",
+            "C": "to encourage her to take a risk"
+          },
+          "answer": "C",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "He wants her to see that nothing serious can go wrong.",
+            "cs": "Povzbuzuje ji, ať to zkusí."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a scientist talking to a boy's mother about a fossil. The mother speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "He found it on the beach. He's been sleeping with it. I told him it was just a stone with a pattern."
+        },
+        {
+          "speaker": "B",
+          "text": "It isn't. I had to sit down when I saw it. That's the jaw of an animal that nobody's described before. We've been digging along that cliff for eleven years with a team of twenty."
+        },
+        {
+          "speaker": "A",
+          "text": "And he just picked it up?"
+        },
+        {
+          "speaker": "B",
+          "text": "He was looking for something to throw. He told me so himself. It's got a name now, by the way. It's called after him."
+        },
+        {
+          "speaker": "A",
+          "text": "Goodness. Does that mean that he has to give it to you?"
+        },
+        {
+          "speaker": "B",
+          "text": "The law says that it belongs to him. I can only ask. I offered him a job when he's grown up. He asked if he could still throw the others."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What was the scientist's reaction to the fossil?",
+          "options": {
+            "A": "amazed",
+            "B": "doubtful",
+            "C": "disappointed"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I had to sit down when I saw it.'",
+            "cs": "Byl tak ohromený, že si musel sednout."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Who owns the fossil at present?",
+          "options": {
+            "A": "the museum",
+            "B": "the boy",
+            "C": "the state"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'The law says that it belongs to him.'",
+            "cs": "Podle zákona patří chlapci."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two colleagues at a farewell party. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Thirty-six years, and they've given him a clock."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I was on the committee. I said that a man who's retiring is the last person who needs one."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you suggest?"
+        },
+        {
+          "speaker": "B",
+          "text": "That we should each write down one thing that he'd taught us. They said that nobody would do it. So I did it on my own, without telling them. I went round with a shoebox."
+        },
+        {
+          "speaker": "A",
+          "text": "That was you? I wrote three! I thought it was from the management."
+        },
+        {
+          "speaker": "B",
+          "text": "Eighty-one people wrote something. There's one in there from the man who cleans the windows."
+        },
+        {
+          "speaker": "A",
+          "text": "Has he seen it?"
+        },
+        {
+          "speaker": "B",
+          "text": "He opened it in the corridor. He's still out there. I think that we'd better leave him alone for a bit."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What did the man think of the clock?",
+          "options": {
+            "A": "It was well chosen.",
+            "B": "It was too cheap.",
+            "C": "It was an unsuitable present."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "Someone who is retiring 'is the last person who needs one'.",
+            "cs": "Hodiny jsou pro důchodce nevhodný dárek."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What did the man do?",
+          "options": {
+            "A": "collected messages from colleagues",
+            "B": "made a speech",
+            "C": "bought a different present"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "He 'went round with a shoebox' and collected what people had learned from the colleague.",
+            "cs": "Obešel lidi s krabicí a sebral vzkazy."
+          }
+        }
+      ]
+    }
+  ]
+}

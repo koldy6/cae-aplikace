@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-011",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a job interview, a ferry, a cold",
+  "topic": "work, travel and health",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman telling a colleague about a job interview that she conducted. The colleague speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you find anybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think so. She was dreadful on paper. Three jobs in two years, and a gap that she didn't explain. I nearly didn't invite her."
+        },
+        {
+          "speaker": "B",
+          "text": "What changed your mind?"
+        },
+        {
+          "speaker": "A",
+          "text": "She arrived early, and I was late, so she'd been sitting in reception for forty minutes. When I came down, she was on her knees with Mr Harris, mending the printer. She told me what was wrong with it before she told me her name."
+        },
+        {
+          "speaker": "B",
+          "text": "That's not exactly a qualification for the sales team."
+        },
+        {
+          "speaker": "A",
+          "text": "Isn't it? Everybody else sat there and looked at their phones. I asked her about the gap, by the way. She'd been looking after her father. She only said it because I asked. I'd rather have that than ten people who tell me that they're passionate."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What first made a good impression on the woman?",
+          "options": {
+            "A": "the candidate's enthusiasm",
+            "B": "the candidate's long experience",
+            "C": "the candidate's practical helpfulness"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "The candidate was repairing the printer with Mr Harris while waiting.",
+            "cs": "Kandidátka během čekání pomáhala opravit tiskárnu."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does the woman imply about the gap in the CV?",
+          "options": {
+            "A": "There was a good reason for it.",
+            "B": "It should have been hidden.",
+            "C": "It was longer than usual."
+          },
+          "answer": "A",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'She'd been looking after her father. She only said it because I asked.'",
+            "cs": "Starala se o otce: důvod byl dobrý a sama se jím nechlubila."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two passengers talking on a ferry. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "They've just announced another hour. I should have flown."
+        },
+        {
+          "speaker": "A",
+          "text": "You'd be sitting in an airport, and you couldn't see seals from there."
+        },
+        {
+          "speaker": "B",
+          "text": "I've got a meeting at two."
+        },
+        {
+          "speaker": "A",
+          "text": "Then you'll be late, and they'll drink the coffee without you. I've been doing this crossing for thirty years, and I used to stand there, just where you are, looking at my watch. One day the captain asked me if it helped."
+        },
+        {
+          "speaker": "B",
+          "text": "And did it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, no. So I take a book now, and I tell everyone that I'm coming on Thursday, and if I'm there by Wednesday they're delighted. Look, if you go up to the top deck, on the left-hand side, you'll get a signal. Ring them. And then come back and I'll show you the seals."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "How does the man feel about the delay?",
+          "options": {
+            "A": "worried about being seasick",
+            "B": "frustrated",
+            "C": "relieved"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "He says 'I should have flown' and has a meeting at two.",
+            "cs": "Je naštvaný, nestihne schůzku."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Why does the woman mention the captain?",
+          "options": {
+            "A": "to show how she changed her attitude",
+            "B": "to complain about the service",
+            "C": "to explain the reason for the delay"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "The captain asked whether looking at the watch helped, and since then she has taken a book.",
+            "cs": "Kapitánova otázka ji naučila brát čekání s klidem."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear part of a radio phone-in with a doctor. A caller speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I've had this cold for ten days, doctor, and my wife says that I should get some antibiotics."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry to disagree with your wife, but they won't do a thing. A cold is caused by a virus. They'd be about as much use as a ladder to a fish."
+        },
+        {
+          "speaker": "B",
+          "text": "So what do you recommend?"
+        },
+        {
+          "speaker": "A",
+          "text": "What your grandmother did. Drink plenty, sleep, and be a bit of a nuisance. Ten days is quite normal; it's often two weeks. What I would like to know is whether you've got a fever, or any pain in your chest."
+        },
+        {
+          "speaker": "B",
+          "text": "No, nothing like that. I just feel sorry for myself."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a symptom, too, and it passes. But if either of those things does turn up, don't ring me. Go and see somebody the same day."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the doctor say about antibiotics?",
+          "options": {
+            "A": "They have dangerous effects.",
+            "B": "They should be taken after two weeks.",
+            "C": "They are useless in this case."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'They won't do a thing. A cold is caused by a virus.'",
+            "cs": "Na virovou rýmu antibiotika nezaberou."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What is the doctor doing at the end of the call?",
+          "options": {
+            "A": "making a joke about the caller's wife",
+            "B": "explaining when to seek help quickly",
+            "C": "offering to visit the caller"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "If he gets a fever or a pain in the chest, he should 'see somebody the same day'.",
+            "cs": "Vysvětluje, kdy má hned jít k lékaři."
+          }
+        }
+      ]
+    }
+  ]
+}

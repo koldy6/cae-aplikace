@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-024",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Building in the old style",
+  "topic": "architecture",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "Where the bombs had fallen on our market square, the town has put up seven houses with gables, exactly as they looked in 1740. Tourists photograph them. I call it a lie in brick. Every age before ours had the confidence to build in its own manner, and what we admire in old towns is exactly that jumble of centuries. A building ought to tell you when it was made. I concede that people like the result; the surveys are unmistakable, and I have stopped arguing with them. But people also like to be flattered. And it was not even cheap. For the price of those gables we could have had a school by a serious architect."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I live in one of the seven houses. The windows shut, the stairs do not creak, and when I come home in the evening I am glad to turn the corner, which I could not have said of the concrete box that stood here before. Architects tell me that my house is dishonest. I have never asked it for the time. Copying is how beautiful towns were made: one builder looked at what his neighbour had done and did nearly the same. It was only a hundred years ago that every house was supposed to be an idea. And let us be frank about money. These houses cost less than the glass museum, and nobody has yet had to stand in them with a bucket."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "The quarrel about gables is a quarrel about fronts, and I am a structural engineer, so I go in by the back door. What I find behind the eighteenth century is steel and plaster, as in any office. It does not trouble my conscience. A front is clothing. What does trouble me is that these projects cost a third more than they need, since every ornament has to be made by hand by the last three people who know how. If the public is happy, and it plainly is, then let the public decide to pay for it. But it should be told the price, and it should be told how many ordinary flats might have been built instead."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I am a historian, and I am always being asked to say that the reconstruction is accurate. It is not. The square in 1740 stank, and half of the houses leaned. What has been built is the town that the citizens would have liked to have had, and as such it is a perfectly genuine document of our own time. In a hundred years somebody will write a thesis on it. So I cannot get angry. Nor, I am afraid, can I share the general enthusiasm, and I doubt that it is as general as they say. The survey was carried out on a sunny Saturday in the square itself. My students, when I ask them, shrug. They would like to know where they can afford to live."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer agrees with C that it does not matter if the outside of a building hides its real age?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "C says that a front 'is clothing' and does not trouble his or her conscience. B, told that the house is dishonest, answers: 'I have never asked it for the time.' A calls such houses 'a lie in brick'.",
+        "cs": "B i C: vzhled, který neodpovídá stáří domu, nevadí. Pro A je to lež z cihel."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion about the cost of the houses?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A says that it was 'not even cheap'. C says that such projects 'cost a third more than they need'. B thinks that they were good value.",
+        "cs": "A i C: bylo to zbytečně drahé. B tvrdí opak."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer doubts that the public really likes the new houses as much as is claimed?",
+      "answer": "D",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "D points out that the survey was done 'on a sunny Saturday in the square itself'. A and C accept that people like them, and B does.",
+        "cs": "D zpochybňuje průzkum. A i C oblibu uznávají, B v domě spokojeně bydlí."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer has a different view from B about how the beauty of old towns came about?",
+      "answer": "A",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B says that it came from copying the neighbours. A says that it is a 'jumble of centuries', each with its own manner.",
+        "cs": "B: vzniklo to napodobováním sousedů. A: každá doba stavěla po svém."
+      }
+    }
+  ]
+}

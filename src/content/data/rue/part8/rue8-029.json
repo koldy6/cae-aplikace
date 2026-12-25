@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-029",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Why I stopped being a perfectionist",
+  "topic": "psychology",
+  "difficulty": 3,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Sabine, potter",
+      "text": "For nine years I smashed whatever was not flawless. I had a special wall for it. Then a customer came early, saw a bowl on its way to the wall, and asked if she could have it. It leaned. I explained at length what was wrong with it, and she listened, and then she said that it looked as if it were about to tell her something. She paid the full price. I have not turned into someone who calls every accident a masterpiece; there is a good deal of rubbish made in the name of charm. But I put things on a shelf now for a month before I judge them. The wall is still there. I grow beans up it."
+    },
+    {
+      "id": "B",
+      "heading": "Tarek, surgeon",
+      "text": "I ought to say at once that I have not stopped, not between eight and four, and you would not wish me to. My mistake was to bring it home. I timed the pasta. I re-hung the washing after my wife had hung it. My daughter, aged six, tore up a picture of a horse because its legs were wrong, and she did it with an expression that I recognised from the mirror. That evening I drew her a horse. I cannot draw. It had, as far as anybody could tell, five legs, and we put it on the fridge. I have drawn a dreadful animal every Sunday since. She corrects them with great kindness."
+    },
+    {
+      "id": "C",
+      "heading": "Ludmila, writer",
+      "text": "My second novel took eleven years, and nobody has read it, for I never let it go. There were four thousand pages of corrections. A friend asked whether I was improving the book or hiding behind it, and I did not speak to her for a year. When I did, I asked her to take the third one away from me on the first of June, whatever I might say. I said a good many things. She stood at the door with a suitcase and held out her hand. It has a mistake on page nine, a man who goes upstairs in a bungalow, and I have had more letters about him than about all the rest. They are the friendliest letters I get."
+    },
+    {
+      "id": "D",
+      "heading": "Joon, student",
+      "text": "I had never had anything but the top mark, and I had never enjoyed one for longer than it took to walk home. In my second year at university I got a four. I waited for the ceiling to come down. I had a sandwich. The next day I noticed that people had begun to talk to me; it seems that I had been somewhat alarming. I would not say that marks do not matter, since my parents have a restaurant and get up at five so that I can have them. But I put up my hand these days when I am not sure. It is astonishing what one can learn from being wrong out loud. I had been keeping it to myself."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "keeps high standards in one area of life only?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Tarek has not stopped 'between eight and four', but tries to at home.",
+        "cs": "Tarek zůstává perfekcionistou jen v práci."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "asked another person to force them to finish?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Ludmila asked her friend to take the novel away 'on the first of June, whatever I might say'.",
+        "cs": "Ludmila poprosila přítelkyni, aby jí rukopis vzala."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "became more approachable to others?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'People had begun to talk to me; it seems that I had been somewhat alarming.'",
+        "cs": "S Joon se lidé začali bavit."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "now postpones making a judgement?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Sabine puts things on a shelf 'for a month before I judge them'.",
+        "cs": "Sabine s hodnocením měsíc čeká."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "was alarmed by seeing the same behaviour in a child?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Tarek's daughter had 'an expression that I recognised from the mirror'.",
+        "cs": "Tarek v dceři poznal sám sebe."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "was at first offended by a remark that proved useful?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Ludmila 'did not speak to her for a year' after the question.",
+        "cs": "Ludmila s přítelkyní rok nemluvila."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "warns against going to the opposite extreme?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'There is a good deal of rubbish made in the name of charm.'",
+        "cs": "Sabine: ne každý nepovedený kus má kouzlo."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "feels that they owe good results to their family?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Joon's parents 'get up at five so that I can have them'.",
+        "cs": "Rodiče kvůli studiu vstávají v pět."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "received a positive response to an error?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The letters about the mistake are 'the friendliest letters I get'.",
+        "cs": "Nejmilejší dopisy chodí právě kvůli chybě."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "regularly does something that they are bad at?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Tarek has 'drawn a dreadful animal every Sunday since'.",
+        "cs": "Tarek každou neděli nakreslí hrozné zvíře."
+      }
+    }
+  ]
+}

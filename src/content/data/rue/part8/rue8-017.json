@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-017",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A turning point",
+  "topic": "life changes",
+  "difficulty": 3,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Leonora",
+      "text": "I was forty-four, I was a judge, and I was waiting for a lift. It came, the doors opened, and I did not get in. I cannot explain it any better than that. I had not been unhappy. I went down by the stairs, eleven floors, and by the time I got to the bottom I had written the letter in my head. My colleagues were sure that there had been a scandal, and a few of them were rather put out when none appeared. I grow roses for a nursery now. I earn a fifth of what I used to earn. It is sometimes said that I threw away an education, but a rose is quite as argumentative as a lawyer, and I find that nothing has been wasted."
+    },
+    {
+      "id": "B",
+      "heading": "Dominic",
+      "text": "I failed the medical examination three times. The third letter arrived on my birthday. My family had been telling people for years that I was going to be a doctor, and nobody knew how to stop. I took a job as a hospital porter, for the summer, to be near the thing at least. You push people along corridors, and they talk. They are lying down and you are behind them, so they need not look at you, and they say what they have not told the doctors. I have been at it for twenty-two years. They offered to make me head of the department, and I asked them who would do the pushing."
+    },
+    {
+      "id": "C",
+      "heading": "Yasmin",
+      "text": "Mine was a bicycle accident, and I am tired of being told that it was a blessing. It was a car. I had been a dancer, and after it I was not. For two years I would cross the road in order not to pass a theatre. What came next was not wisdom; it was rent. A friend needed somebody to count the steps for a class of deaf children, and I said that I would do it until Easter. They follow the floor, you know, through their feet. I had been dancing for twenty years to music, and I had never listened to a floor. I still dream that I am on stage. I wake up, and I have a class at nine."
+    },
+    {
+      "id": "D",
+      "heading": "Walter",
+      "text": "It was a parcel. It had been delivered to me by mistake, and my neighbour was ill, so I carried it up. I had lived below her for thirty years and had never been past the third floor. She had a piano that nobody played any more. I was seventy-one and had been a widower for four years, and I spent my days, if I am honest, waiting for the news. I asked whether she would show me where to put my thumbs. My children found it charming until I asked them to the concert. We play for four hands. I am the left-hand end. I have never found out what was in the parcel, and I am rather afraid to ask."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "let down the expectations of relatives?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Dominic failed three times, although his family 'had been telling people for years' that he would be a doctor.",
+        "cs": "Rodina všem říkala, že bude lékař; on třikrát neuspěl."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "rejects the view that a painful event was good for them?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Yasmin is 'tired of being told that it was a blessing'.",
+        "cs": "Yasmin odmítá řeči, že nehoda byla požehnáním."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "cannot give a reason for a sudden decision?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Leonora: 'I cannot explain it any better than that.'",
+        "cs": "Leonora neumí vysvětlit, proč do výtahu nenastoupila."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "discovered something close to home?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Walter had lived below his neighbour for thirty years without going past the third floor.",
+        "cs": "Walter objevil sousedku a klavír ve vlastním domě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "refused a promotion?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Offered the post of head, Dominic asked 'who would do the pushing'.",
+        "cs": "Dominic odmítl místo vedoucího."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "avoided reminders of the past for some time?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Yasmin would 'cross the road in order not to pass a theatre'.",
+        "cs": "Yasmin se dva roky vyhýbala divadlům."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "believes that earlier skills are still useful?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Leonora: 'nothing has been wasted', because a rose is 'as argumentative as a lawyer'.",
+        "cs": "Leonora: nic z dřívějška nepřišlo nazmar."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "became someone to whom people tell their secrets?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Patients tell Dominic 'what they have not told the doctors'.",
+        "cs": "Pacienti mu říkají to, co lékařům ne."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "disappointed people who were hoping for gossip?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Leonora's colleagues were 'rather put out' when no scandal appeared.",
+        "cs": "Kolegové byli zklamaní, že se nekonal žádný skandál."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "admits that life had become empty?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Walter spent his days 'waiting for the news'.",
+        "cs": "Walter přiznává, že dny jen protloukal."
+      }
+    }
+  ]
+}

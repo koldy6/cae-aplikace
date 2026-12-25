@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-017",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a park ranger, a flat for rent, a recipe",
+  "topic": "nature and home",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a park ranger talking to some walkers. A walker speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Is this the way to the waterfall?"
+        },
+        {
+          "speaker": "B",
+          "text": "It is, but I'd leave it for today if I were you. There's been a lot of rain, and the lower path's gone."
+        },
+        {
+          "speaker": "A",
+          "text": "We've driven for three hours. We've got boots."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sure they're very good boots. The path isn't slippery, madam, it's in the river. I can't stop you, I haven't got the right. All I can say is that I carried a man out on Tuesday, and he'd got boots as well."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. Is there anything else that's worth seeing?"
+        },
+        {
+          "speaker": "B",
+          "text": "If you go up behind the car park, twenty minutes, there's an old quarry with nobody in it. And if you sit down and keep quiet, you'll see the falcons feed their young. I'd swap a waterfall for that any day."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What is the ranger doing at the beginning?",
+          "options": {
+            "A": "advising against a plan",
+            "B": "giving directions",
+            "C": "selling a tour"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I'd leave it for today if I were you.'",
+            "cs": "Rozmlouvá jim cestu k vodopádu."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does he say about the quarry?",
+          "options": {
+            "A": "It is less crowded but dull.",
+            "B": "It is closed because of the falcons.",
+            "C": "He finds it better than the waterfall."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'I'd swap a waterfall for that any day.'",
+            "cs": "Vyměnil by za to vodopád kdykoli."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a landlady showing a flat to a young man. The young man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "It's very nice. It's just what I'm looking for. Is there anything that I ought to know?"
+        },
+        {
+          "speaker": "A",
+          "text": "There's the bell. The church, over there. It strikes every quarter of an hour, all night. I tell everybody, because the last one said that I'd hidden it from him."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't mind bells."
+        },
+        {
+          "speaker": "A",
+          "text": "That's what they all say at four in the afternoon. What I suggest is that you come back tonight and have a sleep on the sofa. No charge. If you still like me in the morning, we'll sign the papers."
+        },
+        {
+          "speaker": "B",
+          "text": "That's extraordinarily fair of you."
+        },
+        {
+          "speaker": "A",
+          "text": "It isn't fair, it's laziness. I've shown this flat eleven times in three years, and I'm tired of the stairs."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the landlady warn the young man about?",
+          "options": {
+            "A": "the stairs",
+            "B": "a regular noise",
+            "C": "a previous tenant"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "The church bell 'strikes every quarter of an hour, all night'.",
+            "cs": "Upozorňuje na zvon, který bije celou noc."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Why does she suggest that he should stay for a night?",
+          "options": {
+            "A": "She cannot sign the papers today.",
+            "B": "She wants to earn some extra money.",
+            "C": "She wants a tenant who will not leave soon."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "She has shown the flat eleven times in three years and is 'tired of the stairs'.",
+            "cs": "Nechce, aby nájemník zase brzy odešel."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man talking to his mother on the phone about a recipe. The mother speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "How did it turn out?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's soup. It was meant to be a cake."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you follow what I wrote?"
+        },
+        {
+          "speaker": "B",
+          "text": "To the letter. You wrote, \"Butter, as usual.\" I haven't got a usual, Mum. You wrote, \"Bake until done.\""
+        },
+        {
+          "speaker": "A",
+          "text": "Well, how else would you bake it?"
+        },
+        {
+          "speaker": "B",
+          "text": "In minutes! In degrees!"
+        },
+        {
+          "speaker": "A",
+          "text": "I've never timed it in my life. I go by the smell in the hall. Listen, you can't learn that from a piece of paper. Come over on Sunday, bring an apron, and I'll do it and you can write down whatever you like."
+        },
+        {
+          "speaker": "B",
+          "text": "With a stopwatch."
+        },
+        {
+          "speaker": "A",
+          "text": "With a camera, for all I care. I shan't be here for ever, and your sister can't boil water."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What is the man's complaint about the recipe?",
+          "options": {
+            "A": "It is not exact enough.",
+            "B": "It is too complicated.",
+            "C": "It contains too much butter."
+          },
+          "answer": "A",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "It says 'as usual' and 'until done' instead of giving minutes and degrees.",
+            "cs": "Recept neudává přesné hodnoty."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the mother propose?",
+          "options": {
+            "A": "to write a new version",
+            "B": "to show him how it is done",
+            "C": "to bake the cake for him"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'Come over on Sunday ... I'll do it and you can write down whatever you like.'",
+            "cs": "Navrhuje, že mu to předvede."
+          }
+        }
+      ]
+    }
+  ]
+}

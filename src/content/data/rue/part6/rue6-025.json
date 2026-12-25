@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-025",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The four-day week",
+  "topic": "work and society",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "We closed on Fridays for a year and measured everything that could be measured. Output did not fall. It rose slightly, chiefly, I think, because we abolished most of our meetings, and I am embarrassed to say that nobody missed them. Sick leave dropped by a third. I run a software company, and I have been invited to tell other employers how it is done, and I go, but I always begin by saying that our work is of a peculiar sort. It takes place in people's heads. I should not care to explain to a hospital, or to a baker, that everything can be done in four days if one only plans it properly."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "I am a nurse. My ward was part of a trial, and I was the one who voted against it. I was wrong. It cost money, because more of us had to be hired; let nobody tell you that it pays for itself. But people stopped leaving. We made fewer mistakes. On Fridays I slept, and saw my mother, and once I painted a door. What annoys me is to hear, as I often do, that such things are all very well for people with laptops. We are tired as well. If it can be done with forty sick people who have to be fed three times a day, it can be done anywhere."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "As an economist I look at what happens in the third year, not the first. In the first, everyone is delighted and works like the devil to prove that it can succeed. Then habits return. The studies which show that output has been maintained are mostly short, and the companies in them had volunteered. I expect that in the long run we shall produce less in four days than in five, and that wages will reflect it. This is not an argument against it. We have been growing richer for two centuries, and we might very well decide to take some of it in Fridays. But it is a purchase, and it ought to have a price on the label."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "My husband has the Friday off, and I have not. In theory he does the shopping. The debate is always about firms, and I should like to say a word about kitchens. Among our friends, the men who gained a day took up cycling, and the women who gained one did the washing on Friday instead of Sunday. I do not blame the four-day week for that; it merely shows you what was there already. His company says that they get through as much as before, and I believe it, since he now comes home at eight on the other four. He is happier. He is also asleep by nine. I would sooner have him home at five every day."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer disagrees with A about whether a four-day week could be introduced in every kind of job?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A would not recommend it to 'a hospital, or a baker'. B says that 'it can be done anywhere'.",
+        "cs": "A: hodí se to jen pro práci hlavou. B: jde to všude, i v nemocnici."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's view that shorter working weeks have a cost?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: 'let nobody tell you that it pays for itself'. C: 'it ought to have a price on the label'.",
+        "cs": "B i C: něco to stojí. A a D mluví o stejném výkonu."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different opinion from A about whether the amount of work done can be kept up?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A's output 'rose slightly'. C expects that 'in the long run we shall produce less'. D believes the company's figures.",
+        "cs": "C očekává dlouhodobý pokles výkonu, A (i D) ne."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer, unlike the others, suggests that the free day may be paid for with longer hours on other days?",
+      "answer": "D",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "D's husband 'comes home at eight on the other four'. A, B and C do not mention this.",
+        "cs": "D: manžel ostatní čtyři dny chodí domů v osm."
+      }
+    }
+  ]
+}

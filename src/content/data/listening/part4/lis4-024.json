@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-024",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who learned a foreign language",
+  "topic": "languages",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "My son married a girl from Lisbon, and there was going to be a baby. I thought, I'm not going to be the grandmother who only smiles."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm seventy-one. I do an hour before breakfast. I make dreadful mistakes, I once told her mother that I was a chicken. But the little one corrects me now. She's four, and she's very strict, and I've never been so proud of being told off."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I was sent to our office in Seoul for six months, with a week's notice. The firm paid for a teacher. I'd have been lost without her."
+        },
+        {
+          "speaker": "B",
+          "text": "What I hadn't expected was that I'd be somebody else. In English I interrupt people. You can't do that in Korean, the verb comes at the end, so you've got to wait and hear what they want. My wife says that she liked me better over there."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "It was the songs. I'd been singing along to an Italian record since I was twelve, and I hadn't a clue what it was about. I thought that it was about the sea."
+        },
+        {
+          "speaker": "A",
+          "text": "So I took a class. And it's about a man who can't find a parking space. I was heartbroken. I do speak quite good Italian now, but I've never been able to listen to that record again."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I failed it at school. The teacher read out my mark in front of everyone, and he said that some people simply hadn't got the ear. I was thirteen. I carried that about with me for thirty years."
+        },
+        {
+          "speaker": "B",
+          "text": "I passed the top exam in German last June. I looked him up, I was going to send him a copy. He'd died. I stood there with the envelope. And I found that I wasn't angry any more, I'd just have liked him to know."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a vet, and I'd moved to a valley in Wales. They all spoke English to me. But they spoke Welsh to the dogs. I'd say \"Sit\", and the dog would look at me as if I were mad."
+        },
+        {
+          "speaker": "A",
+          "text": "I started with twenty words, for the animals. The farmers thought that it was very funny. And then one of them asked me in for tea. I'd been there for two years, and nobody had ever asked me in."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker learn the language?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to move to a warmer country",
+      "B": "to read literature in the original",
+      "C": "to pass the time in hospital",
+      "D": "because they were sent abroad",
+      "E": "to talk to a new member of the family",
+      "F": "to understand the words of some music",
+      "G": "to prove that somebody had been wrong",
+      "H": "to do their job better"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about the result?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They have started a second language.",
+      "B": "They enjoy being corrected.",
+      "C": "They have forgotten most of it.",
+      "D": "They have become a teacher.",
+      "E": "They no longer feel resentful.",
+      "F": "They were accepted by the community.",
+      "G": "They behave differently in the other language.",
+      "H": "They lost something they had loved."
+    }
+  },
+  "answers1": [
+    "E",
+    "D",
+    "F",
+    "G",
+    "H"
+  ],
+  "answers2": [
+    "B",
+    "G",
+    "H",
+    "E",
+    "F"
+  ],
+  "explanations1": [
+    {
+      "en": "There was going to be a baby, and she did not want to be a grandmother 'who only smiles'.",
+      "cs": "Chtěla mluvit s vnučkou."
+    },
+    {
+      "en": "He was 'sent to our office in Seoul for six months'.",
+      "cs": "Firma ho poslala do Soulu."
+    },
+    {
+      "en": "She had been singing along to an Italian record without understanding it.",
+      "cs": "Chtěla rozumět italským písním."
+    },
+    {
+      "en": "His teacher said that he 'hadn't got the ear', and he wanted to send him his certificate.",
+      "cs": "Chtěl dokázat, že se učitel mýlil."
+    },
+    {
+      "en": "The animals in the valley only understood Welsh.",
+      "cs": "Jako veterinářka potřebovala povely pro psy."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I've never been so proud of being told off.'",
+      "cs": "Je pyšná, když ji vnučka opravuje."
+    },
+    {
+      "en": "In Korean he has to wait and listen: 'I'd be somebody else.'",
+      "cs": "V korejštině se chová jinak."
+    },
+    {
+      "en": "She has 'never been able to listen to that record again'.",
+      "cs": "Přišla o oblíbenou desku."
+    },
+    {
+      "en": "'I found that I wasn't angry any more.'",
+      "cs": "Zlost ho přešla."
+    },
+    {
+      "en": "A farmer finally asked her in for tea.",
+      "cs": "Místní ji konečně přijali."
+    }
+  ]
+}

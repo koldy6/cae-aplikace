@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-018",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The village that bought its pub",
+  "topic": "community business",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When the Black Swan closed, nobody in the village was especially surprised. The beer had been warm, the landlord had been worse, and most people had long since got into the habit of drinking at home. There was a notice on the door for a week, and then there was a notice about the notice.\n\n[[1]]\n\nShe counts herself among them. She is a retired accountant, and she had been in the place, she thinks, four times. But the shop had gone, the school had gone, and the bus was a matter of opinion. If the pub went as well, there would be nowhere left in which to run into anyone.\n\n[[2]]\n\nWhat broke it was the voice of a farmer called Tom Hallam, who had not spoken in public since his own wedding. He said that he had a cow he could do without. It got a laugh. But he had meant it, and before the laughter was over somebody else had offered a boat.\n\n[[3]]\n\nThe rest was borrowed, and Bernadette, who had spent forty years advising others not to do that kind of thing, signed the papers with her eyes shut. In May the village received the keys. It also received the roof, about which the property company had been remarkably silent.\n\n[[4]]\n\nAll this took a year, and by then something had happened that nobody had planned. People who had lived three doors apart since the 1980s had spent whole weekends holding opposite ends of a plank. When the Swan finally opened, there was hardly any need for it to bring them together.\n\n[[5]]\n\nThat was six years ago. The debt is nearly paid off, and the pub now contains a post office on two mornings, a library shelf and, on Tuesdays, a doctor, who sees patients in the room where the darts used to be. I ask Bernadette whether she regards it as a model for others.\n\n[[6]]\n\n\"If nobody had said anything for another ten seconds,\" she tells me, \"we'd have all gone home.\" She drops in most evenings now, for half an hour. She still does not much care for beer.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "She is asked this a good deal, and it makes her impatient. There is no model, she says. Four villages have sent delegations with notebooks, and they always want to see the accounts. She shows them the accounts. What she would like to show them is that silence in the church, and how long it lasted."
+    },
+    {
+      "id": "B",
+      "text": "By the end of that evening they had promises for a tenth of the sum, and by the end of the month for half. A share cost fifty pounds. Children bought one between four. A man in Canada whose grandmother had been born over the bar bought twenty, and asked for a photograph of the stairs."
+    },
+    {
+      "id": "C",
+      "text": "It opened nevertheless, on a wet Friday, and it was full to the doors. The beer was cold. The question of who should pull the first glass had caused more bad feeling than the roof, the loan and the drains together, and it was given in the end to the cow, or at any rate to Tom."
+    },
+    {
+      "id": "D",
+      "text": "A meeting was called in the church. Somebody stood up at the back and asked what the building would cost, and when Bernadette told them there was a silence in which, she claims, one could hear the candles. It was the price of eleven new cars. There were two hundred and six people in the village."
+    },
+    {
+      "id": "E",
+      "text": "It leaked in nineteen places. A list went up in the porch, and against each job there was a space for a name. Plumbers put themselves down for the plumbing, as one would hope, but a professor of Greek turned out to be a gifted plasterer, and the vicar did the drains."
+    },
+    {
+      "id": "F",
+      "text": "Black swans are not native to Europe. They were first described by Dutch sailors in Australia in 1697, and until that time the phrase had been used all over the continent for something that could not possibly exist."
+    },
+    {
+      "id": "G",
+      "text": "The second one came from a property company. It announced that the building was to be turned into three holiday flats. That was the moment, says Bernadette Cole, at which people who had not set foot in the Swan for ten years discovered that they could not live without it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The second one' refers to the second notice. 'She counts herself among them' after the gap refers to the people who missed the pub, and 'she' is Bernadette.",
+        "cs": "'The second one' = druhé oznámení. 'She' za mezerou = Bernadette."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'A meeting was called' leads to the silence. 'What broke it' after the gap refers to that silence.",
+        "cs": "'What broke it' = co prolomilo ticho popsané v odstavci."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "type": "chronology",
+      "explanation": {
+        "en": "'That evening' is the evening of the meeting. 'The rest was borrowed' refers to the other half of the sum.",
+        "cs": "'That evening' = schůze. 'The rest' = druhá půlka peněz."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It leaked' refers to the roof. 'All this took a year' refers to the jobs on the list.",
+        "cs": "'It leaked' = střecha. 'All this' = práce ze seznamu."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It opened nevertheless' follows 'there was hardly any need for it'. 'That was six years ago' follows the opening.",
+        "cs": "'It opened nevertheless' navazuje na 'hardly any need'. 'That was six years ago' = otevření."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She is asked this a good deal' answers the question about a model. The last paragraph returns to the silence. Paragraph F, about the birds, does not fit.",
+        "cs": "'She is asked this' = otázka, zda je hospoda vzorem. Odstavec F o ptácích je navíc."
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-020",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Reviews of four podcasts",
+  "topic": "media",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The Long Marriage",
+      "text": "Each episode is a conversation with a couple who have been together for more than fifty years, and each begins with the same question: who does the bins? It is a stroke of genius. Within minutes they are off, contradicting one another about a holiday in 1968. The presenter, Lou Abara, has the great gift of saying nothing. My one complaint is the piano, which comes in, dripping with feeling, whenever anyone pauses, as if we could not be trusted to notice for ourselves. Skip the special with the famous actors, who are performing. The best is number eleven, in which the husband hardly speaks, and you realise only at the end why his wife has been answering for him."
+    },
+    {
+      "id": "B",
+      "heading": "How Things Fail",
+      "text": "An engineer and a comedian explain disasters: bridges, puddings, an opera house that sank. I had expected not to like the comedian, and I was right for about three episodes. Then I noticed that he was asking precisely what I would have asked if I had not been embarrassed. It is meticulously researched, and mistakes are corrected at the start of the next programme, with something like relish. It does go on. Ninety minutes is a long time for a pudding. I listen to it while I am ironing, and I have had to buy more shirts. It has made me rather nervous in lifts and strangely calm about everything else."
+    },
+    {
+      "id": "C",
+      "heading": "Eleven Minutes",
+      "text": "One poem, read twice, with a few remarks in between. That is all, and it is over before your tea is cold. The remarks are by a retired postman, Gil Teague, who has no degree and says so. He will tell you that he does not understand line four. I have a degree, and I have never dared to say such a thing in my life. Now and again he picks something really dreadful because it reminds him of his mother, and I forgive him. It comes out at five every morning. There must be thousands of us, lying there in the dark, being read to. I sent it to my father, with whom I do not talk much. He sends me the line that he liked."
+    },
+    {
+      "id": "D",
+      "heading": "The Missing Violin",
+      "text": "A true crime story, in eight parts, without a body, which is a relief. A violin worth three million disappears from a train, and a journalist sets out to find it. The first four parts are superb, and I missed my stop twice. Then she runs out of facts and begins to tell us about her childhood. I do not say that it is uninteresting, but it is not what I had got on for. The last part was put off for three months, and when it came the ending had plainly been written in haste. The sound, on the other hand, is a marvel: you hear trains, stations, rain, and at the very end, for four seconds, what may or may not be a violin."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "loses its way in the second half?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "After four 'superb' parts, the journalist 'runs out of facts'.",
+        "cs": "Po čtyřech skvělých dílech autorce dojdou fakta."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "has background music that the reviewer finds unnecessary?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "The piano comes in 'as if we could not be trusted to notice for ourselves'.",
+        "cs": "Recenzentovi vadí dojemný klavír."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "has improved the reviewer's contact with a relative?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "The father 'sends me the line that he liked'.",
+        "cs": "Otec posílá verš, který se mu líbil."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "features someone the reviewer gradually came to appreciate?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "The reviewer disliked the comedian at first, then saw that he asks useful questions.",
+        "cs": "Komik se zpočátku nelíbil, pak ano."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "openly admits its own errors?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Mistakes are corrected at the start of the next programme.'",
+        "cs": "Chyby se opravují na začátku dalšího dílu."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "is presented by someone who is good at listening?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Lou Abara 'has the great gift of saying nothing'.",
+        "cs": "Moderátor(ka) umí mlčet."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "is presented by someone who is not afraid of admitting ignorance?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Gil 'will tell you that he does not understand line four'.",
+        "cs": "Gil přizná, že verši nerozumí."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "kept its audience waiting?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The last part was put off for three months.'",
+        "cs": "Poslední díl o tři měsíce odložili."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "is longer than the reviewer would like?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'It does go on. Ninety minutes is a long time for a pudding.'",
+        "cs": "Devadesát minut je podle recenze moc."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "contains one episode that the reviewer advises listeners to avoid?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Skip the special with the famous actors.'",
+        "cs": "Speciál se slavnými herci doporučuje přeskočit."
+      }
+    }
+  ]
+}

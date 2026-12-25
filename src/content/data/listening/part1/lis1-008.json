@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-008",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a bakery, a noisy flat, a lost dog",
+  "topic": "work, homes and animals",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man telling a friend about his new job in a bakery. The friend speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "So, how's life with flour in your hair? You must be exhausted, getting up at three."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you know, it's not the getting up. I'm in bed by eight, and I sleep like a stone. What nobody told me about is the heat. By six in the morning I feel as if I'd been baked myself."
+        },
+        {
+          "speaker": "A",
+          "text": "And do you regret leaving the bank?"
+        },
+        {
+          "speaker": "B",
+          "text": "I did for a week. My old boss rang and offered me more money, and I'd actually put my shoes on. Then I looked out at the shop, and there was a queue, in the rain, for something that I'd made with my hands. Nobody ever queued for my spreadsheets."
+        },
+        {
+          "speaker": "A",
+          "text": "So you're staying."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm staying. I've even asked them to teach me the wedding cakes."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the man find hardest about the job?",
+          "options": {
+            "A": "the early start",
+            "B": "the high temperature",
+            "C": "the low pay"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'What nobody told me about is the heat.' He says that it is 'not the getting up'.",
+            "cs": "Nejhorší je horko. Vstávání mu nevadí."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why did he decide not to return to the bank?",
+          "options": {
+            "A": "He felt that his work was appreciated.",
+            "B": "He had quarrelled with his boss.",
+            "C": "He was promised a better position."
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "People were queuing in the rain for something that he had made. 'Nobody ever queued for my spreadsheets.'",
+            "cs": "Lidé stáli v dešti frontu na jeho výrobky: cítil, že si jeho práce váží."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two neighbours talking about noise in their building. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you hear them again last night? I lay there until two, composing a letter in my head."
+        },
+        {
+          "speaker": "A",
+          "text": "I did hear them. But I must say, I went up on Sunday to complain, and I came down with a piece of birthday cake. They're nurses. They come off their shift at midnight, and that's their evening."
+        },
+        {
+          "speaker": "B",
+          "text": "That's all very well, but it's my night."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. So I asked them to put a carpet down. It isn't the music, you see, it's their shoes. They'd no idea."
+        },
+        {
+          "speaker": "B",
+          "text": "And they agreed?"
+        },
+        {
+          "speaker": "A",
+          "text": "They were mortified. They're buying one on Saturday. I said that you'd help to carry it."
+        },
+        {
+          "speaker": "B",
+          "text": "You said what?"
+        },
+        {
+          "speaker": "A",
+          "text": "You've got a van. And you'll like them, which is going to be very annoying for you."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What did the woman discover about the people upstairs?",
+          "options": {
+            "A": "They have a lot of parties.",
+            "B": "They are planning to move out.",
+            "C": "They work unusual hours."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'They come off their shift at midnight, and that's their evening.'",
+            "cs": "Jsou to zdravotní sestry, které končí o půlnoci."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What has the woman done on behalf of the man?",
+          "options": {
+            "A": "offered his help",
+            "B": "written a letter of complaint",
+            "C": "bought a carpet"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I said that you'd help to carry it.' The neighbours are buying the carpet themselves.",
+            "cs": "Slíbila za něj, že pomůže s kobercem. Koupí ho sousedky."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman talking on the radio about how she lost her dog. The presenter speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "You did something unusual when your dog ran away. You didn't look for him."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I did, for two days. I ran round the woods, shouting, like everybody does. Then an old gamekeeper told me that I was doing it all wrong. A frightened dog runs away from noise, even from a voice that he loves."
+        },
+        {
+          "speaker": "B",
+          "text": "So what do you do instead?"
+        },
+        {
+          "speaker": "A",
+          "text": "You go to the place where he was last seen, and you sit down. You take something to eat, and you wait. I took a blanket and a cheese sandwich, and I sat there for nineteen hours. I've never been so cold, or so bored."
+        },
+        {
+          "speaker": "B",
+          "text": "And he came."
+        },
+        {
+          "speaker": "A",
+          "text": "At five in the morning. He walked up as if we'd had an appointment, and he ate my sandwich. I've told everyone I know. It ought to be printed on dog food."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What did the gamekeeper advise the woman to do?",
+          "options": {
+            "A": "call the dog more loudly",
+            "B": "put up notices",
+            "C": "stay quietly in one place"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'You go to the place where he was last seen, and you sit down.' Noise frightens a lost dog.",
+            "cs": "Má si tiše sednout na místo, kde psa viděli naposled."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the woman think about this advice?",
+          "options": {
+            "A": "It works only at night.",
+            "B": "It should be more widely known.",
+            "C": "It is suitable only for experienced owners."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'It ought to be printed on dog food.'",
+            "cs": "Rada by se měla tisknout na krmivo, tedy má ji znát každý."
+          }
+        }
+      ]
+    }
+  ]
+}

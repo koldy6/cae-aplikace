@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-017",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Pets in cities",
+  "topic": "animals and city life",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "A dog in a fourth-floor flat is not a tragedy, provided that somebody takes it out. I have been a vet in this city for twenty-six years, and the unhappiest animals I see come from houses with large gardens, whose owners believe that the garden will do the work. City dogs are walked, talked to and taken to cafes. What they do for their owners is remarkable as well. I know widowers whose only conversation of the day begins with \"What's he called?\" I am less indulgent about the pavements. There are bags, there are bins, and there are fines, and I would like to see the fines doubled. The people who ruin things for the rest of us are few, and they know perfectly well what they are doing."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Before you bring an animal home, lie down on the floor of your flat and imagine that you will spend nine hours there, alone, every day for twelve years. That is what we ask of city dogs. I run a shelter, and I meet the results: dogs that howl, dogs that have eaten a door. Their owners weep when they hand them over. They are not bad people. They were lonely, and nobody can blame them for that, and as a rule the animal did cure the loneliness; it is a pity that the cure went in one direction only. I would introduce a test, as for driving. As for the famous dirt on the pavements, I find it curious how much ink is spent on it. A city that puts up with cars can put up with a dog."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I have nothing against dogs. I have something against stepping over what they leave behind, with a pushchair, on the way to a playground from which they are supposed to be banned. My complaint is not with the few. On our street it is nearly everyone, once it is dark. The council prints leaflets with a smiling poodle on them. I should also like somebody to explain to me why it is thought natural to keep a hunting animal between a sofa and a television. We would not do it to a horse. My neighbour tells me that hers has saved her from depression, and I am glad, but I sometimes hear him through the wall when she is at work, and I wonder who is going to save him."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "People say that pets bring neighbours together. That may be so among those who own them. In our building the dog has done more to divide us than the heating bills. There are the friends of the dog and the enemies of the dog, and they no longer greet each other on the stairs. I was the caretaker here for years, and I liked him, a cheerful, well-exercised animal who seemed to me to have a far better life than most of the tenants. It was not his fault. He became the thing on to which everybody could load whatever else was wrong. If I were a landlord, I would allow every kind of animal and forbid meetings about them."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares A's opinion about the quality of life of dogs in city flats?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A thinks that city dogs are well looked after. D's dog had 'a far better life than most of the tenants'. B and C believe that they suffer.",
+        "cs": "A i D: psi ve městě se mají dobře. B a C tvrdí opak."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer disagrees with A about how many dog owners fail to clean up?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A says that such people 'are few'. C: 'On our street it is nearly everyone.'",
+        "cs": "A: je jich málo. C: 'nearly everyone'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different view from the others on whether pets help their owners to feel less alone or to get on better with people around them?",
+      "answer": "D",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "D says that the dog divided the neighbours. A, B and C all accept that pets help their owners.",
+        "cs": "D: pes sousedy rozdělil. A, B i C uznávají, že majitelům pomáhá."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer has a different opinion from C about how important the problem of dirt in the streets is?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "C is annoyed by it. B finds it 'curious how much ink is spent on it'. A takes it seriously too.",
+        "cs": "B problém zlehčuje, C i A ho berou vážně."
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-021",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: walking round the coast",
+  "topic": "travel and environment",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Gareth Pugh talking about walking round the coast of his country."
+    },
+    {
+      "speaker": "B",
+      "text": "Good evening. My name's Gareth Pugh. Two years ago I went out to post a letter, more or less, and I came back fourteen months later from the other direction."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd walked round the edge of the country, all six thousand miles of it. People think that there must have been a tragedy. There wasn't. I'd lost my job, and I had a good pair of boots, and it seemed a pity to waste either."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd planned to sleep in a tent. I hated every minute of it. What saved me was fishermen's huts. Nobody locks them. You leave them tidier than you found them, and you leave something for the next person. I left matches."
+    },
+    {
+      "speaker": "B",
+      "text": "I began by collecting rubbish, and I gave up after two miles, because I couldn't carry it. So I chose one thing and I counted it. I counted balloons. You wouldn't believe how many birthdays end in the sea. There were four thousand and twelve."
+    },
+    {
+      "speaker": "B",
+      "text": "I wrote to the companies. Not one of them answered. But a teacher had read my list, and her class wrote to them, and they did get an answer. That's worth remembering, I think. Nobody likes to be told off by a seven-year-old."
+    },
+    {
+      "speaker": "B",
+      "text": "What was hardest? You'll expect me to say the winter. It was June. It was hot, it was beautiful, everybody was on holiday with their families, and I've never been so lonely in my life."
+    },
+    {
+      "speaker": "B",
+      "text": "I got through eleven pairs of socks and only two pairs of boots. My best piece of equipment was an umbrella. Real walkers laughed at me. It kept off the sun and the seagulls, and I could lean on it."
+    },
+    {
+      "speaker": "B",
+      "text": "And did I find myself? I was hoping that nobody would ask. No. I found a dog. He joined me in Cumbria, and he walked the last nine hundred miles, and he's outside in the car at the moment."
+    },
+    {
+      "speaker": "B",
+      "text": "If you want to do it, do a day of it. Get off the bus at the sea, turn left, and count something."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Gareth set off on his walk after losing his",
+      "after": ".",
+      "answers": [
+        "job"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I'd lost my job, and I had a good pair of boots.'",
+        "cs": "Přišel o práci."
+      }
+    },
+    {
+      "n": 2,
+      "before": "He preferred to spend the night in",
+      "after": "huts.",
+      "answers": [
+        "fishermen's",
+        "fishermens",
+        "fishing"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What saved me was fishermen's huts.' He hated the tent.",
+        "cs": "Spal v rybářských chatkách, stan nesnášel."
+      }
+    },
+    {
+      "n": 3,
+      "before": "For the next person, Gareth always left some",
+      "after": ".",
+      "answers": [
+        "matches"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I left matches.'",
+        "cs": "Nechával zápalky."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Along the coast he counted",
+      "after": ".",
+      "answers": [
+        "balloons"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I counted balloons.'",
+        "cs": "Počítal balonky."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The companies replied only to letters from the class of a",
+      "after": "who had seen Gareth's list.",
+      "answers": [
+        "teacher"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'A teacher had read my list, and her class wrote to them, and they did get an answer.'",
+        "cs": "Firmy odpověděly až dětem jedné učitelky."
+      }
+    },
+    {
+      "n": 6,
+      "before": "The month in which Gareth felt most lonely was",
+      "after": ".",
+      "answers": [
+        "june"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You'll expect me to say the winter. It was June.'",
+        "cs": "Nejhůř mu bylo v červnu, když byli všichni s rodinami."
+      }
+    },
+    {
+      "n": 7,
+      "before": "His most useful piece of equipment was an",
+      "after": ".",
+      "answers": [
+        "umbrella"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My best piece of equipment was an umbrella.'",
+        "cs": "Nejvíc se osvědčil deštník."
+      }
+    },
+    {
+      "n": 8,
+      "before": "For the last part of the walk he was accompanied by a",
+      "after": ".",
+      "answers": [
+        "dog"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I found a dog ... he walked the last nine hundred miles.'",
+        "cs": "Posledních 900 mil s ním šel pes."
+      }
+    }
+  ]
+}

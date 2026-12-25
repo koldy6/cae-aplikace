@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-028",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: an allotment, a sleepwalker, an old photograph",
+  "topic": "home and memory",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a council officer talking to a man about his allotment. The officer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "The rules say that three quarters of the plot must be used for growing food, Mr Lowe. What I can see is a shed, a sofa and a flag."
+        },
+        {
+          "speaker": "B",
+          "text": "There's a tomato."
+        },
+        {
+          "speaker": "A",
+          "text": "There's one tomato. There are sixty people on the waiting list."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll be honest with you. There are six of us in a two-bedroom flat. I don't come here to grow things. I come here to hear myself think."
+        },
+        {
+          "speaker": "A",
+          "text": "I do understand that. I've got twins. But I can't put \"thinking\" on the form."
+        },
+        {
+          "speaker": "B",
+          "text": "So what happens?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, the lady next to you is eighty-six, and she can't dig any more. She's got the opposite problem. If your half were, let's say, her half, and you did the digging, I'd see a great deal of food, and I wouldn't see the sofa."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the man use his plot for?",
+          "options": {
+            "A": "storing furniture",
+            "B": "getting some peace",
+            "C": "growing flowers"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'I come here to hear myself think.'",
+            "cs": "Chodí tam za klidem."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does the officer suggest?",
+          "options": {
+            "A": "sharing work with a neighbour",
+            "B": "joining the waiting list",
+            "C": "moving to a bigger flat"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "He could do the digging for the 86-year-old next to him.",
+            "cs": "Navrhuje, aby kopal sousedce a záhony spojili."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man telling a friend about walking in his sleep. The friend speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You're not serious. In your pyjamas?"
+        },
+        {
+          "speaker": "B",
+          "text": "To the bus stop. The driver knew me. He'd turned the engine off and he was talking to me quite normally. He'd read somewhere that you mustn't wake people up."
+        },
+        {
+          "speaker": "A",
+          "text": "You aren't supposed to, are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's a myth, apparently. My doctor says that you'll be confused, but it won't do you any harm. What does harm is falling down the stairs."
+        },
+        {
+          "speaker": "A",
+          "text": "So what are you going to do about it?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've hung a bell on the door. It woke my wife and it woke the dog, and I went straight past it. So now I've hidden my shoes. It seems that I won't go out without them. I've got standards, even when I'm asleep."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the man say about waking a sleepwalker?",
+          "options": {
+            "A": "It is impossible.",
+            "B": "It should be left to a doctor.",
+            "C": "It is not really dangerous."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'That's a myth, apparently ... it won't do you any harm.'",
+            "cs": "Že se náměsíčný nesmí budit, je mýtus."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What has solved the problem?",
+          "options": {
+            "A": "putting his shoes away",
+            "B": "a bell",
+            "C": "locking the front door"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "The bell did not wake him. He hid his shoes, and he will not go out without them.",
+            "cs": "Zvonek nepomohl, schované boty ano."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman talking to an archivist about a photograph. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I only want to know where it was taken. It's my great-grandmother, in front of a shop."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see. The name's been cut off, but look at that tramline. There were only two streets with a bend like that. And she isn't in front of the shop, you know. She's got a key in her hand."
+        },
+        {
+          "speaker": "A",
+          "text": "A key?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd say that it was hers. The shop, I mean. Nobody dresses up to be photographed with somebody else's key."
+        },
+        {
+          "speaker": "A",
+          "text": "But we've always been told that she was a maid."
+        },
+        {
+          "speaker": "B",
+          "text": "She may have been, once. Give me until Thursday. If she owned it, she paid tax, and if she paid tax, I'll find her. They never threw away anything to do with money."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the archivist notice in the photograph?",
+          "options": {
+            "A": "the date",
+            "B": "the name of the shop",
+            "C": "something the woman is holding"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'She's got a key in her hand.'",
+            "cs": "Všiml si klíče v ruce."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does he think that the woman has been told?",
+          "options": {
+            "A": "an exaggerated story",
+            "B": "only part of the truth",
+            "C": "a story about another person"
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "Her great-grandmother 'may have been' a maid 'once', but later she probably owned the shop.",
+            "cs": "Služkou možná kdysi byla, ale později nejspíš vlastnila obchod."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-018",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who work outdoors",
+  "topic": "work and nature",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "I plant trees, about two thousand a day. I'd been a lawyer, and I'd won a case for a company that I shouldn't have won. I kept seeing the river. So I thought, I'll put something back."
+        },
+        {
+          "speaker": "B",
+          "text": "You're bent over all day. At thirty I've got the back of an old man. People tell me that it must be so peaceful. It's wet, and there are flies, and at night I dream about spades."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "My father was a postman, and his father, and I did the same round with him on Saturdays when I was six. It never crossed my mind to do anything else."
+        },
+        {
+          "speaker": "A",
+          "text": "It's thirty miles by bicycle. I know who's got a new baby and who's stopped opening the curtains. I found a gentleman on his kitchen floor in January, because his milk was still out. They don't put that in the job description, and it's the best part of it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm allergic to offices. I'm not being funny, it was the carpets. I'd sneezed for eleven years. A doctor told me to change my air."
+        },
+        {
+          "speaker": "B",
+          "text": "I look after a golf course. I can't stand golf. I'm there at five, before any of them, and there's a fox who follows the mower. By the time that the first ball comes over I'm on my way home. I've got the whole place to myself, and somebody else pays for it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "I sell ice cream from a boat. I was made redundant, and I'd got a boat, and I'd got a freezer. My husband said that I'd got more sense than that."
+        },
+        {
+          "speaker": "A",
+          "text": "In July I earn more than I did in a year at the bank. In the winter I don't earn a penny. I've never got used to it. I lie there in February and add things up, and it's no good telling me to think of the summer."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "I repair roofs, old ones, church towers mostly. I'd been terrified of heights, and my girlfriend was a climber, and I didn't want to tell her. I signed up for a course. We split up in the second week."
+        },
+        {
+          "speaker": "B",
+          "text": "I stayed up there. You find names scratched in the lead, by the men who did it before you. There's one from 1743. I've put mine next to it. Nobody's going to see it for a hundred years, and that suits me perfectly."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker choose this kind of work?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to continue a family tradition",
+      "B": "because they had studied biology",
+      "C": "for health reasons",
+      "D": "to overcome a fear",
+      "E": "to have longer holidays",
+      "F": "because a neighbour offered it",
+      "G": "to make up for something they had done",
+      "H": "because they had lost their job"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about the work?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It is less varied than they had hoped.",
+      "B": "It gives them solitude.",
+      "C": "It causes them money worries.",
+      "D": "It has become more dangerous.",
+      "E": "It is physically hard.",
+      "F": "It makes them feel part of history.",
+      "G": "It allows them to help people.",
+      "H": "It is badly organised."
+    }
+  },
+  "answers1": [
+    "G",
+    "A",
+    "C",
+    "H",
+    "D"
+  ],
+  "answers2": [
+    "E",
+    "G",
+    "B",
+    "C",
+    "F"
+  ],
+  "explanations1": [
+    {
+      "en": "As a lawyer he won a case 'that I shouldn't have won', and now he wants to 'put something back'.",
+      "cs": "Chtěl napravit to, co jako právník způsobil."
+    },
+    {
+      "en": "Her father and grandfather were postmen.",
+      "cs": "Pokračuje v rodinné tradici."
+    },
+    {
+      "en": "He was allergic to office carpets: 'A doctor told me to change my air.'",
+      "cs": "Měl alergii na koberce."
+    },
+    {
+      "en": "'I was made redundant, and I'd got a boat.'",
+      "cs": "Přišla o práci."
+    },
+    {
+      "en": "He had 'been terrified of heights' and took a course so as not to disappoint his girlfriend.",
+      "cs": "Chtěl překonat strach z výšek."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'At thirty I've got the back of an old man.'",
+      "cs": "Práce je fyzicky náročná."
+    },
+    {
+      "en": "She found a man on his kitchen floor because she knows her round.",
+      "cs": "Může lidem pomoci."
+    },
+    {
+      "en": "'I've got the whole place to myself.'",
+      "cs": "Má klid a samotu."
+    },
+    {
+      "en": "In winter she earns nothing: 'I lie there in February and add things up.'",
+      "cs": "V zimě se bojí o peníze."
+    },
+    {
+      "en": "He has put his name next to one 'from 1743'.",
+      "cs": "Cítí se součástí dějin."
+    }
+  ]
+}

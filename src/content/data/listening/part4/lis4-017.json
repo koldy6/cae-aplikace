@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-017",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who live with an unusual rule",
+  "topic": "habits",
+  "difficulty": 3,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't speak before ten o'clock. It started with a sore throat. I'd lost my voice for a week, and I found that by ten I'd generally thought better of what I was going to say."
+        },
+        {
+          "speaker": "A",
+          "text": "My children draw me things. I got a picture of the washing machine with flames coming out of it. My sister thinks that it's an act, and she rings me at nine to prove it. I just breathe at her."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I give away one thing a day. I'd had to clear my parents' house, and it took eleven weekends, and I'd sworn that nobody would ever have to do that for me."
+        },
+        {
+          "speaker": "B",
+          "text": "The first year was easy. I'm in the third. I gave away the spare forks, and I had people to supper and we ate in two shifts. You start to look at a lamp and think, \"Is it you today?\" I've never known so exactly what I own."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "On Fridays I say yes. To anything, within reason. I'd read about it, and I'd turned into somebody who says, \"I'll see.\" I was twenty-nine, and I sounded like my own aunt."
+        },
+        {
+          "speaker": "A",
+          "text": "I've been up in a balloon. I've judged a rabbit show. I met my husband on a Friday, he'd asked if I wanted the last sandwich. He knows all about the rule, and I'm afraid that he saves things up for the end of the week."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I never look anything up while I'm talking to someone. My father and I used to argue for hours about how high a mountain was, or who'd scored. Then I got a phone, and the arguments lasted for eleven seconds. And then we'd got nothing to say."
+        },
+        {
+          "speaker": "B",
+          "text": "So the rule was his idea, really. We're allowed to look when we get home. Neither of us ever does. He's quite certain that the Nile is in Peru, and I wouldn't spoil it for the world."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I walk out of every film ten minutes before the end. I had to, the first time. I'd got a train. And I made up the ending on the way home, and it was so much better than the one that my friend told me."
+        },
+        {
+          "speaker": "A",
+          "text": "I've lost a few friends over it, I must admit. They won't sit next to me. I write them down. I've got a book of two hundred endings, and a publisher's just asked if he may see it."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: How did each rule begin?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "because of dissatisfaction with their own character",
+      "B": "because of a timetable",
+      "C": "as a punishment",
+      "D": "to keep up a relationship",
+      "E": "as a way of saving money",
+      "F": "with a health problem",
+      "G": "after doing an unpleasant task",
+      "H": "as a bet"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker mention about the rule?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It has practical disadvantages.",
+      "B": "They have decided to give it up.",
+      "C": "It is easier in winter.",
+      "D": "It has made them ill.",
+      "E": "It could lead to a success.",
+      "F": "A relative does not take it seriously.",
+      "G": "Someone takes advantage of it.",
+      "H": "They enjoy leaving mistakes uncorrected."
+    }
+  },
+  "answers1": [
+    "F",
+    "G",
+    "A",
+    "D",
+    "B"
+  ],
+  "answers2": [
+    "F",
+    "A",
+    "G",
+    "H",
+    "E"
+  ],
+  "explanations1": [
+    {
+      "en": "'It started with a sore throat.'",
+      "cs": "Začalo to bolestí v krku."
+    },
+    {
+      "en": "He had to clear his parents' house, which took eleven weekends.",
+      "cs": "Musel vyklízet dům po rodičích."
+    },
+    {
+      "en": "She said 'I'll see' to everything and 'sounded like my own aunt'.",
+      "cs": "Nelíbilo se jí, jaká se stala."
+    },
+    {
+      "en": "With the phone, he and his father had 'got nothing to say'.",
+      "cs": "Chtěl si dál povídat s otcem."
+    },
+    {
+      "en": "She had to leave early to catch a train.",
+      "cs": "Musela stihnout vlak."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "Her sister 'thinks that it's an act' and rings at nine to prove it.",
+      "cs": "Sestra jí to nevěří."
+    },
+    {
+      "en": "After giving away the spare forks they 'ate in two shifts'.",
+      "cs": "Chyběly jim pak vidličky."
+    },
+    {
+      "en": "Her husband 'saves things up for the end of the week'.",
+      "cs": "Manžel si prosby nechává na pátek."
+    },
+    {
+      "en": "His father believes that the Nile is in Peru, 'and I wouldn't spoil it for the world'.",
+      "cs": "Omyl otci schválně nevyvrací."
+    },
+    {
+      "en": "A publisher has asked to see her book of endings.",
+      "cs": "O její knihu konců má zájem nakladatel."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-019",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The night shift at the bakery",
+  "topic": "jobs and routines",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At a quarter to one in the morning the street belongs to cats. There is a single lit window at the end of it, and behind the window a man in shorts is hitting something with the flat of his hand. It is minus six outside, and he is sweating.\n\n[[1]]\n\nI wash my hands and am put in front of a table. My task is to divide the dough into pieces of eight hundred grams. There is a pair of scales, he tells me, for the first hour. After that I shall not need it. I laugh, and he does not.\n\n[[2]]\n\nNobody has. There are four of them, and they move round each other in that narrow room like people in a dance that they have done a thousand times. Not a word is spoken. When somebody needs a tray, the tray is there. I ask Marek afterwards how long it took to get like that.\n\n[[3]]\n\nAt four the first ovens are opened, and conversation would be impossible in any case. The heat comes out like a shout. The loaves are drawn out on a long wooden blade, thrown on to the racks, and there they begin, very softly, to crackle. The men stand still for a moment. It is the only pause of the night.\n\n[[4]]\n\nBy six there is a queue at the front of the shop. None of the people in it have ever been through the door at the back, and it is odd to see them from this side, with their wet hair and their good coats. A woman squeezes a loaf, says that it is not quite as brown as yesterday's, and buys it.\n\n[[5]]\n\nHe himself will be in bed by eight and up again by three in the afternoon, when his daughter comes home from school. She has told her class that her father does not work. He sleeps all day, she said, and he always smells nice. He has not corrected her.\n\n[[6]]\n\nOn the corner I stop and hold it up to my ear, and a man with a briefcase looks at me in alarm. It has finished applauding. It weighs, I would be prepared to swear, eight hundred and ten grams.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "I walk home through streets that are filling up with people who are going the other way. I have a loaf under my arm, still warm, which was pushed into my hands at the door by Pavel. He did not say a word, naturally."
+    },
+    {
+      "id": "B",
+      "text": "This is Marek, and the something is forty kilos of dough. He does not stop when I come in. He nods towards an apron on a hook, and towards a sink, and it dawns on me that I have not been invited here to take notes."
+    },
+    {
+      "id": "C",
+      "text": "They call it the applause. A loaf that keeps silent has been taken out too early, and one that goes on for too long has stood too close to the back. Marek listens with his head on one side, takes two out of three hundred, and throws them into a basket for his neighbour's pigs."
+    },
+    {
+      "id": "D",
+      "text": "I have to be held back. I would like to tell her about the pigs, and Pavel, and my right shoulder. Marek only shrugs. It is not that he does not care what they think, he explains as he puts on his trousers. But they have just got up. One cannot expect too much of them."
+    },
+    {
+      "id": "E",
+      "text": "He turns out to be right, to within an hour or so. Towards three o'clock my hands begin to know something that I do not. I cut, I weigh, and it is eight hundred; I cut again. It is an absurdly satisfying feeling, and I look up to see whether anyone has noticed."
+    },
+    {
+      "id": "F",
+      "text": "Bread has been made for at least fourteen thousand years. The oldest crumbs that we know of were found in a fireplace in the Jordanian desert, and they are older than farming itself, so that the grain must have been gathered from wild plants."
+    },
+    {
+      "id": "G",
+      "text": "\"Until Pavel's divorce,\" he says. Before that they had talked all night, about football and women, and the bread had been uneven. Then Pavel had come in one evening with a face like a wall, and out of respect they had all shut up. The loaves had never been so good."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'This is Marek, and the something' refers to the man hitting 'something'. 'I wash my hands' follows the nod towards the sink.",
+        "cs": "'The something' = těsto. 'I wash my hands' navazuje na umyvadlo."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He turns out to be right' refers to the remark about the scales. 'Nobody has' answers 'whether anyone has noticed'.",
+        "cs": "'Right' = váha nebude potřeba. 'Nobody has' = nikdo si nevšiml."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Until Pavel's divorce' answers 'how long it took'. 'In any case' follows the silence.",
+        "cs": "Odpověď na otázku, jak dlouho to trvalo. Pak 'conversation would be impossible in any case'."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The applause' is the crackling of the loaves.",
+        "cs": "'The applause' = praskání bochníků."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I would like to tell her' refers to the woman in the queue. 'He himself' continues with Marek.",
+        "cs": "'Her' = zákaznice. 'He himself' pokračuje o Marekovi."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "The writer walks home after the shift and is given a loaf. 'Hold it up to my ear' after the gap refers to that loaf. Paragraph F, about the history of bread, does not fit.",
+        "cs": "'It' za mezerou = bochník od Pavla. Odstavec F o historii chleba je navíc."
+      }
+    }
+  ]
+}

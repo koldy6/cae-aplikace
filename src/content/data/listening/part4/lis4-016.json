@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-016",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who returned something",
+  "topic": "honesty and shopping",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "It was a library book. I'd borrowed it when I was nine, and I found it when I was sixty-one. It had been under three different beds. I'd worked out the fine, and it came to more than my flat."
+        },
+        {
+          "speaker": "B",
+          "text": "The young woman scanned it, and looked at me, and scanned it again. Then she fetched all of the others. They've put it in a glass case, with my name. I go past it on purpose, if I'm honest."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "A coat. I'd spent far too much on it, and I'd cut off the label. I took it back, and I'd got a story ready about my sister. And the girl simply said, \"Didn't you like yourself in it?\""
+        },
+        {
+          "speaker": "A",
+          "text": "Nobody's asked me a question like that for years. I burst into tears in the middle of the shop. She gave me the money and a glass of water. I've been going in there ever since, and I hardly ever buy anything."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd found a ring in the sea. I was only paddling. It had a date in it, and two names. It took me four months. I wrote to every church on the coast."
+        },
+        {
+          "speaker": "B",
+          "text": "He came to the door, a man of about eighty, and he looked at it and said, \"Oh. I threw that in.\" I didn't know where to put myself. He took it, though. He said that perhaps it had been long enough. I've often wondered what he did with it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "They'd given me too much change, twenty instead of ten. I was outside in the street before I noticed. I had my little girl with me, and she can count."
+        },
+        {
+          "speaker": "A",
+          "text": "So back we went, in the rain, and we'd missed the bus. The man said, \"Keep it, love, it's raining.\" I could have hit him! I'd just explained to her that it wasn't ours. I left it on the counter and walked out. We got soaked, and I'd do it again."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "I sent back a medal. I'd been given it for something that eleven of us had done, and I was the only one who'd got his name in the paper. It was in the drawer for twenty years, and whenever I was looking for the scissors I'd see it."
+        },
+        {
+          "speaker": "B",
+          "text": "I wrote them a letter. They were very decent about it. They made ten more. We had a dinner. I can look for the scissors now with a clear conscience."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What made each speaker return the object?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "It was broken.",
+      "B": "They thought that the owner must miss it.",
+      "C": "They had been threatened with a fine.",
+      "D": "They came across it many years later.",
+      "E": "They felt that they did not deserve it.",
+      "F": "They wanted to set an example.",
+      "G": "They could not really afford it.",
+      "H": "They had promised a friend."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What was each speaker's reaction afterwards?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "secretly proud",
+      "B": "embarrassed",
+      "C": "worried about being recognised",
+      "D": "relieved",
+      "E": "disappointed by the reward",
+      "F": "determined never to do it again",
+      "G": "annoyed by the response",
+      "H": "surprised by their own tears"
+    }
+  },
+  "answers1": [
+    "D",
+    "G",
+    "B",
+    "F",
+    "E"
+  ],
+  "answers2": [
+    "A",
+    "H",
+    "B",
+    "G",
+    "D"
+  ],
+  "explanations1": [
+    {
+      "en": "He had borrowed the book at nine and 'found it when I was sixty-one'.",
+      "cs": "Našel ji po více než padesáti letech."
+    },
+    {
+      "en": "'I'd spent far too much on it.'",
+      "cs": "Byl pro ni moc drahý."
+    },
+    {
+      "en": "He searched for four months for the owner of the ring.",
+      "cs": "Hledal majitele, kterému podle něj chyběl."
+    },
+    {
+      "en": "Her little girl was with her and 'she can count'.",
+      "cs": "Chtěla jít dceři příkladem."
+    },
+    {
+      "en": "Eleven people had done it, but only he was given a medal.",
+      "cs": "Zásluhu mělo jedenáct lidí."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I go past it on purpose, if I'm honest.'",
+      "cs": "Potají je na to pyšný."
+    },
+    {
+      "en": "'I burst into tears in the middle of the shop.'",
+      "cs": "Nečekaně se rozplakala."
+    },
+    {
+      "en": "'I didn't know where to put myself', because the man had thrown the ring away on purpose.",
+      "cs": "Bylo mu trapně."
+    },
+    {
+      "en": "The man told her to keep the money: 'I could have hit him!'",
+      "cs": "Rozčílila ji odpověď prodavače."
+    },
+    {
+      "en": "He can now look for the scissors 'with a clear conscience'.",
+      "cs": "Ulevilo se mu."
+    }
+  ]
+}

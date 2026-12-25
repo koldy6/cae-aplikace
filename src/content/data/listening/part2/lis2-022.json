@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-022",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: the art of making bells",
+  "topic": "crafts and tradition",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Marta Olsen talking about making bells."
+    },
+    {
+      "speaker": "A",
+      "text": "Good afternoon. I'm Marta Olsen, and I'm the ninth generation of my family to make bells. My father had hoped that I'd be a lawyer. He thought that nobody would ever want a bell again."
+    },
+    {
+      "speaker": "A",
+      "text": "A bell is made of copper and tin. I'm often told that there must be some silver in it, for the sound. That's a legend. People used to throw their silver into the fire during the casting, for luck, and my great-grandfather used to collect it from the ashes the next morning."
+    },
+    {
+      "speaker": "A",
+      "text": "The mould's made of clay, and we mix that with goat hair, which stops it from cracking. I've tried artificial hair. The goats are better."
+    },
+    {
+      "speaker": "A",
+      "text": "We always cast on a Friday, at three in the afternoon. There's a religious reason for it, but I'll tell you the real one. The metal needs the whole weekend to cool, and if anybody drives a lorry past while it does, you can hear it in the bell for the next five hundred years."
+    },
+    {
+      "speaker": "A",
+      "text": "Then comes the worst moment. You dig it out, it's black and ugly, and you hit it for the first time. I still can't be in the room. I stand in the yard with my back to the door. My husband does it, and I can tell from the yard."
+    },
+    {
+      "speaker": "A",
+      "text": "Every bell has got five notes in it, not one. If one of them's wrong, we can cut a little metal away from the inside. You can only ever lower a note, though. You can't put anything back. So you go very slowly, and you stop too soon."
+    },
+    {
+      "speaker": "A",
+      "text": "Who buys them? It used to be churches. These days, the largest group of my customers are towns. After that, schools. I had an order last year from a football club."
+    },
+    {
+      "speaker": "A",
+      "text": "The bell that I'm proudest of weighs only eleven kilos. It hangs in a hospital. Children ring it on the day when they've finished their treatment. I've been invited to come and hear it. I haven't gone. I know that I'd have to stand in the yard."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Marta's father wanted her to become a",
+      "after": ".",
+      "answers": [
+        "lawyer"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My father had hoped that I'd be a lawyer.'",
+        "cs": "Otec chtěl, aby byla právnička."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Bells are made of tin and",
+      "after": ".",
+      "answers": [
+        "copper"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'A bell is made of copper and tin.' Silver is a legend.",
+        "cs": "Zvon je z mědi a cínu, stříbro je legenda."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The clay for the mould is mixed with the hair of",
+      "after": ".",
+      "answers": [
+        "goats",
+        "goat",
+        "a goat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We mix that with goat hair, which stops it from cracking.'",
+        "cs": "Do hlíny se přidávají kozí chlupy."
+      }
+    },
+    {
+      "n": 4,
+      "before": "While the metal is cooling, a passing",
+      "after": "could spoil the bell.",
+      "answers": [
+        "lorry"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'If anybody drives a lorry past while it does, you can hear it in the bell.'",
+        "cs": "Otřesy od náklaďáku by zvon poznamenaly."
+      }
+    },
+    {
+      "n": 5,
+      "before": "When the bell is rung for the first time, Marta waits in the",
+      "after": ".",
+      "answers": [
+        "yard"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I stand in the yard with my back to the door.'",
+        "cs": "Při první ráně čeká na dvoře."
+      }
+    },
+    {
+      "n": 6,
+      "before": "If a note is wrong, it can only be made",
+      "after": ".",
+      "answers": [
+        "lower",
+        "lowered"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "'You can only ever lower a note.' Nothing can be put back.",
+        "cs": "Tón se dá jen snížit."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Nowadays most of the bells are ordered by",
+      "after": ".",
+      "answers": [
+        "towns"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The largest group of my customers are towns.' It used to be churches.",
+        "cs": "Nejvíc objednávají města, dřív kostely."
+      }
+    },
+    {
+      "n": 8,
+      "before": "The bell that Marta is proudest of is in a",
+      "after": ".",
+      "answers": [
+        "hospital"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It hangs in a hospital.'",
+        "cs": "Nejpyšnější je na zvonek v nemocnici."
+      }
+    }
+  ]
+}

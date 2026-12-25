@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-024",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The repair cafe",
+  "topic": "community and objects",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On the first Saturday of the month the hall behind St Anne's smells of coffee and hot metal. By ten there is a queue. People stand in it with toasters in their arms, like parents at a clinic. The rules are written on a blackboard: we do not promise anything; you stay with your object; you do not pay; and, underlined twice, you hold the torch.\n\nThe last rule was the idea of Wim, who is seventy-six and used to repair radar equipment for the navy. In the first year, he says, visitors would leave a lamp on the table, go shopping and come back to find it mended. They were delighted, and they had learned nothing at all, and in six months they would be back with the same lamp. So now they sit beside him. They hold the torch, they pass the screws, and sooner or later they lean forward and ask what that little thing there does. \"That's the moment,\" says Wim. \"After that I could go home.\"\n\nAbout two thirds of the objects can be saved. The rest cannot, and it is seldom their age that is to blame. An iron made in 1962 will open with one screw and shows you everything it has. The modern one is glued shut, or closed with a screw for which no shop will sell you the tool. Wim, who has a drawer full of tools that he has had to make himself, does not think that this is an accident, and he expresses himself on the subject in the language of the navy. The volunteer at the next table, a young engineer who designs household machines during the week, listens to him with her head down. She has told me, though not him, that she started to come here because of something that she had been asked to do at work.\n\nI had assumed that people came in order to save money. For a few that is certainly true. But one man had travelled for an hour, by a train which cost more than a new hairdryer, with an old hairdryer. A woman brought a music box that had not worked since her childhood, and when it finally gave out nine notes and stopped, she said that nine was plenty and would not let anybody touch it again. Objects are not mended here because they are worth something. As far as I can judge it is the other way round.\n\nThere is an argument that all this makes no difference. An economist whom I met at a dinner did the calculation on a napkin: so many toasters saved, so many millions made. I could find no mistake in it. It was as if he had proved that there was no point in singing in the bath. I told him about the hall, the queue, and a boy of twelve who had taken a radio to pieces, with Wim's hands held firmly behind Wim's own back, and had put it together again and turned the knob. \"And did it work?\" the economist asked. It had not, as it happens. They found out why the next month.\n\nLast Saturday the young engineer brought something of her own. It was a kettle, and it did not seem to be broken. She set it down in front of Wim without a word, turned it over and handed him an ordinary screwdriver. There was one screw. He opened it, looked inside for what felt like a long time, closed it and opened it again. Then he did something that I had not seen him do for anyone. He held the torch.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What is the purpose of the last rule on the blackboard?",
+      "options": {
+        "A": "to make the work faster",
+        "B": "to make sure that visitors take part and learn",
+        "C": "to prevent objects from being stolen",
+        "D": "to save electricity"
+      },
+      "answer": "B",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "Before the rule visitors 'had learned nothing at all'. Now they sit beside Wim and ask questions.",
+        "cs": "Návštěvník drží svítilnu, takže se dívá, ptá a učí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why is it often impossible to repair modern objects?",
+      "options": {
+        "A": "They are deliberately difficult to open.",
+        "B": "They are made of weak material.",
+        "C": "The volunteers do not understand them.",
+        "D": "They are used more often than old ones."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "They are 'glued shut' or need a special tool, and Wim does not think 'that this is an accident'.",
+        "cs": "Jsou slepené nebo potřebují zvláštní nástroj, a podle Wima to není náhoda."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What is implied about the young engineer?",
+      "options": {
+        "A": "She disagrees with Wim about old machines.",
+        "B": "She wants to give up engineering.",
+        "C": "She is uneasy about what her company does.",
+        "D": "She was sent by her employer."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "She came 'because of something that she had been asked to do at work' and listens 'with her head down'.",
+        "cs": "V práci po ní chtěli něco, s čím nesouhlasí; Wima poslouchá se sklopenou hlavou."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does 'it is the other way round' mean in the fourth paragraph?",
+      "options": {
+        "A": "New objects are worth less than old ones.",
+        "B": "People repair cheap objects first.",
+        "C": "Expensive objects are rarely broken.",
+        "D": "Objects gain value because they are mended."
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "Objects are not mended because they are valuable; they become valuable because they are mended.",
+        "cs": "Věci nejsou opravovány pro svou cenu, ale opravou cenu získávají."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the writer think of the economist's argument?",
+      "options": {
+        "A": "It is correct but misses the point.",
+        "B": "It contains a mistake.",
+        "C": "It should be made public.",
+        "D": "It shows that the cafe ought to charge money."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I could find no mistake in it', but it was like proving 'that there was no point in singing in the bath'.",
+        "cs": "Výpočet sedí, ale nevystihuje smysl věci."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does Wim hold the torch at the end?",
+      "options": {
+        "A": "He cannot see the screw.",
+        "B": "He wants to teach her a lesson.",
+        "C": "He shows respect for what she has designed.",
+        "D": "He is too tired to work."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "She has designed a kettle that can be opened with one ordinary screw. He takes the role of the learner.",
+        "cs": "Navrhla konvici na jeden šroubek; Wim si vymění roli a drží svítilnu: projev uznání."
+      }
+    }
+  ]
+}

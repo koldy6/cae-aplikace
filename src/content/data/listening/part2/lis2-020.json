@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-020",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: collecting old computer games",
+  "topic": "technology and museums",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Dina Rossi talking about a museum of computer games."
+    },
+    {
+      "speaker": "A",
+      "text": "Hello, everybody. I'm Dina Rossi. I run a museum where you're not allowed to keep your hands off the exhibits. It's the first rule on the door. If you don't play them, they die."
+    },
+    {
+      "speaker": "A",
+      "text": "It started in my parents' garage. My brother had left home, and my mother told me to throw his things out. There was a computer from 1982. I plugged it in, just to see, and I came out at supper time the next day."
+    },
+    {
+      "speaker": "A",
+      "text": "We've got nine thousand games now. The rarest was only ever sold in one shop in Belgium, and there are three copies in the world. I didn't pay for ours. It came in a parcel from a dentist, with a note that said, \"My wife says it's this or her.\""
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the machines aren't the problem. They were built like tanks. What goes first is the plastic. It turns yellow, and then it cracks. We've found that you can stop it with sunlight and hair bleach. My hairdresser gives us a discount."
+    },
+    {
+      "speaker": "A",
+      "text": "Children adore the place. I'd thought that they'd laugh at the graphics. What shocks them is that you can't save the game. You lose, and you're back at the beginning. One boy asked me what he'd done wrong."
+    },
+    {
+      "speaker": "A",
+      "text": "Parents are worse. I've had fathers who wouldn't leave. We've got a bell now, the sort that they used to have in pubs."
+    },
+    {
+      "speaker": "A",
+      "text": "On Wednesdays we open for people from the hospital across the road. They've had strokes, and they're learning to use their hands again. There's a tennis game from 1972 with two lines and a dot. The therapists tell me that nothing in their own building works half as well."
+    },
+    {
+      "speaker": "A",
+      "text": "What do I need? Not more games, please. We're full to the roof. I need people who can remember how they were made. The first generation of designers are in their seventies. So my new project is to record them. I go round with a microphone and a cake."
+    },
+    {
+      "speaker": "A",
+      "text": "If your grandmother ever wrote a computer game, and you'd be surprised, do let me know."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The collection began with a computer that had belonged to Dina's",
+      "after": ".",
+      "answers": [
+        "brother"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My brother had left home, and my mother told me to throw his things out.'",
+        "cs": "Počítač patřil bratrovi."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The rarest game in the museum was a present from a",
+      "after": ".",
+      "answers": [
+        "dentist"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It came in a parcel from a dentist.'",
+        "cs": "Nejvzácnější hru poslal zubař."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The part of the machines that lasts for the shortest time is the",
+      "after": ".",
+      "answers": [
+        "plastic"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What goes first is the plastic.'",
+        "cs": "Nejdřív odejde plast."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The staff treat it with sunlight and a product used for",
+      "after": ".",
+      "answers": [
+        "hair",
+        "bleaching hair"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You can stop it with sunlight and hair bleach.'",
+        "cs": "Pomáhá slunce a odbarvovač na vlasy."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Children are surprised that it is impossible to",
+      "after": "the old games.",
+      "answers": [
+        "save"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What shocks them is that you can't save the game.'",
+        "cs": "Děti šokuje, že se hra nedá uložit."
+      }
+    },
+    {
+      "n": 6,
+      "before": "A",
+      "after": "is used to tell visitors that it is time to go.",
+      "answers": [
+        "bell"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We've got a bell now', because some fathers would not leave.",
+        "cs": "Na konec se zvoní zvonkem."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Patients who are recovering use a game that is based on",
+      "after": ".",
+      "answers": [
+        "tennis"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There's a tennis game from 1972 with two lines and a dot.'",
+        "cs": "Pacientům pomáhá tenisová hra."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Dina is now making recordings of former",
+      "after": ".",
+      "answers": [
+        "designers",
+        "game designers"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The first generation of designers are in their seventies ... my new project is to record them.'",
+        "cs": "Nahrává vzpomínky prvních autorů her."
+      }
+    }
+  ]
+}

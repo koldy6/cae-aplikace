@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-029",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Winter in a tent",
+  "topic": "weather and research",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "There are eleven of us and we are drifting. The ice on which the tents stand is two metres thick, and it is moving, with everything that is on it, at about nine kilometres a day. In which direction it will move tomorrow is one of the things that we have come to find out.\n\n[[1]]\n\nThat instrument is the most popular object in the camp. There is a sweepstake on it. Each evening we write down where we think that we shall wake up, and whoever comes closest is let off washing the dishes. In four months the best record has been achieved not by any of the scientists but by the cook.\n\n[[2]]\n\nWe had that one on the second of February. It was ten past three at night. A crack had opened between the tent in which we sleep and the tent in which we keep the fuel, and by the time I had found my gloves it was as wide as a table. The water in it was quite black, and it smoked.\n\n[[3]]\n\nIt closed again on the following evening, as gently as a door. We were all rather quiet at supper. I have been asked since then if I was frightened, and the truthful answer is that I was too busy; it was the measuring of the thing next day that made my knees go. I wrote the figure down. That is what I am there for.\n\n[[4]]\n\nIt is not good news. There is a layer of warm water a hundred metres down, which has always been there and which does no harm as long as it stays where it is. It is coming up. It has come up by eleven metres since a similar camp was set up nearby in the nineties, and nobody has a drill for that.\n\n[[5]]\n\nThe sun came back on the nineteenth of March. We had been told to expect it at eight minutes to twelve, and we were all outside, in a row, like people waiting for a bus. A red line appeared on the edge of the ice, stayed for as long as it takes to boil an egg, and went away again.\n\n[[6]]\n\nWe moved it. The crack came forty minutes later and went exactly through the place where it had been standing. He was let off the dishes until the end of the expedition.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "Polar bears are excellent swimmers and can cover more than a hundred kilometres without a rest. They depend on the ice for hunting seals, however, and in recent summers they have been seen more and more often in villages, looking for food."
+    },
+    {
+      "id": "B",
+      "text": "There is a drill for such occasions, and nobody needed to be told. Four of us jumped across while that was still possible and threw the cans over, and the others dragged the sleds back. It took nine minutes. Then we stood on our two pieces of ice, five on one and six on the other, and waved."
+    },
+    {
+      "id": "C",
+      "text": "One does not feel it at all. On the first morning I stepped outside with my cup, looked at the white plain, which was perfectly still, and could not rid myself of the idea that somebody was pulling my leg. It was only the instrument in the cook's tent that insisted that we had been somewhere else at supper."
+    },
+    {
+      "id": "D",
+      "text": "I notice that people wish me to be either in despair or full of hope, and out there I found that I was neither. There was a hole to be kept open. One does the ten o'clock measurement, and then it is time to think about the four o'clock one. I have come to regard this as a rather good way of living with bad news."
+    },
+    {
+      "id": "E",
+      "text": "He says that he goes by the sound. The ice talks, and one gets used to it as one does to a neighbour. It groans when it is being pressed and it sings when it is being stretched, and there is a third sound, short and dry, for which everybody gets out of bed at once with his boots in his hand."
+    },
+    {
+      "id": "F",
+      "text": "What we measure is not dramatic. We drill holes, let down a line, and take the temperature of the sea every ten metres to a depth of four hundred. We have done it three times a day for a hundred and thirty days. The numbers differ in the second decimal place, and it is in the second decimal place that the news is."
+    },
+    {
+      "id": "G",
+      "text": "Nobody spoke. Then the cook, who had stood through the whole of it with his back turned and his head on one side, told us that he was sorry to interrupt, but that he thought we had better move the fuel."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'One does not feel it' refers to the movement of the ice. 'That instrument' after the gap refers to the instrument in the cook's tent.",
+        "cs": "'It' = pohyb ledu. 'That instrument' odkazuje na přístroj u kuchaře."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He' is the cook, who wins the sweepstake. 'That one' after the gap refers to the third sound.",
+        "cs": "'He' = kuchař. 'That one' = třetí zvuk."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Such occasions' refers to the crack. 'It closed again' refers to the gap between the two pieces of ice.",
+        "cs": "'Such occasions' = prasklina. 'It closed again' = mezera mezi krami."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'What we measure' follows 'That is what I am there for'. 'It is not good news' repeats 'the news'.",
+        "cs": "'What we measure' navazuje na měření. 'It is not good news' opakuje 'the news'."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "The writer's reaction to the bad news. 'This' is the habit of measuring. Then the season moves on.",
+        "cs": "Postoj k 'bad news' z předchozího odstavce."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The whole of it' refers to the return of the sun. 'We moved it' refers to the fuel. Paragraph A, about polar bears, does not fit.",
+        "cs": "'The whole of it' = návrat slunce. 'We moved it' = palivo. Odstavec A o medvědech je navíc."
+      }
+    }
+  ]
+}

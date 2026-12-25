@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-027",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Graffiti",
+  "topic": "art and the city",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "I have cleaned walls for the city for nineteen years, and I have become something of a critic. Nine tenths of it is a boy writing his own name, over and over, like a dog at a lamp post. It makes old people afraid to use the underpass, and I have been told so by the old people. But there was a heron once, under the railway bridge, two metres high and done with four colours in a single night. I had an order to remove it. I sat in the van for an hour, and then I reported that I could not find the address. It should be allowed where the owner agrees. Where he does not, it is damage, heron or no heron."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Official walls, on which young people may spray between ten and six, are a contradiction in terms. They are a playpen. The whole force of the thing lies in the fact that nobody asked for it. Our streets are covered with pictures that I never agreed to look at; they show cars and perfume, and they are legal because someone has paid. A boy with a can has not paid. That is the only difference that I am able to see. Most of what he does is ugly, certainly. So are most poems. I do not accept that it frightens people. What frightens them is a street with no lights and no buses, and it is cheaper to paint over the wall."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "When my shutters were sprayed for the sixth time I hired the boy who had done it. He painted a street scene on them, with my shop in the middle and me in the door, rather fatter than I am. Nobody has touched it since. There seems to be a law among them. My customers take pictures of it, and I sold more in that month than in the three before. So I am all for giving them walls; the council has provided one behind the swimming pool, and some of it is remarkable. What I cannot forgive is the scribbling. I have seen what it does to a street. The first tag appears, then a window is broken, and then the good tenants go."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "Street artists are now shown in galleries, and their walls are cut out and sold at auction. A friend of mine woke up to find that the side of his house was worth more than the house. I am a curator, and I have bought such pieces, and I have come to think that it was a mistake. Indoors they die. They were made for a certain corner, for the rain and for people hurrying past with shopping, and they were made without permission; take that away, and you have some rather large cartoons. I do not suggest that we should thank the boy who scratches his name into a train window. But I should let a little more of it stay where it is and see what time does to it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares B's opinion that graffiti loses its power when it is officially allowed?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: 'The whole force of the thing lies in the fact that nobody asked for it.' D: 'They were made without permission; take that away...'",
+        "cs": "B i D: s povolením se síla graffiti ztrácí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's view about the effect of graffiti on how people feel about an area?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A: old people are 'afraid to use the underpass'. C: 'the good tenants go'. B does not accept this.",
+        "cs": "A i C: čmáranice lidi odrazují. B to popírá."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different view from A about providing places where graffiti is permitted?",
+      "answer": "B",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A supports it 'where the owner agrees'. B calls official walls 'a playpen'. C is in favour, too.",
+        "cs": "A i C jsou pro, B legální zdi odmítá."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer mentions a financial advantage that he or she gained from graffiti?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C 'sold more in that month than in the three before'. In D it was a friend whose wall became valuable.",
+        "cs": "C díky malbě víc prodal(a). U D zbohatl přítel, ne autor(ka)."
+      }
+    }
+  ]
+}

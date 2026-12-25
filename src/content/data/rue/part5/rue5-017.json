@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-017",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two brothers and a bridge",
+  "topic": "family and memory",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "My grandfather and his brother Aldo built a bridge together in the spring of 1951, and did not speak to each other after the autumn of 1952. The bridge is still there. It is twelve metres long, it crosses a stream which is dry for five months of the year, and it leads from what used to be one brother's field to what used to be the other's. As children we ran back and forth across it all summer. It never occurred to us to ask why the grown-ups went round by the road.\n\nEvery family has a story of this sort, and in every family it comes with a cause. Ours was a cow. My grandfather had sold it to Aldo in good faith, and it had died; or he had sold it knowing perfectly well that it was sick; or, in the version favoured by my aunt, there was nothing wrong with the cow until Aldo's wife began to feed it. I must have heard a dozen variations. What none of the tellers seemed to find strange was that two men who had carried stones side by side for eleven weeks should have thrown each other away for the price of an animal.\n\nWhen my grandfather died, I was given the job of clearing his desk. I am a historian, and the family assumed that I would enjoy it. In the bottom drawer, among receipts that he had kept for reasons known only to himself, I found the accounts of the bridge. They were in his writing on the left-hand pages and in Aldo's on the right. Cement, sand, the hire of a mule. On the last page the two columns had been added up, and the sums did not agree. The difference was small, about the price of a pair of shoes. Beneath it Aldo had written, \"Count again.\" And under that my grandfather had written, \"You count.\"\n\nI looked at those two lines for a long time. I am trained to distrust exactly this sort of discovery, the scrap of paper that explains everything, and I do not say that it does. No doubt there was a cow. But I could hear them. I have a brother of my own, and I know how those words are said, and I know that neither of them is about cement. One of us did a little more than the other, and would like it to be noticed, and would sooner die than say so.\n\nI telephoned Aldo's daughter, whom I had met twice in my life, at funerals. There was a pause after I had told her what I had found, and then she began to laugh, and it was some time before she could stop. Her father, she said, had kept a notebook too. He used to take it out at Christmas, after his third glass. He had counted again, it seems, many times over the years, and had found the mistake in 1960. It was his. \"Then why on earth,\" I began. \"Because by that time,\" she said, \"there was the cow.\"\n\nWe met on the bridge in September, eleven of us from her side and fourteen from ours, with folding tables. It was slightly awkward and very hot. Nobody made a speech, although I had, I confess, prepared one, about history and forgiveness. Before I could begin, two of the smallest children, who had known each other for perhaps twenty minutes, started to quarrel about who had put more stones into the stream. I waited for one of the adults to step in. We all seemed to be waiting. Then my cousin's husband, who is an accountant, took off his shoes, climbed down and said that he would like to count them, please, one at a time, out loud, with everybody watching.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What is suggested in the first paragraph?",
+      "options": {
+        "A": "The bridge was badly built.",
+        "B": "The adults avoided the bridge because of the quarrel.",
+        "C": "The children knew about the quarrel.",
+        "D": "The stream was dangerous in summer."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "The grown-ups 'went round by the road', and the children never asked why.",
+        "cs": "Dospělí chodili po silnici, aby se mostu, tedy bratrovi, vyhnuli. Děti důvod neznaly."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the writer find odd about the story of the cow?",
+      "options": {
+        "A": "that nobody knew who had sold it",
+        "B": "that the relatives told it so often",
+        "C": "that nobody questioned whether it was a sufficient reason",
+        "D": "that it was not written down"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "Nobody found it strange that the brothers separated 'for the price of an animal'.",
+        "cs": "Nikomu nepřišlo divné, že by se bratři rozešli kvůli ceně krávy."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the writer think the two short notes in the accounts really express?",
+      "options": {
+        "A": "a wish to be appreciated",
+        "B": "a lack of mathematical skill",
+        "C": "suspicion of theft",
+        "D": "a desire to finish the work"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'One of us did a little more than the other, and would like it to be noticed.'",
+        "cs": "Za slovy o cementu je touha, aby si druhý všiml, kdo udělal víc."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What did the writer learn from Aldo's daughter?",
+      "options": {
+        "A": "Aldo had forgotten the whole matter.",
+        "B": "Aldo had destroyed his notebook.",
+        "C": "Aldo had tried to apologise.",
+        "D": "Aldo had known that he was wrong."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "He 'had found the mistake in 1960. It was his.'",
+        "cs": "Aldo chybu našel už v roce 1960 a byla jeho. O omluvě se nemluví."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the daughter imply by 'there was the cow'?",
+      "options": {
+        "A": "A new disagreement had made it too late to admit the mistake.",
+        "B": "The family had become poor.",
+        "C": "The cow was more valuable than the bridge.",
+        "D": "Her father was more interested in farming."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "By then the quarrel had acquired another cause, so the mistake in the sums no longer helped.",
+        "cs": "Mezitím přibyl další důvod hádky, takže přiznat chybu už nešlo."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does the writer describe what the accountant did?",
+      "options": {
+        "A": "to show that children need strict rules",
+        "B": "to make fun of his profession",
+        "C": "to show a way of settling a quarrel before it grows",
+        "D": "to explain how many stones there were"
+      },
+      "answer": "C",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "He counts openly 'with everybody watching', which is what the brothers failed to do.",
+        "cs": "Počítá nahlas přede všemi: udělá to, co bratři neudělali, a spor zastaví hned."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-015",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Why we need boredom",
+  "topic": "psychology",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "My son told me on Sunday that he was bored, in the voice in which one might report a fire. I did what parents of my generation do. I offered him, in the space of about a minute, a film, a football, a trip to the swimming pool and a box of paints. He considered them all and sank further into the carpet. It was only later, with the house quiet and the boy inexplicably building a cable car out of string and a shoe, that it struck me that I had been trying to put out something that was not a fire at all.\n\nPsychologists have not, until recently, taken much interest in boredom, perhaps because it is not very interesting to watch. When they did begin to study it, the early results were discouraging. Bored people eat more, drive worse and make poor decisions, and in one well-known experiment a number of volunteers who had been left in an empty room with nothing but a button that gave them an electric shock preferred, after a quarter of an hour, to press the button. This was widely reported as proof that we cannot bear our own company. I have always thought that it proved something simpler. They pressed it because it was there.\n\nThe more hopeful findings came from tests in which people were first given something truly dull to do, such as copying numbers out of a telephone directory, and were then asked to think of uses for a paper cup. They did better than those who had come to the task fresh. The usual explanation is that a mind which is given nothing to chew on starts to chew on itself: it wanders, it connects one thing with another, and in the course of its wanderings it picks things up. Note that the dullness had to be real. A group who had been allowed to read the numbers while listening to music showed no improvement whatever.\n\nIt is this last detail that ought to worry us. I cannot remember when I last waited for a bus. I have stood at bus stops, of course, but I was not waiting; I was answering a message, or learning from a stranger how to clean an oven. The gaps have been filled. Nobody decided that they should be, and I am not going to pretend that I did not enjoy it, but those gaps, it turns out, were where a good part of my thinking used to be done. I wrote my first book largely in queues. My latest was written in an office, with great efficiency, and reviewers have been kind enough not to say that it shows.\n\nNow, there is a kind of person who, having read this far, will put \"be bored\" into his calendar, between the gym and the language lesson. I have met him. He goes on boredom retreats at four hundred pounds a night. He has misunderstood, I think, but I have some sympathy, because the thing is genuinely awkward: you cannot aim at it. As soon as you do nothing in order to have ideas, you are doing something, and you will sit there checking whether it has worked. The most that one can do is to leave the door unlocked. Forget the telephone. Take the slow train. When a child lies on the carpet and complains, sympathise, and go and make some tea.\n\nThe cable car, I should add, runs from the wardrobe to the top of the stairs, and it carries one passenger, a plastic horse. It took the whole afternoon. I asked my son where he had got the idea, and he looked at me with some impatience. \"I didn't get it,\" he said. \"It was just there after a while.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does the writer realise at the end of the first paragraph?",
+      "options": {
+        "A": "that the child's complaint had not needed a solution",
+        "B": "that the child preferred to play outside",
+        "C": "that parents today have too little time",
+        "D": "that the house was in danger"
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "The writer 'had been trying to put out something that was not a fire at all'.",
+        "cs": "Nuda nebyla 'požár', který je třeba hasit: stížnost řešení nepotřebovala."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What is the writer's view of the experiment with the button?",
+      "options": {
+        "A": "It was cruel to the volunteers.",
+        "B": "It should be repeated with more people.",
+        "C": "Too much has been read into the results.",
+        "D": "It shows that people are afraid of being alone."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "Others saw it as proof that we cannot bear our own company. The writer thinks: 'They pressed it because it was there.'",
+        "cs": "Autor(ka) nesouhlasí s velkým závěrem; lidé tlačítko zmáčkli prostě proto, že tam bylo."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which 'last detail' does the writer find worrying?",
+      "options": {
+        "A": "that copying numbers is dull",
+        "B": "that music took away the benefit of a dull task",
+        "C": "that the mind needs food",
+        "D": "that fresh minds do worse in tests"
+      },
+      "answer": "B",
+      "type": "reference",
+      "explanation": {
+        "en": "The group with music 'showed no improvement'. We too fill every dull moment with something.",
+        "cs": "Skupina s hudbou se nezlepšila; i my si každou prázdnou chvíli něčím vyplňujeme."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does the writer imply about the latest book?",
+      "options": {
+        "A": "It took too long to write.",
+        "B": "It was written for reviewers.",
+        "C": "It was partly written in queues.",
+        "D": "It may be less good than the first one."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "Reviewers 'have been kind enough not to say that it shows'.",
+        "cs": "Recenzenti byli tak laskaví, že neřekli, že 'je to poznat': kniha je možná slabší."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "According to the writer, what is the problem with planning to be bored?",
+      "options": {
+        "A": "It costs too much money.",
+        "B": "The intention itself destroys the effect.",
+        "C": "Most people are too busy to do it.",
+        "D": "It can only be done on holiday."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'You cannot aim at it. As soon as you do nothing in order to have ideas, you are doing something.'",
+        "cs": "Na nudu se nedá mířit: jakmile je úmyslná, přestává fungovat."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is the function of the son's final words?",
+      "options": {
+        "A": "to support what the writer has said about ideas",
+        "B": "to show that children are impatient",
+        "C": "to suggest that somebody helped him",
+        "D": "to prove that he had not been bored"
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The idea 'was just there after a while', which is exactly how the writer describes the wandering mind.",
+        "cs": "Nápad prostě po chvíli 'byl tam': přesně to, co autor(ka) tvrdí."
+      }
+    }
+  ]
+}

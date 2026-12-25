@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-016",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a ski lesson, a lost wallet, a radio play",
+  "topic": "sport, honesty and work",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a ski instructor talking to an adult beginner. The beginner speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I can't do it. That child's about four, and she's just overtaken me backwards."
+        },
+        {
+          "speaker": "B",
+          "text": "She's only got a metre to fall. You've got nearly two. It isn't your legs, you know. Your legs are fine. It's your eyes."
+        },
+        {
+          "speaker": "A",
+          "text": "My eyes?"
+        },
+        {
+          "speaker": "B",
+          "text": "You're looking at your skis. They're not going to do anything interesting. Look at where you want to be. If you look at the tree, you'll visit the tree."
+        },
+        {
+          "speaker": "A",
+          "text": "And if I fall over?"
+        },
+        {
+          "speaker": "B",
+          "text": "Then you'll have learned what there is to be afraid of, and it's snow. Off you go. Look at that red hut, and tell me what you're going to order for lunch. Out loud, please. The whole menu."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What is the woman's mistake, according to the instructor?",
+          "options": {
+            "A": "She is going too fast.",
+            "B": "Her legs are too stiff.",
+            "C": "She is looking in the wrong direction."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'You're looking at your skis ... Look at where you want to be.'",
+            "cs": "Dívá se na lyže místo tam, kam chce jet."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why does he ask her to talk about lunch?",
+          "options": {
+            "A": "He wants to distract her from her fear.",
+            "B": "He is hungry.",
+            "C": "He wants her to rest."
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "Speaking aloud about the menu will stop her thinking about falling.",
+            "cs": "Chce odvést její myšlenky od strachu."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man telling a friend about finding a wallet. The friend speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "So there was four hundred in it, and no name?"
+        },
+        {
+          "speaker": "B",
+          "text": "No name, no cards. Just the money and a photograph of a dog. I could have kept it. I'd like to say that it never crossed my mind."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "I went to the park with the photograph. I thought, somebody must know the dog. And I showed it to people for two evenings. You wouldn't believe how friendly everyone is when you're asking about a dog. I've lived here for five years, and I've never had so many conversations."
+        },
+        {
+          "speaker": "A",
+          "text": "And you found him?"
+        },
+        {
+          "speaker": "B",
+          "text": "I found the dog. The dog found me, really. The owner's a night porter, it was his rent. He wanted to give me fifty. I said that I'd rather have a walk."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What does the man admit?",
+          "options": {
+            "A": "that he is afraid of dogs",
+            "B": "that he was tempted to keep the money",
+            "C": "that he was hoping for a reward"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I could have kept it. I'd like to say that it never crossed my mind.'",
+            "cs": "Přiznává, že ho to napadlo."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What unexpected benefit did the search bring?",
+          "options": {
+            "A": "He got to know people.",
+            "B": "He was given a dog.",
+            "C": "He found a cheaper flat."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'I've never had so many conversations.'",
+            "cs": "Seznámil se s lidmi ze čtvrti."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two people talking about a radio play that they are recording. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Can we do the rain again? It sounds like someone frying an egg."
+        },
+        {
+          "speaker": "A",
+          "text": "It is someone frying an egg. It's what everybody uses. Real rain sounds like nothing at all."
+        },
+        {
+          "speaker": "B",
+          "text": "I dare say, but once you've thought of the egg you can't get it out of your head."
+        },
+        {
+          "speaker": "A",
+          "text": "You've thought of the egg because you're looking at the pan. Turn round. Close your eyes."
+        },
+        {
+          "speaker": "B",
+          "text": "All right. Oh. Yes, I see what you mean. I'm soaked."
+        },
+        {
+          "speaker": "A",
+          "text": "That's the whole beauty of it. On television they'd have to pay for a storm. Here it costs us an egg, and you've put the puddles in yourself."
+        },
+        {
+          "speaker": "B",
+          "text": "Can I say that line again, then? I'd like to be colder."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What is the man's first complaint?",
+          "options": {
+            "A": "that he is cold",
+            "B": "that they are short of time",
+            "C": "that a sound is not realistic"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "The rain 'sounds like someone frying an egg'.",
+            "cs": "Déšť mu zní jako smažené vejce."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the woman like about radio?",
+          "options": {
+            "A": "It uses real sounds.",
+            "B": "It relies on the listener's imagination.",
+            "C": "It is easy to record."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'You've put the puddles in yourself.'",
+            "cs": "Posluchač si zbytek představí sám."
+          }
+        }
+      ]
+    }
+  ]
+}

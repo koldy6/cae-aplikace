@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-028",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who gave a speech",
+  "topic": "communication",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I was the bride's sister, and I'd written nine pages. I'd got as far as the first joke, and I saw that my mother was holding my father's hand. They'd been divorced for twenty years."
+        },
+        {
+          "speaker": "A",
+          "text": "I put the pages away. I said, \"Look at them,\" and sat down. It was the shortest speech of the evening. People still tell me how good it was, and I've never told anybody what was on the other eight and a half pages."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I was getting a prize, for a bridge. Engineers don't get many. I'd practised in front of the cat. And I walked up there and thanked everyone, the minister, the bank, the man who did the lights."
+        },
+        {
+          "speaker": "B",
+          "text": "My wife was very sweet about it. She waited until we were in the car. I'd thanked the cat, and I hadn't mentioned her. I've had it carved on the bench by the bridge since. It cost more than the prize."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "I had to speak against the new road, at the town hall. I'm a gardener, I'd never spoken to more than three people at once. My knees were knocking so loudly that I thought the microphone would pick it up."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd brought a bucket of earth, and I put it on the table and told them what was living in it. They built the road. But it goes round. There's a bend in it, and the bus drivers call it after me."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "My old teacher's funeral. His family asked for one of his pupils, and the others had all become professors. I repair fridges. I thought that they'd made a mistake."
+        },
+        {
+          "speaker": "B",
+          "text": "I told them how he'd thrown me out of the window. It was the ground floor, and it was summer, he said that I'd learn more out there. There was a sort of silence. And then his daughter began to laugh, and she couldn't stop. She told me that he'd come back into the room."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "It was a conference, eight hundred people, and the person before me gave my speech. I don't mean that he'd stolen it. We'd both read the same book. The same three points, the same picture of an iceberg."
+        },
+        {
+          "speaker": "A",
+          "text": "I had four minutes. I went up and said, \"I agree with him. Has anyone got a question?\" They asked things for an hour. I've never prepared a proper talk since, and I get invited everywhere."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: On what occasion did each speaker speak?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "at a wedding",
+      "B": "at the opening of a shop",
+      "C": "at a birthday dinner",
+      "D": "at a professional event",
+      "E": "at a school leaving party",
+      "F": "at a funeral",
+      "G": "at an award ceremony",
+      "H": "at a public meeting"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about the speech?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It was interrupted by a technical problem.",
+      "B": "It was praised for being brief.",
+      "C": "It was printed in a newspaper.",
+      "D": "It changed the way they work.",
+      "E": "It left out an important person.",
+      "F": "It had a partial success.",
+      "G": "It offended the audience.",
+      "H": "It made somebody laugh unexpectedly."
+    }
+  },
+  "answers1": [
+    "A",
+    "G",
+    "H",
+    "F",
+    "D"
+  ],
+  "answers2": [
+    "B",
+    "E",
+    "F",
+    "H",
+    "D"
+  ],
+  "explanations1": [
+    {
+      "en": "'I was the bride's sister.'",
+      "cs": "Svatba sestry."
+    },
+    {
+      "en": "'I was getting a prize, for a bridge.'",
+      "cs": "Předávání ceny."
+    },
+    {
+      "en": "She spoke against a road 'at the town hall'.",
+      "cs": "Veřejné jednání na radnici."
+    },
+    {
+      "en": "It was 'my old teacher's funeral'.",
+      "cs": "Pohřeb učitele."
+    },
+    {
+      "en": "'It was a conference, eight hundred people.'",
+      "cs": "Odborná konference."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'It was the shortest speech of the evening. People still tell me how good it was.'",
+      "cs": "Chválili ji za krátkou řeč."
+    },
+    {
+      "en": "He thanked even the cat but 'hadn't mentioned' his wife.",
+      "cs": "Zapomněl poděkovat manželce."
+    },
+    {
+      "en": "'They built the road. But it goes round.'",
+      "cs": "Silnici postavili, ale vede oklikou."
+    },
+    {
+      "en": "The teacher's daughter 'began to laugh, and she couldn't stop'.",
+      "cs": "Dcera zemřelého se rozesmála."
+    },
+    {
+      "en": "'I've never prepared a proper talk since.'",
+      "cs": "Od té doby nechává ptát se publikum."
+    }
+  ]
+}

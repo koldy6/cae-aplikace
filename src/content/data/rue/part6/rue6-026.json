@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-026",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning a dead language",
+  "topic": "education",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "I am asked at parties what Latin is for, and I have given up saying that it helps you with French. It is true, but one might as well learn French. Latin is for nothing, and that is its glory. In a timetable where every subject has to present its papers at the door and state its business, there ought to be one hour in which a child does something difficult and beautiful for its own sake. I do not claim that it trains the mind. So does chess; so, for all I know, does plumbing. I should be sorry if it were taught only in expensive schools. In mine, the parents drive buses, and there is a waiting list."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "There is an old belief that Latin teaches one to think, and psychologists have been testing it for a hundred years. They have found that Latin teaches one Latin. The pupils who take it do well in other subjects because they were doing well before they took it. I should not mind this if the hours were free. But every hour is taken from something else, and I can think of living languages, spoken by the parents of half the class, that no school offers. As for beauty, I read Virgil at sixteen, and I recall chiefly the heating. It survives because it is a badge. It tells an employer which sort of school you went to."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I run a firm that writes software, and I would employ someone with four years of Latin over someone with four years of almost anything. They read what is on the page and not what they expect to be there. You cannot guess your way through a Latin sentence; you have to take it to pieces and see what each part is doing, which is precisely what I pay people for. I know that the scientists have their doubts. They ought to come and look at our error reports. I admit that nearly all of our Latinists went to schools with rowing clubs. That is a scandal. The remedy is to offer it to everybody, not to abolish it."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "My grandmother's language had eleven speakers when I was born and has none now, so I listen to this discussion with a certain impatience. Latin is not dead. It is the best-kept corpse in the world, with its own professors. If a school has an hour to spare for a language that is not needed in shops, let it be one that is dying down the road and might yet be saved. I have nothing to say against learning for its own sake; it is why I spend my evenings with a tape recorder. Nor do I think it matters whether such a language sharpens the mind. A song need not be good for you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer, unlike the others who discuss it, is convinced that Latin improves people's ability to think?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C prefers Latinists because they read precisely. A makes no such claim, B denies it, and D thinks that it does not matter.",
+        "cs": "C tvrdí, že latina cvičí přesné myšlení. A to netvrdí, B popírá, D nepovažuje za důležité."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's view that a subject need not have a practical use to be worth studying?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A: Latin is 'for nothing, and that is its glory'. D has 'nothing to say against learning for its own sake'.",
+        "cs": "A i D: učit se pro učení samo je v pořádku."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares B's opinion that time given to Latin should be used for a different language?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B thinks of 'living languages, spoken by the parents of half the class'. D prefers one 'that is dying down the road'.",
+        "cs": "B i D by hodiny věnovali jinému jazyku."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares B's view of the kind of school in which Latin is usually learned?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B calls it 'a badge' of a certain school. C admits that the Latinists 'went to schools with rowing clubs'. A's school is different.",
+        "cs": "B i C: latina je spojena s drahými školami. A učí děti řidičů autobusů."
+      }
+    }
+  ]
+}

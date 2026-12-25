@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-009",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a book club, a bicycle repair, a wedding speech",
+  "topic": "leisure and family",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two members of a book club talking after a meeting. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that was lively. I thought Ruth was going to throw the book at someone."
+        },
+        {
+          "speaker": "A",
+          "text": "It's the first time in months that we've had a proper argument. And do you know why? It's because half of us hated it. When we choose something that everybody's supposed to love, we all say how beautiful it was and look at the clock."
+        },
+        {
+          "speaker": "B",
+          "text": "So you'd choose bad books on purpose?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not bad ones. Ones that make people cross. I'd even let somebody else pick them, somebody outside the group. My nephew, for instance. He's seventeen."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not sure that I'm ready for your nephew."
+        },
+        {
+          "speaker": "A",
+          "text": "That's exactly my point. I'm going to suggest it at the next meeting. Will you back me up?"
+        },
+        {
+          "speaker": "B",
+          "text": "As long as I may say that I hated it."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the woman think makes a good meeting?",
+          "options": {
+            "A": "a well-known author",
+            "B": "careful preparation",
+            "C": "disagreement"
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "They had 'a proper argument' because 'half of us hated it'. When everybody loves the book, they look at the clock.",
+            "cs": "Dobrá schůzka potřebuje neshodu, ne knihu, kterou všichni chválí."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does she want the man to do?",
+          "options": {
+            "A": "choose the next book",
+            "B": "support a proposal",
+            "C": "talk to her nephew"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'I'm going to suggest it at the next meeting. Will you back me up?'",
+            "cs": "'Back me up' = podpořit. Chce, aby se přidal k jejímu návrhu."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a customer talking to the owner of a bicycle workshop. The customer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I only came in about the brakes. Is it bad?"
+        },
+        {
+          "speaker": "B",
+          "text": "The brakes are fine, or they will be. It's the frame that I wanted to show you. There, under the paint. Somebody's repaired that, and very well, too. I'd say in the fifties."
+        },
+        {
+          "speaker": "A",
+          "text": "It was my grandfather's. My mother always said that it was worthless."
+        },
+        {
+          "speaker": "B",
+          "text": "To a dealer, I dare say it is. I've got people in here who spend four thousand on something that weighs less than their lunch. This one'll still be running when theirs has been recycled."
+        },
+        {
+          "speaker": "A",
+          "text": "So you don't think that I should get a new one?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd be a poor businessman if I said so. But no. Give me thirty for the brakes, and keep it out of the rain. And find out who did that repair, if you can. I'd like to know."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What impresses the man about the bicycle?",
+          "options": {
+            "A": "the quality of an old repair",
+            "B": "its value to collectors",
+            "C": "its low weight"
+          },
+          "answer": "A",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'Somebody's repaired that, and very well, too.'",
+            "cs": "Zaujala ho dobře provedená stará oprava rámu."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the man advise the customer to do?",
+          "options": {
+            "A": "keep using the bicycle",
+            "B": "sell it to a dealer",
+            "C": "buy a lighter one"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "Asked about buying a new one, he answers 'no', although it would be good business for him.",
+            "cs": "Nové kolo nedoporučuje: má si nechat to staré."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man telling his sister about a speech that he gave at a wedding. The sister speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry I missed it. Did they laugh?"
+        },
+        {
+          "speaker": "B",
+          "text": "They did, but not where I'd planned. I'd written four pages, and I'd practised in front of the mirror. Then I stood up and discovered that I'd brought the shopping list."
+        },
+        {
+          "speaker": "A",
+          "text": "No! What did you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "I read it out. Eggs, washing powder, something for the cat. There was a silence, and I thought, well, that's it, I'll have to move abroad. And then I heard myself say that this was what they were letting themselves in for."
+        },
+        {
+          "speaker": "B",
+          "text": "That marriage was forty years of shopping lists, and that I hoped they'd always be glad to see each other's handwriting."
+        },
+        {
+          "speaker": "A",
+          "text": "That's rather lovely."
+        },
+        {
+          "speaker": "B",
+          "text": "Aunt Rosa cried. Everyone thinks that I did it on purpose. I've decided not to correct them."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What went wrong with the speech?",
+          "options": {
+            "A": "The man forgot to practise.",
+            "B": "The man had the wrong piece of paper.",
+            "C": "The man spoke for too long."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "He 'discovered that I'd brought the shopping list'.",
+            "cs": "Místo projevu si vzal nákupní seznam."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "How does the man feel about the reaction of the guests?",
+          "options": {
+            "A": "embarrassed that they laughed",
+            "B": "annoyed that they misunderstood him",
+            "C": "happy to let them believe something untrue"
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "'Everyone thinks that I did it on purpose. I've decided not to correct them.'",
+            "cs": "Nechává je při tom, že to byl záměr."
+          }
+        }
+      ]
+    }
+  ]
+}

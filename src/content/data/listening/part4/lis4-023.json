@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-023",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who talk about being late",
+  "topic": "time and habits",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm never late. I'm forty minutes early. My father was a railwayman, and if we weren't on the platform before the train had left the station before ours, he'd go white."
+        },
+        {
+          "speaker": "A",
+          "text": "I sit in car parks. I've read the whole of Tolstoy in car parks. My husband comes separately. We've been married for thirty years, and I honestly believe that it's the two cars that did it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "It's the door. I can leave the house on time. And then I go back, because I can't remember whether I've locked it. And then the gas. I've been back four times on a bad day."
+        },
+        {
+          "speaker": "B",
+          "text": "I've told my friends now, and I wish that I'd done it earlier. They used to think that I didn't care. One of them's bought me a lock that sends you a message. It says, \"Yes, Colin.\""
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "Where I grew up, if you're asked for eight, you come at nine, and if you come at eight she'll be in the bath. I came here, and I'd got a dinner invitation. I arrived at nine with flowers, and they were on the cheese."
+        },
+        {
+          "speaker": "A",
+          "text": "I've learned it. I'm here at eight o'clock with my flowers, like a soldier. But I do think that something's been lost. You all look at the clock, and nobody looks pleased."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I say yes to too much. I'm at one thing, and I know that I've got to go, and somebody's in the middle of a story. I can't get up in the middle of a story."
+        },
+        {
+          "speaker": "B",
+          "text": "So the next person waits. My daughter had it out with me. She said, \"You're so polite to whoever's in front of you, Dad, and I'm never in front of you.\" I've not been late for her since. I've been extremely rude to a number of other people."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I had a boss who locked the door at nine. One minute past, and you stood in the corridor for the whole meeting. I'd stood there with a broken heel and coffee down my front, and I thought, when I'm the boss, I'll never do that."
+        },
+        {
+          "speaker": "A",
+          "text": "I am the boss now. I haven't got a lock. They drift in at a quarter past with their muffins, and I've begun to have some rather unkind thoughts about doors."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What does each speaker say has influenced their attitude to time?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "working at night",
+      "B": "a strict employer",
+      "C": "the customs of another place",
+      "D": "a parent's anxiety",
+      "E": "a need to check things",
+      "F": "a broken watch",
+      "G": "difficulty in ending conversations",
+      "H": "a missed flight"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker suggest?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They have lost a job because of it.",
+      "B": "They now understand someone they used to dislike.",
+      "C": "They should have explained their problem sooner.",
+      "D": "They have changed for one person only.",
+      "E": "They would like to work fewer hours.",
+      "F": "They are trying to buy a better clock.",
+      "G": "Punctuality makes people less warm.",
+      "H": "Their habit has helped their relationship."
+    }
+  },
+  "answers1": [
+    "D",
+    "E",
+    "C",
+    "G",
+    "B"
+  ],
+  "answers2": [
+    "H",
+    "C",
+    "G",
+    "D",
+    "B"
+  ],
+  "explanations1": [
+    {
+      "en": "Her father, a railwayman, would 'go white' if they were not early.",
+      "cs": "Otec se bál, že něco nestihnou."
+    },
+    {
+      "en": "He goes back to see whether he has locked the door.",
+      "cs": "Musí se vracet kontrolovat dveře."
+    },
+    {
+      "en": "Where she grew up, guests come an hour later.",
+      "cs": "V její zemi se chodí o hodinu později."
+    },
+    {
+      "en": "'I can't get up in the middle of a story.'",
+      "cs": "Neumí odejít uprostřed vyprávění."
+    },
+    {
+      "en": "Her boss locked the door at nine o'clock.",
+      "cs": "Šéf v devět zamykal."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I honestly believe that it's the two cars that did it.'",
+      "cs": "Manželství podle ní drží díky dvěma autům."
+    },
+    {
+      "en": "'I've told my friends now, and I wish that I'd done it earlier.'",
+      "cs": "Měl to přátelům říct dřív."
+    },
+    {
+      "en": "'You all look at the clock, and nobody looks pleased.'",
+      "cs": "Přesnost podle ní bere srdečnost."
+    },
+    {
+      "en": "'I've not been late for her since', but he is rude to others.",
+      "cs": "Změnil se jen kvůli dceři."
+    },
+    {
+      "en": "Now that she is the boss, she has 'unkind thoughts about doors' as well.",
+      "cs": "Začíná bývalého šéfa chápat."
+    }
+  ]
+}

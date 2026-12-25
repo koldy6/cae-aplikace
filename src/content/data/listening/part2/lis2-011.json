@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-011",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: cycling with a cello",
+  "topic": "travel and music",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Tom Averill talking about a journey that he made with a cello."
+    },
+    {
+      "speaker": "B",
+      "text": "Good afternoon. I'm Tom Averill. In 2019 I cycled from Edinburgh to Istanbul with a cello, and I'm often asked which of us was heavier. It was the cello, by the end."
+    },
+    {
+      "speaker": "B",
+      "text": "It wasn't my idea. I'd been invited to play at a wedding, and the airline wanted to charge the cello for a seat. I said, as a joke, that I'd sooner cycle. The bride thought that I meant it, and she told everybody."
+    },
+    {
+      "speaker": "B",
+      "text": "I couldn't afford a special trailer. In the end a friend of mine built one out of an old pram. The wheels were excellent. I got some very odd looks from grandmothers."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd worried about thieves, and I'd worried about hills. What nearly finished us was the heat. In Serbia it was forty-one degrees, and the glue began to melt. I spent a whole day in a church, because it was the only cool place, and I played to say thank you."
+    },
+    {
+      "speaker": "B",
+      "text": "That's how I ate, by the way. I'd stop in a village at about six o'clock and start to play, and somebody would come out with a plate. I never once asked for money. In ninety-four days I paid for a bed on eleven nights only."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd taken a lot of Bach with me, and people were very polite about it. What they really wanted was a tango. I knew one. I must have played it two hundred times."
+    },
+    {
+      "speaker": "B",
+      "text": "What was I most grateful for? Not my phone, which was stolen in Vienna. It was a whistle. A policeman had given it to me. You wouldn't believe how fast a dog changes its mind."
+    },
+    {
+      "speaker": "B",
+      "text": "I arrived a week late. The wedding was over. They'd kept me a piece of the cake, in the freezer, and the bride's father had invited the whole street, so I played on a roof."
+    },
+    {
+      "speaker": "B",
+      "text": "I came home by train. People ask me whether I'd do it again, and I say, certainly, but with a flute."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Tom had been asked to perform at a",
+      "after": ".",
+      "answers": [
+        "wedding"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I'd been invited to play at a wedding.'",
+        "cs": "Měl hrát na svatbě."
+      }
+    },
+    {
+      "n": 2,
+      "before": "His trailer was made from an old",
+      "after": ".",
+      "answers": [
+        "pram"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'A friend of mine built one out of an old pram.'",
+        "cs": "Vozík byl ze starého kočárku."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The most serious danger to the cello was the",
+      "after": ".",
+      "answers": [
+        "heat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What nearly finished us was the heat.' He had worried about thieves and hills.",
+        "cs": "Nejhorší bylo horko; bál se zlodějů a kopců."
+      }
+    },
+    {
+      "n": 4,
+      "before": "In Serbia Tom spent a day in a",
+      "after": ".",
+      "answers": [
+        "church"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I spent a whole day in a church, because it was the only cool place.'",
+        "cs": "Schoval se v chladném kostele."
+      }
+    },
+    {
+      "n": 5,
+      "before": "During the journey he paid for a bed on",
+      "after": "nights.",
+      "answers": [
+        "eleven",
+        "11"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'I paid for a bed on eleven nights only', out of 94 days.",
+        "cs": "Platil jen 11 nocí z 94 dnů."
+      }
+    },
+    {
+      "n": 6,
+      "before": "His audiences liked it best when he played a",
+      "after": ".",
+      "answers": [
+        "tango"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What they really wanted was a tango.'",
+        "cs": "Lidé chtěli tango, ne Bacha."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The object that Tom found most useful was a",
+      "after": ".",
+      "answers": [
+        "whistle"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It was a whistle.' It kept dogs away. The phone was stolen.",
+        "cs": "Píšťalka na psy."
+      }
+    },
+    {
+      "n": 8,
+      "before": "If he did the journey again, he would take a",
+      "after": ".",
+      "answers": [
+        "flute"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Certainly, but with a flute.'",
+        "cs": "Příště by jel s flétnou."
+      }
+    }
+  ]
+}

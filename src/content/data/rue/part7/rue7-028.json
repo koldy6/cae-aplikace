@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-028",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who mends teddy bears",
+  "topic": "crafts and emotions",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The waiting room has chairs of two sizes. On the walls there are certificates, a height chart and a notice asking visitors to speak quietly. The patients are lying in a row on a shelf behind the desk, each with a label round its ankle, and most of them have only one eye.\n\n[[1]]\n\nAt first they came in the hands of children. These days four out of five are brought by adults. They tend to say that it belongs to a nephew. Tobias writes down \"nephew\" on the card, and he has noticed that the nephew is generally about fifty-five and has a tie on.\n\n[[2]]\n\nThis is the most difficult kind of case, and not for technical reasons. He could have filled it with new wool in half an hour and given it a face. But he has learned to ask first. \"What must I not change?\" he says. She thought about it, and told him: the smell, and the place where the ear had been chewed.\n\n[[3]]\n\nHe is silent for a moment, and he threads a needle without glasses. He is seventy-four. The stitches that he makes are so small that I cannot see them, and I ask why he takes such trouble over the back, where nobody is going to look. \"The bear knows,\" he says. I wait for him to smile, and he does not.\n\n[[4]]\n\nI said that it was for an article. Tobias wrote something on a card. Then he took the rabbit in both hands, the way one takes something out of a nest, and turned him to the light. He asked what he must not change, and I found that I could not answer.\n\n[[5]]\n\nThat is what we did. The edges have been sewn all round with thread of the same grey, so that nothing more will fall out, and one can still put a finger in. It cost eleven euros. I was given a receipt, and a small bag with the sawdust in it.\n\n[[6]]\n\n\"Mine too,\" I said. I read the card on the train. In the space for the name of the patient he had written \"Rabbit\", and in the space for the owner, very neatly, \"brother\".",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "It is a question which, he says, he ought to have put more often in his former life. Doctors look for what is wrong. They seldom ask what is so right that it had better be left alone. He mentions a boy who had been proud of a scar, and whom he had made, as he thought, a present of a smooth knee."
+    },
+    {
+      "id": "B",
+      "text": "It all began as a joke, says Tobias Renner. He was a surgeon at the children's hospital for thirty years, and he used to sew up the patients' bears after he had sewn up the patients, because it made them less afraid. When he retired, the bears went on arriving."
+    },
+    {
+      "id": "C",
+      "text": "On the way out I passed a large man in a motorcycle jacket, who was sitting on one of the small chairs with a parcel on his knees. He looked up in some embarrassment. \"It's my nephew's,\" he said."
+    },
+    {
+      "id": "D",
+      "text": "I have a confession to make at this point. I had not come only as a journalist. In my rucksack, under the notebook, there was a rabbit. He was my brother's, and my brother has been dead for six years, and there was a hole in his side out of which, whenever I moved him, came a little sawdust."
+    },
+    {
+      "id": "E",
+      "text": "The teddy bear was named after an American president, Theodore Roosevelt, who is said to have refused to shoot a captured bear in 1902. A German company was making similar toys at about the same time, and both countries claim the invention."
+    },
+    {
+      "id": "F",
+      "text": "There was a judge, he remembers, who had carried hers here in a bag from an expensive shoe shop. She had put it on the desk without a word. It was not really a bear any more. It had been loved until it was more or less a brown handkerchief with an ear."
+    },
+    {
+      "id": "G",
+      "text": "He did not seem to expect me to. He put the needle down and told me that there was no hurry, that he had had an elephant there for two years once. Some people were not ready to have the hole closed. It was perfectly all right to have it made tidy, and to leave it open, and to come back."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "B",
+      "type": "chronology",
+      "explanation": {
+        "en": "'It all began as a joke' explains the strange waiting room. 'At first they came' refers to the bears that 'went on arriving'.",
+        "cs": "Vysvětluje, jak to začalo. 'At first they came' = medvědi."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "The judge is an example of an adult visitor. 'This is the most difficult kind of case' refers to her worn-out bear.",
+        "cs": "'Hers' = příklad dospělé návštěvnice. 'This' = její ochozený medvěd."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It is a question which' refers to 'What must I not change?' 'He is silent for a moment' follows the story of the boy.",
+        "cs": "'It is a question' = 'What must I not change?' Odmlka následuje po příběhu o chlapci."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "D",
+      "type": "chronology",
+      "explanation": {
+        "en": "The confession introduces the rabbit. 'Took the rabbit' follows after the gap.",
+        "cs": "Přiznání zavádí králíka, o kterém se mluví dál."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He did not seem to expect me to' completes 'I could not answer'. 'That is what we did' refers to leaving the hole open.",
+        "cs": "'Expect me to' = odpovědět. 'That is what we did' = nechali díru otevřenou."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "C",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'Mine too' answers 'It's my nephew's'. Paragraph E, about the history of the teddy bear, does not fit.",
+        "cs": "'Mine too' odpovídá na 'It's my nephew's'. Odstavec E o historii medvídků je navíc."
+      }
+    }
+  ]
+}

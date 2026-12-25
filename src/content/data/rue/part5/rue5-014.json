@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-014",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who counted lorries",
+  "topic": "hobbies and obsession",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every weekday for thirty-four years my neighbour Gerald stood on a footbridge over the motorway between five and six in the evening and wrote down lorries. He noted the company, the colour of the cab and the number plate, and in the winter he did it by the light of a bicycle lamp held between his teeth. My mother, who was not an unkind woman, used to draw the curtains when he went past, as though the thing might be catching.\n\nI thought of him last autumn, when I was asked to give a talk at a conference on data. The people there were charming, extremely well paid and between them owned, I would guess, more than two hundred screens. They spoke of collecting information as if it had been invented in 2005. During the coffee break a young man explained to me that his company could now tell which goods were moving across Europe on any particular afternoon. I asked him about the afternoons before his company existed. He looked at me with real sympathy. Nobody, he said, had written those down.\n\nSo I went to see Gerald. He is eighty-eight, he lives in one room, and he was not at all surprised. \"I wondered when somebody would come,\" he said, and pointed under the bed. There were two hundred and eleven notebooks there, in shoeboxes, in order. I had expected columns of numbers and little else. But Gerald had been bored, as anybody would be, and he had put down whatever else he saw: a wedding party stuck in traffic, the first foreign lorry after a border had been opened, a week in which there was hardly any traffic at all and a remark beside it, \"They say it is the price of oil.\"\n\nIt would make a better story if I could report that the young man from the conference fell on his knees. What he actually did was to ask whether the notebooks could be read by a machine, and when it turned out that they could not, because Gerald's sevens look like his ones, he lost interest with great politeness. It was a historian at a small university who saw what they were. She has two students working on them now. They have already been able to show that a famous strike, which every textbook says brought the country to a halt, did nothing of the kind on the A34.\n\nI asked Gerald, naturally, why he had done it. I had prepared myself for something about order in a chaotic world, or about a lonely childhood. He gave the question his full attention. His wife had been a nurse, he told me, and her shift ended at six; the hospital was on the far side of the bridge. \"I got there early the first day,\" he said, \"and I had a pencil on me.\" She had died in 1998. He went on going for eleven years after that, and he did not offer to explain it, and I found that I had put my own pencil down.\n\nThere is a fashion at present for telling us that everything we do should have a purpose, and preferably one that we can state in a sentence. I am as guilty of it as anyone; I have a sentence of my own, and it is printed on my card. But I notice that the most useful record of my country's roads was made by somebody who never for a moment believed that it was useful. If he had, he told me, he would have been more careful with his sevens.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did the writer's mother regard Gerald's activity?",
+      "options": {
+        "A": "as slightly threatening",
+        "B": "as a waste of paper",
+        "C": "as an example to children",
+        "D": "as something to laugh at"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "She drew the curtains 'as though the thing might be catching', i.e. like an illness.",
+        "cs": "Zatahovala závěsy, jako by to bylo 'catching' (nakažlivé)."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the young man's reply about the past reveal?",
+      "options": {
+        "A": "He knows about Gerald.",
+        "B": "He is embarrassed by the question.",
+        "C": "He assumes that no earlier records exist.",
+        "D": "He thinks that the past is more interesting."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'Nobody, he said, had written those down.' The story of Gerald proves him wrong.",
+        "cs": "Tvrdí, že to nikdo nezapisoval. Geraldův příběh ho vyvrací."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What did the writer find surprising about the notebooks?",
+      "options": {
+        "A": "their good condition",
+        "B": "the variety of what they contained",
+        "C": "the number of mistakes in them",
+        "D": "their careful arrangement"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "The writer 'had expected columns of numbers and little else', but found weddings, borders and comments.",
+        "cs": "Čekal(a) jen čísla, ale našel/našla i svatby, hranice a poznámky."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why does the writer mention the strike?",
+      "options": {
+        "A": "to explain why traffic stopped for a week",
+        "B": "to criticise the students for their mistake",
+        "C": "to show how well Gerald remembered the past",
+        "D": "to give an example of what the notebooks can prove"
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The notebooks showed that a claim made in 'every textbook' was not true on that road.",
+        "cs": "Zápisky vyvrátily tvrzení z učebnic: důkaz jejich hodnoty."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the writer suggest by 'I found that I had put my own pencil down'?",
+      "options": {
+        "A": "The interview had gone on for too long.",
+        "B": "The writer did not believe the story.",
+        "C": "The moment was too personal to write about.",
+        "D": "There was nothing more to learn."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "Gerald had spoken of his wife's death. Out of respect the writer stopped taking notes.",
+        "cs": "Gerald mluvil o smrti manželky; autor(ka) si z úcty přestal(a) psát poznámky."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is the main idea of the last paragraph?",
+      "options": {
+        "A": "Hobbies should be more carefully planned.",
+        "B": "Things done without a clear aim may turn out to be valuable.",
+        "C": "People should not print slogans on their cards.",
+        "D": "Useful records are always made by professionals."
+      },
+      "answer": "B",
+      "type": "gist",
+      "explanation": {
+        "en": "The most useful record 'was made by somebody who never believed that it was useful'.",
+        "cs": "Nejcennější záznam vytvořil člověk, který v jeho užitečnost nikdy nevěřil."
+      }
+    }
+  ]
+}

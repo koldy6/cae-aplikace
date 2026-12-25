@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-025",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who organised an event",
+  "topic": "community",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "Our street's got a hill, and I'd always thought that it was a pity not to roll something down it. So I asked the council if we could race bathtubs. They sent me a form for a marathon."
+        },
+        {
+          "speaker": "B",
+          "text": "Three hundred people came. What nearly finished me was the insurance. I made forty-one phone calls. There's no such thing, it turns out, as cover for a bathtub that's in motion."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "The village school was going to be closed, it needed a new roof. So I said, very loudly, in the pub, that we'd have a concert. I can't sing. I don't know anybody who can."
+        },
+        {
+          "speaker": "A",
+          "text": "We raised eleven thousand. And I'd got everything ready, except that I'd forgotten to tell my own husband. He was in the bath when forty people arrived to borrow our chairs."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "My grandfather came here on a ship, with eight hundred others, and it was going to be seventy years. No one had planned a thing. I wrote to the paper, I thought that I might get ten old men."
+        },
+        {
+          "speaker": "B",
+          "text": "There were two hundred. They'd kept their tickets. I'd organised speeches, and a band, and nobody listened to any of it. They just wanted to sit down next to somebody and say, \"Which deck?\""
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd just moved to the town, and I didn't know a soul. I put a card in the library, \"Bring a dish and a story.\" I'd counted on six. I'd got six plates."
+        },
+        {
+          "speaker": "A",
+          "text": "Nobody came to the first one. I sat there with a very large lasagne. I'd have given up, only the librarian felt sorry for me, and she came to the second with her sister. It's every month now. We've had to move to the fire station."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "It was a bet. My friend said that I couldn't get a hundred people to stand on one leg in the main square. I got a hundred and twelve."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd thought of it as a joke. Afterwards a woman came up to me, she was crying. She'd been ill for a year, and it was the first time that she'd been out and laughed. I didn't know what to say to her. I've stopped calling it silly."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker organise the event?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to get to know people",
+      "B": "to attract tourists",
+      "C": "to raise money",
+      "D": "to protest against a decision",
+      "E": "to win a bet",
+      "F": "to make use of a local feature",
+      "G": "to advertise a business",
+      "H": "to celebrate an anniversary"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker mention about the event?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "There were problems with official requirements.",
+      "B": "They had forgotten to inform somebody.",
+      "C": "It lost money.",
+      "D": "It meant more to somebody than they had expected.",
+      "E": "It was unsuccessful at first.",
+      "F": "The programme turned out to be unnecessary.",
+      "G": "It was criticised in the newspaper.",
+      "H": "The weather was bad."
+    }
+  },
+  "answers1": [
+    "F",
+    "C",
+    "H",
+    "A",
+    "E"
+  ],
+  "answers2": [
+    "A",
+    "B",
+    "F",
+    "E",
+    "D"
+  ],
+  "explanations1": [
+    {
+      "en": "'Our street's got a hill, and I'd always thought that it was a pity not to roll something down it.'",
+      "cs": "Chtěl využít kopec v ulici."
+    },
+    {
+      "en": "The school needed a new roof, and the concert brought in eleven thousand.",
+      "cs": "Peníze na střechu školy."
+    },
+    {
+      "en": "It was seventy years since the ship had arrived.",
+      "cs": "Sedmdesáté výročí připlutí lodi."
+    },
+    {
+      "en": "She was new in town and 'didn't know a soul'.",
+      "cs": "Nikoho v novém městě neznala."
+    },
+    {
+      "en": "'It was a bet.'",
+      "cs": "Šlo o sázku."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'What nearly finished me was the insurance. I made forty-one phone calls.'",
+      "cs": "Úřední potíže s pojištěním."
+    },
+    {
+      "en": "She had 'forgotten to tell my own husband'.",
+      "cs": "Zapomněla to říct manželovi."
+    },
+    {
+      "en": "'Nobody listened to any of it. They just wanted to sit down next to somebody.'",
+      "cs": "Projevy a kapela byly zbytečné."
+    },
+    {
+      "en": "'Nobody came to the first one.'",
+      "cs": "Na první setkání nikdo nepřišel."
+    },
+    {
+      "en": "A woman who had been ill for a year laughed for the first time.",
+      "cs": "Pro jednu ženu to hodně znamenalo."
+    }
+  ]
+}

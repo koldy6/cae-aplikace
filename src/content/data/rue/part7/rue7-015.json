@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-015",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Walking home for Christmas",
+  "topic": "travel by foot",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It was my own fault. I had told my mother in October that I would be home for Christmas if I had to walk, and on the twenty-first of December, with every train cancelled and the airport under half a metre of snow, she reminded me of it on the telephone.\n\n[[1]]\n\nThe packing was soon done. I took a sleeping bag, two loaves, a torch, and her present, which was, unfortunately, a cast-iron pan. I had chosen it in November, when I still expected to be travelling by rail, and I was to think about that choice a good deal.\n\n[[2]]\n\nApart from the pan, I had expected to be alone. In fact I have seldom talked to so many people. When there are no cars on a road it turns into something else, a sort of long, thin village, and everybody who comes out to clear the snow from his gate wants to know where you are going.\n\n[[3]]\n\nI slept in a barn, in a fire station and, on the last night, in the spare room of a retired judge, who had stopped me on a bridge under the impression that I was lost. She was going to be by herself on the twenty-fourth, she mentioned, passing the bread. Her son could not get through.\n\n[[4]]\n\nThat is how there came to be two of us. We hardly spoke, because the snow was deep and she set a fierce pace. When we came over the last hill the lights were on in the valley, and somebody was standing in the middle of the road with a lantern, looking the wrong way.\n\n[[5]]\n\nShe had, too. She had been cooking since the telephone call, without telling anyone, for the arrival of a person whom she had strictly forbidden to come. There were places laid for three, since it is the custom with us to have one ready for somebody unexpected.\n\n[[6]]\n\nThe trains were running again by the twenty-seventh. The judge comes every year now, on foot if the weather is at all reasonable. The pan has never been washed with soap. My mother says that it would take away the taste of the journey.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "I lay awake thinking about it. In the morning I asked her whether she could walk eleven kilometres. She was seventy-three, and she informed me that she had been up Mont Blanc. She put on two coats, locked the door, and picked up the pan, which she said she would take turns with."
+    },
+    {
+      "id": "B",
+      "text": "It weighed three and a half kilos. On the first day I carried it in my rucksack, where it beat against my spine at every step. On the second I tied it to my chest, and discovered that it kept out the wind. By the third I was rather attached to it, in both senses."
+    },
+    {
+      "id": "C",
+      "text": "The railway company has since apologised. In a letter to its passengers it explained that forty of its engines had frozen, that the supply of salt had run out, and that anybody who had kept a ticket could apply for half of the price to be returned."
+    },
+    {
+      "id": "D",
+      "text": "It is a custom that I had thought about, up to then, as one thinks about the angel on top of the tree. The plate is put out, nobody comes, and it is put away clean. I had dried it for twenty years without once asking myself who it was for."
+    },
+    {
+      "id": "E",
+      "text": "She was joking, I believe. I looked at a map all the same. A hundred and eighteen kilometres separated my flat from her kitchen, and I had four days and a good pair of boots. By the time she rang again, to say that of course I must not think of it, I was packing."
+    },
+    {
+      "id": "F",
+      "text": "I had imagined that moment for four days, and I had prepared something to say. But my mother's eyes went past me to the stranger in two coats who was holding out a frying pan. \"Oh, good,\" she said. \"You've brought a friend. I've made far too much.\""
+    },
+    {
+      "id": "G",
+      "text": "I told them, and it had a curious effect. No one laughed. They went indoors and came out again with something. In the course of three days I was given soup, socks, a hot potato for each pocket and, by a very small girl, half of a biscuit."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She was joking' refers to the mother's phone call. 'The packing' after the gap picks up 'I was packing'.",
+        "cs": "'She' = matka, která vtipkovala. 'The packing' navazuje na 'I was packing'."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It weighed three and a half kilos': 'it' is the pan. 'Apart from the pan' after the gap continues.",
+        "cs": "'It' = pánev. 'Apart from the pan' pokračuje."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I told them' answers people who want to know 'where you are going'.",
+        "cs": "'I told them' = odpověď lidem, kteří se ptali na cestu."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Thinking about it' and 'asked her' refer to the judge, who would be alone. 'Two of us' follows.",
+        "cs": "'Her' = soudkyně, která měla být sama. 'Two of us' na to navazuje."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'That moment' is the arrival, and the person with the lantern is the mother. 'She had, too' refers to 'I've made far too much'.",
+        "cs": "'That moment' = příchod. 'She had, too' = opravdu navařila moc."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'It is a custom' repeats 'it is the custom with us'. Paragraph C, about the railway company, is not needed.",
+        "cs": "'It is a custom' opakuje 'custom'. Odstavec C o železnici je navíc."
+      }
+    }
+  ]
+}

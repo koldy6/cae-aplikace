@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-027",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a stunt double, a village shop, a mistake in a book",
+  "topic": "work and media",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a stunt performer being interviewed. The interviewer speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "You've fallen off eleven buildings this year. What frightens you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Dancing. They asked me to do a waltz last month, for an actress with a bad foot, and I didn't sleep for a week."
+        },
+        {
+          "speaker": "B",
+          "text": "But not the buildings?"
+        },
+        {
+          "speaker": "A",
+          "text": "With a building, I've done the sums. I know how high it is and how soft the box is. People think that we're brave. We're not, we're boring. The brave ones don't last. If a young person tells me that he isn't afraid of anything, I don't take him on."
+        },
+        {
+          "speaker": "B",
+          "text": "And does it bother you that nobody sees your face?"
+        },
+        {
+          "speaker": "A",
+          "text": "My mum sees my elbows. She sits in the cinema and shouts, \"That's her!\" I've been asked to leave three times, and I wasn't even there."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What quality does the woman look for in new performers?",
+          "options": {
+            "A": "caution",
+            "B": "courage",
+            "C": "strength"
+          },
+          "answer": "A",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'The brave ones don't last.' She does not take people who are not afraid of anything.",
+            "cs": "Nechce lidi, kteří se ničeho nebojí: hledá opatrnost."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What made her nervous recently?",
+          "options": {
+            "A": "a high fall",
+            "B": "an interview",
+            "C": "a dance scene"
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "'Dancing ... I didn't sleep for a week.'",
+            "cs": "Z valčíku týden nespala."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a shopkeeper talking to a customer in a small village. The customer speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I hear that you're closing at Christmas."
+        },
+        {
+          "speaker": "A",
+          "text": "Who told you that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Everyone. It's all round the village."
+        },
+        {
+          "speaker": "A",
+          "text": "I started it myself. I told Mrs Dunn in confidence, on Monday morning, and by lunchtime I'd sold more than in the whole of last week. They've been coming in with long faces and buying jam."
+        },
+        {
+          "speaker": "B",
+          "text": "So it isn't true?"
+        },
+        {
+          "speaker": "A",
+          "text": "It will be, if they go back to the supermarket. I just thought I'd let them see what it felt like. People came to the funeral of our post office, you know, who hadn't bought a stamp there for ten years."
+        },
+        {
+          "speaker": "B",
+          "text": "That's rather wicked."
+        },
+        {
+          "speaker": "A",
+          "text": "It is. Are you going to tell them?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll have some jam, please. Two."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What has the shopkeeper done?",
+          "options": {
+            "A": "She has raised her prices.",
+            "B": "She has spread a rumour on purpose.",
+            "C": "She has sold the shop."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'I started it myself. I told Mrs Dunn in confidence.'",
+            "cs": "Sama rozšířila zvěst, že zavírá."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Why does she mention the post office?",
+          "options": {
+            "A": "It is where she used to work.",
+            "B": "It is going to open again.",
+            "C": "People missed it only when it was too late."
+          },
+          "answer": "C",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "People came to its 'funeral' who had not bought a stamp there for ten years.",
+            "cs": "Lidé poštu nepodporovali a pak litovali."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear an author talking to her editor on the phone. The editor speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "I've had a letter about chapter nine. Your hero looks at the full moon on the fourth of March, 1912."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. It's one of my favourite scenes."
+        },
+        {
+          "speaker": "B",
+          "text": "A gentleman in Dundee points out that there was no full moon on the fourth of March. There was one on the third."
+        },
+        {
+          "speaker": "A",
+          "text": "You're joking. It's a novel!"
+        },
+        {
+          "speaker": "B",
+          "text": "That's what I thought. But he's enclosed a table. I rather like him. He says that he read the whole book in two days, and that he only looked it up because he wanted to know what they'd have been able to see."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh. Well, that's different. Send me his address, would you? I'm writing one about a shipwreck, and I haven't the faintest idea about tides."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What is the letter about?",
+          "options": {
+            "A": "an error of fact",
+            "B": "a boring chapter",
+            "C": "the ending of a novel"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "The moon was not full on that date.",
+            "cs": "Úplněk byl o den dřív: věcná chyba."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "Why does the author want the address?",
+          "options": {
+            "A": "to complain to the reader",
+            "B": "to ask the reader for help in future",
+            "C": "to send him a free copy"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "She is writing about a shipwreck and knows nothing about tides.",
+            "cs": "Chce, aby jí poradil s přílivem v další knize."
+          }
+        }
+      ]
+    }
+  ]
+}

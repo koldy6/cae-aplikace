@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-029",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The museum at the end of the bus line",
+  "topic": "work and change",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The number 14 bus terminates at a roundabout, beside a tyre warehouse and the smallest state museum in the country. It is devoted to salt. In the year before Hana Lipska became its director it had been visited by six hundred and four people, and she suspects that the four were looking for the tyres.\n\nShe was thirty-one, and it was not the post that she had dreamed of. She had written a thesis on Venetian glass. The ministry had two vacancies, and the other one was in Venice, more or less, and it went to somebody's nephew. She does not mind telling the story now. When she arrived she found three rooms, a caretaker by the name of Mr Zielony, who had worked in the salt mine until it closed, and a quantity of brown linen on the walls. The labels had been typed. One of them, beside a grey lump, said \"Salt\". Another, beside a slightly larger grey lump, said \"Salt (large)\".\n\nHer first plan was to make it modern. She applied for money for screens, was given a tenth of what she had asked for, and bought one screen, which broke. It was in the week when it was being repaired that a school class turned up without having booked, thirty of them, wet through, and she had nothing to show them. In despair she asked Mr Zielony to say a few words. He had never been asked before. He told them that he had gone down at fifteen, that you could tell how deep you were by the taste of the air, and that the horses who worked below had been brought up once a year, in August, and had danced. Then he turned out the light so that they should know what dark was. It was forty minutes before anyone wanted the toilet.\n\nShe gave back the rest of the money. She has a way of putting it, that she had been trying to add something to the museum when what it needed was for somebody to listen to it. She took down the linen. She found eleven more miners, and two of their widows, who as a rule had more to tell, and they come in turn. Visitors are given a pinch of salt at the door, to be kept in the mouth. There are no labels at all these days, apart from one. She could not bring herself to part with \"Salt (large)\".\n\nIt would be pleasant to stop there, and most of the articles that have been written about the museum do. Last year there were forty thousand visitors, and there is talk of a second bus. But Mr Zielony is seventy-nine, and of the first eleven men there are now six. Naturally she has recorded them. She has two hundred hours, in excellent quality. She played some of it to a class one day when nobody could come, and the children were very good and looked at the loudspeaker, and after ten minutes somebody asked whether there was a shop.\n\nShe has not solved this, and she distrusts people who tell her that it is easily solved. What she has done is to employ two apprentices. They are nineteen and twenty, they have never been down a mine, and it is their job to sit next to Mr Zielony, day after day, until they can tell his stories, not in his words but in theirs. He is not sure about it. The girl, he says, leaves out the smell. But the other morning I heard her with a group of eight-year-olds in front of a photograph of a horse. \"I wasn't there,\" she told them. \"I got this from a man who was, and I'll tell you how his face looked.\" And she turned out the light.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does the remark about the tyres suggest?",
+      "options": {
+        "A": "The warehouse was popular.",
+        "B": "Hardly anyone came to the museum on purpose.",
+        "C": "The bus was unreliable.",
+        "D": "The museum was well hidden from the road."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'She suspects that the four were looking for the tyres' is a joke about how few visitors there were.",
+        "cs": "Vtip: i těch pár návštěvníků tam možná zabloudilo."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the writer suggest about how the post in Venice was filled?",
+      "options": {
+        "A": "Family connections played a part.",
+        "B": "Hana was not qualified for it.",
+        "C": "Hana refused to accept it.",
+        "D": "The ministry chose the best candidate."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "It 'went to somebody's nephew'.",
+        "cs": "Místo dostal 'něčí synovec': rozhodly známosti."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What made the visit of the school class successful?",
+      "options": {
+        "A": "the new screen",
+        "B": "the careful preparation",
+        "C": "the chance to touch the salt",
+        "D": "the personal account of someone who had worked there"
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "Mr Zielony told them about the mine, and for forty minutes nobody wanted to leave.",
+        "cs": "Úspěch přineslo osobní vyprávění bývalého horníka."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why did Hana keep one label?",
+      "options": {
+        "A": "She needed it for blind visitors.",
+        "B": "It was the oldest object in the museum.",
+        "C": "She was fond of its absurdity.",
+        "D": "The ministry had insisted on it."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'She could not bring herself to part with \"Salt (large)\"', which is comically useless.",
+        "cs": "Popisek je tak nesmyslný, že si ho oblíbila."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why does the writer describe the children's reaction to the recordings?",
+      "options": {
+        "A": "to show that recordings cannot replace a living storyteller",
+        "B": "to complain about modern children",
+        "C": "to suggest that the sound was poor",
+        "D": "to explain why the museum has a shop"
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The quality was excellent, but after ten minutes the children asked for the shop.",
+        "cs": "Kvalita byla výborná, ale nahrávka živého vypravěče nenahradí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is important about the way the apprentice tells the story?",
+      "options": {
+        "A": "She pretends to have been a miner.",
+        "B": "She repeats the words exactly.",
+        "C": "She is honest about where the story comes from.",
+        "D": "She includes more facts than Mr Zielony."
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'I wasn't there. I got this from a man who was.'",
+        "cs": "Otevřeně přizná, že tam nebyla a že příběh převzala."
+      }
+    }
+  ]
+}

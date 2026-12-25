@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-023",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a judge of cooking competitions",
+  "topic": "food and media",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Bruno Castellani, who judges cooking competitions on television."
+    },
+    {
+      "speaker": "A",
+      "text": "Bruno, you're known as the nasty one. Are you?"
+    },
+    {
+      "speaker": "B",
+      "text": "My mother rang me after the first programme and asked if I'd been brought up by wolves. No. What happens is that they film for eleven hours, and they show four minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll say, \"The fish is perfect, the sauce is clever, and it could do with some salt.\" And at home you hear, \"It could do with some salt,\" and there's a drum."
+    },
+    {
+      "speaker": "A",
+      "text": "Doesn't it bother you?"
+    },
+    {
+      "speaker": "B",
+      "text": "It did. I used to go through it with the producer, line by line. Then a boy stopped me at a station and thanked me. He said that his teachers told him that everything was wonderful, and that he'd never known what to do with it. So I've stopped fighting."
+    },
+    {
+      "speaker": "B",
+      "text": "If they need a wolf, I'll be a wolf, as long as what I say is true."
+    },
+    {
+      "speaker": "A",
+      "text": "What do contestants get wrong?"
+    },
+    {
+      "speaker": "B",
+      "text": "They cook for the camera. I see smoke and flowers and eleven things on a plate. I always ask them what they'd make for a friend who's just been left by his wife. There's a silence, and then they say, \"Well, an omelette, I suppose.\" Then why, I ask them, aren't you making me an omelette?"
+    },
+    {
+      "speaker": "A",
+      "text": "Has anybody ever done it?"
+    },
+    {
+      "speaker": "B",
+      "text": "One. A retired postwoman. She put down an omelette and looked at me as if I owed her money. I've eaten in every great restaurant in Europe, and I had to go and stand in the corridor. She came fourth. I was outvoted. I still think about it."
+    },
+    {
+      "speaker": "A",
+      "text": "You don't eat much on the programme, I've noticed."
+    },
+    {
+      "speaker": "B",
+      "text": "One spoonful. There are twenty dishes in a day, and people think that it's vanity. It's fairness. The one who cooks the last dish has a right to a hungry judge. I don't have breakfast, either, on those days, and that's probably where the wolf comes from."
+    },
+    {
+      "speaker": "A",
+      "text": "You've just opened a school."
+    },
+    {
+      "speaker": "B",
+      "text": "For people over sixty. Everybody told me to do it for the young. The young have got the internet. But there are men who've lost their wives and can't boil a potato. They come in as if it were a police station. I start with the potato."
+    },
+    {
+      "speaker": "B",
+      "text": "By the third week they're quarrelling about butter, and I know that they'll be all right."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Bruno say about his image on television?",
+      "options": {
+        "A": "It is the result of the way the programme is edited.",
+        "B": "It shows him as he really is.",
+        "C": "It has damaged his career.",
+        "D": "It was his own idea."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They film for eleven hours, and they show four minutes', and leave out his praise.",
+        "cs": "Ze střihu vypadne chvála a zbude kritika."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why did he stop complaining to the producer?",
+      "options": {
+        "A": "His mother advised him to.",
+        "B": "He was afraid of losing his job.",
+        "C": "He learned that honest criticism can be helpful.",
+        "D": "He became tired of the arguments."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "A boy thanked him, because at school he heard only that everything was wonderful.",
+        "cs": "Chlapec mu poděkoval za upřímnost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does he ask about a friend who is unhappy?",
+      "options": {
+        "A": "to test their knowledge of recipes",
+        "B": "to make them think about what food is for",
+        "C": "to make them talk about themselves",
+        "D": "to help them to relax"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "It makes them see that a simple omelette may be better than eleven things on a plate.",
+        "cs": "Chce, aby vařili pro člověka, ne pro kameru."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How did Bruno react to the postwoman's omelette?",
+      "options": {
+        "A": "He was insulted.",
+        "B": "He laughed at it.",
+        "C": "He found it too simple.",
+        "D": "He was deeply moved."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I had to go and stand in the corridor.'",
+        "cs": "Dojalo ho to tak, že musel ven."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why does he eat only a little of each dish?",
+      "options": {
+        "A": "He has a health problem.",
+        "B": "He is worried about his figure.",
+        "C": "He wants to be fair to everybody.",
+        "D": "He dislikes most of the food."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'The one who cooks the last dish has a right to a hungry judge.'",
+        "cs": "I poslední soutěžící má mít hladového porotce."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Who is his school intended for?",
+      "options": {
+        "A": "young people without work",
+        "B": "older people who never learned to cook",
+        "C": "television contestants",
+        "D": "professional chefs"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "It is for people over sixty, such as 'men who've lost their wives and can't boil a potato'.",
+        "cs": "Pro lidi nad šedesát, kteří neumějí vařit."
+      }
+    }
+  ]
+}

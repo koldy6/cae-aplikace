@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-026",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who draws with artificial intelligence",
+  "topic": "art and technology",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Kaito Mori, an illustrator who has begun to work with artificial intelligence."
+    },
+    {
+      "speaker": "A",
+      "text": "Kaito, two years ago you signed a letter against these programs. Now you're using one. What happened?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd sign the letter again tomorrow. It said that they'd been trained on our pictures without asking us, and that's still true. What happened is that my hand stopped working. I've got a nerve disease. I can hold a pencil for about ten minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "So I had a choice between being right and being an illustrator."
+    },
+    {
+      "speaker": "A",
+      "text": "So how do you use it?"
+    },
+    {
+      "speaker": "B",
+      "text": "A friend helped me to train one on nothing but my own drawings. Thirty-four years of them, eleven thousand. I sit down, I draw something very rough, a few lines, it's all that I can manage, and it offers me ten ways of finishing it. Nine of them make me want to throw it out of the window."
+    },
+    {
+      "speaker": "A",
+      "text": "And the tenth?"
+    },
+    {
+      "speaker": "B",
+      "text": "The tenth looks like something that I'd have done in 1998. And that's the danger. It knows me very well, but it only knows who I was. If I left it alone, I'd be young for ever, and there's nothing deader than that. So I've got to push. I give it something ugly."
+    },
+    {
+      "speaker": "A",
+      "text": "Do your clients know?"
+    },
+    {
+      "speaker": "B",
+      "text": "I tell every one of them. I put it on the invoice. Two of them left, and I respect that. One offered to pay me half, because \"the machine does it\". I asked him whether he paid his photographer half because of the camera. I haven't heard from him since."
+    },
+    {
+      "speaker": "A",
+      "text": "Younger illustrators have been very critical of you."
+    },
+    {
+      "speaker": "B",
+      "text": "They have, and some of it hurt. A girl of twenty-two wrote to me, and said that it was all right for me, I'd already got a name. I've thought about that letter more than any other, because she's got a point. The small jobs, the ones that I learned on, the maps and the labels, they've gone."
+    },
+    {
+      "speaker": "B",
+      "text": "I don't know how anybody's going to get to eleven thousand drawings now. I invited her here. She comes on Mondays. I pay her to draw badly."
+    },
+    {
+      "speaker": "A",
+      "text": "To draw badly?"
+    },
+    {
+      "speaker": "B",
+      "text": "I've told her that she's got to make a hundred mistakes a week, in ink. She thinks that it's for her. It's partly for me. I look at those pages, and there's a horse with a neck like a tap, and I haven't seen anything so alive for months. The machine's never going to give me that horse."
+    },
+    {
+      "speaker": "B",
+      "text": "It's too well brought up."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why did Kaito begin to use the technology?",
+      "options": {
+        "A": "He had changed his mind about the letter.",
+        "B": "He was offered a lot of money.",
+        "C": "He was no longer physically able to draw as before.",
+        "D": "He was curious about it."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'My hand stopped working ... I can hold a pencil for about ten minutes.' He would 'sign the letter again'.",
+        "cs": "Kvůli nemoci neudrží tužku. Názor na dopis nezměnil."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does he see as the main risk of his program?",
+      "options": {
+        "A": "It keeps him from developing.",
+        "B": "It makes too many mistakes.",
+        "C": "It works too slowly.",
+        "D": "It may be stolen."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It only knows who I was. If I left it alone, I'd be young for ever, and there's nothing deader than that.'",
+        "cs": "Zná jen to, jaký byl, a brzdila by jeho vývoj."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does he mention the photographer?",
+      "options": {
+        "A": "to praise his colleague",
+        "B": "to explain how cameras changed art",
+        "C": "to complain about high prices",
+        "D": "to show that a demand was unreasonable"
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "A client wanted to pay half 'because the machine does it'.",
+        "cs": "Přirovnáním ukazuje, že požadavek na poloviční honorář je nesmyslný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does he think of the young woman's criticism?",
+      "options": {
+        "A": "It was rude.",
+        "B": "It was partly justified.",
+        "C": "It was based on a misunderstanding.",
+        "D": "It was written by someone else."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'She's got a point. The small jobs, the ones that I learned on ... they've gone.'",
+        "cs": "Uznává, že má v něčem pravdu."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the young woman do for him?",
+      "options": {
+        "A": "She makes imperfect drawings by hand.",
+        "B": "She trains the program.",
+        "C": "She answers letters.",
+        "D": "She finishes his pictures."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "She has 'got to make a hundred mistakes a week, in ink'.",
+        "cs": "Kreslí rukou a schválně s chybami."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does he admire about the drawing of the horse?",
+      "options": {
+        "A": "its accuracy",
+        "B": "its similarity to his early work",
+        "C": "its simplicity",
+        "D": "its liveliness"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I haven't seen anything so alive for months.'",
+        "cs": "Je živá, i když nepovedená."
+      }
+    }
+  ]
+}

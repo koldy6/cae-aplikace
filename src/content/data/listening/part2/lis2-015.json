@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-015",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: studying the sleep of animals",
+  "topic": "science and animals",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Karim Haddad talking about how animals sleep."
+    },
+    {
+      "speaker": "B",
+      "text": "Good evening. I'm Karim Haddad, and I watch animals sleep for a living. It's harder than it sounds, because generally I'm the first one to drop off."
+    },
+    {
+      "speaker": "B",
+      "text": "I started out as an engineer. I'd built a very small instrument for measuring brain waves in pilots, and a biologist asked if it would fit on a duck."
+    },
+    {
+      "speaker": "B",
+      "text": "That duck changed my life. Ducks sleep in a row, you see. The ones in the middle close both eyes. The ones at the ends keep one eye open, and it's always the outer one. Half of the brain's asleep and the other half's on guard."
+    },
+    {
+      "speaker": "B",
+      "text": "Then we have the frigate bird, which flies over the ocean for two months without coming down. Everybody used to say that it couldn't possibly sleep. We put our instrument on fourteen of them. They do sleep, but for only forty-two minutes a day, and in bits of about ten seconds."
+    },
+    {
+      "speaker": "B",
+      "text": "Who sleeps the most? You'll say the sloth. It doesn't deserve its reputation. In the wild it gets less than ten hours. The champion is the bat, the little brown one, with twenty."
+    },
+    {
+      "speaker": "B",
+      "text": "And giraffes hardly sleep at all. It isn't because of lions, or not only. It takes a giraffe so long to stand up. If you need ten seconds to get to your feet, you think twice about lying down."
+    },
+    {
+      "speaker": "B",
+      "text": "Do animals dream? I'm careful with that word. But rats that have run through a maze during the day run through it again at night, in their heads, turn by turn. We can see it. What's more, they sometimes try a route that they never took."
+    },
+    {
+      "speaker": "B",
+      "text": "What does this have to do with you? In a strange hotel, the first night's always bad, isn't it? We looked into that. On that first night, half of your brain stays awake, the left half. You're a duck at the end of the row."
+    },
+    {
+      "speaker": "B",
+      "text": "So my advice is simple. Take your own pillow. It tells the duck that it's at home. And please don't worry if you drop off during my talk. I'll take it as data."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Before he studied animals, Karim worked as an",
+      "after": ".",
+      "answers": [
+        "engineer"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I started out as an engineer.' A biologist then contacted him.",
+        "cs": "Byl inženýr."
+      }
+    },
+    {
+      "n": 2,
+      "before": "His instrument had originally been designed to be used on",
+      "after": ".",
+      "answers": [
+        "pilots"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "It measured 'brain waves in pilots'.",
+        "cs": "Přístroj měřil mozkové vlny pilotů."
+      }
+    },
+    {
+      "n": 3,
+      "before": "A duck at the end of a row sleeps with one",
+      "after": "open.",
+      "answers": [
+        "eye"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The ones at the ends keep one eye open.'",
+        "cs": "Kachna na kraji má jedno oko otevřené."
+      }
+    },
+    {
+      "n": 4,
+      "before": "During long flights, frigate birds sleep for",
+      "after": "minutes a day.",
+      "answers": [
+        "forty-two",
+        "42",
+        "forty two"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'Only forty-two minutes a day', in bits of ten seconds.",
+        "cs": "Jen 42 minut denně, po deseti sekundách."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The animal that sleeps longest is a kind of",
+      "after": ".",
+      "answers": [
+        "bat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The champion is the bat.' The sloth sleeps less than ten hours.",
+        "cs": "Nejvíc spí netopýr, ne lenochod."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Giraffes sleep little because they are slow to",
+      "after": ".",
+      "answers": [
+        "stand up",
+        "stand",
+        "get up"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It takes a giraffe so long to stand up.'",
+        "cs": "Žirafě trvá dlouho, než vstane."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Experiments suggest that sleeping rats go back to a",
+      "after": "in their minds.",
+      "answers": [
+        "maze"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "They 'run through' the maze 'again at night, in their heads'.",
+        "cs": "Krysy ve spánku znovu procházejí bludištěm."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Karim recommends that travellers should take their own",
+      "after": ".",
+      "answers": [
+        "pillow"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Take your own pillow.'",
+        "cs": "Radí vzít si vlastní polštář."
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-027",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: forecasting for a chocolate factory",
+  "topic": "work and weather",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Simon Rudd talking about being a private weather forecaster."
+    },
+    {
+      "speaker": "B",
+      "text": "Good afternoon. I'm Simon Rudd, and I tell companies about the weather. You get yours for nothing on your phone. They pay me, and I'll explain why."
+    },
+    {
+      "speaker": "B",
+      "text": "I used to be on television. I was good at the hands. But I'd stand there and say, \"Take an umbrella,\" and I never found out if anyone had. Now, if I'm wrong, somebody rings me up and shouts. It's much more satisfying."
+    },
+    {
+      "speaker": "B",
+      "text": "My oldest customer makes chocolate. Below fifteen degrees, people want it. Above twenty-five they want ice cream. If I say that there'll be a warm weekend, they bake fewer biscuits and send out half as many lorries."
+    },
+    {
+      "speaker": "B",
+      "text": "Supermarkets are cleverer. They found out that it isn't the temperature that sells barbecues, it's the first sunny Saturday after rain. If it's been fine for a week, nobody bothers."
+    },
+    {
+      "speaker": "B",
+      "text": "The people whom I worry about are the ones who build bridges. Concrete mustn't freeze on the first night. One of them rang me at midnight, and I said minus one, and he covered the whole thing with blankets. He'd borrowed them from a hotel. It went down to minus four."
+    },
+    {
+      "speaker": "B",
+      "text": "My strangest customer is a cat hotel. Cats are upset by thunder, and the owner needs an hour to put the radio on. She pays me in jam."
+    },
+    {
+      "speaker": "B",
+      "text": "I use the same computers as everybody else. What I add is my notebook. I've written down all my mistakes since 1998. There are two valleys where the computer's always wrong in an east wind. It doesn't know that, and I do."
+    },
+    {
+      "speaker": "B",
+      "text": "People ask how far ahead I can see. Five days, honestly. Seven if I'm feeling brave. If anybody tells you what it'll be like at your wedding in August, he's selling something."
+    },
+    {
+      "speaker": "B",
+      "text": "I got married in August, by the way. It poured. I'd told everybody that it would, and not one of them had brought a coat, because they thought that I was being modest. So if there's one thing that I'd like you to take away tonight, it's an umbrella. It's going to rain at about ten."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "In his previous job, Simon worked in",
+      "after": ".",
+      "answers": [
+        "television"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I used to be on television.'",
+        "cs": "Dřív pracoval v televizi."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Warm weather makes the chocolate company produce fewer",
+      "after": ".",
+      "answers": [
+        "biscuits"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They bake fewer biscuits and send out half as many lorries.'",
+        "cs": "V teple pečou méně sušenek."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Supermarkets sell most barbecues on the first sunny",
+      "after": "after rain.",
+      "answers": [
+        "saturday"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's the first sunny Saturday after rain.'",
+        "cs": "Rozhoduje první slunečná sobota po dešti."
+      }
+    },
+    {
+      "n": 4,
+      "before": "A builder once saved a bridge by covering it with",
+      "after": ".",
+      "answers": [
+        "blankets"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'He covered the whole thing with blankets.'",
+        "cs": "Beton zakryl přikrývkami."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The owner of the cat hotel needs to be warned about",
+      "after": ".",
+      "answers": [
+        "thunder"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Cats are upset by thunder.'",
+        "cs": "Kočky se bojí hromu."
+      }
+    },
+    {
+      "n": 6,
+      "before": "In his notebook Simon has kept a record of his",
+      "after": ".",
+      "answers": [
+        "mistakes"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I've written down all my mistakes since 1998.'",
+        "cs": "Zapisuje si vlastní chyby."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Simon says that he can give a reliable forecast for",
+      "after": "days.",
+      "answers": [
+        "five",
+        "5"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'Five days, honestly. Seven if I'm feeling brave.'",
+        "cs": "Spolehlivě jen na pět dní."
+      }
+    },
+    {
+      "n": 8,
+      "before": "His wedding guests got wet because they had not brought a",
+      "after": ".",
+      "answers": [
+        "coat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Not one of them had brought a coat.'",
+        "cs": "Nikdo si nevzal kabát, i když je varoval."
+      }
+    }
+  ]
+}

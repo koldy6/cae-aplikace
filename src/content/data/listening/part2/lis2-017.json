@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-017",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: designing shoes for astronauts",
+  "topic": "design and space",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Felix Brandt talking about designing boots for space."
+    },
+    {
+      "speaker": "B",
+      "text": "Hello. I'm Felix Brandt, and I've made shoes for people who don't walk. That's the first thing to understand about space. On the station you float. The soles of the feet become as soft as a baby's. It's the top of the foot that hurts."
+    },
+    {
+      "speaker": "B",
+      "text": "Why the top? Because astronauts hook their feet under rails to keep still. When I first saw a photograph of those feet, I thought that it was a mistake. The hard skin was on the wrong side."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm not from the space industry. I used to design ballet shoes. Somebody at the agency had noticed that a dancer's shoe does the same job. It has to hold you and let you feel."
+    },
+    {
+      "speaker": "B",
+      "text": "My first design was beautiful, and it was useless. I'd used laces. Have you ever tried to tie a lace when it's floating in front of your nose? So we changed to magnets, and those upset the instruments. What we've got now is an ordinary zip, at the back."
+    },
+    {
+      "speaker": "B",
+      "text": "The material was another headache. Leather gives off a smell, and up there you can't open a window. We looked at eleven materials, and the one that won is made from mushrooms."
+    },
+    {
+      "speaker": "B",
+      "text": "We tested them in a swimming pool, and then on a plane that flies up and down, so that you're weightless for twenty-two seconds at a time. I was sick on nineteen flights out of twenty. On the twentieth I was asleep."
+    },
+    {
+      "speaker": "B",
+      "text": "What the astronauts asked for surprised me. I'd expected them to talk about comfort. They wanted colour. Everything's white up there, and they said that they longed for something red."
+    },
+    {
+      "speaker": "B",
+      "text": "Each pair has to last for six months, because you can't send out for new ones. And they don't come back. They're burnt up with the rubbish on the way down, over the Pacific. My mother can't get over it."
+    },
+    {
+      "speaker": "B",
+      "text": "And has it been any use to the rest of us? It has, rather. Nurses are wearing them now, and people who can't get out of bed. So if you ever see a red shoe with a zip at the back, that's one of mine."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "In space it is the",
+      "after": "of the foot that suffers.",
+      "answers": [
+        "top"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's the top of the foot that hurts.' The soles become soft.",
+        "cs": "Trpí nárt ('top'), ne chodidlo."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Before this project, Felix designed shoes for",
+      "after": ".",
+      "answers": [
+        "ballet",
+        "dancers",
+        "ballet dancers"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I used to design ballet shoes.'",
+        "cs": "Dřív navrhoval baletní boty."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The shoes are now closed with a",
+      "after": ".",
+      "answers": [
+        "zip"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What we've got now is an ordinary zip.' Laces and magnets did not work.",
+        "cs": "Tkaničky ani magnety nefungovaly, má zip."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The material that was chosen is made from",
+      "after": ".",
+      "answers": [
+        "mushrooms",
+        "mushroom"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The one that won is made from mushrooms.' Leather smells.",
+        "cs": "Materiál je z hub. Kůže zapáchá."
+      }
+    },
+    {
+      "n": 5,
+      "before": "On the test flights, passengers were weightless for",
+      "after": "seconds at a time.",
+      "answers": [
+        "twenty-two",
+        "22",
+        "twenty two"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'Weightless for twenty-two seconds at a time.'",
+        "cs": "Stav beztíže trval 22 sekund."
+      }
+    },
+    {
+      "n": 6,
+      "before": "What the astronauts wanted most was",
+      "after": ".",
+      "answers": [
+        "colour",
+        "color"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They wanted colour.' Felix had expected comfort.",
+        "cs": "Chtěli barvu, ne pohodlí."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Each pair of shoes has to be used for",
+      "after": ".",
+      "answers": [
+        "six months",
+        "6 months"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Each pair has to last for six months.'",
+        "cs": "Pár musí vydržet půl roku."
+      }
+    },
+    {
+      "n": 8,
+      "before": "On Earth, the shoes are useful to patients and to",
+      "after": ".",
+      "answers": [
+        "nurses"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Nurses are wearing them now, and people who can't get out of bed.'",
+        "cs": "Na Zemi je nosí zdravotní sestry."
+      }
+    }
+  ]
+}

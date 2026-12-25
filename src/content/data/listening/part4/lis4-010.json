@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-010",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people talking about a train journey",
+  "topic": "travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I was on my way to a job interview, the biggest of my life, and I'd got the wrong train. I found out in the middle of a field. I'd put my best shoes on for a cow."
+        },
+        {
+          "speaker": "A",
+          "text": "I rang them, and I was so angry with myself that I simply told them the truth. They laughed. They moved it to the Thursday, and I got it. My boss still introduces me as the one with the cow. I'd do the same thing again."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I was going to see my father in hospital, and there was a woman opposite me, and she was peeling an orange. She didn't ask anything. She just gave me half. I hadn't eaten since the day before."
+        },
+        {
+          "speaker": "B",
+          "text": "I never said thank you properly. I got off, and I ran. It's eleven years ago. I still look for her, whenever I'm on that line. I'd like her to know that he got better."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "It was our honeymoon, and we'd booked a sleeper to Venice, with a private compartment. When we got there, there was a family in it with three children and a cello. The guard shrugged."
+        },
+        {
+          "speaker": "A",
+          "text": "I can laugh about it now. I couldn't then. I'd saved up for two years. The railway sent me a voucher for a sandwich. I've written to them every year on our anniversary, and I've still got every one of their replies. They haven't heard the last of me."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I was going home for good. I'd been abroad for nineteen years, and I'd got everything that I owned in two bags. When we crossed the border, the conductor came in, and he said good morning in my own language."
+        },
+        {
+          "speaker": "B",
+          "text": "It was only good morning. I'd been speaking it on the phone to my mother the whole time. But a stranger, in a uniform! I couldn't answer him. I had to look out of the window until the next station."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I go up to Aberdeen once a month to look after my grandson, and it takes seven hours. I used to grumble. I used to add them up, all of those hours."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I got the Tuesday train by mistake, and there's a choir on it. I'm not joking. They all work on the oil platforms, and they practise on the way. I've changed my day. I bring a cake, and I'm allowed to do the low notes. I'm quite put out if it arrives on time."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why was each speaker travelling?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to start a holiday",
+      "B": "to return to their own country",
+      "C": "to attend a wedding",
+      "D": "to help with a child",
+      "E": "to visit someone who was ill",
+      "F": "to go to a concert",
+      "G": "to try to get a job",
+      "H": "to move to a new house"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: How does each speaker feel about the journey now?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "proud of having helped somebody",
+      "B": "sorry not to have thanked somebody",
+      "C": "still determined to complain",
+      "D": "glad that they made a mistake",
+      "E": "deeply moved by a few words",
+      "F": "worried about travelling again",
+      "G": "happy to spend more time on the train",
+      "H": "embarrassed by their clothes"
+    }
+  },
+  "answers1": [
+    "G",
+    "E",
+    "A",
+    "B",
+    "D"
+  ],
+  "answers2": [
+    "D",
+    "B",
+    "C",
+    "E",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "She was going to 'a job interview, the biggest of my life'.",
+      "cs": "Jela na pracovní pohovor."
+    },
+    {
+      "en": "He was going 'to see my father in hospital'.",
+      "cs": "Jel za nemocným otcem."
+    },
+    {
+      "en": "'It was our honeymoon.'",
+      "cs": "Svatební cesta; na svatbu nejela."
+    },
+    {
+      "en": "'I was going home for good', after nineteen years abroad.",
+      "cs": "Vracel se natrvalo domů."
+    },
+    {
+      "en": "She looks after her grandson once a month.",
+      "cs": "Jezdí hlídat vnuka."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "The wrong train led to the job: 'I'd do the same thing again.'",
+      "cs": "Omyl jí nakonec pomohl."
+    },
+    {
+      "en": "'I never said thank you properly ... I still look for her.'",
+      "cs": "Mrzí ho, že pořádně nepoděkoval."
+    },
+    {
+      "en": "'I've written to them every year ... They haven't heard the last of me.'",
+      "cs": "Dál si stěžuje na dráhu."
+    },
+    {
+      "en": "After 'good morning' in his own language, he 'couldn't answer'.",
+      "cs": "Dojal ho pozdrav v rodném jazyce."
+    },
+    {
+      "en": "She is 'quite put out' if the train arrives on time.",
+      "cs": "Je jí líto, když cesta skončí brzy."
+    }
+  ]
+}

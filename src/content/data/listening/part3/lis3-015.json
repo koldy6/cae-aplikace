@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-015",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who listens to forests",
+  "topic": "nature and science",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Anton Weiss, a biologist who records the sound of forests."
+    },
+    {
+      "speaker": "A",
+      "text": "Anton, you've got a hundred and forty microphones hanging in trees. What are you listening for?"
+    },
+    {
+      "speaker": "B",
+      "text": "Gaps. Everybody thinks that I collect birdsong. I was like that at first, I wanted the nightingale. But if you record a healthy forest for twenty-four hours, and you turn it into a picture, it's full from top to bottom."
+    },
+    {
+      "speaker": "B",
+      "text": "The insects are up here, the frogs are down there, and nobody's talking over anybody else. When something's died out, there's a stripe with nothing in it."
+    },
+    {
+      "speaker": "A",
+      "text": "Can't you simply go and look?"
+    },
+    {
+      "speaker": "B",
+      "text": "You can, and you should. But I'm a large man with a rucksack. When I walk in, half of them leave. The microphone's been there for a year and nobody minds it. A bear took one once. We've got eleven minutes of him eating it. It's my students' favourite recording."
+    },
+    {
+      "speaker": "A",
+      "text": "What was the biggest surprise?"
+    },
+    {
+      "speaker": "B",
+      "text": "There was a forest that had been cut very carefully. Only one tree in twenty. The company was proud of it, and the photographs were lovely. You couldn't see any difference. I couldn't see any. And then we listened, and a third of the voices had gone."
+    },
+    {
+      "speaker": "B",
+      "text": "I played the two recordings to the director, before and after, without any comment. He asked me to play them again. That's done more than all my articles."
+    },
+    {
+      "speaker": "A",
+      "text": "Has your own hearing changed?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, dreadfully. I can't sit in a restaurant. I hear the fridge. My wife says that I'm the only man who's ever asked for a table next to the toilets because of the frequency. But it works in the other direction as well."
+    },
+    {
+      "speaker": "B",
+      "text": "I can tell you what the temperature is, within a degree or so, from a cricket."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you worry about the future?"
+    },
+    {
+      "speaker": "B",
+      "text": "I've got recordings from the 1980s of places that don't exist any more. I used to think that I was making an archive for scientists. Then some people came from a village in Borneo. They'd been moved when they were children. I played them their own forest, at dawn, forty years ago."
+    },
+    {
+      "speaker": "B",
+      "text": "An old woman started naming them, one after another, with her eyes shut. We've got names for only half of the things that she named. So I'm not sure any longer who it's for."
+    },
+    {
+      "speaker": "A",
+      "text": "Is there something that listeners can do?"
+    },
+    {
+      "speaker": "B",
+      "text": "Open the window at four in the morning, once, in May. Don't record it. You'll only play with the buttons. Just count how many different voices there are. Write it on the wall. And do it again next year. I'd be out of a job if everybody did that, and I'd be delighted."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Anton look for in his recordings?",
+      "options": {
+        "A": "the songs of rare birds",
+        "B": "signs that a species is missing",
+        "C": "the loudest animals",
+        "D": "new kinds of insects"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'When something's died out, there's a stripe with nothing in it.'",
+        "cs": "Hledá mezery po vymizelých druzích."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What is the advantage of microphones?",
+      "options": {
+        "A": "They are cheaper than researchers.",
+        "B": "They can be placed higher up.",
+        "C": "They cannot be damaged.",
+        "D": "They do not disturb the animals."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "When he walks in, 'half of them leave', but nobody minds the microphone. A bear did damage one.",
+        "cs": "Mikrofon zvířata neruší."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What did he discover about the carefully managed forest?",
+      "options": {
+        "A": "It had suffered more than one could see.",
+        "B": "It had recovered quickly.",
+        "C": "It looked worse than before.",
+        "D": "It had been cut illegally."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "One could not see any difference, but 'a third of the voices had gone'.",
+        "cs": "Na pohled nic, ale třetina hlasů zmizela."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How has the work affected his private life?",
+      "options": {
+        "A": "He has become partly deaf.",
+        "B": "He prefers to live alone.",
+        "C": "He is troubled by everyday noises.",
+        "D": "He no longer enjoys music."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I can't sit in a restaurant. I hear the fridge.'",
+        "cs": "Ruší ho běžné zvuky, třeba lednička."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why does he tell the story of the old woman?",
+      "options": {
+        "A": "to prove that her memory was bad",
+        "B": "to show that the recordings have a value beyond science",
+        "C": "to complain about a lack of money",
+        "D": "to explain how he learned the names"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "Since her visit he is 'not sure any longer who it's for'.",
+        "cs": "Nahrávky mají cenu i pro lidi, ne jen pro vědu."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does he suggest that listeners should do?",
+      "options": {
+        "A": "make recordings of their own",
+        "B": "move to a quieter place",
+        "C": "count the voices they hear each year",
+        "D": "send him their results"
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "'Just count how many different voices there are ... And do it again next year.' They should not record it.",
+        "cs": "Jednou ročně spočítat hlasy za oknem, bez nahrávání."
+      }
+    }
+  ]
+}

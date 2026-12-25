@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-030",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who kept a promise",
+  "topic": "relationships",
+  "difficulty": 3,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd told my little brother that if he got through the operation we'd go and see an elephant. I meant the zoo. He was seven. He said, \"A proper one.\""
+        },
+        {
+          "speaker": "A",
+          "text": "It took me nineteen years. I'm a cleaner. I had a jar. We got there in March, and it was raining, and the elephant walked straight past us and didn't even look. My brother cried like a child. He's twenty-six, and he's got a beard."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "My neighbour was dying, and he asked me to look after his pigeons. I can't stand pigeons. You say yes, don't you, at a moment like that?"
+        },
+        {
+          "speaker": "B",
+          "text": "I thought that I'd wait for a decent interval and give them away. That was eleven years ago. I've won cups with them. I stand on that roof in the evening, and I swear at him, out loud. I don't suppose that I've ever had a better friend."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "When we got married we promised that we'd dance every Friday, whatever happened. We were twenty-two, you'll promise anything. We've danced in a hospital corridor. We've danced when we weren't on speaking terms, that's quite something."
+        },
+        {
+          "speaker": "A",
+          "text": "People ask what the secret is. I don't think that there's a secret. It's three minutes. You can't stay really angry with a man who's standing on your foot."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd promised my class that if they all passed I'd shave off my moustache. I'd had it since the army. I felt perfectly safe. They were the worst class in the school."
+        },
+        {
+          "speaker": "B",
+          "text": "All thirty-one of them! They'd met in the evenings, in secret, they'd taught each other. They made me do it on the stage. My own dog barked at me. I've grown it again, and I tell every new class that it's there to be taken."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd told my father that I'd finish his boat. He'd been at it for as long as I could remember, and there was only the bottom half. I'm a dentist. I'd never so much as held a plane."
+        },
+        {
+          "speaker": "A",
+          "text": "It took six summers, and it leaks. I took it out on the lake, on his birthday, and I'd got about as far as the middle. I swam back. I laughed so much that I swallowed half the lake. He'd have been so pleased. His always sank as well."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: To whom did each speaker make the promise?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "a dying neighbour",
+      "B": "a group of pupils",
+      "C": "their husband or wife",
+      "D": "a stranger",
+      "E": "an old teacher",
+      "F": "a parent",
+      "G": "a sick child",
+      "H": "a colleague at work"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker suggest about keeping it?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "The result was not perfect, but this did not matter.",
+      "B": "It has made them unpopular.",
+      "C": "They would not do it again.",
+      "D": "It led to an unexpected success.",
+      "E": "It has helped them through difficult times.",
+      "F": "They had not expected that they would have to.",
+      "G": "It took a great deal of time and saving.",
+      "H": "They were given a reward for it."
+    }
+  },
+  "answers1": [
+    "G",
+    "A",
+    "C",
+    "B",
+    "F"
+  ],
+  "answers2": [
+    "G",
+    "D",
+    "E",
+    "F",
+    "A"
+  ],
+  "explanations1": [
+    {
+      "en": "Her little brother, who was seven, was having an operation.",
+      "cs": "Mladšímu bratrovi před operací."
+    },
+    {
+      "en": "'My neighbour was dying.'",
+      "cs": "Umírajícímu sousedovi."
+    },
+    {
+      "en": "'When we got married we promised that we'd dance every Friday.'",
+      "cs": "Slíbili si to s manželem."
+    },
+    {
+      "en": "'I'd promised my class ...'",
+      "cs": "Slíbil to své třídě."
+    },
+    {
+      "en": "'I'd told my father that I'd finish his boat.'",
+      "cs": "Slíbila to svému otci."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'It took me nineteen years. I'm a cleaner. I had a jar.'",
+      "cs": "Šetřila devatenáct let."
+    },
+    {
+      "en": "He could not stand pigeons, and now he has 'won cups with them'.",
+      "cs": "S holuby vyhrává poháry."
+    },
+    {
+      "en": "They danced in a hospital and 'when we weren't on speaking terms'.",
+      "cs": "Tanec jim pomohl v těžkých chvílích."
+    },
+    {
+      "en": "'I felt perfectly safe. They were the worst class in the school.'",
+      "cs": "Nečekal, že bude muset slib splnit."
+    },
+    {
+      "en": "The boat leaked and sank, but 'he'd have been so pleased'.",
+      "cs": "Loď se potopila, ale nevadilo to."
+    }
+  ]
+}

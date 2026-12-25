@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-025",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Swimming to work",
+  "topic": "daily routines",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It started with a strike. In the first week of June the trams stopped running, and I found myself on the wrong bank of the river at half past seven in the morning, looking at my office, which was four hundred metres away and might as well have been in France. There was a man beside me in a suit. He took it off, folded it, put it into an orange bag, sealed the bag, walked down the steps and swam away.\n\nI should like to say that I followed him. I walked for an hour and ten minutes and arrived in a very bad temper. But I had seen something, and it would not leave me alone. On the Thursday I went back at the same time and asked him where one could buy the bag.\n\nThere are, it turns out, about three hundred people in our city who do this from May until October. They are on the whole not athletes. My companions of the first weeks were a tax inspector, two nurses coming off the night shift, and a retired judge who swam on her back and told jokes to the sky. The river does most of the work. You get in above the bridge and steer, more or less, towards the building where you are employed. The bag floats behind you on a string and holds your clothes, your keys and, in my case, a cheese sandwich, which has arrived dry on every occasion but one.\n\nMy colleagues took it well. There was some discussion of my hair. My boss, who is a careful person, wished to know whether it counted as a journey to work for the purposes of the insurance, and she actually rang to find out; the answer, after eleven days, was that nobody had ever asked. What they all wanted to be told was that it was good for me, and I suppose that it is. That is not why I do it, but I have learned to say so, since the real reason makes people look at their shoes.\n\nThe real reason is that for twelve minutes a day nobody can ask me for anything. I had not known how rare this was. There is no signal in a river. One cannot even hold a pencil. You are up to your chin in something cold and very old that is on its way to the sea and has no interest in you whatever, and the city goes past at the height of your eyes like a film with the sound turned down. I have had no ideas in there; I want to be honest about that. I have simply come out at the other end feeling that somebody has wiped the table.\n\nThe trams have been running again for three years. In September, when the water drops to sixteen degrees and one's fingers begin to ache, I stand on the steps with the others and we ask one another, every single morning, what on earth we think we are doing. It is a part of the ritual, and no one has ever been known to answer. Last week there was a young woman a little way off, in office clothes, with her arms folded. She was watching us with an expression that I recognised at once. I pointed to my bag and shouted the name of the shop.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does the writer mean by saying that the office \"might as well have been in France\"?",
+      "options": {
+        "A": "It was impossible to reach it easily.",
+        "B": "The writer wanted to be on holiday.",
+        "C": "The company had a French owner.",
+        "D": "The writer had never seen it from there."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "It was only 400 metres away, but on the other side of the river.",
+        "cs": "Kancelář byla blízko, ale přes řeku nedosažitelná."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What do we learn about the other swimmers?",
+      "options": {
+        "A": "They train for competitions.",
+        "B": "They all work in hospitals.",
+        "C": "They are ordinary people of different kinds.",
+        "D": "They are mostly retired."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "They are 'on the whole not athletes': a tax inspector, nurses and a judge.",
+        "cs": "Většinou nejsou sportovci: úředník, sestry, soudkyně."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the writer suggest about telling colleagues that swimming is healthy?",
+      "options": {
+        "A": "It persuades them to try it.",
+        "B": "It is a convenient answer.",
+        "C": "It is a lie.",
+        "D": "It annoys the boss."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I have learned to say so, since the real reason makes people look at their shoes.'",
+        "cs": "Je to pohodlná odpověď; zdravé to asi je, ale skutečný důvod je jiný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does the writer value most about the river?",
+      "options": {
+        "A": "It gives new ideas.",
+        "B": "It offers a fine view of the city.",
+        "C": "It saves time.",
+        "D": "It provides freedom from demands."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'For twelve minutes a day nobody can ask me for anything.' The writer has had no ideas there.",
+        "cs": "Dvanáct minut po něm/ní nikdo nic nechce. Nápady výslovně popírá."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does 'somebody has wiped the table' describe?",
+      "options": {
+        "A": "a feeling of tiredness",
+        "B": "a clear and fresh state of mind",
+        "C": "a sense of loss",
+        "D": "a wish to start working"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "The image of a clean table stands for a mind without clutter.",
+        "cs": "Uklizený stůl = čistá hlava."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does the writer shout the name of the shop at the end?",
+      "options": {
+        "A": "The young woman has asked for it.",
+        "B": "The writer wants to get rid of the bag.",
+        "C": "The writer sees that she feels the same attraction as the writer once did.",
+        "D": "The writer is making fun of her clothes."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "The writer 'recognised at once' the expression on her face.",
+        "cs": "V jejím výrazu poznává sám sebe při prvním setkání s plavcem."
+      }
+    }
+  ]
+}

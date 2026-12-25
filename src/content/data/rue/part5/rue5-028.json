@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-028",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What my students taught me about lying",
+  "topic": "teaching and ethics",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "Each September I begin my course in ethics by telling the class three things about myself, one of which is untrue, and inviting them to guess which. I have done it for so long that I could no longer swear to all of the true ones. It breaks the ice. It also allows me to say, when they have failed to catch me, that we are much worse at recognising lies than we like to think, which has been shown again and again: in the laboratory, people do about as well as if they tossed a coin, and policemen do no better than anybody else. They are merely more certain.\n\nLast year a student named Petra put up her hand and said that I had scratched my ear. I had, it seems, scratched it during the untrue one. I explained, kindly, that this is a very widespread belief for which there is no evidence. Liars do not scratch their ears. They do not look up to the left; they do not blink more than you or I. She wrote this down. At the end of the hour she remained behind and told me, just as kindly, that she had not been talking about liars. She had been talking about me. I always did it, she said, whenever I came to a bit that I had said many times before.\n\nI went home and thought about that. It was not a lie that she had caught but something duller and closer to home: the moment when one stops meaning a thing and simply plays it, like a record. I have looked out for my ear ever since. I can report that in the course of a week I scratched it while telling my wife that I would see to the gutter, while assuring a colleague that I had enjoyed his book, and during a lecture on honesty.\n\nPhilosophers have on the whole been hard on lying. Kant would not permit it even to a murderer at the door. My students find this absurd, and every year they come up with the same excellent examples: the surprise party, the dying grandmother, the hideous pullover. What I had not noticed until I began to listen, instead of waiting for them to finish, is that in all of their examples it is other people who are being protected. Nobody ever offers the kind of lie that most of us in fact tell from morning till night, which protects no one but the speaker, and mainly from inconvenience. \"I didn't see your message.\" When I pointed this out, there was a silence, and several people looked at their telephones.\n\nSo we tried an experiment. For one week each of us was to write down every untrue thing that he or she said. There was no obligation to stop. The average was fourteen, though I would not put much faith in it, for obvious reasons. More interesting was what happened to the lies while they were being counted. They shrank. \"It's a bother,\" one young man wrote. \"By the time I've got the notebook out I might as well have told the truth.\" Another found that she had nearly given up saying \"I'm fine\", and that conversations had got longer, and that she was not sure whether she had time for it.\n\nThis September I told the new class my three things. I had taken some trouble, and they were all fresh; I had never told them to a soul. A boy in the front row guessed right at once. I asked how he had known. He said that two of them had sounded as if I minded. Petra, who has become my assistant, was sitting by the window, and I did not look at her, and I kept both hands on the desk.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does the writer say about police officers?",
+      "options": {
+        "A": "They detect lies better than most people.",
+        "B": "They trust their own judgement too much.",
+        "C": "They have been trained in the wrong way.",
+        "D": "They often lie themselves."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "They 'do no better than anybody else. They are merely more certain.'",
+        "cs": "Nejsou lepší, jen jsou si jistější."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What had Petra noticed about the writer?",
+      "options": {
+        "A": "He was not aware of his true feelings.",
+        "B": "He was nervous when he lied.",
+        "C": "He showed when he was repeating something without thinking.",
+        "D": "He did not know the research on lying."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "He scratched his ear whenever he 'came to a bit that I had said many times before'.",
+        "cs": "Škrábal se, když říkal něco naučeného, ne když lhal."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does the writer mention the lecture on honesty?",
+      "options": {
+        "A": "for ironic effect",
+        "B": "to advertise his course",
+        "C": "to show that he had prepared badly",
+        "D": "to prove that Petra was wrong"
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "He caught himself being insincere even while speaking about honesty.",
+        "cs": "Ironie: neupřímný byl i při přednášce o upřímnosti."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What is missing from the students' usual examples?",
+      "options": {
+        "A": "lies told by children",
+        "B": "lies which cause serious harm",
+        "C": "lies about clothes",
+        "D": "lies that only make life easier for the liar"
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "Most lies protect 'no one but the speaker, and mainly from inconvenience'.",
+        "cs": "Chybí lži, které šetří pohodlí samotného mluvčího."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What effect did the experiment have?",
+      "options": {
+        "A": "The students lied less because recording it was a nuisance.",
+        "B": "The students became less friendly.",
+        "C": "The students invented lies for the notebook.",
+        "D": "The students stopped talking to each other."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'By the time I've got the notebook out I might as well have told the truth.'",
+        "cs": "Zapisovat lež bylo otravnější než říct pravdu, takže lží ubylo."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does the writer keep 'both hands on the desk' at the end?",
+      "options": {
+        "A": "He is angry with the boy.",
+        "B": "He is afraid of giving himself away to Petra.",
+        "C": "He wants to look strict.",
+        "D": "He is about to stand up."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "Petra knows that he scratches his ear, so he avoids doing it.",
+        "cs": "Petra zná jeho zlozvyk s uchem, a tak si hlídá ruce."
+      }
+    }
+  ]
+}

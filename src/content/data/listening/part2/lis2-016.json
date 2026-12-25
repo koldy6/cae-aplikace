@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-016",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: running a mobile library",
+  "topic": "books and community",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Nell Farrow talking about driving a library van."
+    },
+    {
+      "speaker": "A",
+      "text": "Good morning. I'm Nell Farrow, and I drive a library. It's got four wheels, three thousand books and a heater that works on Thursdays."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd been a driver all along, but not of books. I used to deliver bread. The council was looking for somebody who could reverse down a farm track, and I could do that in my sleep. Nobody asked whether I liked reading."
+    },
+    {
+      "speaker": "A",
+      "text": "I've got twenty-three stops in a fortnight. The furthest is an island. Well, it's an island twice a day, when the tide's in, and if I stay too long with Mr Gow, I'm there for the night. It's happened twice."
+    },
+    {
+      "speaker": "A",
+      "text": "You'd expect people to want novels, and they do. But what I can never have enough of is cookery books. I think that they read them like novels, to be honest. They come back quite clean."
+    },
+    {
+      "speaker": "A",
+      "text": "The rule is that you may keep a book for three weeks. I don't charge fines. If something's late, I ask for a biscuit. The council thinks that there's a biscuit budget."
+    },
+    {
+      "speaker": "A",
+      "text": "The hardest day of my year is the medical. If my eyes go, the van goes, because there's no one else who wants to do it. So I eat a great many carrots."
+    },
+    {
+      "speaker": "A",
+      "text": "There's a lady of ninety-four at the top of the valley. She'd stopped being able to see the print, and she was going to cancel her card. I started to record the first chapter of things on my phone, so that she could choose. Then my husband did chapter two. Now half of the choir's at it."
+    },
+    {
+      "speaker": "A",
+      "text": "People tell me that everybody's got the internet. They haven't, not up there. And even if they had, it wouldn't toot its horn at them. I toot twice at every stop, and you'll see the doors open. For some of them, I know, I'm the only visitor that week."
+    },
+    {
+      "speaker": "A",
+      "text": "If you'd like to come with me for a day, I'm allowed to take one passenger. You'll have to hold the ladder. And bring a cushion, I beg you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "In her previous job, Nell used to deliver",
+      "after": ".",
+      "answers": [
+        "bread"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I used to deliver bread.'",
+        "cs": "Dřív rozvážela chleba."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Nell has twice had to spend the night at a stop because of the",
+      "after": ".",
+      "answers": [
+        "tide"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's an island twice a day, when the tide's in.'",
+        "cs": "Příliv ji dvakrát uvěznil."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The kind of books that are most in demand is",
+      "after": ".",
+      "answers": [
+        "cookery books",
+        "cookery",
+        "cookbooks"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What I can never have enough of is cookery books.'",
+        "cs": "Nejžádanější jsou kuchařky."
+      }
+    },
+    {
+      "n": 4,
+      "before": "When a book is returned late, Nell asks for a",
+      "after": ".",
+      "answers": [
+        "biscuit"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I don't charge fines. If something's late, I ask for a biscuit.'",
+        "cs": "Místo pokuty chce sušenku."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Every year Nell is worried about the test of her",
+      "after": ".",
+      "answers": [
+        "eyes",
+        "eyesight"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The hardest day is the medical: 'If my eyes go, the van goes.'",
+        "cs": "Bojí se, že jí při prohlídce neprojde zrak."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Nell began to record books for a woman who was unable to",
+      "after": ".",
+      "answers": [
+        "see",
+        "see the print",
+        "see print",
+        "read"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'She'd stopped being able to see the print.'",
+        "cs": "Stará paní už neviděla na písmena."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The recordings are now made with the help of members of the",
+      "after": ".",
+      "answers": [
+        "choir"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Now half of the choir's at it.'",
+        "cs": "Nahrává i půlka sboru."
+      }
+    },
+    {
+      "n": 8,
+      "before": "A person who comes with her for a day will have to hold the",
+      "after": ".",
+      "answers": [
+        "ladder"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You'll have to hold the ladder.' She also recommends a cushion.",
+        "cs": "Spolujezdec drží žebřík. Polštář jen doporučuje."
+      }
+    }
+  ]
+}

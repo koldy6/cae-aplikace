@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-025",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four festivals",
+  "topic": "culture",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "The Night of Open Kitchens",
+      "text": "Once a year two hundred households in the old town put a lantern in the window, and that means that you may go in. You do not book and you do not pay. You are given a plate, and you sit down with whoever is there. I had dumplings with a tram driver, and a pudding that I would rather not describe, and I was home by three. It is chaos, and that is the beauty of it. If you have an allergy, or a train to catch, this is not for you. The organisers, if one can call them that, put out no programme, and the only advice I was given was to bring my own spoon. I had thought that it was a joke."
+    },
+    {
+      "id": "B",
+      "heading": "Silent Weekend",
+      "text": "Eleven hundred people come to a lake for two days in order not to talk. There is music, played by excellent musicians, with long gaps in it. I had been sent by my newspaper, and I arrived in a mocking mood. It lasted until the first supper. Have you ever heard eleven hundred people eat soup? One laughs, and then one stops, and after that something odd takes place, and I found that I knew exactly what sort of person was sitting opposite me. The tickets are shockingly dear, considering that you are paying for nothing. The mosquitoes were the only ones who broke the rules. I have never slept so well."
+    },
+    {
+      "id": "C",
+      "heading": "The Festival of Bad Films",
+      "text": "They show the worst that have ever been made, and the audience joins in. It is held in a former swimming bath, and you sit in the deep end. The people who come have been coming for years, they know every awful line by heart, and they shout it at the screen a second early. For a newcomer it can be a bit like being at somebody else's family Christmas. Then an elderly man got up on the stage who had directed one of them, in 1961, and whom they had found in a home. He got an ovation of eleven minutes. He told us that he had been quite serious about it. There was not a sound, and then they stood up again."
+    },
+    {
+      "id": "D",
+      "heading": "Harvest of Words",
+      "text": "A book festival in a wine village, with readings in the cellars. It was started by a teacher with thirty chairs, and it now has a sponsor, a red carpet and a car park in what used to be a meadow. The big names read for forty minutes and are driven off. Go for the mornings, when the cellars belong to beginners, and an unknown writer of nineteen reads to nine people and a barrel. I heard a story there that I shall not forget. The villagers grumble about the traffic, and let their spare rooms for the price of a grand hotel. The wine is included, which may explain some of the applause."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "has lost some of its original charm by growing?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "It began with 'thirty chairs' and now has a sponsor, a red carpet and a car park.",
+        "cs": "Z malé akce se stal velký podnik se sponzorem."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "changed the attitude of a doubtful visitor?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "The writer 'arrived in a mocking mood', which lasted 'until the first supper'.",
+        "cs": "Autor(ka) přijel(a) s posměchem, ale rychle ho (ji) to přešlo."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "may make someone who comes for the first time feel left out?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'For a newcomer it can be a bit like being at somebody else's family Christmas.'",
+        "cs": "Nováček si může připadat jako na cizích Vánocích."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "costs visitors nothing?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You do not book and you do not pay.'",
+        "cs": "Neplatí se."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "is better at one particular time of day?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'Go for the mornings.'",
+        "cs": "Doporučuje se dopoledne."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "gave long-delayed recognition to someone?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The old director received 'an ovation of eleven minutes'.",
+        "cs": "Starý režisér se dočkal ovací."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "involves meeting strangers without choosing them?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You sit down with whoever is there.'",
+        "cs": "Sednete si k tomu, kdo tam zrovna je."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "seems overpriced for what it offers?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'The tickets are shockingly dear, considering that you are paying for nothing.'",
+        "cs": "Lístky jsou podle textu nehorázně drahé."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "is not recommended to people who need things to be planned?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "'If you have an allergy, or a train to catch, this is not for you.'",
+        "cs": "Nehodí se pro toho, kdo musí stihnout vlak nebo má alergii."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "brings local people both trouble and profit?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The villagers 'grumble about the traffic' and rent out rooms at high prices.",
+        "cs": "Místní si stěžují na dopravu, ale vydělávají na pokojích."
+      }
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-018",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a taxi, a swimming pool, a letter",
+  "topic": "city life and the past",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a taxi driver talking to a passenger. The passenger speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you mind if I ask you something? You haven't switched on your navigation."
+        },
+        {
+          "speaker": "B",
+          "text": "I had one. My wife gave it to me. We had a difference of opinion about a bridge, and I turned it off in the middle of a sentence. That was six years ago."
+        },
+        {
+          "speaker": "A",
+          "text": "But isn't it quicker?"
+        },
+        {
+          "speaker": "B",
+          "text": "On an empty road, no doubt. It can't know that there's a school on the left that comes out in four minutes. I can. I'm not against the thing. When I go to my daughter's in Leeds I'd be lost without it. But I don't go to work in Leeds."
+        },
+        {
+          "speaker": "A",
+          "text": "You're a dying breed."
+        },
+        {
+          "speaker": "B",
+          "text": "So I'm told, generally by people who are stuck behind the school."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the driver say about navigation systems?",
+          "options": {
+            "A": "They are always wrong.",
+            "B": "They are useful in places he does not know.",
+            "C": "They are too expensive."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "In Leeds he would 'be lost without it'.",
+            "cs": "Hodí se tam, kde to nezná (Leeds)."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why does he mention the school?",
+          "options": {
+            "A": "to show the value of local knowledge",
+            "B": "to explain why he is late",
+            "C": "to complain about parents"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "He knows that the school 'comes out in four minutes', which the machine cannot know.",
+            "cs": "Dokazuje výhodu místní znalosti."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two friends talking at a swimming pool. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You've got to stop counting. I can hear you from the next lane."
+        },
+        {
+          "speaker": "B",
+          "text": "If I don't count, I don't know when I've finished."
+        },
+        {
+          "speaker": "A",
+          "text": "You've finished when you're tired, or when you're bored. I was the same as you. Forty lengths, every morning, and if I did thirty-eight I was miserable all day. Then I hurt my shoulder, and I was only allowed to float. I floated for a month."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds dreadful."
+        },
+        {
+          "speaker": "A",
+          "text": "It was the best month I've ever had in here. There's a window in the roof. Had you noticed it?"
+        },
+        {
+          "speaker": "B",
+          "text": "No."
+        },
+        {
+          "speaker": "A",
+          "text": "Four years, and he's never noticed the window. Turn over. Go on. Two minutes. I'll count for you, if it makes you happier."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What made the woman change the way she uses the pool?",
+          "options": {
+            "A": "a comment by a friend",
+            "B": "boredom",
+            "C": "an injury"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'I hurt my shoulder, and I was only allowed to float.'",
+            "cs": "Změnilo ji zranění ramene."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What is the woman trying to persuade the man to do?",
+          "options": {
+            "A": "relax and look around",
+            "B": "swim more lengths",
+            "C": "see a doctor"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "She wants him to turn over and look at the window in the roof.",
+            "cs": "Chce, aby se uvolnil a podíval se nahoru."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman telling a presenter about a letter. The presenter speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "This letter was posted in 1971, and it reached you last month."
+        },
+        {
+          "speaker": "A",
+          "text": "It had fallen behind a cupboard at the sorting office. They found it when they moved. A young man brought it round himself, in a clean shirt. I thought somebody had died."
+        },
+        {
+          "speaker": "B",
+          "text": "And it was from your sister."
+        },
+        {
+          "speaker": "A",
+          "text": "She'd gone to Australia, and we'd had words before she left. I waited for a letter, and it didn't come, so I didn't write either. We didn't speak for nine years. And here it is. \"I'm sorry about the coat.\" Four words, fifty-five years late."
+        },
+        {
+          "speaker": "B",
+          "text": "You must be heartbroken."
+        },
+        {
+          "speaker": "A",
+          "text": "I rang her up and read it to her. We couldn't speak for laughing. Neither of us can remember any coat."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why did the sisters lose contact?",
+          "options": {
+            "A": "They disagreed about money.",
+            "B": "One of them had moved without telling the other.",
+            "C": "Each was waiting for the other to write."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'I waited for a letter, and it didn't come, so I didn't write either.'",
+            "cs": "Dopis nedorazil, a tak nenapsala ani druhá."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "How did the sisters react to the letter?",
+          "options": {
+            "A": "with regret",
+            "B": "with amusement",
+            "C": "with anger at the post office"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'We couldn't speak for laughing.'",
+            "cs": "Smály se: na žádný kabát si nevzpomínají."
+          }
+        }
+      ]
+    }
+  ]
+}

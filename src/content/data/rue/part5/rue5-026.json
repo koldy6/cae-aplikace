@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-026",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The price of a painting",
+  "topic": "art and value",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "For sixty years a small picture of a boy with a jug hung in the dining room of a hotel in the Alps, between the barometer and the door to the kitchen. The guests hung their hats beneath it. When the hotel was sold in 2011, the picture went with the furniture to a dealer, who put a price of four hundred euros on it and was glad to accept three.\n\nThe buyer was a dentist who liked jugs. A friend of his, however, had once worked for a museum, and she turned the picture over. I shall leave out the next two years, which were chiefly a matter of chemistry. At the end of them eleven experts sat round a table, and nine of them agreed that the boy had been painted in 1634 by a man whose name everybody knows. The picture was insured for fourteen million. It had not, in the meantime, changed in any way.\n\nI went to see it last month. It has a wall to itself now, and a guard. People come in, look at the label, open their eyes wide and look at the boy, in that order. I did the same. I thought that it was wonderful. The light falls on the jug as if it had been waiting all day to do so, and the boy is on the point of saying something that he will regret. And I thought of the hats. Some of the people who hung them there must have had better eyes than mine, and yet, in sixty years, as far as anyone is aware, not one of them ever said to the waiter, \"Excuse me, who is that?\"\n\nIt is tempting to conclude that the whole business of art is a fraud, that we admire what we are told to admire and that the fourteen million are paid for the label. My brother-in-law came to this conclusion in the car. I cannot quite go along with him. The label did not put the light on the jug; it was there all the time, next to the barometer. What the label did was to make me stand still for ten minutes. Most things, I suspect, will repay ten minutes. We cannot give ten minutes to everything, so we let somebody else decide, and we go where the guard is.\n\nThere is a sad side to this, which concerns the two experts who were not convinced. One of them has since changed his mind. The other, a Dutch lady of over eighty, has not. She believes that the picture was painted by a pupil, a boy of nineteen or twenty of whom nothing else survives, and she has given her reasons in an article which I found hard to answer. If she is right, it will be moved to another room and lose about thirteen and a half million overnight. She was asked by a journalist whether that would not be a pity. \"For whom?\" she said. \"I should be delighted. We have plenty of pictures by the other one.\"\n\nThe dentist, I am told, is a contented man. He sold the picture for a sum that he does not discuss, and with a little of the money he had a copy made, by a student, extremely well. It hangs in his waiting room. He put no label on it, and he has kept a sort of record. In eight years one patient has asked who painted it. She was six, and what she actually wanted to know was what the boy was going to say.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does the writer say that the picture 'had not, in the meantime, changed in any way'?",
+      "options": {
+        "A": "to praise the way it had been stored",
+        "B": "to stress that only opinions about it had changed",
+        "C": "to criticise the experts for working slowly",
+        "D": "to suggest that it needed cleaning"
+      },
+      "answer": "B",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The price rose from 300 euros to 14 million, but the object was the same.",
+        "cs": "Obraz zůstal stejný, změnil se jen názor a cena."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the writer notice about visitors to the museum?",
+      "options": {
+        "A": "They read about the picture before looking at it.",
+        "B": "They stay for only a short time.",
+        "C": "They are more interested in the guard.",
+        "D": "They do not recognise the painter."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "They look at the label, 'open their eyes wide and look at the boy, in that order'.",
+        "cs": "Nejdřív čtou popisek, pak se teprve dívají na obraz."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "How does the writer respond to the brother-in-law's conclusion?",
+      "options": {
+        "A": "It is completely right.",
+        "B": "It is offensive to artists.",
+        "C": "It ignores the real quality of the picture.",
+        "D": "It is based on wrong figures."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'The label did not put the light on the jug; it was there all the time.'",
+        "cs": "Popisek kvalitu nevytvořil: světlo na džbánu tam bylo pořád."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does the writer mean by 'we go where the guard is'?",
+      "options": {
+        "A": "We feel safer in museums.",
+        "B": "We follow the crowd because we are lazy.",
+        "C": "We enjoy being watched.",
+        "D": "We rely on others to tell us what deserves attention."
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "We cannot give time to everything, 'so we let somebody else decide'.",
+        "cs": "Nemáme čas na vše, a tak necháme rozhodnout jiné."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does the Dutch expert's answer suggest?",
+      "options": {
+        "A": "She values the discovery of an unknown painter more than money.",
+        "B": "She wants to reduce the price in order to buy it.",
+        "C": "She dislikes the famous painter.",
+        "D": "She is no longer sure of her opinion."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "She would be 'delighted', because there are 'plenty of pictures by the other one'.",
+        "cs": "Radovala by se z neznámého malíře; peníze jsou jí jedno."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is the point of the last paragraph?",
+      "options": {
+        "A": "A copy can never replace an original.",
+        "B": "Children are better at judging art than experts.",
+        "C": "People seldom look carefully without being told to.",
+        "D": "The dentist regrets having sold the picture."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "Without a label, only one patient in eight years has taken an interest in the picture.",
+        "cs": "Bez popisku si obrazu za osm let všiml jediný pacient."
+      }
+    }
+  ]
+}

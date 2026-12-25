@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-028",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: writing instructions",
+  "topic": "language and work",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Petra Lang talking about writing instructions for products."
+    },
+    {
+      "speaker": "A",
+      "text": "Hello. I'm Petra Lang, and I've written more words than most novelists, and you've thrown every one of them away. I write instructions."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd wanted to be a poet. It turns out to be the same work. You've got very little space, and each word has got to be the right one. The pay's better."
+    },
+    {
+      "speaker": "A",
+      "text": "My first job was a toaster. I wrote four pages, and I was proud of them. Then my boss made me watch a man try to use it. He looked at page one, he turned it over to see if there were any pictures, and he put it in the bin. I've started with a picture ever since."
+    },
+    {
+      "speaker": "A",
+      "text": "The word that I never use is \"simply\". If you write, \"Simply attach part B\", and they can't, they feel stupid. They won't blame you. They'll blame themselves, and they'll never buy anything from you again."
+    },
+    {
+      "speaker": "A",
+      "text": "We test everything on real people. I don't want engineers. The best testers are grandparents, because they do exactly what it says. If it says, \"Press any key,\" they'll ask me which one."
+    },
+    {
+      "speaker": "A",
+      "text": "The strangest warning that I've had to write was on a pushchair. \"Remove child before folding.\" I thought that it was a joke, and the lawyers went rather quiet."
+    },
+    {
+      "speaker": "A",
+      "text": "What about translation? I write in English, and it goes into twenty-six languages. If my sentence is longer than fifteen words, something will go wrong in Hungarian. I've never been to Hungary, but I think of it every day."
+    },
+    {
+      "speaker": "A",
+      "text": "People tell me that nobody needs instructions any more, because there's always a film on the internet. There's something in that. But when do people read what I've written? At night, when the boiler's gone out, and the baby's crying, and there's no connection."
+    },
+    {
+      "speaker": "A",
+      "text": "I imagine that person whenever I write. I want her to feel that somebody's in the room."
+    },
+    {
+      "speaker": "A",
+      "text": "I got a letter last year, my first in nineteen years. It said, \"Dear whoever you are, it worked.\" I've had it framed."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "When she was young, Petra hoped to be a",
+      "after": ".",
+      "answers": [
+        "poet"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I'd wanted to be a poet.'",
+        "cs": "Chtěla být básnířkou."
+      }
+    },
+    {
+      "n": 2,
+      "before": "Since her first job, she has always begun with a",
+      "after": ".",
+      "answers": [
+        "picture"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I've started with a picture ever since.'",
+        "cs": "Začíná vždy obrázkem."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The word that Petra avoids is '",
+      "after": "'.",
+      "answers": [
+        "simply"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The word that I never use is \"simply\".'",
+        "cs": "Nepoužívá slovo 'simply', lidé se pak cítí hloupě."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The people who are best at testing her work are",
+      "after": ".",
+      "answers": [
+        "grandparents"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The best testers are grandparents, because they do exactly what it says.'",
+        "cs": "Nejlepší testeři jsou prarodiče."
+      }
+    },
+    {
+      "n": 5,
+      "before": "She once had to write a surprising warning for a",
+      "after": ".",
+      "answers": [
+        "pushchair"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The strangest warning ... was on a pushchair.'",
+        "cs": "Podivné varování bylo na kočárku."
+      }
+    },
+    {
+      "n": 6,
+      "before": "To avoid problems in translation, her sentences have no more than",
+      "after": "words.",
+      "answers": [
+        "fifteen",
+        "15"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'If my sentence is longer than fifteen words, something will go wrong.'",
+        "cs": "Věty mají nejvýš 15 slov (26 je počet jazyků)."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Petra imagines a reader whose",
+      "after": "has stopped working at night.",
+      "answers": [
+        "boiler"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'At night, when the boiler's gone out.'",
+        "cs": "Představuje si člověka, kterému v noci zhasl kotel."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Last year, for the first time, she received a",
+      "after": "of thanks.",
+      "answers": [
+        "letter"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I got a letter last year, my first in nineteen years.'",
+        "cs": "Dostala první děkovný dopis."
+      }
+    }
+  ]
+}

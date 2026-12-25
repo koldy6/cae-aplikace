@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-023",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a town crier, a night at the opera, a snowman",
+  "topic": "traditions and leisure",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a tourist talking to a man who announces the news in the street. The tourist speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "I thought that town criers had died out centuries ago."
+        },
+        {
+          "speaker": "B",
+          "text": "So did the town. They brought it back for a festival in 1996, just for the weekend, and nobody ever told me to stop."
+        },
+        {
+          "speaker": "A",
+          "text": "And do people listen? They've all got the news on their phones."
+        },
+        {
+          "speaker": "B",
+          "text": "They've got the world's news. They haven't got Mrs Bell's cat. I do lost animals, birthdays and road works. If there's a war on, they'll have to look it up."
+        },
+        {
+          "speaker": "A",
+          "text": "It must be hard on the voice."
+        },
+        {
+          "speaker": "B",
+          "text": "Honey, and I never whisper. It's whispering that ruins it. The funny thing is, I was the quietest boy in my class. I had a stammer. When I put this hat on it isn't there. I take the hat off, and it's waiting for me on the step."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What kind of news does the man announce?",
+          "options": {
+            "A": "international",
+            "B": "local",
+            "C": "historical"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "He does 'lost animals, birthdays and road works'.",
+            "cs": "Hlásí jen místní zprávy."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What effect does the job have on the man?",
+          "options": {
+            "A": "It frees him from a difficulty.",
+            "B": "It has damaged his voice.",
+            "C": "It makes him nervous."
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "He has a stammer, but 'when I put this hat on it isn't there'.",
+            "cs": "V klobouku nekoktá."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a couple talking during an interval at the opera. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "How many more acts are there?"
+        },
+        {
+          "speaker": "A",
+          "text": "Two. You were asleep."
+        },
+        {
+          "speaker": "B",
+          "text": "I was listening with my eyes shut."
+        },
+        {
+          "speaker": "A",
+          "text": "You were snoring in the love scene. The lady in front turned round."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, she takes such a long time to say it. \"I love you, I love you.\" He heard her the first time."
+        },
+        {
+          "speaker": "A",
+          "text": "That's what it's for. In real life you say it once and then somebody asks what's for dinner. Here you've got twenty minutes of it. Don't look at the words above the stage. That's what's sending you off. Just watch her hands."
+        },
+        {
+          "speaker": "B",
+          "text": "Her hands?"
+        },
+        {
+          "speaker": "A",
+          "text": "Trust me. One act. If you're still bored, I'll come to the football."
+        },
+        {
+          "speaker": "B",
+          "text": "The whole match?"
+        },
+        {
+          "speaker": "A",
+          "text": "Both halves."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What is the man's criticism of the opera?",
+          "options": {
+            "A": "The story is unclear.",
+            "B": "The singers are too quiet.",
+            "C": "It is too repetitive."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'She takes such a long time to say it ... He heard her the first time.'",
+            "cs": "Vadí mu, že se všechno opakuje."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the woman promise?",
+          "options": {
+            "A": "to go to a match with him",
+            "B": "to leave after the next act",
+            "C": "to explain the words"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'If you're still bored, I'll come to the football.'",
+            "cs": "Slíbí, že s ním půjde na fotbal."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman talking to her neighbour about a snowman. The neighbour speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "He's magnificent. Did the children make him?"
+        },
+        {
+          "speaker": "A",
+          "text": "The children are in Spain with their father. I made him. I started at six, before it was light, so that nobody would see."
+        },
+        {
+          "speaker": "B",
+          "text": "Why shouldn't they see?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a head teacher. I'd just sent a letter to nine hundred families about slippery paths."
+        },
+        {
+          "speaker": "B",
+          "text": "And?"
+        },
+        {
+          "speaker": "A",
+          "text": "And I looked out of the window, and I thought, I'm fifty-three, how many more of these am I going to get? So I put my ski suit on. I haven't been so happy since I don't know when. I even talked to him."
+        },
+        {
+          "speaker": "B",
+          "text": "He's got my hat on."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. I was going to bring it back at eight."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why did the woman begin so early?",
+          "options": {
+            "A": "She was afraid that the snow would melt.",
+            "B": "She had to go to work.",
+            "C": "She did not want to be noticed."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'Before it was light, so that nobody would see.'",
+            "cs": "Nechtěla, aby ji někdo viděl."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What made her decide to do it?",
+          "options": {
+            "A": "a request from her children",
+            "B": "the thought of time passing",
+            "C": "a letter from a parent"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I'm fifty-three, how many more of these am I going to get?'",
+            "cs": "Napadlo ji, kolik sněhů ji ještě čeká."
+          }
+        }
+      ]
+    }
+  ]
+}

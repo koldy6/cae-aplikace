@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-014",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who missed something important",
+  "topic": "life events",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "I slept through my own birthday party. I'd come off a double shift, and I sat down on the bed to take off my shoes. They'd got sixty people in the garden, and a band."
+        },
+        {
+          "speaker": "B",
+          "text": "Nobody woke me. They looked in, and I was lying there with one shoe on, and they shut the door. I woke up at six in the morning, and there was a piece of cake on my chest. I've never felt so loved."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "It was my sister's wedding, and there was a volcano. In Iceland. Not one plane in the whole of Europe. I'd got the dress on, I was sitting in an airport in Rome in lilac silk."
+        },
+        {
+          "speaker": "A",
+          "text": "They put me on a screen, on a chair, between my parents. I waved for three hours. She's getting married again next month. I shouldn't laugh. But I've booked the train, and I'm going a week early."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "The final. Four years I'd waited, and I'd got the ticket, the real thing. And I went on the wrong day. I'd written it on the calendar myself, a seven that looked like a one."
+        },
+        {
+          "speaker": "B",
+          "text": "I stood outside the stadium, and it was as quiet as a church. The man at the gate made me a cup of tea. I don't write anything down any more without saying it out loud. My wife finds it very wearing."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "My daughter's first steps. I was in a meeting. It was about whether to have a meeting. My mother rang, and I went and stood in the car park."
+        },
+        {
+          "speaker": "A",
+          "text": "She'd filmed it, everybody said how lucky that was. I can't watch it. I've tried. You can see my empty chair. I went down to three days a week after that. They told me that it would harm my career, and it has."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd been told to be at the lawyer's at ten o'clock, for my aunt's will. I'd stopped to help a man with a puncture. It took an hour, and I was covered in oil."
+        },
+        {
+          "speaker": "B",
+          "text": "When I got there they'd finished, and the solicitor was laughing. She'd left the money to \"whichever of my nephews turns up last, since he'll have had a good reason\". She always was peculiar. I bought the man with the puncture a new car."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker miss the event?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "They had lost the invitation.",
+      "B": "There was a natural disaster.",
+      "C": "They had an argument.",
+      "D": "They were at work.",
+      "E": "They were exhausted.",
+      "F": "They were ill.",
+      "G": "They had misread a date.",
+      "H": "They were helping someone."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What happened as a result?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They received an apology.",
+      "B": "They have changed a habit.",
+      "C": "They reduced their working hours.",
+      "D": "They realised how much others cared.",
+      "E": "They have made sure of being early next time.",
+      "F": "They benefited financially.",
+      "G": "They stopped going to parties.",
+      "H": "They lost a friend."
+    }
+  },
+  "answers1": [
+    "E",
+    "B",
+    "G",
+    "D",
+    "H"
+  ],
+  "answers2": [
+    "D",
+    "E",
+    "B",
+    "C",
+    "F"
+  ],
+  "explanations1": [
+    {
+      "en": "He had 'come off a double shift' and fell asleep.",
+      "cs": "Po dvojité směně usnul."
+    },
+    {
+      "en": "A volcano had stopped all the planes.",
+      "cs": "Létání zastavila sopka."
+    },
+    {
+      "en": "He had written 'a seven that looked like a one' on the calendar.",
+      "cs": "Spletl si datum v kalendáři."
+    },
+    {
+      "en": "'I was in a meeting.'",
+      "cs": "Byla na poradě."
+    },
+    {
+      "en": "He had stopped to help a man with a puncture.",
+      "cs": "Pomáhal cizímu muži s kolem."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I've never felt so loved.'",
+      "cs": "Poznal, jak ho mají rádi."
+    },
+    {
+      "en": "'I've booked the train, and I'm going a week early.'",
+      "cs": "Na další svatbu jede o týden dřív."
+    },
+    {
+      "en": "He says everything out loud when he writes it down.",
+      "cs": "Vše si při psaní říká nahlas."
+    },
+    {
+      "en": "'I went down to three days a week after that.'",
+      "cs": "Zkrátila si úvazek."
+    },
+    {
+      "en": "The aunt had left the money to the nephew who arrived last.",
+      "cs": "Zdědil peníze."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-014",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Living without a car",
+  "topic": "transport and lifestyle",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "When we sold the car I expected to feel virtuous. Instead I felt rich. Insurance, repairs, parking: we had been spending as much on that machine as on food. I will not pretend that our street smells any sweeter, for one car more or less makes no difference to the planet. But I have rediscovered my own legs, and my doctor has crossed two pills off my list. What about the country, people ask, what about a family? We have three children and live eleven kilometres from the nearest town. It takes planning, and rubber boots, and a neighbour with a van. My sons complained bitterly at first. Now the eldest repairs bicycles for half the village. I would not go so far as to say that everyone can do it, but far more people could than think they can."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "It is easy to live without a car in the centre of a capital city, and those who do so are fond of writing articles about it. My patients live in villages where the bus comes on Tuesdays. To tell a woman with two small children and a sick father that she should be planning her day better is an insult. I do not doubt that walking is good for her. She walks a good deal as it is. Nor do I doubt that it matters to the climate what each of us does; small things, multiplied by millions, are what the problem is made of. But the responsibility lies with those who took away the trains. Give people a real alternative, and they will leave the car in the garage without a single article having to be written."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I have never owned a car, and in thirty years I have been asked to defend this about once a week. The usual assumption is that I want to save the world. I do, and I believe that individuals can help to do it, if only by showing that it is possible. But I would be lying if I said that it was cheap. Trains cost me a fortune, and when I add the taxis on wet nights I doubt that I am any better off than my brother with his old Ford. What I have gained is time. He says that he drives to work in forty minutes. I read for an hour. As for my health, I am a stout man with a bad knee, and sitting in trains has not improved either of them."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "My company pays employees who give up their cars, and I was in charge of the scheme. The results were not what we had expected. People saved a good deal of money, and that was what they told us about first. They were also ill less often. What they did not do was to keep it up. After two years half of them had bought another car, and when we asked why, it was hardly ever laziness. It was children, or a parent in hospital, or a move to somewhere they could afford. I conclude that a car-free life is a stage that some of us pass through and not a model for all. The firm's effect on the climate, by the way, was too small to be measured, although it looks very well in our brochure."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from the others who mention it on whether giving up a car saves money?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C doubts that he is 'any better off'. A 'felt rich', and D says that people 'saved a good deal of money'.",
+        "cs": "C neušetřil (drahé vlaky a taxi). A i D píšou o úsporách."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's opinion about whether the choices of individuals matter to the climate?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "B: 'small things, multiplied by millions'. C believes that 'individuals can help'. A and D see no measurable effect.",
+        "cs": "B i C věří v přínos jednotlivců. A a D žádný znatelný vliv nevidí."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with D about whether families with children can manage without a car?",
+      "answer": "A",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "D says that children are a common reason for buying a car again. A lives in the country with three children and no car.",
+        "cs": "D: kvůli dětem si lidé auto zase koupí. A to se třemi dětmi zvládá."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares A's experience of the effect on health?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A's doctor has 'crossed two pills off my list', and D's employees 'were ill less often'. C's health has not improved.",
+        "cs": "A i D popisují lepší zdraví. C žádné zlepšení nevidí."
+      }
+    }
+  ]
+}

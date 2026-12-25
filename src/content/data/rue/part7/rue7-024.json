@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-024",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Teaching a robot to fold towels",
+  "topic": "robots and learning",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "The towel is blue, it is slightly damp, and it is winning. For eleven minutes the robot has been holding it by one corner and turning it this way and that in front of its cameras, like a man who has been handed somebody else's baby. Then it lets go, and the towel slides to the floor.\n\n[[1]]\n\nI had come with a question that I now feel rather shy of asking. Machines have beaten us at chess since 1997. They write our letters and read our X-rays. How can it be that they are defeated by something which my grandmother used to do while she was arguing with the radio?\n\n[[2]]\n\nWe do not notice this, because we have forgotten how we learned it. A baby spends the best part of two years picking things up and letting them fall, to the despair of those who have to bend down. What looks like mischief is in fact research. By the time the child can talk, it has carried out several hundred thousand experiments.\n\n[[3]]\n\nIt is a strange place to stand in, at midnight, with the lights off. The arms do not need any. They reach down into their boxes with a soft sigh, all at slightly different moments, and every so often there is a thud. Ines says that she sometimes goes in there when she cannot sleep.\n\n[[4]]\n\nThat trick is now used by all fourteen, and by the big robot too. I am shown it with a tea towel: two short jerks of the wrist, and the cloth hangs straight. It is exactly what my grandmother did. I am ridiculously moved, and I ask how soon there will be one of these in every home.\n\n[[5]]\n\nHe dropped a spoon forty times at breakfast. Her husband counted, with his head in his hands. She, on the other hand, had got down under the table in order to see it from below, and she is almost certain that at about the thirtieth he had begun to do it on purpose with the left.\n\n[[6]]\n\nThe silence is broken by one of the students, who begins to clap, and the robot, which has not been taught what that means, picks up the towel and shakes it out.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "In front of us the arms have come to a stop. The blue towel is lying on the table, folded in three. One edge sticks out a little. Ines bends down until her eyes are level with it, and for some time she says nothing at all."
+    },
+    {
+      "id": "B",
+      "text": "Ines has heard it before, and she blames the grandmother. A chessboard, she explains, has sixty-four squares, and a knight is always a knight. A towel has no fixed shape at all. Drop it a million times, and it will lie in a million different ways, and there is not one of them for which the rules have been written down."
+    },
+    {
+      "id": "C",
+      "text": "She laughs. Companies ring her up about it every week. She tells them ten years, and she has been telling them so for eight. What she does not tell them, she says, is that she is no longer sure that the folding is what interests her. She has a son of eleven months, and she has begun to watch him in a different way."
+    },
+    {
+      "id": "D",
+      "text": "She has grown fond of number nine. It is the clumsiest of them, on account of a loose joint, and it has had to find ways of doing things that have not occurred to the rest. It was nine that discovered that one can shake a sock. The engineers wanted to repair it, and she would not let them."
+    },
+    {
+      "id": "E",
+      "text": "The word \"robot\" was first used in a Czech play of 1920. It was suggested to the author by his brother, a painter, and it comes from an old word for the unpaid labour that peasants were obliged to do for their landlords."
+    },
+    {
+      "id": "F",
+      "text": "The robot has not had such a childhood, so they are trying to give it one. There are fourteen arms in the next room, working day and night, and all that they do is to pick up socks, sponges and slices of plastic bread. Whatever one arm discovers is passed on to the thirteen others before morning."
+    },
+    {
+      "id": "G",
+      "text": "Nobody in the laboratory seems to be disappointed. A year ago, says Ines Carvalho, who is in charge of the project, it would not have known that it was holding anything. She picks up the towel, shakes it out and gives it back. The two arms begin all over again."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Nobody seems to be disappointed' reacts to the towel falling. The writer's question follows.",
+        "cs": "Reakce na to, že ručník spadl. Pak přichází otázka."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Ines has heard it before' refers to the question, and 'the grandmother' to the one mentioned in it. 'We do not notice this' follows.",
+        "cs": "'It' = otázka, 'the grandmother' = babička z otázky. 'This' = jak složitý ručník je."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "F",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'Such a childhood' refers to the baby's experiments. 'A strange place' is the room with the arms.",
+        "cs": "'Such a childhood' = pokusy miminka. 'A strange place' = místnost s rameny."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Number nine' is one of the arms. 'That trick' refers to shaking a sock.",
+        "cs": "'Number nine' = jedno z ramen. 'That trick' = protřepat ponožku."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'She laughs' answers 'how soon'. 'He dropped a spoon' after the gap refers to her son.",
+        "cs": "'She laughs' reaguje na otázku 'how soon'. 'He' za mezerou = její syn."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'The blue towel' returns to the beginning of the text. 'The silence' refers to 'she says nothing at all'. Paragraph E, about the word 'robot', does not fit.",
+        "cs": "'The blue towel' se vrací k začátku. 'The silence' = 'says nothing at all'. Odstavec E o slově robot je navíc."
+      }
+    }
+  ]
+}

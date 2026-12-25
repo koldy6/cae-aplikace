@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-010",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: working as a tea taster",
+  "topic": "food and work",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Shireen Patel talking about her job as a tea taster."
+    },
+    {
+      "speaker": "A",
+      "text": "Hello, everybody. I'm Shireen Patel, and I drink about three hundred cups of tea a day. I don't swallow them, I should say, or I'd never leave the bathroom."
+    },
+    {
+      "speaker": "A",
+      "text": "I studied chemistry, and I'd hoped to go into perfume. I saw an advertisement for a tea company, and I thought, well, it's the same nose. The interview was odd. They didn't ask about my degree. They gave me five glasses of water, and I had to say which one had a grain of salt in it."
+    },
+    {
+      "speaker": "A",
+      "text": "You need five years of training before you're allowed to buy anything. For the first year I just swept the floor and listened. And I learned to slurp. It has to be as loud as possible, because the noise means air, and it's the air that carries the flavour to your nose."
+    },
+    {
+      "speaker": "A",
+      "text": "We use a silver spoon. It isn't snobbery. Steel leaves a taste, and wood remembers what it had yesterday. Mine belonged to the man who trained me."
+    },
+    {
+      "speaker": "A",
+      "text": "What we taste, we have to describe, and we've got our own words. \"Bright\" is good. \"Brisk\" is good. The worst thing that you can say about a tea is that it's \"flat\". I once said that to my mother-in-law, without thinking."
+    },
+    {
+      "speaker": "A",
+      "text": "People ask me what I have to give up. I can't eat onions during the week, and I can't wear perfume, which is rather sad when you think how I began. Chocolate I can have, thank goodness. And if I've got a cold, I stay at home. There's nothing that I can do."
+    },
+    {
+      "speaker": "A",
+      "text": "The biggest mistake that people make at home isn't the milk. You may put the milk in whenever you like. It's the water. They boil it twice. The second time there's no oxygen left, and the tea can't breathe."
+    },
+    {
+      "speaker": "A",
+      "text": "And what do I drink in the evening? Coffee? No. I have hot water with a slice of lemon. My husband says that it's like being married to a goldfish. Now, I've brought some samples, and the cups are at the back."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Shireen had originally wanted to work with",
+      "after": ".",
+      "answers": [
+        "perfume"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I'd hoped to go into perfume.' She studied chemistry.",
+        "cs": "Chtěla dělat parfémy. Chemii vystudovala."
+      }
+    },
+    {
+      "n": 2,
+      "before": "At the interview she had to find the glass that contained",
+      "after": ".",
+      "answers": [
+        "salt",
+        "grain of salt"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I had to say which one had a grain of salt in it.'",
+        "cs": "Měla poznat sklenici se zrnkem soli."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Tasters drink noisily because they need",
+      "after": "to carry the flavour.",
+      "answers": [
+        "air"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It's the air that carries the flavour to your nose.'",
+        "cs": "Chuť nese do nosu vzduch."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The best material for the spoon is",
+      "after": ".",
+      "answers": [
+        "silver"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We use a silver spoon.' Steel and wood affect the taste.",
+        "cs": "Stříbrná lžíce nemá vlastní chuť."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The most negative word that a taster can use is",
+      "after": ".",
+      "answers": [
+        "flat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The worst thing that you can say about a tea is that it's \"flat\".'",
+        "cs": "Nejhorší hodnocení je 'flat' (mdlý)."
+      }
+    },
+    {
+      "n": 6,
+      "before": "On working days Shireen has to avoid eating",
+      "after": ".",
+      "answers": [
+        "onions",
+        "onion"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I can't eat onions during the week.' Chocolate is allowed.",
+        "cs": "Nesmí cibuli. Čokoládu může."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Many people spoil their tea by boiling the water",
+      "after": ".",
+      "answers": [
+        "twice"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "'They boil it twice.' The milk does not matter.",
+        "cs": "Lidé vaří vodu dvakrát."
+      }
+    },
+    {
+      "n": 8,
+      "before": "In the evening Shireen drinks hot water with",
+      "after": ".",
+      "answers": [
+        "lemon",
+        "slice of lemon"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I have hot water with a slice of lemon.'",
+        "cs": "Večer pije horkou vodu s citronem."
+      }
+    }
+  ]
+}

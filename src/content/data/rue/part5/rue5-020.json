@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-020",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The understudy",
+  "topic": "theatre",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For three hundred and twelve performances Moira Kane sat in a dressing room without a window and waited for somebody else to fall ill. She was the understudy for the leading role in a play that ran for the better part of a year, which means that she had learned every line, every step and every sigh of a part that belonged to another woman. She was paid to be ready. She was not paid to be seen.\n\n\"People feel sorry for you,\" she says, \"and you have to let them, or they get confused.\" We are drinking tea in her kitchen, thirty years later. She is not in the least bitter, and she can see that this is a disappointment to me. The truth is that she loved it. She knew that play as nobody else did, not the director, and certainly not the star, who had never had occasion to watch it. Moira had watched it from the wings, from the back row and once, for a bet, from underneath the stage. She could tell from the first cough what sort of audience it was.\n\nThere were rules. You did not wish the leading lady good health in a loud voice. You did not ask how she had slept. If you met her in the corridor you were to look like a person who happened to be passing. The star was generous, on the whole, and at Christmas she gave Moira a scarf; but there was a moment, whenever she sneezed, in which their eyes would meet, and neither of them found it entirely comfortable.\n\nAnd then on a Tuesday in November the telephone rang at ten past five. I sit up, naturally. I have been waiting for this, and Moira knows it, and takes her time over the milk. She went on. She remembers walking to the mark, and the heat of the lamps, and after that very little. She is told that she was good. A critic who had come to see somebody else wrote two kind lines about her. What stayed with her was something different. In the second act there is a long silence, eleven seconds, which the star had always filled with a look out of the window. From the wings it had seemed to Moira the finest thing in the play. \"And I got there,\" she says, \"and I looked out, and there was nothing. A bit of painted cloth and a fireman eating a sandwich. She'd been making it up, every night. All of it. I nearly forgot to come back.\"\n\nThe star returned on the Wednesday. Agents rang, for a week or so. Moira took a small part in a small film, did not care for it, and before long she was back in a room without a window, by choice, in another theatre. She did the job for twenty-six years, and she went on eleven times. I ask whether she never wanted the part for herself. She thinks about how to put it. Some people, she says, want to be looked at, and others want to look, and it is a great piece of luck to find out early which kind you are. The audience had only ever seen the window. She had seen the window and the sandwich.\n\nShe teaches now, two mornings a week, at a drama school, where the students are all going to be famous. She makes each of them learn a part that they will never play. They complain bitterly, and they get rather good. One of them asked her last term what the point was of being ready for something that would probably not happen. \"I told her to look at the exits in this building,\" says Moira, \"and then to tell me she was sorry there hadn't been a fire.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does Moira say that people would \"get confused\"?",
+      "options": {
+        "A": "They do not know what an understudy does.",
+        "B": "They expect her to be unhappy about the job.",
+        "C": "They mix her up with the star.",
+        "D": "They think that she was well paid."
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "People feel sorry for her, but 'the truth is that she loved it'.",
+        "cs": "Lidé čekají, že jí bylo líto; ona tu práci milovala."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What advantage did Moira have over the star?",
+      "options": {
+        "A": "She was a better actress.",
+        "B": "She had more free time.",
+        "C": "She knew the director personally.",
+        "D": "She had seen the play from the outside."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "The star 'had never had occasion to watch it'.",
+        "cs": "Hvězda hru nikdy neviděla z hlediště, Moira ano."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What made the moments after a sneeze uncomfortable?",
+      "options": {
+        "A": "Moira's success depended on the star's illness.",
+        "B": "The star was afraid of catching a cold.",
+        "C": "Moira had made fun of her.",
+        "D": "It was forbidden to speak in the corridor."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "Both knew that Moira could go on only if the star fell ill.",
+        "cs": "Obě věděly, že Moira může hrát, jen když hvězda onemocní."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What impressed Moira most when she played the part?",
+      "options": {
+        "A": "the reaction of the critic",
+        "B": "the heat of the lamps",
+        "C": "how much the star had been imagining",
+        "D": "how few people were in the audience"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "There was nothing behind the window: 'She'd been making it up, every night.'",
+        "cs": "Za oknem nic nebylo; hvězda si ten pohled celý vymýšlela."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does 'the window and the sandwich' stand for?",
+      "options": {
+        "A": "success and failure",
+        "B": "the illusion and what lies behind it",
+        "C": "work and rest",
+        "D": "the past and the present"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "The audience saw only the illusion (the window). She also saw the reality (the fireman's sandwich).",
+        "cs": "Okno = iluze pro diváky, sendvič = skutečnost za kulisou."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What point does Moira make with the comparison to a fire exit?",
+      "options": {
+        "A": "Theatres are dangerous places.",
+        "B": "Students should be more careful.",
+        "C": "Preparation is valuable even if it is never needed.",
+        "D": "Fame does not last long."
+      },
+      "answer": "C",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "Nobody is sorry that a fire exit was not used; being ready has a value of its own.",
+        "cs": "Nikdo nelituje, že nehořelo: připravenost má cenu sama o sobě."
+      }
+    }
+  ]
+}

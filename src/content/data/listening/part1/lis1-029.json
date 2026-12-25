@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-029",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a silent restaurant, a chess lesson, a broken window",
+  "topic": "leisure and children",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a couple leaving a restaurant where talking is not allowed. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Well! I've got so much to say that I don't know where to start."
+        },
+        {
+          "speaker": "B",
+          "text": "I thought it was marvellous. I tasted the beans. I've been eating beans for fifty years."
+        },
+        {
+          "speaker": "A",
+          "text": "The food was all right. It was watching you that I couldn't get over. Do you know that you smile at your fork?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't."
+        },
+        {
+          "speaker": "A",
+          "text": "You do. I'd never noticed, because I'm always telling you something. I was dying to tell you."
+        },
+        {
+          "speaker": "B",
+          "text": "You could have written it down. They gave us pencils."
+        },
+        {
+          "speaker": "A",
+          "text": "I did. Eleven pages. I was going to read them to you in the car."
+        },
+        {
+          "speaker": "B",
+          "text": "Or we could just go home quietly."
+        },
+        {
+          "speaker": "A",
+          "text": "Page one."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What did the man enjoy?",
+          "options": {
+            "A": "watching his wife",
+            "B": "writing messages",
+            "C": "concentrating on the food"
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I tasted the beans. I've been eating beans for fifty years.'",
+            "cs": "V tichu poprvé pořádně vnímal chuť."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What did the woman find out?",
+          "options": {
+            "A": "that the food was better than she had expected",
+            "B": "something new about her husband",
+            "C": "that she likes silence"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "He smiles at his fork: 'I'd never noticed, because I'm always telling you something.'",
+            "cs": "Všimla si, že se manžel usmívá na vidličku."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a chess teacher talking to a girl's father. The father speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "She's stopped winning. I don't understand it. Last year she beat everyone."
+        },
+        {
+          "speaker": "A",
+          "text": "Last year she played against people that she could beat. I've moved her up."
+        },
+        {
+          "speaker": "B",
+          "text": "But she comes home in tears!"
+        },
+        {
+          "speaker": "A",
+          "text": "Does she want to stop?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. That's the odd thing. She sits there till bedtime with the board, going through it again."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, then. I lost every game for two years when I was her age. My father took the cups off the shelf, so that I shouldn't be sad. That made me sad."
+        },
+        {
+          "speaker": "B",
+          "text": "So what should I do?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ask her to show you the game. Don't ask who won. Ask her where it got interesting. And be prepared, it'll take all evening."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "Why is the girl losing?",
+          "options": {
+            "A": "She has stronger opponents.",
+            "B": "She has lost interest.",
+            "C": "She is too tired."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'I've moved her up.' Last year she only played against people she could beat.",
+            "cs": "Hraje teď proti silnějším."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the teacher advise the father to do?",
+          "options": {
+            "A": "show interest in the game itself",
+            "B": "remove the cups",
+            "C": "find an easier club"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'Don't ask who won. Ask her where it got interesting.'",
+            "cs": "Má se zajímat o hru, ne o výsledek."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a boy's teacher talking to a neighbour whose window has been broken. The neighbour speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Straight through the kitchen window, and into my soup."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm so sorry. He's outside. He wanted to come by himself, and then his legs went. He's brought his money box."
+        },
+        {
+          "speaker": "B",
+          "text": "How much is in it?"
+        },
+        {
+          "speaker": "A",
+          "text": "About three pounds, and a button."
+        },
+        {
+          "speaker": "B",
+          "text": "A new pane's sixty."
+        },
+        {
+          "speaker": "A",
+          "text": "The school will pay, of course."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't want the school to pay. When I was nine, I broke a window in the church. I had to clean the candlesticks every Saturday until Easter. I hated it, and I've never forgotten it, and I ended up as a silversmith."
+        },
+        {
+          "speaker": "A",
+          "text": "What are you suggesting?"
+        },
+        {
+          "speaker": "B",
+          "text": "Can he tell a weed from a carrot? No? Send him in. He'll know by June."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why does the man talk about his own childhood?",
+          "options": {
+            "A": "to complain about the church",
+            "B": "to show that a punishment can have good results",
+            "C": "to explain why he is angry"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "Cleaning candlesticks led him to become a silversmith.",
+            "cs": "Jeho trest ho přivedl k řemeslu."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the man want the boy to do?",
+          "options": {
+            "A": "pay for the window",
+            "B": "write an apology",
+            "C": "help in the garden"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "He will learn to 'tell a weed from a carrot'.",
+            "cs": "Chce, aby mu chlapec pomáhal na zahradě."
+          }
+        }
+      ]
+    }
+  ]
+}

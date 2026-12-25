@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-019",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who made a mistake at work",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "I sent an email about my boss to my boss. It was meant for my sister. I'd called him a wet Wednesday. I'd had about four hours' sleep, the baby was teething, and the names were next to each other."
+        },
+        {
+          "speaker": "A",
+          "text": "He came to my desk. He said, \"Only a Wednesday?\" He'd been going to resign, it turned out, he hated the job. He runs a bookshop now, and I get a discount."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a baker, and I put salt in the wedding cake instead of sugar. The bags are identical. I'd told them so a dozen times. We'd got new suppliers, and somebody was saving money on the labels."
+        },
+        {
+          "speaker": "B",
+          "text": "I drove there with a van full of doughnuts and stood in front of two hundred people. I've labelled everything myself since then, with a big brush. My wife says that I'll be labelling the cat next."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "I was new, and I hadn't understood what they meant by \"the blue form\", and I didn't like to ask. I'd asked four things already that morning. So I guessed. We ordered nine thousand chairs instead of ninety."
+        },
+        {
+          "speaker": "A",
+          "text": "I train the new people now. I tell them that story in the first five minutes, and I tell them that if they haven't asked me ten questions by lunch I'll worry."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a surgeon, and I'll say only that it was the left and it should have been the right. It was a finger, thank God. Everybody in that room had seen that I was wrong, and nobody said it. I was known for not liking to be interrupted."
+        },
+        {
+          "speaker": "B",
+          "text": "I went to see him every day. He forgave me, and I'm afraid that made it worse. The most junior person in the room speaks first now. I still can't hear his name without feeling cold."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I was a tour guide, and I took forty people to the wrong castle. I'd been doing it for nine years, and I was thinking about my shopping. I could have done it in my sleep, and that's more or less what I did."
+        },
+        {
+          "speaker": "A",
+          "text": "It was closed. So we sat on the grass, and an old man came out of the lodge and told us about his grandmother and the ghost. It's on the tour now. They like it better than the right one."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What does each speaker think caused the mistake?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "bad handwriting",
+      "B": "a broken machine",
+      "C": "fear of appearing stupid",
+      "D": "poor packaging",
+      "E": "routine",
+      "F": "the silence of others",
+      "G": "the weather",
+      "H": "tiredness"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What was the result for each speaker?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They had to pay a fine.",
+      "B": "They were dismissed.",
+      "C": "They improved the service they offer.",
+      "D": "They encourage others to ask questions.",
+      "E": "They still feel guilty.",
+      "F": "They became extremely careful.",
+      "G": "They were given a prize.",
+      "H": "They gained a friend."
+    }
+  },
+  "answers1": [
+    "H",
+    "D",
+    "C",
+    "F",
+    "E"
+  ],
+  "answers2": [
+    "H",
+    "F",
+    "D",
+    "E",
+    "C"
+  ],
+  "explanations1": [
+    {
+      "en": "She had had 'about four hours' sleep'.",
+      "cs": "Byla nevyspalá kvůli dítěti."
+    },
+    {
+      "en": "'The bags are identical', because somebody saved money on the labels.",
+      "cs": "Pytle byly k nerozeznání."
+    },
+    {
+      "en": "She 'didn't like to ask' because she had already asked four things.",
+      "cs": "Styděla se zase ptát."
+    },
+    {
+      "en": "Everybody saw it, 'and nobody said it'.",
+      "cs": "Nikdo ho neupozornil."
+    },
+    {
+      "en": "'I could have done it in my sleep.'",
+      "cs": "Dělala to ze zvyku a nemyslela na to."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "The boss was amused, and she still sees him at his bookshop.",
+      "cs": "Ze šéfa se stal přítel s knihkupectvím."
+    },
+    {
+      "en": "'I've labelled everything myself since then.'",
+      "cs": "Od té doby vše popisuje."
+    },
+    {
+      "en": "New people should have asked 'ten questions by lunch'.",
+      "cs": "Nabádá nováčky k otázkám."
+    },
+    {
+      "en": "'I still can't hear his name without feeling cold.'",
+      "cs": "Pořád má výčitky."
+    },
+    {
+      "en": "The wrong castle is 'on the tour now'.",
+      "cs": "Omylem objevený hrad zařadila do prohlídky."
+    }
+  ]
+}

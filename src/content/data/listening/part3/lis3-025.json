@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-025",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two students on a year of living with old people",
+  "topic": "housing and generations",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two students, Imani and Theo, talking about living in a home for the elderly."
+    },
+    {
+      "speaker": "A",
+      "text": "So the deal is that we don't pay any rent, and in exchange we give them thirty hours a month."
+    },
+    {
+      "speaker": "B",
+      "text": "And everybody thinks that it means washing people."
+    },
+    {
+      "speaker": "A",
+      "text": "It doesn't mean that at all. We're not allowed to. We're supposed to be good neighbours, that's what it says in the contract. I read it four times, because I couldn't believe it."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll be honest, I did it for the rent. I'd been sleeping on a friend's floor since September. If they'd said that I had to live with crocodiles, I'd have asked how big the room was."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd grown up with my grandmother, so for me it was more like going home. What was your first week like?"
+    },
+    {
+      "speaker": "B",
+      "text": "Dreadful. I'd made a plan. I offered computer lessons. I put up a poster, with a mouse on it. One person came, Mrs Adler, and she'd been a programmer since 1961. She corrected the poster."
+    },
+    {
+      "speaker": "A",
+      "text": "What I got wrong was that I was too nice. I spoke slowly and I smiled all the time. After about ten days Mr Boateng asked me if I was all right."
+    },
+    {
+      "speaker": "B",
+      "text": "When did it change for you?"
+    },
+    {
+      "speaker": "A",
+      "text": "When I failed my statistics exam. I came in and I was crying in the lift, and I couldn't get out, because there were three of them with those walking frames. By supper the whole second floor knew. Nobody said that it didn't matter."
+    },
+    {
+      "speaker": "A",
+      "text": "Mr Boateng told me about being thrown out of university in 1957. They'd stopped being people that I was helping."
+    },
+    {
+      "speaker": "B",
+      "text": "For me it was the football. I came home at three in the morning, and I was trying to be quiet, and there was old Frank in the corridor, in his dressing gown. I thought that I was in for it. He said, \"Well, who won?\" He'd been waiting up. No one had waited up for me since I was fifteen."
+    },
+    {
+      "speaker": "A",
+      "text": "You don't talk much about the other side of it."
+    },
+    {
+      "speaker": "B",
+      "text": "No. Frank died in March. I'd known that it would happen, it's in the contract, more or less. I hadn't known that I'd be asked to carry him. I was twenty. I'm glad that I did. I rang my dad that evening, and we'd hardly talked for a year."
+    },
+    {
+      "speaker": "A",
+      "text": "Would you stay on?"
+    },
+    {
+      "speaker": "B",
+      "text": "I've got a proper flat from the summer. I've told them that I'm coming on Thursdays. Mrs Adler says that she'll believe it when she sees it."
+    },
+    {
+      "speaker": "A",
+      "text": "She's put it in her calendar. I saw it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What do the students have to do in the home?",
+      "options": {
+        "A": "help to wash them",
+        "B": "spend time with the residents",
+        "C": "clean the corridors",
+        "D": "teach courses"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'We're supposed to be good neighbours.' They are not allowed to wash people.",
+        "cs": "Mají být dobrými sousedy, ne ošetřovateli."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why did Theo apply?",
+      "options": {
+        "A": "He had lived with his grandmother.",
+        "B": "He wanted to become a nurse.",
+        "C": "He was asked by a friend.",
+        "D": "He needed somewhere to live."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'I did it for the rent. I'd been sleeping on a friend's floor.' The grandmother was Imani's.",
+        "cs": "Neměl kde bydlet. S babičkou vyrůstala Imani."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the story about the computer lessons show?",
+      "options": {
+        "A": "Theo had underestimated the residents.",
+        "B": "Old people are not interested in technology.",
+        "C": "The poster was put in the wrong place.",
+        "D": "Theo did not know enough about computers."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "The only person who came had 'been a programmer since 1961'.",
+        "cs": "Theo podcenil, co obyvatelé umějí."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What changed when Imani failed her exam?",
+      "options": {
+        "A": "She decided to move out.",
+        "B": "She began to study with Mr Boateng.",
+        "C": "She began to see the residents as equals.",
+        "D": "She was disappointed by their reaction."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They'd stopped being people that I was helping.'",
+        "cs": "Přestala je vnímat jako ty, kterým pomáhá; stali se sobě rovnými."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How did Theo feel when Frank had waited for him?",
+      "options": {
+        "A": "guilty",
+        "B": "touched",
+        "C": "annoyed",
+        "D": "frightened"
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'No one had waited up for me since I was fifteen.'",
+        "cs": "Dojalo ho, že na něj někdo čekal."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What was one effect of Frank's death on Theo?",
+      "options": {
+        "A": "He gave up his studies.",
+        "B": "He refused to talk about it.",
+        "C": "He contacted his father.",
+        "D": "He asked to change rooms."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'I rang my dad that evening, and we'd hardly talked for a year.'",
+        "cs": "Zavolal otci, se kterým skoro nemluvil."
+      }
+    }
+  ]
+}

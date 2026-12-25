@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-021",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Tourists and small towns",
+  "topic": "travel and communities",
+  "difficulty": 2,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "In August I cannot buy a hammer in the town where I was born. I can buy eleven kinds of magnet. The ironmonger sold up, and so did the butcher, and one can hardly blame them, considering what they were offered. My daughter works in a hotel, and her job ends in October like everybody else's; I do not call that a living. And yet the church has a roof again, and the old theatre, which was a store for potatoes when I was a girl, has been beautifully restored. That was the visitors' money, and I try to remember it when I am looking for a hammer. What I should like is a limit: so many a day, and then the gate is shut."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Before the tourists came, this was a town of old people and closed shutters. I left at eighteen, as we all did. I came back at thirty because there was finally something to do. I run boat trips, my brother has a bakery, and between us we employ nineteen people, twelve of them all year round. When I hear that we have \"lost our soul\", I ask the speaker where he lives, and it is generally somewhere with a hospital. As for closing the gate, who is to stand there? You would be turning away a family that has saved up for a year, in favour of one that happened to book by computer in January."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "The visitors love our old houses, and their love is destroying them. I am an architect, and I have watched forty staircases being torn out so that forty bathrooms could be put in. The fronts are perfect. Behind them there is nothing older than I am. I do not deny that people here have work now who had none, and steady work, too, in many cases. I merely point out that the thing they are selling will not last for ever. A daily limit would be a start. It has been tried on several islands, the sky did not fall, and those who came stayed for longer and spent more."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I wrote the guidebook, so I suppose that it is partly my fault. I described a square with one cafe and a sleeping dog. There are now nine cafes, and the dog has retired. People ask me whether I feel guilty. I look at the bridge, which would be lying in the river if it had not been for the money from entrance fees, and at the museum, and I do not. But I notice that the young people who carry the plates in summer are gone by November, and that they are never the same ones twice. As for limits and gates, they only move the crowd to the next town along the coast. I should know. I am writing about it at the moment."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from A about the effect of tourism on old buildings?",
+      "answer": "C",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A is glad that the church and theatre were restored. C says that love of the old houses 'is destroying them'. D agrees with A.",
+        "cs": "A (a D) vidí opravené památky, C naopak zničené interiéry."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's view of the jobs that tourism creates?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A's daughter's job 'ends in October'. D's young people 'are gone by November'. B and C speak of steady work.",
+        "cs": "A i D: práce je jen sezonní. B a C mluví o stálé práci."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer shares A's opinion about limiting the number of visitors?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A wants 'so many a day'. C thinks that a daily limit 'would be a start'. B and D are against it.",
+        "cs": "A i C jsou pro denní limit. B a D proti."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer does not mention any way in which the town has suffered because of tourists?",
+      "answer": "B",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "B sees only benefits. A misses the shops, C the interiors, and D notices that the young workers leave.",
+        "cs": "B popisuje jen přínosy; ostatní uvádějí i ztráty."
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-024",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Working from home",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Greta, translator",
+      "text": "I have done it for twenty-six years, so I was rather amused when the whole world discovered it and began to give one another advice. Get dressed, they said. I have translated four prize-winning novels in a dressing gown. What nobody mentions is the talking. By Thursday I am discussing commas with the postman. I have therefore made an arrangement with two other translators: we meet at eleven every morning on a bench, for a quarter of an hour, in all weathers, and none of us is allowed to say anything useful. I tried renting a desk in a shared office once. There was a table football machine. I went home again at lunchtime."
+    },
+    {
+      "id": "B",
+      "heading": "Milan, accountant",
+      "text": "The firm closed our floor and sent each of us a chair. My wife was delighted, and so was the dog, and by the second month neither of them could stand me. I would come out of the bedroom at six and nobody could tell that I had arrived. So I began to go to work. At eight I put on my coat, say goodbye, walk once round the block, come in again and sit down at the desk, and in the evening I do the same thing the other way about. My son filmed it, and two million people have seen it. They laugh. I have had letters, though, from as far away as Peru, from men who do it too."
+    },
+    {
+      "id": "C",
+      "heading": "Aisha, call-centre agent",
+      "text": "I have a headset, a laptop and a cupboard. It is the only place in the flat with a door, and my three children know that when the scarf is hanging on the handle they may come in only if there is blood. I save two hours a day on the bus, and I would not give those back for anything. But the company can see when I am not typing. A little light goes yellow. In the office there was somebody to roll your eyes at after a bad call. Here I roll them at the vacuum cleaner. We have started a group, eleven of us, to ask for the light to be taken away, and we have never yet been in the same room."
+    },
+    {
+      "id": "D",
+      "heading": "Per, architect",
+      "text": "I lasted for four months. My work improved, my back improved, and I was as miserable as a wet cat. I had not understood that what I liked about my job was other people's jobs: the smell of glue from the model makers, someone swearing at a printer. An idea, for me, is something that happens on the way to the coffee. At home there were six steps to the coffee and nothing happened on them. My employer had already let half of the building. I now pay for a corner of it myself, out of my own pocket, and my colleagues think that I am mad. Four of them have asked whether there is any room."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "has invented a daily ritual to separate work from home life?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Milan walks round the block every morning and evening as if he were going to work.",
+        "cs": "Milan každé ráno i večer obejde blok, jako by šel do práce."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "is uncomfortable about being checked on?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'The company can see when I am not typing. A little light goes yellow.'",
+        "cs": "Firma vidí, kdy Aisha nepíše."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "spends their own money in order to work elsewhere?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Per pays for a corner of the building 'out of my own pocket'.",
+        "cs": "Per si platí kout v kanceláři ze svého."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "dismisses a common piece of advice?",
+      "answer": "A",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Told to get dressed, Greta says that she translated prize-winning novels 'in a dressing gown'.",
+        "cs": "Greta odmítá radu, že se má člověk obléknout."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "was unhappy even though the results were good?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "'My work improved, my back improved, and I was as miserable as a wet cat.'",
+        "cs": "Perovi se dařilo, ale byl nešťastný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "has become known to strangers?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Two million people have seen' the film of Milan.",
+        "cs": "Video s Milanem vidělo dva miliony lidí."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "has a regular meeting with others in the same situation?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Greta meets two other translators 'at eleven every morning on a bench'.",
+        "cs": "Greta se denně schází s dalšími překladateli."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "uses a signal to avoid being disturbed?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The scarf on the handle tells the children not to come in.",
+        "cs": "Šátek na klice znamená nerušit."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "is trying to bring about a change together with colleagues?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Aisha's group asks 'for the light to be taken away'.",
+        "cs": "Aisha s kolegy žádá zrušení kontroly."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "discovered that the family found their presence difficult?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'By the second month neither of them could stand me.'",
+        "cs": "Manželka ani pes už Milana nemohli vystát."
+      }
+    }
+  ]
+}

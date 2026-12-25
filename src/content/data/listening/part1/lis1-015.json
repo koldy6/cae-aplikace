@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-015",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a street musician, a new kitchen, a translation",
+  "topic": "arts and home",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a street musician talking to a journalist. The journalist speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You've got a degree from one of the best music colleges, and you play outside a railway station. People must wonder why."
+        },
+        {
+          "speaker": "B",
+          "text": "My mother does. No, I've played in concert halls, and I'll tell you the difference. In there, people have paid, so they stay. Out here, I've got about four seconds. If somebody stops, he's really stopped."
+        },
+        {
+          "speaker": "A",
+          "text": "But surely the money's better indoors?"
+        },
+        {
+          "speaker": "B",
+          "text": "You'd be surprised. It isn't, on a good Friday. It's the winters that are hard. My fingers go. Last January a woman came out of the flower shop and gave me a pair of gloves with the ends cut off. She'd been listening for two years and she'd never said a word."
+        },
+        {
+          "speaker": "B",
+          "text": "I've had good reviews in newspapers, but I've not kept any of them. I've still got the gloves."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the man like about playing in the street?",
+          "options": {
+            "A": "He earns more than in concert halls.",
+            "B": "The attention of listeners is genuine.",
+            "C": "He can choose his own hours."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'If somebody stops, he's really stopped.'",
+            "cs": "Kdo se zastaví, toho to opravdu zaujalo."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why does he mention the gloves?",
+          "options": {
+            "A": "to complain about the cold",
+            "B": "to explain how he plays in winter",
+            "C": "to show how much a small gesture meant"
+          },
+          "answer": "C",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "He has not kept his reviews but still has the gloves.",
+            "cs": "Recenze si neschoval, rukavice ano: gesto pro něj hodně znamená."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a couple talking about their new kitchen. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "It's beautiful. It really is. I keep opening the drawers just to see them close."
+        },
+        {
+          "speaker": "B",
+          "text": "But?"
+        },
+        {
+          "speaker": "A",
+          "text": "I didn't say \"but\"."
+        },
+        {
+          "speaker": "B",
+          "text": "You breathed it."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's only that I can't find anything. In the old one I could make a cake with my eyes shut. This morning I looked for a spoon for ten minutes, and then I drank my coffee standing in the hall."
+        },
+        {
+          "speaker": "B",
+          "text": "Give it a month. You said the same about the car."
+        },
+        {
+          "speaker": "A",
+          "text": "I suppose so. And I miss the table. Nobody sits down any more. You all perch on those stools like birds and fly off."
+        },
+        {
+          "speaker": "B",
+          "text": "Now there I agree with you. It's still in the garage, you know. I couldn't bring myself to take it to the tip."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What is the woman's main feeling about the new kitchen?",
+          "options": {
+            "A": "She finds it hard to get used to.",
+            "B": "She thinks that it was too expensive.",
+            "C": "She dislikes the way it looks."
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "It is 'beautiful', but she 'can't find anything'.",
+            "cs": "Líbí se jí, ale nemůže si zvyknout."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What do the couple agree about?",
+          "options": {
+            "A": "the quality of the drawers",
+            "B": "the loss of the table",
+            "C": "the time needed to adapt"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "The man says: 'Now there I agree with you.' He has kept the table in the garage.",
+            "cs": "Oběma chybí stůl."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a translator talking on the radio. The presenter speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "You've translated a comic novel. Is it true that jokes are the hardest?"
+        },
+        {
+          "speaker": "A",
+          "text": "Swearing's harder. A joke either works or it doesn't, and you can always put in another one. I've had whole pages where the reader laughs in the same place as the original, but at something completely different."
+        },
+        {
+          "speaker": "B",
+          "text": "Is that honest?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think it's the only honest thing. If I translate the words, and nobody laughs, I've told a lie about the book. The author rang me up, actually. She'd had one of my jokes translated back for her by a cousin."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh dear. Was she furious?"
+        },
+        {
+          "speaker": "A",
+          "text": "She asked if she could use it in the next edition."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What is most important to the woman when she translates humour?",
+          "options": {
+            "A": "keeping close to the words",
+            "B": "explaining the cultural background",
+            "C": "producing the same effect"
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "The reader should laugh 'in the same place'. If nobody laughs, she has 'told a lie about the book'.",
+            "cs": "Důležitý je stejný účinek, ne stejná slova."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "How did the author react to the translator's joke?",
+          "options": {
+            "A": "She liked it.",
+            "B": "She asked for it to be removed.",
+            "C": "She did not understand it."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "She 'asked if she could use it in the next edition'.",
+            "cs": "Autorce se vtip tak líbil, že ho chtěla použít."
+          }
+        }
+      ]
+    }
+  ]
+}

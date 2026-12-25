@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-026",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people talking about their neighbours",
+  "topic": "community and home",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "He plays the trombone. When I moved in, I went round to complain, I'd written down the times. He opened the door, and there was a hospital bed in the hall. It was for his wife. She'd asked him to."
+        },
+        {
+          "speaker": "A",
+          "text": "She died in the autumn. It's been quiet since. I lie there at ten o'clock, waiting for it. Last week I went round and told him that I couldn't sleep without it."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "We've got the same name, and the same postman, who can't read. So I've had her bills, and her birthday cards, and the results of her eye test. We used to meet on the stairs twice a week and swap."
+        },
+        {
+          "speaker": "B",
+          "text": "There's a new postman now. He's excellent. I hadn't realised that I'd been putting on a clean shirt for it. I'm wondering if I can post something to her by mistake."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "There's a tree. It's on his side, and the leaves are on mine. We haven't spoken for nine years, except through a solicitor. It's cost me more than the house did."
+        },
+        {
+          "speaker": "A",
+          "text": "My granddaughter asked me what his first name was. I didn't know. I looked it up in the court papers. It's Francis. I felt rather ashamed, to be honest. It's hard to go on hating somebody called Francis."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "She's ninety, and she's got a key to our flat, and she uses it. I've come out of the shower and she's been doing the washing-up. My friends say that I should ask for it back."
+        },
+        {
+          "speaker": "B",
+          "text": "I nearly did. Then our little boy had a fit, in the night, and she was there before I'd found the phone. She'd been a nurse for forty years, she'd never mentioned it. She can come in through the window, for all I care."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "They're lovely. They're young, they recycle, they bring me soup. And they call me \"dear\", and they shout, as if I were at the other end of a field."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sixty-four! I run marathons. I haven't told them. It's gone on for too long, and it's very good soup. I've started leaning on things a bit when I hear them on the stairs. I ought to be ashamed of myself, and I'm not."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: What brought each speaker into contact with the neighbour?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "a lost pet",
+      "B": "wrongly delivered mail",
+      "C": "noise",
+      "D": "unexpected visits",
+      "E": "kindness based on a wrong idea",
+      "F": "a shared garden",
+      "G": "a legal dispute",
+      "H": "a common journey to work"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: How does each speaker feel now?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They enjoy the situation without feeling guilty.",
+      "B": "They would like to find an excuse to meet.",
+      "C": "They are beginning to regret their behaviour.",
+      "D": "They miss what used to annoy them.",
+      "E": "They are grateful for the help they received.",
+      "F": "They feel that they have been cheated.",
+      "G": "They are planning to move away.",
+      "H": "They are afraid of the neighbour."
+    }
+  },
+  "answers1": [
+    "C",
+    "B",
+    "G",
+    "D",
+    "E"
+  ],
+  "answers2": [
+    "D",
+    "B",
+    "C",
+    "E",
+    "A"
+  ],
+  "explanations1": [
+    {
+      "en": "She went round to complain about the trombone.",
+      "cs": "Hluk trombonu."
+    },
+    {
+      "en": "The postman mixed up their letters.",
+      "cs": "Pošťák jim pletl poštu."
+    },
+    {
+      "en": "They only communicate 'through a solicitor' because of a tree.",
+      "cs": "Soudí se kvůli stromu."
+    },
+    {
+      "en": "She has a key 'and she uses it'.",
+      "cs": "Chodí k nim bez ohlášení."
+    },
+    {
+      "en": "They think that she is old and weak, and bring her soup.",
+      "cs": "Myslí si, že je stará a slabá."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "She 'told him that I couldn't sleep without it'.",
+      "cs": "Chybí jí hudba, na kterou si stěžovala."
+    },
+    {
+      "en": "He is wondering whether to 'post something to her by mistake'.",
+      "cs": "Hledá záminku k setkání."
+    },
+    {
+      "en": "'I felt rather ashamed ... It's hard to go on hating somebody called Francis.'",
+      "cs": "Začíná se stydět."
+    },
+    {
+      "en": "The neighbour helped when his son had a fit: 'She can come in through the window, for all I care.'",
+      "cs": "Je vděčný za pomoc se synem."
+    },
+    {
+      "en": "'I ought to be ashamed of myself, and I'm not.'",
+      "cs": "Užívá si polévku bez výčitek."
+    }
+  ]
+}

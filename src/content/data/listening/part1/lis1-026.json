@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-026",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a second language at home, a puzzle, a garden fence",
+  "topic": "families and neighbours",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a mother talking on the radio about speaking two languages at home. The presenter speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "You speak Welsh to the children, and your husband speaks Italian. Aren't they confused?"
+        },
+        {
+          "speaker": "A",
+          "text": "Everybody warned me that they would be. They're not. They're spies. If I say no, they go and ask in Italian."
+        },
+        {
+          "speaker": "B",
+          "text": "And which language do they speak to each other?"
+        },
+        {
+          "speaker": "A",
+          "text": "English. We never planned that. It's their private one, for when they don't want either of us to interfere. They forget that we both understand it."
+        },
+        {
+          "speaker": "B",
+          "text": "Any regrets?"
+        },
+        {
+          "speaker": "A",
+          "text": "Only that I can't join in when my husband tells them a story. I hear them laughing through the door. He's a very serious man in English. I married him in English. And apparently there's somebody else in there who's terribly funny, and I've never met him."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What do the children do with their two languages?",
+          "options": {
+            "A": "They refuse to speak one of them.",
+            "B": "They mix them together.",
+            "C": "They use them to get what they want."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "'If I say no, they go and ask in Italian.'",
+            "cs": "Když máma řekne ne, zkusí to italsky u táty."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does the woman regret?",
+          "options": {
+            "A": "that she does not know one side of her husband",
+            "B": "that the children speak English",
+            "C": "that she did not learn Welsh earlier"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'There's somebody else in there who's terribly funny, and I've never met him.'",
+            "cs": "Manžela italsky mluvícího a vtipného nezná."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two people working on a jigsaw puzzle. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You're doing the sky. Nobody starts with the sky."
+        },
+        {
+          "speaker": "B",
+          "text": "I like the sky. There's nothing to go on but the shape. It's restful."
+        },
+        {
+          "speaker": "A",
+          "text": "It's madness. You do the edges, then the boats, and then you leave the sky for a rainy day."
+        },
+        {
+          "speaker": "B",
+          "text": "That's how you do everything. You've got a list for the list."
+        },
+        {
+          "speaker": "A",
+          "text": "And you've been married to me for thirty years, and you've never once been late for a train. Whose doing is that? What's that in your hand?"
+        },
+        {
+          "speaker": "B",
+          "text": "What?"
+        },
+        {
+          "speaker": "A",
+          "text": "You're hiding a piece. You always keep one back so that you can put in the last one!"
+        },
+        {
+          "speaker": "B",
+          "text": "I've done it since 1994. I wondered when you'd notice."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "Why does the man like doing the sky?",
+          "options": {
+            "A": "It is the easiest part.",
+            "B": "It calms him.",
+            "C": "It annoys his wife."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'There's nothing to go on but the shape. It's restful.'",
+            "cs": "Uklidňuje ho to."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the woman discover?",
+          "options": {
+            "A": "that the man has a secret habit",
+            "B": "that a piece has been lost",
+            "C": "that they have done this puzzle before"
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "He always keeps one piece back 'so that you can put in the last one'.",
+            "cs": "Vždycky si jeden dílek schová, aby ho dal poslední."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man talking to a builder about a fence. The builder speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "So you want it two metres high, all the way along."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. We want some privacy."
+        },
+        {
+          "speaker": "A",
+          "text": "I can do that. I'll need half up front. Do you mind if I ask what's on the other side?"
+        },
+        {
+          "speaker": "B",
+          "text": "An old couple. Very nice. They wave."
+        },
+        {
+          "speaker": "A",
+          "text": "And that's the trouble, is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, one feels that one's got to wave back. Every time. With a saucepan in one's hand."
+        },
+        {
+          "speaker": "A",
+          "text": "I put up a lot of these, sir, and I'm not complaining, it feeds my children. But I take down nearly as many. It's generally about three years later. You'll have lost the evening sun, for a start. What about a hedge?"
+        },
+        {
+          "speaker": "A",
+          "text": "You can wave over it when you feel like it, and when you don't, you bend down."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "Why does the man want a fence?",
+          "options": {
+            "A": "He has quarrelled with the neighbours.",
+            "B": "He wants to keep animals out.",
+            "C": "He finds friendly contact tiring."
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "The neighbours are 'very nice', but 'one feels that one's got to wave back. Every time.'",
+            "cs": "Unavuje ho pořád mávat."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the builder do?",
+          "options": {
+            "A": "refuses the job",
+            "B": "suggests an alternative",
+            "C": "offers a discount"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'What about a hedge?'",
+            "cs": "Navrhuje místo plotu živý plot."
+          }
+        }
+      ]
+    }
+  ]
+}

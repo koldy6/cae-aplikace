@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-027",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Running a marathon, once",
+  "topic": "sport",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Celeste",
+      "text": "I entered it because of a man, which is the stupidest reason I have ever heard, and I have heard most of them. He was tall and he ran. By the time I had finished the training plan he was no longer in question, but I had bought the shoes. I ran the first half far too fast, out of pure anger. At thirty-two kilometres I sat down on a kerb, and a small boy gave me an orange and told me that his grandad was behind me. I got up. One has one's pride. I came in after five hours and nine minutes, three in front of the grandad, and he and I have met for breakfast every Sunday since."
+    },
+    {
+      "id": "B",
+      "heading": "Hamid",
+      "text": "I am blind, so I ran it on a piece of string. At the other end of the string was my friend Ulla, who had agreed to it at a party. She had to tell me about every kerb for forty-two kilometres, and she is a person who finds it hard to stick to the subject. I know now what every shop window on the route looked like. People say to me how brave I must be, and I send them to her: I had only to run, while she had to run and talk. We were slower than we had hoped, on account of a dog that she thought I ought to stroke. I have the medal. She has the string."
+    },
+    {
+      "id": "C",
+      "heading": "Oskar",
+      "text": "I trained for two years, by the book, with a watch, a diary and a special porridge. I knew my pulse at every kilometre in advance. On the day there was a heatwave, and they stopped the race when I was at thirty-nine. I will not tell you what I said to the steward, who was a volunteer of about seventy. I went back the next morning to apologise to her, and she was there, picking up cups. She walked the last three kilometres with me. It took us an hour, and she told me about her hip. I did not enter it in the diary. I ran a whole one later, in a good time, and I have to look up which year it was."
+    },
+    {
+      "id": "D",
+      "heading": "Wen",
+      "text": "My doctor had told me to take more exercise, and I believe that he meant the stairs. I was sixty-six and I had never run for anything except a bus. I read that the body does not know how old it is, which is nonsense; mine knew exactly. But I found that I could go on. I was not fast, but I did not stop, and I realised that this had been the story of my entire life, in the office and at home, and that nobody had ever clapped before. They clap for four hours, you know, total strangers, and they read your name from your shirt. I cried from the bridge to the park. I shall not do it again. Once was enough to last me."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "gained a lasting friendship from the event?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Celeste has met the grandad 'for breakfast every Sunday since'.",
+        "cs": "Celeste každou neděli snídá s 'dědou' z trati."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "behaved badly towards an official and regretted it?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Oskar went back 'to apologise' to the steward.",
+        "cs": "Oskar se vrátil omluvit pořadatelce."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "feels that somebody else deserves the praise?",
+      "answer": "B",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Hamid sends people to Ulla, who 'had to run and talk'.",
+        "cs": "Hamid odkazuje na Ullu."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "was deeply moved by the support of the crowd?",
+      "answer": "D",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Wen: 'They clap for four hours ... I cried from the bridge to the park.'",
+        "cs": "Wen dojal potlesk cizích lidí."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "was prevented from finishing by circumstances?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The race was stopped because of the heatwave when Oskar was at thirty-nine kilometres.",
+        "cs": "Závod kvůli vedru zastavili."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "took part for a reason that no longer existed on the day?",
+      "answer": "A",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "The man 'was no longer in question', but Celeste had bought the shoes.",
+        "cs": "Muž, kvůli kterému začala, už byl minulostí."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "was given a lot of information that was not strictly necessary?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Hamid knows 'what every shop window on the route looked like'.",
+        "cs": "Ulla mu popisovala i výlohy."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "saw a similarity between the race and their life?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Not fast but never stopping 'had been the story of my entire life'.",
+        "cs": "Wen v běhu poznala svůj život (jde pomalu, ale nezastaví se)."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "remembers an unplanned experience better than a success?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Oskar has to look up the year of his good run but remembers the walk.",
+        "cs": "Procházku s pořadatelkou si pamatuje lépe než úspěšný závod."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "exceeded what had been recommended?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I believe that he meant the stairs.'",
+        "cs": "Lékař myslel spíš chůzi po schodech."
+      }
+    }
+  ]
+}

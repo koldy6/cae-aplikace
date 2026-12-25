@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-013",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who writes obituaries",
+  "topic": "journalism",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Patrick Lyle, who writes obituaries for a newspaper."
+    },
+    {
+      "speaker": "A",
+      "text": "Patrick, your readers know you as the man who writes about the dead. Is it a gloomy job?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's the most cheerful desk in the building. The people on the news desk write about how things go wrong. I write about what somebody did with eighty years. There's one sentence about death, at the top, and then it's all bicycles and love affairs."
+    },
+    {
+      "speaker": "A",
+      "text": "How do you decide who deserves one?"
+    },
+    {
+      "speaker": "B",
+      "text": "It used to be simple. If you were a general or a bishop, you were in. I've got nothing against bishops. But three years ago I wrote about a woman who'd painted the white lines on our roads, and I got more letters than I'd had for two prime ministers. So now I ask myself one question."
+    },
+    {
+      "speaker": "B",
+      "text": "Would I have wanted to sit next to this person on a long train journey?"
+    },
+    {
+      "speaker": "A",
+      "text": "You must have to talk to families who've just lost somebody."
+    },
+    {
+      "speaker": "B",
+      "text": "I ring them the day after. My first editor told me never to say, \"I'm sorry to bother you.\" You aren't bothering them. Everyone else is walking round them on tiptoe, and here's somebody who wants to know what she was like. I've had people talk for three hours."
+    },
+    {
+      "speaker": "B",
+      "text": "My problem isn't to get them to begin."
+    },
+    {
+      "speaker": "A",
+      "text": "And do they tell you the truth?"
+    },
+    {
+      "speaker": "B",
+      "text": "They tell me that he never lost his temper. I wait. I ask what used to make him laugh. And then a brother will say, \"Well, except for the business with the lawnmower.\" If there's no lawnmower, I haven't got a person, I've got a statue. I don't put in anything cruel."
+    },
+    {
+      "speaker": "B",
+      "text": "But I've noticed that it's the lawnmower that they cut out and keep."
+    },
+    {
+      "speaker": "A",
+      "text": "Some of them are written in advance, aren't they?"
+    },
+    {
+      "speaker": "B",
+      "text": "We've got about two thousand in the drawer. There was an actor who rang me up and asked if he could read his. We're not allowed to show them. I said no, and he said, \"Just tell me how long it is.\" I told him that it was half a page. There was a silence."
+    },
+    {
+      "speaker": "B",
+      "text": "He's done a great deal of work since then. I've had to make it longer twice."
+    },
+    {
+      "speaker": "A",
+      "text": "Have you written your own?"
+    },
+    {
+      "speaker": "B",
+      "text": "My wife asked me that. I tried, one wet Sunday, and I got as far as the lawnmower. I couldn't decide which one to choose. It's done me good, though, professionally. I'd always thought that the difficult part was to find out what matters. It isn't."
+    },
+    {
+      "speaker": "B",
+      "text": "It's to find somebody else who'll say it for you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How does Patrick describe his work?",
+      "options": {
+        "A": "more positive than other journalism",
+        "B": "more respected than other journalism",
+        "C": "sad but necessary",
+        "D": "badly understood by colleagues"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It's the most cheerful desk in the building.' News is about 'how things go wrong'.",
+        "cs": "Jeho práce je veselejší než zpravodajství."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What changed his way of choosing people?",
+      "options": {
+        "A": "a complaint from a bishop",
+        "B": "the death of a prime minister",
+        "C": "the reaction to one article",
+        "D": "a new editor"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "The article about the woman who painted road lines brought 'more letters than I'd had for two prime ministers'.",
+        "cs": "Ohlas článku o ženě, která malovala čáry na silnicích."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does he say about telephoning the families?",
+      "options": {
+        "A": "It should be done after some weeks.",
+        "B": "Most of them are glad to talk.",
+        "C": "He finds it hard to start.",
+        "D": "They are often offended."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'You aren't bothering them.' People have talked 'for three hours'.",
+        "cs": "Rodiny většinou rády mluví."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does \"the lawnmower\" stand for?",
+      "options": {
+        "A": "a person's favourite possession",
+        "B": "a cause of death",
+        "C": "a mistake in the article",
+        "D": "a small weakness that makes a person real"
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "Without it 'I haven't got a person, I've got a statue'.",
+        "cs": "Drobná slabost, díky které je z popisu živý člověk."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What effect did the conversation have on the actor?",
+      "options": {
+        "A": "He wrote his own version.",
+        "B": "He stopped working.",
+        "C": "He became more active.",
+        "D": "He complained to the newspaper."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'He's done a great deal of work since then. I've had to make it longer twice.'",
+        "cs": "Herec od té doby hodně pracoval."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What did Patrick learn when he tried to write about himself?",
+      "options": {
+        "A": "He has had a dull life.",
+        "B": "One needs another person to do it.",
+        "C": "He ought to retire.",
+        "D": "It is easy to know what matters."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "The difficult part is 'to find somebody else who'll say it for you'.",
+        "cs": "O sobě to člověk nenapíše, musí to říct někdo jiný."
+      }
+    }
+  ]
+}

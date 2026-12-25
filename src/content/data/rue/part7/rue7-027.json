@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-027",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The language of whistles",
+  "topic": "language and landscape",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "The valley is so steep that two neighbours who can see into each other's kitchens may need forty minutes to shake hands. It was clear to the people who settled there that shouting would not do. It ruins the voice, and nobody can make out the words.\n\n[[1]]\n\nI did not believe this when I was told about it, and so Luisa Mendoza, who is seventy, arranged a small demonstration. She sent me across to the opposite slope with her grandson and a sealed envelope. I was to open it when I arrived and to hand him what was inside. He was to pass it on to her.\n\n[[2]]\n\nShe had made a single mistake: in place of \"uncle\" she had put \"ankle\". She was annoyed about it, and blamed the wind. What she and the boy had been whistling was not a language of its own, she explained, but Spanish, with everything taken out of it except the tune.\n\n[[3]]\n\nFifty years ago it had almost vanished. A road had been built, and then came the telephone, and young people who wanted to get on in life did not wish to be taken for goatherds. By 1980 there were scarcely a dozen people left who could whistle more than a greeting.\n\n[[4]]\n\nShe enjoys that. She is not sentimental about it, however, and she told me that most of the children will never have anything to whistle about. They have telephones, and the telephones work. She has heard them whistling to each other in class, though, during mathematics, and she regards that as a hopeful sign.\n\n[[5]]\n\nI should have liked to learn one, and he tried to teach me. I put my finger where he had told me to put it and blew. What came out was a quantity of air. He was very kind about it. His own first word, he said, had taken him a month.\n\n[[6]]\n\nThe driver laughed so much that he had to stop the bus. I asked him what they had said. He wiped his eyes. \"They say you're welcome,\" he told me, \"and that they will look after your goat.\"",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "What saved it was a decision that was very unpopular when it was made. Since 1999 every child on the island has had to learn whistling at school, for half an hour a week, up to the age of fourteen. There are examinations. Luisa, who used to be smacked by her own teacher for whistling, now sets the questions."
+    },
+    {
+      "id": "B",
+      "text": "A language is alive, in her opinion, when it is used for something that the teacher does not want to hear. By that measure it is doing rather well. The boy admitted to me on the way down that there are words which are not in the examination, and that his grandmother knows more of them than anyone."
+    },
+    {
+      "id": "C",
+      "text": "It was a page of a novel. The boy, who was perhaps eleven, read the first paragraph through, put a finger in his mouth, and whistled it. It sounded like a bird with a grievance. On the far side a tiny figure in a red scarf raised her arm, and when we got back forty minutes later she recited the paragraph to me."
+    },
+    {
+      "id": "D",
+      "text": "I practised for the rest of the week. On the last morning, as the bus was climbing out of the valley, I leaned from the window and gave them everything I had. It was meant to be \"thank you\". From far below, after a moment, came a long and complicated answer."
+    },
+    {
+      "id": "E",
+      "text": "It sounds impossible, but we do something of the kind when we understand a friend who has his mouth full. Vowels become high notes or low ones, consonants become the way in which one slides from note to note, and the listener fills in the rest. Brain scans have shown that a whistler's mind treats it as speech. Mine treats it as birds."
+    },
+    {
+      "id": "F",
+      "text": "The islands were formed by volcanoes and lie about a hundred kilometres from the coast of Africa. Their warm climate and long beaches attract some twelve million visitors a year, the great majority of whom come from northern Europe."
+    },
+    {
+      "id": "G",
+      "text": "A whistle is another thing entirely. On a still morning it can be heard, and understood, at a distance of three kilometres. The shepherds of the valley do not whistle signals, as one might to a dog. They whistle sentences, with verbs, and on occasion with irony."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "G",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'A whistle is another thing entirely' contrasts with shouting. 'I did not believe this' refers to whistling whole sentences.",
+        "cs": "Kontrast s křikem. 'This' = že pískají celé věty."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It was a page of a novel' refers to what was in the envelope. 'She had made a single mistake' refers to the recited paragraph.",
+        "cs": "'It' = obsah obálky. 'A single mistake' = při odříkání odstavce."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'It sounds impossible' refers to Spanish without anything 'except the tune'. The history begins after the gap.",
+        "cs": "'It' = španělština jen jako melodie. Za mezerou začíná historie."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'What saved it' follows 'it had almost vanished'. 'She enjoys that' refers to Luisa setting the questions.",
+        "cs": "'What saved it' navazuje na 'almost vanished'. 'She enjoys that' = Luisa zadává otázky."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "B",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'A language is alive when it is used for something the teacher does not want to hear' explains the 'hopeful sign'. 'Learn one' refers to the forbidden words.",
+        "cs": "Vysvětluje 'a hopeful sign'. 'One' za mezerou = jedno ze zakázaných slov."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I practised' follows the first failure. 'What they had said' refers to the answer from below. Paragraph F, about the islands and tourists, does not fit.",
+        "cs": "'I practised' navazuje na neúspěch. 'What they had said' = odpověď z údolí. Odstavec F o turistice je navíc."
+      }
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-021",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who left a monastery",
+  "topic": "life changes",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Daniel Frost, who spent fourteen years as a monk and now drives an ambulance."
+    },
+    {
+      "speaker": "A",
+      "text": "Daniel, most people would like to know why you left. I'd like to begin with why you went in."
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you. Nobody asks that. I was twenty-four, and I was good at everything, and I was very tired of it. I went for a weekend, to be quiet. On the Sunday somebody gave me a broom."
+    },
+    {
+      "speaker": "B",
+      "text": "I swept a corridor, and when I got to the end no one said, \"Well done.\" I can't describe to you what a relief it was."
+    },
+    {
+      "speaker": "A",
+      "text": "And you stayed for fourteen years. Was it peaceful?"
+    },
+    {
+      "speaker": "B",
+      "text": "People imagine that. You're living with thirty men whom you haven't chosen, and one of them hums. I learned more about anger in that place than I ever have in the traffic. But you can't slam the door and drive off, so you've got to do something else with it."
+    },
+    {
+      "speaker": "B",
+      "text": "I think that's what the walls are for."
+    },
+    {
+      "speaker": "A",
+      "text": "So what made you go?"
+    },
+    {
+      "speaker": "B",
+      "text": "It wasn't a crisis of faith. I'd have liked one, it would have been easier to explain. An old brother was taken ill in the night, and the ambulance came up the hill."
+    },
+    {
+      "speaker": "B",
+      "text": "There was a young woman who knelt down on the stone floor and held his hand, and told him exactly what she was going to do next. And I thought, that's what I've been praying to be. She'd be amazed. She was only there for eleven minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "How did the others take it?"
+    },
+    {
+      "speaker": "B",
+      "text": "The abbot said, \"We've been expecting it since the spring.\" Everybody had known except me. They gave me a suitcase and a haircut. I'd no idea what a phone cost, and I'd never sent a text. I stood in a supermarket in front of the yoghurts and I had to go out and sit on a wall."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it useful in the ambulance, what you learned?"
+    },
+    {
+      "speaker": "B",
+      "text": "The silence is. My colleagues want to fill it, it's only natural. When there's nothing left to do, I can just sit there, and I'm not embarrassed. Families have written to me about that. They don't remember what I did. They remember that I didn't look at my watch."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you miss it?"
+    },
+    {
+      "speaker": "B",
+      "text": "I miss the singing at five in the morning. I don't miss getting up for it, and I'm afraid that you can't have the one without the other. I go back in August every year. They give me the same broom."
+    },
+    {
+      "speaker": "B",
+      "text": "I do the corridor, and when I get to the end there's always somebody now who says, \"Well done.\" I've asked them to stop it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What attracted Daniel to the monastery at first?",
+      "options": {
+        "A": "He was looking for friends.",
+        "B": "He wanted to study.",
+        "C": "He could be ordinary there.",
+        "D": "He had failed in his career."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "He was tired of being 'good at everything', and it was a relief when nobody praised him.",
+        "cs": "Ulevilo se mu, že ho nikdo nechválí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does he say about life with the other monks?",
+      "options": {
+        "A": "It forced him to deal with his anger.",
+        "B": "It was spoiled by strict rules.",
+        "C": "It was more peaceful than he had expected.",
+        "D": "It was lonely."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'You can't slam the door and drive off, so you've got to do something else with it.'",
+        "cs": "Musel se naučit zacházet se vztekem."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What led to his decision to leave?",
+      "options": {
+        "A": "the loss of his faith",
+        "B": "a quarrel with the abbot",
+        "C": "the death of a friend",
+        "D": "the example of a stranger"
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "The young woman from the ambulance showed him what he had been 'praying to be'.",
+        "cs": "Inspirovala ho mladá záchranářka."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How did the abbot react?",
+      "options": {
+        "A": "He tried to persuade him to stay.",
+        "B": "He was not surprised.",
+        "C": "He was offended.",
+        "D": "He asked him to wait until spring."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'We've been expecting it since the spring.'",
+        "cs": "Opat to čekal už od jara."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Daniel think that families value?",
+      "options": {
+        "A": "his calm presence",
+        "B": "his medical skill",
+        "C": "his advice",
+        "D": "his religious beliefs"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They don't remember what I did. They remember that I didn't look at my watch.'",
+        "cs": "Cení si, že je klidný a nespěchá."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does he ask the monks to stop saying \"Well done\"?",
+      "options": {
+        "A": "He thinks that they are making fun of him.",
+        "B": "He would like more difficult work.",
+        "C": "It is against the rules.",
+        "D": "He valued the absence of praise."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "It had been a relief to him that nobody praised him for sweeping.",
+        "cs": "Právě to, že ho nikdo nechválil, měl rád."
+      }
+    }
+  ]
+}

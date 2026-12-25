@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-010",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a village cinema, an online course, a painting",
+  "topic": "culture and learning",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a woman talking to a reporter about a cinema that she runs in a village. The reporter speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Forty seats, one screen, eight hundred inhabitants. How does it survive?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not on tickets, I can tell you that. It's the soup. We found that people who'd driven for half an hour didn't want to go straight home. So we put tables in the foyer. They sit there until midnight, arguing about the ending."
+        },
+        {
+          "speaker": "B",
+          "text": "You show the films late, though. Everybody's seen them elsewhere."
+        },
+        {
+          "speaker": "A",
+          "text": "Everybody told me that would kill us. It turned out to be the best thing about us. By the time a film gets here, the fuss is over. No one's coming because of a poster. They come because a friend told them, \"You must see that,\" and they'd missed it."
+        },
+        {
+          "speaker": "A",
+          "text": "I wouldn't show them on the first day now if you paid me."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "According to the woman, how does the cinema earn most of its money?",
+          "options": {
+            "A": "by raising ticket prices",
+            "B": "by selling food",
+            "C": "by renting out the foyer"
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "'Not on tickets ... It's the soup.'",
+            "cs": "Vydělává polévka, ne vstupné."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does she say about showing films late?",
+          "options": {
+            "A": "She hopes to change it soon.",
+            "B": "She does it to save money.",
+            "C": "She regards it as an advantage."
+          },
+          "answer": "C",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'It turned out to be the best thing about us.'",
+            "cs": "Pozdní uvedení považuje za výhodu."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two students talking about an online course. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Are you still doing that course on astronomy? You were so keen."
+        },
+        {
+          "speaker": "B",
+          "text": "I've stopped. I got as far as Saturn."
+        },
+        {
+          "speaker": "A",
+          "text": "Was it too difficult?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it was brilliant. That's what's so stupid. The lectures were better than anything we get here. But nobody ever noticed whether I'd watched them or not. I'd say to myself, tomorrow, and there was always a tomorrow."
+        },
+        {
+          "speaker": "A",
+          "text": "They say that nine out of ten people never finish."
+        },
+        {
+          "speaker": "B",
+          "text": "I can believe it. If one person had written to me and said, \"Where were you on Tuesday?\", I'd have been back like a shot. So I've had an idea. You sign up as well, and we watch it together on Thursdays, with a pizza."
+        },
+        {
+          "speaker": "A",
+          "text": "From the beginning?"
+        },
+        {
+          "speaker": "B",
+          "text": "From Saturn. I'll tell you the rest on the way."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "Why did the man give up the course?",
+          "options": {
+            "A": "Nobody checked on his progress.",
+            "B": "He found the subject too hard.",
+            "C": "It was poorly taught."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'Nobody ever noticed whether I'd watched them or not.'",
+            "cs": "Nikoho nezajímalo, jestli přednášky sleduje."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What is the man trying to do at the end?",
+          "options": {
+            "A": "warn her about online courses",
+            "B": "persuade the woman to join him",
+            "C": "borrow her notes"
+          },
+          "answer": "B",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'You sign up as well, and we watch it together on Thursdays.'",
+            "cs": "Přemlouvá ji, aby se přihlásila s ním."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear part of an interview with a man who bought a painting at a market. The interviewer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You paid eight pounds for it, and last week an expert offered you nine thousand. You must be over the moon."
+        },
+        {
+          "speaker": "B",
+          "text": "I was, for an afternoon. I spent it all in my head. A new boiler, a trip to Canada. Then I came home, and there it was over the fireplace, that miserable woman with her jug. I've had my breakfast with her for eleven years."
+        },
+        {
+          "speaker": "A",
+          "text": "So are you going to sell her?"
+        },
+        {
+          "speaker": "B",
+          "text": "My children think that I'm mad. It's not that I'm fond of her, exactly. It's that until last week I'd look at her and wonder what was the matter with her. And now I look at her and see a boiler. I'm hoping it'll wear off. If it does, she stays."
+        },
+        {
+          "speaker": "B",
+          "text": "If it doesn't, well, then I may as well have the hot water."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "How did the news of the value affect the man?",
+          "options": {
+            "A": "It caused an argument with his wife.",
+            "B": "It made him distrust experts.",
+            "C": "It changed the way he sees the painting."
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "'Now I look at her and see a boiler.'",
+            "cs": "Dřív přemýšlel o ženě na obraze, teď vidí jen peníze."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What has the man decided about the painting?",
+          "options": {
+            "A": "He is waiting before he makes up his mind.",
+            "B": "He will give it to his children.",
+            "C": "He will sell it to the expert."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'I'm hoping it'll wear off. If it does, she stays. If it doesn't...'",
+            "cs": "Ještě se nerozhodl, čeká, jestli ten pocit zmizí."
+          }
+        }
+      ]
+    }
+  ]
+}

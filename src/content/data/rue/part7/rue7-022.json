@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-022",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The school under the trees",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The first thing one notices about the forest school is that there is no school. There is a clearing, a fire, a row of small rucksacks hanging from a branch, and a sheet of canvas for the very worst days. The nearest wall is two kilometres away, and it belongs to a cow.\n\n[[1]]\n\n\"Wind,\" she said. \"Branches can fall.\" Rain had never hurt anyone who was properly dressed, and snow was a public holiday. She looked at my shoes as she was saying this, and then she went to a box and found me a pair of somebody's father's boots.\n\n[[2]]\n\nThere was a dead mouse, for example. In my own school it would have been removed with a shovel. Here it was looked at for twenty minutes by a ring of squatting children, one of whom asked where the rest of it had gone. Signe did not reply that it was in heaven, or that it was dirty. She asked what they thought.\n\n[[3]]\n\nWhat the parents want is another matter. Do they learn anything? It is the first question at every meeting, and Signe has the figures ready. When they go on to ordinary school they read a few months later than the rest. By the age of ten there is no difference, except that they are ill less and fall over less.\n\n[[4]]\n\nBy this time we had arrived at the oak. It was, according to whom one asked, a ship, a hospital and a horse, and for an hour nobody over the age of six had anything to do. I sat on a stump beside Signe. It occurred to me that I had not heard a child say that he was bored.\n\n[[5]]\n\nThe rain stopped at noon, just as we were getting back to the fire, and there was general disappointment, because of the puddles. Soup was handed round. A girl with one glove sat down next to me and studied my enormous boots. She asked whether my feet were going to grow into them.\n\n[[6]]\n\nThe girl thought. She thought for such a long time that my soup went cold, and I found that I really did want to know. \"Not today,\" she said at last, \"but you could stuff them with leaves.\"",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "Eighteen children between the ages of four and six are left here every morning at half past eight, in all weathers. I arrived in what I took to be all weathers. It was three degrees and raining sideways. I asked one of the teachers, Signe Dahl, at what point they called it off."
+    },
+    {
+      "id": "B",
+      "text": "I opened my mouth to explain that at my age this was unlikely. Then I caught Signe's eye across the smoke. \"What do you think?\" I said."
+    },
+    {
+      "id": "C",
+      "text": "They fall over less because they have done so much of it. Nobody here says \"be careful\". What they say, when a four-year-old is halfway up a tree, is \"Where's your next foot going?\" I tried it out on a boy named Oskar. He considered the matter, moved his left foot, and informed me that he was a squirrel."
+    },
+    {
+      "id": "D",
+      "text": "Oak trees can live for a thousand years, and a fallen one is as useful to the forest as a standing one. More than two thousand kinds of insect, fungus and lichen are known to depend on its wood, some of which are found nowhere else."
+    },
+    {
+      "id": "E",
+      "text": "They were two sizes too large, and I was grateful for them within minutes. The morning's plan was to visit a certain fallen oak. It lay, I would say, four hundred metres off, and it took us an hour and three quarters to reach it, since there were a number of things on the way that had to be discussed."
+    },
+    {
+      "id": "F",
+      "text": "I should say that this is her answer to nearly everything. Visitors find it maddening. It would be so much quicker to tell them, and one can see the parents, on open days, biting their tongues. But she has observed that a child who has been given an answer stops looking, and that is the last thing she wants."
+    },
+    {
+      "id": "G",
+      "text": "I mentioned this to her. She used to teach in a building, she said, for eleven years, in a room full of excellent toys. A toy fire engine is a fire engine. After ten minutes it has nothing more to say. A stick had never yet let her down."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "A",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Left here' refers to the forest school. 'Wind' after the gap answers the question 'at what point they called it off'.",
+        "cs": "'Here' = lesní školka. 'Wind' za mezerou odpovídá na otázku, kdy výuku ruší."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'They were two sizes too large' refers to the boots. The dead mouse after the gap is one of the 'things on the way that had to be discussed'.",
+        "cs": "'They' = holínky. Myš za mezerou je jedna z věcí k diskusi."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'This is her answer' refers to asking the children 'what they thought'. 'What the parents want' contrasts with 'the last thing she wants'.",
+        "cs": "'This' = otázka místo odpovědi. Za mezerou kontrast 'she wants' / 'the parents want'."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'They fall over less' repeats the end of the paragraph before the gap.",
+        "cs": "'They fall over less' doslova opakuje konec předchozího odstavce."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I mentioned this' refers to the remark that no child was bored.",
+        "cs": "'This' = že se žádné dítě nenudí."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "type": "reference-link",
+      "explanation": {
+        "en": "The writer is about to answer the girl's question about the boots. 'The girl thought' follows 'What do you think?' Paragraph D, about oak trees, does not fit.",
+        "cs": "Reakce na otázku o holínkách; 'The girl thought' odpovídá na 'What do you think?' Odstavec D o dubech je navíc."
+      }
+    }
+  ]
+}

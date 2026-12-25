@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-030",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "On being the tallest person in the room",
+  "topic": "identity and humour",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I am two metres and four centimetres tall, and no, I do not play basketball. I mention it now because you were going to ask. Strangers have put the question to me in lifts, at funerals and, on one occasion, during an operation, as I was going under. I once worked out that I had answered it more than nine thousand times. My brother, who is of ordinary height and did play basketball, rather well, has never been asked.\n\nPeople suppose that the trouble with being tall is a practical one, and there is certainly that. I know the tops of doors as other men know their neighbours. I have not seen my own face in a hotel mirror since I was seventeen. But one gets used to furniture. What takes longer is the discovery that you have been given a character. A big man, it appears, is calm. He is slow, he is dependable, he will not mind sitting in the back. At school I was put in goal, where I was hopeless, and made to look after the smaller children, who bit me. I was in fact a nervous and rather spiteful boy, but nobody had noticed, and in time I began to feel that it would be ill-mannered to insist.\n\nI do not wish to exaggerate. There are studies which show that tall people earn more, and are more likely to be made managers and even presidents, and I have no doubt that doors have opened for me, some of them at the right height. That is just what makes it awkward. Whenever I have been promoted, a small voice has asked whether it was the report that had pleased them or the shoulders. My friend Agnes, who is one metre fifty and runs a shipping company, has no patience with this. For twenty years, she says, she has been told in meetings that she is \"surprisingly\" firm. She would give a good deal for my small voice.\n\nIt was she who pointed out to me that I stoop. I had never known it. I had supposed that I was simply being polite. She made me stand against the wall in her office, and she drew a pencil line, and then she told me to stand up straight and drew another. There were five centimetres between them. \"Who are those for?\" she asked. I said that I did not want to loom over people. She said, in the voice which has moved a great many ships, that she had been loomed over all her life and had survived, and that what she really could not stand was being loomed over by somebody who was pretending not to.\n\nI have been trying it for a year now. It is remarkable how much one sees. At concerts I used to fold myself up in my seat like a deckchair, and I would hear the second half through my knees. Now I turn round before it starts and offer to change places, and as a rule we have quite a good laugh, and only one woman has ever accepted. She said afterwards that she had felt so guilty about the man behind her, who was no taller than she was, that she had not taken in a note.\n\nLast month on the train a boy of about nine stared at me from Leeds to York. I waited. I had the answer ready. He looked me up and down, all the way, which takes a little time, and at last he leaned across the table. \"What's it like,\" he asked, \"when it rains?\" I have thought about it ever since. I told him that I got it first, and that it was generally fresher. He nodded, as one does when something has been confirmed.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Why does the writer mention his brother?",
+      "options": {
+        "A": "to show that people judge by appearance",
+        "B": "to explain why he gave up basketball",
+        "C": "to boast about his family",
+        "D": "to suggest that height is not inherited"
+      },
+      "answer": "A",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The brother really played basketball but, being of ordinary height, is never asked.",
+        "cs": "Bratr skutečně hrál, ale protože není vysoký, nikdo se ho neptá."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does the writer mean by 'you have been given a character'?",
+      "options": {
+        "A": "You become calmer with age.",
+        "B": "You are asked to act in plays.",
+        "C": "You learn to be patient with furniture.",
+        "D": "People assume that they know what you are like."
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "'A big man, it appears, is calm.' In fact he was 'nervous and rather spiteful'.",
+        "cs": "Lidé vysokému automaticky přisoudí povahu, která mu nemusí odpovídat."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "How does the writer feel about the advantages of being tall?",
+      "options": {
+        "A": "proud",
+        "B": "uncertain whether he deserves his success",
+        "C": "angry that they are exaggerated",
+        "D": "indifferent"
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'A small voice has asked whether it was the report that had pleased them or the shoulders.'",
+        "cs": "Neví, zda uspěl díky práci, nebo díky postavě."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What does Agnes imply about the word 'surprisingly'?",
+      "options": {
+        "A": "It is a compliment that she enjoys.",
+        "B": "It is used by people who know her well.",
+        "C": "It shows that people do not expect firmness from a small woman.",
+        "D": "It is used too often in business."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "People are surprised because of her size. She would prefer the writer's problem.",
+        "cs": "Překvapení prozrazuje předsudek vůči její malé postavě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What did Agnes object to about the writer's posture?",
+      "options": {
+        "A": "It was bad for his back.",
+        "B": "It was a false kind of modesty.",
+        "C": "It made him look old.",
+        "D": "It frightened her employees."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "She disliked 'being loomed over by somebody who was pretending not to'.",
+        "cs": "Vadila jí předstíraná skromnost: tyčí se nad ní a dělá, že ne."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why did the boy's question please the writer?",
+      "options": {
+        "A": "It was the usual question.",
+        "B": "It was asked in a polite way.",
+        "C": "It was a new and truly curious question.",
+        "D": "It showed that the boy liked basketball."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "He 'had the answer ready' for the usual question, but the boy asked something that he still thinks about.",
+        "cs": "Místo obvyklé otázky přišla nová, opravdu zvědavá."
+      }
+    }
+  ]
+}

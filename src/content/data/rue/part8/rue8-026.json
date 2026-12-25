@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-026",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Objects I would save from a fire",
+  "topic": "possessions and memory",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Noor",
+      "text": "A biscuit tin with a dent. It contains nothing. My mother carried it across three borders with our papers in it, and she held it on her knees in the lorry, and when we had been given a flat with a door that locked she took the papers out, washed the tin, and put biscuits in it. I have been offered nicer ones. My daughter wanted it for her pencils, and I am sorry to say that I shouted at her. Afterwards I told her why. She had known about the journey, as one knows a date in history. She went away and came back with a biscuit, and put it in, and closed the lid very carefully."
+    },
+    {
+      "id": "B",
+      "heading": "Edgar",
+      "text": "People expect me to name a painting, since I own some good ones. They are insured. I would take the telephone directory for 1983. My first wife is in it, and so is my best friend, and the shop where I bought my drums, and I am there myself, at an address which is now a roundabout. Every one of them could have been rung up on a certain evening, and would have answered. I have never opened it for more than a minute at a time. My present wife thinks that it is morbid, and she has looked up her own parents in it, twice, when she believed that I was asleep."
+    },
+    {
+      "id": "C",
+      "heading": "Liv",
+      "text": "I tested this. There was a fire, in 2016, and I had about a minute, and I am a sensible person with a list. I came out into the snow with a lampshade. I do not even like it. I sat on the wall and held it, and a fireman asked me if it was valuable. The things on the list were burnt, every one of them, and I grieved for them for perhaps a month. What I had not expected was how light I would feel by the spring. I have bought very little since then. The lampshade hangs over the table in the new house, without a bulb. It is hideous, and everybody asks about it, so that at least it earns its keep."
+    },
+    {
+      "id": "D",
+      "heading": "Bruno",
+      "text": "My notebook with the measurements. I make shoes, and I have written down the feet of every customer since 1979, some of them from their first pair to their last. A foot tells you a great deal. I could see who had been ill, who had taken up dancing, and who was expecting before she had told her husband. A museum has asked me for it, and I said that feet were a private matter. My son has put the whole business on to a computer, and he keeps telling me that it is quite safe there. No doubt it is. But he has only copied the numbers. He did not copy the little drawings, because he had not asked what they were."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "learned something about themselves from a real emergency?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "There was a real fire, and Liv, 'a sensible person with a list', saved a lampshade.",
+        "cs": "Liv skutečně zažila požár a zachránila stínidlo."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "reacted too strongly to a request from a child?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Noor 'shouted' when her daughter wanted the tin for pencils.",
+        "cs": "Noor na dceru kvůli krabičce křičela."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "has a partner who secretly shares their interest?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Edgar's wife looks up her parents 'when she believed that I was asleep'.",
+        "cs": "Manželka v seznamu tajně hledá své rodiče."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "refused to hand over an object for reasons of confidentiality?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Bruno told the museum 'that feet were a private matter'.",
+        "cs": "Bruno muzeum odmítl: nohy jsou soukromá věc."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "found that losing things was a relief in the end?",
+      "answer": "C",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Liv: 'What I had not expected was how light I would feel by the spring.'",
+        "cs": "Liv se po ztrátě věcí ulevilo."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "thinks that a modern version lacks something important?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Bruno's son copied only the numbers and not 'the little drawings'.",
+        "cs": "V počítači chybějí kresbičky."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "could look at the object only for a short time?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Edgar has 'never opened it for more than a minute at a time'.",
+        "cs": "Edgar seznam nikdy neotevřel na déle než minutu."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "values an object because it stands for finding safety?",
+      "answer": "A",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "The tin held the papers on the journey, and biscuits once they had 'a door that locked'.",
+        "cs": "Krabička připomíná útěk a nalezené bezpečí."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "admits that the object is ugly?",
+      "answer": "C",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Liv says of the lampshade: 'It is hideous.'",
+        "cs": "Liv: stínidlo je ohavné."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "was able to notice personal news before others did?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Bruno could see 'who was expecting before she had told her husband'.",
+        "cs": "Bruno poznal z nohou těhotenství dřív než manžel."
+      }
+    }
+  ]
+}

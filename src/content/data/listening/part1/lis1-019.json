@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-019",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a museum guard, a vegetable garden, a night bus",
+  "topic": "work and people",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a museum guard talking to a visitor. The visitor speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You must know these pictures better than anybody."
+        },
+        {
+          "speaker": "B",
+          "text": "I know this one. I've stood opposite her for nineteen years. I don't know the first thing about art, mind you. But I can tell you that she looks sadder in the winter. It's the light from that window."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you ever get tired of her?"
+        },
+        {
+          "speaker": "B",
+          "text": "I get tired of my feet. What I never get tired of is watching people see her for the first time. They come round the corner talking, and they stop in the middle of a word. Every day, some time after eleven. The curators don't know that. They never stand here."
+        },
+        {
+          "speaker": "B",
+          "text": "They come in by the other door with a clipboard."
+        },
+        {
+          "speaker": "A",
+          "text": "You should tell them."
+        },
+        {
+          "speaker": "B",
+          "text": "I did, when they wanted to move her. She's still here, isn't she?"
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the guard enjoy most about his job?",
+          "options": {
+            "A": "the peace and quiet",
+            "B": "the chance to study art",
+            "C": "the reactions of visitors"
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "'What I never get tired of is watching people see her for the first time.'",
+            "cs": "Nejraději pozoruje lidi, kteří obraz vidí poprvé."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does he imply at the end?",
+          "options": {
+            "A": "The painting will soon be moved.",
+            "B": "His opinion influenced a decision.",
+            "C": "The curators ignored him."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "He told them when they wanted to move her. 'She's still here, isn't she?'",
+            "cs": "Naznačuje, že díky němu obraz zůstal na místě."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two people talking about their vegetable gardens. The man speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "Nothing. Not one carrot. I've read three books, I've tested the soil, and I've got a chart in the shed."
+        },
+        {
+          "speaker": "A",
+          "text": "Mine are up to my knees. I can't give them away."
+        },
+        {
+          "speaker": "B",
+          "text": "What's your secret? Come on."
+        },
+        {
+          "speaker": "A",
+          "text": "I haven't got one. I go down there when I'm in a bad temper and pull things out, and then I go home. How often do you water them?"
+        },
+        {
+          "speaker": "B",
+          "text": "Twice a day."
+        },
+        {
+          "speaker": "A",
+          "text": "Twice a day! You're drowning them. They're carrots, not fish. They've got to go down and look for it. If it's always there on the surface, why should they bother?"
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds like my sons."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I wouldn't like to say. Leave them alone for a fortnight. Go away somewhere. Take the chart."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What is the man doing wrong?",
+          "options": {
+            "A": "He gives the plants too much water.",
+            "B": "He plants too late.",
+            "C": "He uses the wrong soil."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'You're drowning them.'",
+            "cs": "Zalévá mrkev dvakrát denně, moc."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What is the woman's advice?",
+          "options": {
+            "A": "to do less",
+            "B": "to read more",
+            "C": "to choose other vegetables"
+          },
+          "answer": "A",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'Leave them alone for a fortnight.'",
+            "cs": "Má je nechat na pokoji."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man talking about driving a night bus. An interviewer speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "People imagine that it must be a dangerous job."
+        },
+        {
+          "speaker": "B",
+          "text": "They do. My wife did. She made me ring her at the end of every shift for a year. I've had one fight in fourteen years, and that was between two poets."
+        },
+        {
+          "speaker": "A",
+          "text": "So who gets on at three in the morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bakers. Cleaners. Lads who've lost their shoes. And there's an old gentleman who can't sleep. He rides to the end of the line and back, twice a week. We hardly talk. When it was my birthday he got on with a cake, and the whole bus sang. I was going to apply for days in the autumn."
+        },
+        {
+          "speaker": "B",
+          "text": "The pay's the same, and my back would be grateful. I filled in the form. It's still in my pocket."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the driver say about the danger of the job?",
+          "options": {
+            "A": "It has increased recently.",
+            "B": "It is much exaggerated.",
+            "C": "It worries him more than his wife."
+          },
+          "answer": "B",
+          "type": "attitude-opinion",
+          "explanation": {
+            "en": "'I've had one fight in fourteen years, and that was between two poets.'",
+            "cs": "Nebezpečí se přehání: jediná rvačka za 14 let."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What do we learn about his plans?",
+          "options": {
+            "A": "He has already changed to day shifts.",
+            "B": "He would like to earn more money.",
+            "C": "He is unwilling to leave the night bus."
+          },
+          "answer": "C",
+          "type": "feeling",
+          "explanation": {
+            "en": "He filled in the form for day shifts, but 'it's still in my pocket'.",
+            "cs": "Žádost o denní směny vyplnil, ale nepodal: nechce se mu odejít."
+          }
+        }
+      ]
+    }
+  ]
+}

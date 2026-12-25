@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-023",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The unwanted island",
+  "topic": "places and history",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "On most maps it is not marked at all. It lies between two countries, it is eight hundred metres long, and for the past ninety years both governments have insisted, in letters of great politeness, that it belongs to the other one.\n\n[[1]]\n\nThere were at that time forty-three of them. They kept sheep, spoke a mixture of both languages, and were surprised to be told that they were an expense. When the first letter arrived, informing them that they were now foreigners, they put it in the church. When the second came from the other side, they put it next to the first.\n\n[[2]]\n\nWhat silences them is the year 1947. That winter the harbour froze and the flour ran out. The island sent a message to both capitals. Each replied that it was deeply concerned and had passed the matter on to the other. It was seven weeks before a boat came, and it belonged to a fisherman who had grown tired of listening to the radio.\n\n[[3]]\n\nI was present at one. It lasted for four hours. The subjects were a ram, the school roof, and whether a couple from the mainland might be allowed to settle. The last was the only one on which tempers were lost, and it was decided, in the end, by a girl of thirteen who asked if they could play the organ.\n\n[[4]]\n\nThis growth has not gone unnoticed. A few years ago somebody in one of the two capitals discovered that the sea around the island might contain gas. There was a letter, of a new kind. It spoke of \"historic ties\". Eleven days later there was another one, from the other side, which spoke of them too.\n\n[[5]]\n\nNeither has been back so far. The question has been referred to an international court, which is expected to take at least fifteen years over it. The islanders have been asked for their opinion, and they devoted a meeting to it, although it came after the ram.\n\n[[6]]\n\nStrictly speaking it does not belong there, since it is not a letter that they received but one that they sent. But there was a space on the wall, she says, and it was a pity to waste the nail.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "After ninety years of being nobody's, the islanders were suddenly everybody's. Officials came ashore in good coats and were given tea. Each delegation in turn was led into the church, without any comment, and left alone in front of the north wall for as long as it wished to stay."
+    },
+    {
+      "id": "B",
+      "text": "Lighthouses in this part of the world were originally lit by coal, which had to be carried up the stairs in baskets. A single winter's night could use up half a ton of it, and on foggy mornings the keepers were often seen asleep on the steps."
+    },
+    {
+      "id": "C",
+      "text": "There are a hundred and six such letters today, framed, in order, on the north wall. They are the nearest thing that the island has to a museum. Visitors tend to laugh as far as about the thirtieth, and then to fall silent, for by then it is no longer entirely funny."
+    },
+    {
+      "id": "D",
+      "text": "Countries are usually more inclined to fight over a rock than to give one away. The explanation is a treaty signed in 1931. Whoever owned the island, it stated, would have to pay for the lighthouse, the harbour and the upkeep of what were called, without further details, \"the inhabitants\"."
+    },
+    {
+      "id": "E",
+      "text": "They have replied that they are deeply concerned, and that they have passed the matter on. The sentence was suggested by the oldest woman on the island, who was six in the winter of 1947. A copy of it is hanging in the church, at the end of the row."
+    },
+    {
+      "id": "F",
+      "text": "They could, or one of them could, a little. There are fifty-eight inhabitants now, more than there have been for a century, and a third of them were born elsewhere. They have come for the reasons that you would expect, the quiet and the light, and they stay, if they do, for the meetings."
+    },
+    {
+      "id": "G",
+      "text": "His name was Anders Voll, and there is a street called after him, the only one there is. From that time on, the islanders say, they stopped waiting for anybody. They built a mill. They held a meeting on the first Sunday of every month, at which everyone over twelve had a vote, and they still do."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "The paragraph explains why neither country wants the island. 'Forty-three of them' refers to 'the inhabitants'.",
+        "cs": "Vysvětluje, proč ostrov nikdo nechce. 'Forty-three of them' = 'the inhabitants'."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'Such letters' refers to the letters put up in the church. 'What silences them' refers to visitors who 'fall silent'.",
+        "cs": "'Such letters' = dopisy v kostele. 'What silences them' = návštěvníci ztichnou."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'His name was Anders Voll' refers to the fisherman. 'I was present at one' refers to a monthly meeting.",
+        "cs": "'His' = rybář. 'One' za mezerou = schůze."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'They could' answers the girl's question about the organ. 'This growth' refers to the rising number of inhabitants.",
+        "cs": "'They could' odpovídá na otázku o varhanách. 'This growth' = růst počtu obyvatel."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'Suddenly everybody's' follows the letters about 'historic ties'. 'Neither has been back' refers to the two delegations.",
+        "cs": "Oba státy ostrov najednou chtějí. 'Neither' = žádná z delegací."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "E",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'They have replied' follows the request for their opinion. 'It does not belong there' refers to the copy in the church. Paragraph B, about lighthouses, does not fit.",
+        "cs": "'They have replied' = odpověď na žádost o názor. 'It' za mezerou = kopie v kostele. Odstavec B o majácích je navíc."
+      }
+    }
+  ]
+}

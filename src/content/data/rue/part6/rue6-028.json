@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-028",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Do prizes help writers?",
+  "topic": "literature",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "I won a famous prize at thirty-one, and it took me eleven years to write another book. I am not complaining; I bought a house. But from that evening on there was somebody sitting on my shoulder while I worked, and he had read the reviews. Prizes are given by five tired people in a hotel who cannot agree and who settle for the book that nobody hates. I have been one of the five. In two years out of three the best novel was not even on the list. What they can do, and I give them full credit for it, is to put a difficult book into the hands of a man who buys one a year, for his wife, at Christmas."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "As a bookseller I can tell you what a prize is: a table by the door. Before the announcement we sell nine copies, and after it nine hundred. They are often returned in January with the first forty pages slightly creased. But some of them are not returned. I do not agree with those who sneer at juries. I read everything on the lists, every year, and I seldom find that they have been foolish; they have read a hundred and fifty books, which is more than the sneerers have done. As for the winners being ruined by it, I have met a good many at our readings. They looked to me like people who had slept well for the first time in years."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "There are now more literary prizes in our country than there are weeks, and the effect has been to divide writers into eight who are rich and eight thousand who are invisible. Newspapers no longer review books; they report on lists. A novel that has not been nominated by October might as well not have been written. Whether the juries choose well or badly seems to me beside the point, though I have generally found their taste to be sound. What matters is that a single winner is needed for the photograph. Divide the money into fifty parts, give it to fifty people who are in the middle of something, and do it without a dinner."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I translate novels, and in twelve years I have not once been asked to translate one that had not won something. Foreign publishers do not read our language, so they read our prizes. Without them we should not exist beyond the border. It is a rough method, and I know that wonderful things are left behind, because I press them on publishers and am politely asked what they have won. The juries like a big theme and a dead grandfather. But I have worked with four winners, and it did them nothing but good. They stopped teaching evening classes, and their next books were better, since they had been written in daylight."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares A's opinion about the quality of the decisions made by juries?",
+      "answer": "D",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A: 'the best novel was not even on the list'. D: 'wonderful things are left behind', and juries like predictable themes. B and C trust their taste.",
+        "cs": "A i D rozhodnutí porot kritizují. B a C jejich vkusu věří."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer has a different view from A about how winning affects a writer's later work, and bases it on having worked with winners?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "A could not write for eleven years. D's winners wrote better books. B has only met winners at readings.",
+        "cs": "A po ceně 11 let nepsal(a). D: další knihy vítězů byly lepší."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer thinks that prizes harm the majority of authors?",
+      "answer": "C",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "C: 'eight who are rich and eight thousand who are invisible'. The others mention benefits or problems for the winners.",
+        "cs": "C: většina autorů zůstává neviditelná."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares A's view that prizes bring good books to people who rarely read?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A: a man 'who buys one a year'. B: nine hundred copies are sold, and 'some of them are not returned'.",
+        "cs": "A i B: cena přivede ke knize i občasné čtenáře."
+      }
+    }
+  ]
+}

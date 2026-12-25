@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-026",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: restoring a railway station",
+  "topic": "buildings and community",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Celia Byrne talking about saving a small railway station."
+    },
+    {
+      "speaker": "A",
+      "text": "Good evening. I'm Celia Byrne. There were nine of us who saved the station at Little Marsh, and not one of us had ever been especially fond of trains."
+    },
+    {
+      "speaker": "A",
+      "text": "It had been closed since 1966. What we wanted was the waiting room. The village had no doctor, and there was a doctor who'd have come if only we'd had a room to give her. That was the entire idea. The rest got out of hand."
+    },
+    {
+      "speaker": "A",
+      "text": "We thought that the roof would be the trouble. The roof was perfect. It was the floor. When we lifted the boards, we found a family of badgers, and the law says that you can't disturb them. We waited for seven months until they'd moved out of their own accord."
+    },
+    {
+      "speaker": "A",
+      "text": "As for money, we applied for eleven grants and got none. A museum told us that we ought to sell the clock. We wouldn't. Instead, we sold the names of the benches. For fifty pounds you could have a little brass plate, and write on it whatever you liked. One just says, \"Sorry I was late.\""
+    },
+    {
+      "speaker": "A",
+      "text": "None of us could do the ironwork. We found a man in the local prison who'd been a blacksmith. He came out with a guard, every Tuesday, and he taught four of us. He's got his own workshop now, in the old goods shed."
+    },
+    {
+      "speaker": "A",
+      "text": "In 2018 we opened, with a doctor in the waiting room and a cafe in the ticket office. And then a letter came from the railway company. They'd been counting the people on our platform. They were wondering if we'd mind having a train."
+    },
+    {
+      "speaker": "A",
+      "text": "We do have one, twice a day. The first driver was so surprised to see a crowd that he went straight through."
+    },
+    {
+      "speaker": "A",
+      "text": "If you're thinking of doing something of the sort, my advice is to fix the date of the party first. Put it on a poster. Nobody works as hard as people who've already invited their relations. And check under the floor."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The group originally wanted a room for a",
+      "after": ".",
+      "answers": [
+        "doctor"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There was a doctor who'd have come if only we'd had a room to give her.'",
+        "cs": "Původně chtěli místnost pro lékařku."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The part of the building that caused the greatest difficulty was the",
+      "after": ".",
+      "answers": [
+        "floor"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We thought that the roof would be the trouble ... It was the floor.'",
+        "cs": "Problém byl s podlahou, ne se střechou."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Work was held up for months by a family of",
+      "after": ".",
+      "answers": [
+        "badgers"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We found a family of badgers', which must not be disturbed.",
+        "cs": "Práci zdržela rodina jezevců."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The group raised money by selling the names of the",
+      "after": ".",
+      "answers": [
+        "benches"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We sold the names of the benches.'",
+        "cs": "Prodávali jmenovky na lavičky."
+      }
+    },
+    {
+      "n": 5,
+      "before": "They were taught to work with iron by a man from the local",
+      "after": ".",
+      "answers": [
+        "prison"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We found a man in the local prison who'd been a blacksmith.'",
+        "cs": "Kovařinu je učil vězeň."
+      }
+    },
+    {
+      "n": 6,
+      "before": "The ticket office is now used as a",
+      "after": ".",
+      "answers": [
+        "cafe",
+        "café"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'A doctor in the waiting room and a cafe in the ticket office.'",
+        "cs": "V pokladně je kavárna."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Trains now stop at the station",
+      "after": "a day.",
+      "answers": [
+        "twice"
+      ],
+      "type": "word-form",
+      "explanation": {
+        "en": "'We do have one, twice a day.'",
+        "cs": "Vlak staví dvakrát denně."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Celia advises others to begin by choosing a date for the",
+      "after": ".",
+      "answers": [
+        "party"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Fix the date of the party first.'",
+        "cs": "Radí nejdřív stanovit datum oslavy."
+      }
+    }
+  ]
+}

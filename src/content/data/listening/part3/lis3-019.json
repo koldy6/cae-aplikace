@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-019",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two actors on touring with a play",
+  "topic": "theatre",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two actors, Gemma and Rufus, talking about taking a play to small towns."
+    },
+    {
+      "speaker": "B",
+      "text": "Forty-one towns in ninety days. I've still got the parking tickets."
+    },
+    {
+      "speaker": "A",
+      "text": "What did you expect, Rufus, honestly, when you signed the contract?"
+    },
+    {
+      "speaker": "B",
+      "text": "Honestly? I thought that I was too good for it. I'd just done a television series, and it had been cancelled. My agent said, \"It's a tour of village halls,\" and I said yes in the kind of voice that means no. I needed the money."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd done it before, so I knew about the draughts. I wanted to work with Helen again. I'd have followed her into a cave."
+    },
+    {
+      "speaker": "B",
+      "text": "We very nearly did. Do you remember the hall with the bats?"
+    },
+    {
+      "speaker": "A",
+      "text": "I remember your face. What surprised you most?"
+    },
+    {
+      "speaker": "B",
+      "text": "How close they were. In a big theatre the audience is a sort of dark sea. In Kirkby there was a man in the front row with his feet on the stage. When I dropped the letter in the second act, he picked it up and gave it back to me."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd dropped that letter for fifty nights, and it had never mattered before."
+    },
+    {
+      "speaker": "A",
+      "text": "And he'd read it."
+    },
+    {
+      "speaker": "B",
+      "text": "He'd read it! It was a shopping list. He told me afterwards that he hadn't liked to say anything. After that I asked Helen to write a proper one."
+    },
+    {
+      "speaker": "A",
+      "text": "For me it was the food. They'd been cooking all day, and you couldn't go to your room, you had to sit down and eat three sorts of pie with the whole village. The first week I was exhausted. I'm a shy person, people don't believe that."
+    },
+    {
+      "speaker": "A",
+      "text": "And then I found that I was playing the part differently. I'd sat next to that woman. I'd eaten her pie. I stopped doing the accent."
+    },
+    {
+      "speaker": "B",
+      "text": "You did. I'd wondered about that. It was much better without."
+    },
+    {
+      "speaker": "A",
+      "text": "You might have told me!"
+    },
+    {
+      "speaker": "B",
+      "text": "I did tell you. You said that you'd had a cold."
+    },
+    {
+      "speaker": "A",
+      "text": "Was there a bad night?"
+    },
+    {
+      "speaker": "B",
+      "text": "The one with the fog. There were four people. I said that we should give them their money back and go to the pub, and Helen said, \"They came through that.\" So we did it for the four of them. I was sulking."
+    },
+    {
+      "speaker": "B",
+      "text": "I've never been so ashamed as I was at the end, because they stood up, all four, and you've no idea how loud eight hands can be."
+    },
+    {
+      "speaker": "A",
+      "text": "Will you go again?"
+    },
+    {
+      "speaker": "B",
+      "text": "I've turned down a series for it. My agent's stopped speaking to me. How about you?"
+    },
+    {
+      "speaker": "A",
+      "text": "I've got the part at the National. I start on Monday."
+    },
+    {
+      "speaker": "B",
+      "text": "Gemma! Why didn't you say so?"
+    },
+    {
+      "speaker": "A",
+      "text": "Because I'm not sure that I'm pleased."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What was Rufus's attitude at the start?",
+      "options": {
+        "A": "He was enthusiastic about village halls.",
+        "B": "He was afraid of the travelling.",
+        "C": "He felt that the work was beneath him.",
+        "D": "He was curious about the play."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I thought that I was too good for it.' He needed the money.",
+        "cs": "Připadal si na to moc dobrý."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why did Gemma accept the job?",
+      "options": {
+        "A": "because she had never done it before",
+        "B": "because of the director",
+        "C": "because of the salary",
+        "D": "because her series had been cancelled"
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "'I wanted to work with Helen again.' The cancelled series was Rufus's.",
+        "cs": "Chtěla znovu pracovat s Helen. Zrušený seriál měl Rufus."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does the story of the letter show?",
+      "options": {
+        "A": "The props were often lost.",
+        "B": "The actors made too many mistakes.",
+        "C": "The audience did not understand the play.",
+        "D": "The audience was near enough to notice details."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "A man in the front row picked it up and read it.",
+        "cs": "Diváci seděli tak blízko, že viděli každou drobnost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How did the meals with the villagers influence Gemma?",
+      "options": {
+        "A": "She acted more naturally.",
+        "B": "She lost her shyness.",
+        "C": "She gained weight.",
+        "D": "She learned the local accent."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'I found that I was playing the part differently ... I stopped doing the accent.'",
+        "cs": "Začala hrát přirozeněji a přestala napodobovat přízvuk."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How did Rufus feel after the performance for four people?",
+      "options": {
+        "A": "bored",
+        "B": "angry with Helen",
+        "C": "ashamed of his behaviour",
+        "D": "relieved"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "He had been 'sulking', and then 'I've never been so ashamed'.",
+        "cs": "Styděl se, že kvůli čtyřem lidem trucoval."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "How does Gemma feel about her new part?",
+      "options": {
+        "A": "thrilled",
+        "B": "disappointed with the salary",
+        "C": "afraid of the critics",
+        "D": "uncertain"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'm not sure that I'm pleased.'",
+        "cs": "Neví, jestli má radost."
+      }
+    }
+  ]
+}

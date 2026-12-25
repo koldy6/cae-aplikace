@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-029",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who tests theme park rides",
+  "topic": "design and leisure",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Gordon Pell, who designs and tests roller coasters."
+    },
+    {
+      "speaker": "A",
+      "text": "Gordon, is it true that you're afraid of heights?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's true, and it's the reason why I'm any good. I had a colleague who wasn't afraid of anything. His rides were fast, and high, and nobody went on them twice. He was making journeys. I'm making stories. If I'm not frightened when I'm drawing it, it goes in the bin."
+    },
+    {
+      "speaker": "A",
+      "text": "What's the most important part of a ride?"
+    },
+    {
+      "speaker": "B",
+      "text": "The part where nothing happens. You go up slowly, there's that clicking noise, and you've got time to think about your life. We don't need the noise, by the way. We've had silent chains for twenty years. We tried them once, and people got off and said that it had been a bit flat."
+    },
+    {
+      "speaker": "B",
+      "text": "So we put in a loudspeaker."
+    },
+    {
+      "speaker": "A",
+      "text": "How do you know if it's safe?"
+    },
+    {
+      "speaker": "B",
+      "text": "We send up dummies filled with water, for weeks. Then sandbags, then me. I've got to be the first. It isn't a law, it's my own rule. The engineers tell me that my being there doesn't prove a thing, statistically, and they're right."
+    },
+    {
+      "speaker": "B",
+      "text": "But I've noticed that they check everything once more when they see me getting in."
+    },
+    {
+      "speaker": "A",
+      "text": "What's been your biggest failure?"
+    },
+    {
+      "speaker": "B",
+      "text": "The Black Comet. It cost nine million. It was perfect, on paper it was the most exciting ride in the world. And what we hadn't considered was hats. People lost their hats, and their glasses, and one set of teeth. They were so busy holding on to their things that they didn't notice the ride."
+    },
+    {
+      "speaker": "B",
+      "text": "We put up lockers, and it was a success overnight. Nine million, and it needed forty lockers."
+    },
+    {
+      "speaker": "A",
+      "text": "Do people in different countries want different things?"
+    },
+    {
+      "speaker": "B",
+      "text": "I was told that they did. I was told that some nations don't scream. It's nonsense. They all scream at the same place, to within half a second. What's different is the queue."
+    },
+    {
+      "speaker": "B",
+      "text": "In some countries they want to be able to see the ride while they're waiting, and in others that puts them off, so we build a wall."
+    },
+    {
+      "speaker": "A",
+      "text": "You're nearly seventy. Is there one that you'd still like to build?"
+    },
+    {
+      "speaker": "B",
+      "text": "I've got a drawing at home. It's very slow. It's for people of my age, and for the very small ones, to sit in together. It goes about as fast as a bicycle, through some trees, and there's one drop, about a metre. My granddaughter's tried it on the garden path, in a wheelbarrow."
+    },
+    {
+      "speaker": "B",
+      "text": "She said that it was the scariest thing that she'd ever done. I said, \"Was it the drop?\" She said, \"No, Grandad. It was you, running.\""
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How does Gordon regard his fear of heights?",
+      "options": {
+        "A": "as something that he has overcome",
+        "B": "as an embarrassment",
+        "C": "as an advantage",
+        "D": "as a danger to others"
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'It's the reason why I'm any good.'",
+        "cs": "Strach je pro jeho práci výhoda."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why is there still a clicking noise?",
+      "options": {
+        "A": "It is required by law.",
+        "B": "It adds to the excitement.",
+        "C": "It cannot be avoided.",
+        "D": "It warns the engineers."
+      },
+      "answer": "B",
+      "type": "detail",
+      "explanation": {
+        "en": "With silent chains, people 'said that it had been a bit flat', so they 'put in a loudspeaker'.",
+        "cs": "Bez zvuku byla jízda nudná, tak ho pouštějí z reproduktoru."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What effect does his presence on the first ride have?",
+      "options": {
+        "A": "It proves that the ride is safe.",
+        "B": "It saves the company money.",
+        "C": "It attracts journalists.",
+        "D": "It makes the engineers more careful."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'They check everything once more when they see me getting in.'",
+        "cs": "Inženýři vše ještě jednou zkontrolují."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What was wrong with the Black Comet?",
+      "options": {
+        "A": "People were worried about their belongings.",
+        "B": "It was too expensive to run.",
+        "C": "It was not exciting enough.",
+        "D": "It was closed for safety reasons."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "People were 'so busy holding on to their things that they didn't notice the ride'.",
+        "cs": "Lidé si drželi klobouky a brýle a jízdu nevnímali."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does he say about people from different countries?",
+      "options": {
+        "A": "They like different speeds.",
+        "B": "They scream at different moments.",
+        "C": "They react to the ride in the same way.",
+        "D": "They all want to see the ride while waiting."
+      },
+      "answer": "C",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'They all scream at the same place, to within half a second.' Only the queue is different.",
+        "cs": "Křičí všichni na stejném místě, liší se jen přání ve frontě."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What is special about the ride he would like to build?",
+      "options": {
+        "A": "It is intended for very brave people.",
+        "B": "It will be the fastest of all.",
+        "C": "It can be used in winter.",
+        "D": "It is suitable for old and young together."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'It's for people of my age, and for the very small ones, to sit in together.'",
+        "cs": "Pomalá jízda pro prarodiče s malými dětmi."
+      }
+    }
+  ]
+}

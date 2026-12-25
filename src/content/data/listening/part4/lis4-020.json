@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-020",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who changed their diet",
+  "topic": "food and health",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a butcher, and I don't eat meat. You can imagine. My daughter had a pet lamb, and she asked me on the stairs where the others went. I couldn't get it past my throat after that."
+        },
+        {
+          "speaker": "B",
+          "text": "I still sell it. I can't afford not to. My customers think that it's hilarious, and I've stopped telling jokes about it myself. I'm good at my job, and I go home and have lentils, and I can't make the two things fit."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd got a marathon in the spring, and my trainer handed me a list. No sugar, no bread, nothing with a face. I'd have signed anything."
+        },
+        {
+          "speaker": "A",
+          "text": "The marathon's long gone. What I hadn't expected was that things would start to taste of something. A carrot! I ate a carrot in February, and I had to sit down. I used to need chilli on everything."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "We just couldn't pay for it any more. When the third one was born, I did the shopping with a calculator. Beans, rice, whatever was in the ground."
+        },
+        {
+          "speaker": "B",
+          "text": "We've got more now. We could go back. But the children don't know anything else, and they turn up their noses at my mother's roast. She's never forgiven me. She thinks that I'm starving them. She slips them sausages behind the shed."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd been in hospital with my stomach. Nobody could find anything. Then a student doctor, she can't have been more than twenty-three, asked me what I had for breakfast. I'd had the same milk for fifty years, and it had been poisoning me."
+        },
+        {
+          "speaker": "A",
+          "text": "I was well in a week. I'm still cross about it. Eleven specialists! I've been ill on two honeymoons."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "I read a book about it. I was on a beach, and somebody had left it under the chair. By page forty I'd given up fish."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not strict. My wife cooks, and if it's in front of me I eat it. I've met people who'll ask a waiter for his mother's maiden name. I've no patience with that. I do what I can, and I don't make a speech about it, and I find that people come and ask me of their own accord."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker change what they ate?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "because of an illness",
+      "B": "because of a question from a child",
+      "C": "to save money",
+      "D": "to prepare for a sporting event",
+      "E": "because of a religious belief",
+      "F": "because of something they had read",
+      "G": "because of an unpleasant restaurant visit",
+      "H": "to please a partner"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker express?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "dislike of people who are too strict",
+      "B": "surprise at new sensations",
+      "C": "regret about the change",
+      "D": "anger at being helped so late",
+      "E": "doubt about the scientific evidence",
+      "F": "a feeling of living with a contradiction",
+      "G": "pride in having lost weight",
+      "H": "awareness of family disapproval"
+    }
+  },
+  "answers1": [
+    "B",
+    "D",
+    "C",
+    "A",
+    "F"
+  ],
+  "answers2": [
+    "F",
+    "B",
+    "H",
+    "D",
+    "A"
+  ],
+  "explanations1": [
+    {
+      "en": "His daughter asked 'where the others went'.",
+      "cs": "Dcera se zeptala, kam mizí ostatní jehňata."
+    },
+    {
+      "en": "She was training for a marathon.",
+      "cs": "Trénovala na maraton."
+    },
+    {
+      "en": "'We just couldn't pay for it any more.'",
+      "cs": "Na maso neměli peníze."
+    },
+    {
+      "en": "She had been in hospital: milk made her ill.",
+      "cs": "Mléko jí způsobovalo potíže."
+    },
+    {
+      "en": "He read a book that had been left under his chair on the beach.",
+      "cs": "Přečetl si zapomenutou knihu."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "'I go home and have lentils, and I can't make the two things fit.'",
+      "cs": "Prodává maso, ale nejí ho."
+    },
+    {
+      "en": "'I ate a carrot in February, and I had to sit down.'",
+      "cs": "Překvapilo ji, jak chutná mrkev."
+    },
+    {
+      "en": "His mother has 'never forgiven me' and secretly gives the children sausages.",
+      "cs": "Babička s tím nesouhlasí."
+    },
+    {
+      "en": "'I'm still cross about it. Eleven specialists!'",
+      "cs": "Zlobí se, že na to nikdo nepřišel dřív."
+    },
+    {
+      "en": "He has 'no patience' with those who question waiters.",
+      "cs": "Nemá rád přehnaně přísné lidi."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rue5-021",
+  "paper": "rue",
+  "part": 5,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A dictionary of one",
+  "topic": "language",
+  "difficulty": 3,
+  "reviewed": true,
+  "text": "When the linguist Oren Falk first drove up the valley, in 1979, there were six people who spoke the language that he had come to study. When he left, in the following spring, there were four. For the last nineteen years of her life there was only Mrs Tamar, and since a language, like a game of tennis, needs two, he had by then become the other one.\n\nHe had not intended to stay. He had a grant for eight months, a tape recorder and a list of two hundred words of the kind that linguists take with them everywhere: hand, water, sun, louse. Mrs Tamar gave him the two hundred words in an afternoon and asked what he wanted to do now. It was a fair question. He said that he would like to know how one put them together. She replied that this would depend on whom one was talking to, and about what, and whether the person had already eaten; and it was several years, Falk says, before he understood that she had not been making difficulties but had given him the first rule of the grammar.\n\nThere were, for example, two words for \"we\". One of them included the person who was being spoken to, and the other left him out. English manages without this, with the result that nobody who is told \"we are going to the beach\" can be certain that he has been invited. For eleven years Mrs Tamar used the second word when she spoke to him. We, the family, are going to pick the apples. We do it like this. He helped with the apples, he carried the baskets, and he noted down the form. And one evening in 1990, without looking up from what she was doing, she used the first. He is a reserved man. He told me that he went outside and looked for some time at a wall.\n\nIt would be wrong to turn her into a saint. She could be lazy and malicious, and she took a deep pleasure in inventing words, letting him write them down and informing him a week later. He estimates that there are some thirty that he has never been able to decide about. When officials came to film her, as \"the last speaker\", she gave them a long and moving speech with tears in it, which was broadcast with subtitles that Falk had been asked to provide. He translated it faithfully. It was a recipe for cheese. The ministry sent it back with a note to say that there must have been some mistake.\n\nShe died in 2009. The dictionary was published four years after that: nine hundred pages, eleven thousand entries, the work of a lifetime, or of two. It has been praised everywhere, and it can be consulted free of charge by anyone in the world. I asked him whether it meant that the language had been saved. He is used to the question and has a polite answer ready, about documents and future generations. Then he seemed to change his mind. A dictionary, he said, is a very good photograph. He was proud of it. But he had noticed that when he burned his hand on the stove these days, there was nobody left who would have understood what he shouted.\n\nThere are young people in the valley now who are learning the language from his book. They meet on Thursdays, over the garage. He goes when his knees allow it. They get the endings wrong, and their accent makes him wince, and they have already begun to use a word that he knows for certain she made up in 1984 in order to annoy him. It means something like \"a guest who does not know when to leave\". He has decided not to say anything.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does the comparison with tennis explain?",
+      "options": {
+        "A": "why the language was difficult to learn",
+        "B": "why Falk had to learn to speak the language himself",
+        "C": "why Mrs Tamar was lonely",
+        "D": "why young people lost interest in it"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "A language 'needs two', so Falk 'had by then become the other one'.",
+        "cs": "K jazyku jsou třeba dva, takže se druhým mluvčím stal on sám."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What did Falk come to realise about Mrs Tamar's reply?",
+      "options": {
+        "A": "It had been meant as a joke.",
+        "B": "She had not understood the question.",
+        "C": "It described how the language really worked.",
+        "D": "She did not wish to help him."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "She 'had given him the first rule of the grammar'.",
+        "cs": "Její odpověď nebyla výmluva, ale první pravidlo gramatiky."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why did Falk go outside in 1990?",
+      "options": {
+        "A": "He was moved at being treated as one of the family.",
+        "B": "He was angry about a mistake in his notes.",
+        "C": "He wanted to write the word down.",
+        "D": "He had not been invited to pick apples."
+      },
+      "answer": "A",
+      "type": "inference",
+      "explanation": {
+        "en": "She used the 'we' that includes the listener for the first time.",
+        "cs": "Poprvé použila 'my', které zahrnuje i jeho: dojalo ho to."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why does the writer tell the story about the film?",
+      "options": {
+        "A": "to criticise Falk's translation",
+        "B": "to show how sad the situation was",
+        "C": "to explain how the ministry supported the project",
+        "D": "to show Mrs Tamar's sense of mischief"
+      },
+      "answer": "D",
+      "type": "purpose-function",
+      "explanation": {
+        "en": "The 'moving speech' was 'a recipe for cheese'.",
+        "cs": "Dojemný projev byl recept na sýr: ukázka její škodolibosti."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Falk mean by calling the dictionary 'a very good photograph'?",
+      "options": {
+        "A": "It contains excellent pictures.",
+        "B": "It is a record but not the living thing.",
+        "C": "It shows the language at its most beautiful.",
+        "D": "It will soon be out of date."
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "en": "Nobody is left who would understand what he shouts in the language.",
+        "cs": "Slovník jazyk zachycuje, ale nenahradí živé mluvčí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does Falk say nothing about the invented word?",
+      "options": {
+        "A": "He is no longer sure that it was invented.",
+        "B": "He is afraid of discouraging the students.",
+        "C": "He has forgotten its meaning.",
+        "D": "It is a sign that the language is alive again in its own way."
+      },
+      "answer": "D",
+      "type": "inference",
+      "explanation": {
+        "en": "The young people use it naturally, as living speakers do. He 'knows for certain' that it was invented.",
+        "cs": "Slovo žije, mladí ho používají. O jeho původu nepochybuje ('knows for certain'), proto ne A."
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-018",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a man who studies queues",
+  "topic": "psychology and daily life",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Dr Leo Marsden, who studies the way people wait."
+    },
+    {
+      "speaker": "A",
+      "text": "Dr Marsden, you're an expert on queues. Were you in one this morning?"
+    },
+    {
+      "speaker": "B",
+      "text": "I was in three, and I enjoyed two of them. I should explain that I trained as an engineer. I was supposed to make a car park work better. And I noticed that people didn't mind how long they'd waited. They minded if somebody who'd come after them got out first."
+    },
+    {
+      "speaker": "B",
+      "text": "I thought, this isn't engineering at all."
+    },
+    {
+      "speaker": "A",
+      "text": "Is that generally true?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's the most reliable thing that we know. Give people a choice between waiting for four minutes in a line where they might be overtaken and six minutes in one where they can't be, and they'll take the six. That's why banks have one long line now instead of five short ones. It isn't faster."
+    },
+    {
+      "speaker": "B",
+      "text": "It feels fair."
+    },
+    {
+      "speaker": "A",
+      "text": "There's a famous story about an airport."
+    },
+    {
+      "speaker": "B",
+      "text": "Houston. The passengers complained that they had to wait for their bags. The airport took on more staff, and it got down to eight minutes, and they still complained. So somebody moved the arrival gates further away."
+    },
+    {
+      "speaker": "B",
+      "text": "People walked for six minutes and waited for two, and the complaints stopped. My students think that it's a cruel trick. I'm in two minds. Nobody's been told a lie. They've had some exercise."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it the same all over the world?"
+    },
+    {
+      "speaker": "B",
+      "text": "The feeling's the same. The form isn't. I've been in a hospital in Spain where there was no line at all, just a room full of people, talking. I thought that it was chaos. Then a man came in and said, \"Who's last?\" and a lady put up her hand. That was all that he needed to know."
+    },
+    {
+      "speaker": "B",
+      "text": "It's the most elegant system that I've ever seen, and nobody invented it."
+    },
+    {
+      "speaker": "A",
+      "text": "What about screens, the ones that tell you how many minutes are left?"
+    },
+    {
+      "speaker": "B",
+      "text": "They help, if they're honest. An uncertain wait feels about a third longer than a certain one. But I've got to warn companies. If the screen says \"five minutes\" for a quarter of an hour, you've done something worse than say nothing. You've made a promise."
+    },
+    {
+      "speaker": "B",
+      "text": "I was with a telephone company like that. They wouldn't listen, and I went to another one."
+    },
+    {
+      "speaker": "A",
+      "text": "As a consultant?"
+    },
+    {
+      "speaker": "B",
+      "text": "As a customer!"
+    },
+    {
+      "speaker": "A",
+      "text": "And what do you do yourself, while you're waiting?"
+    },
+    {
+      "speaker": "B",
+      "text": "I look at who's behind me. We always look at the front, at how far there is to go. If you turn round, you see how far you've come. It costs nothing, and you'd be amazed what it does for your temper. I did it this morning at the post office."
+    },
+    {
+      "speaker": "B",
+      "text": "There was only one person behind me, I'm afraid, and it was my wife."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What did Leo discover when he worked on a car park?",
+      "options": {
+        "A": "People cared most about being treated fairly.",
+        "B": "People preferred to walk.",
+        "C": "People were always in a hurry.",
+        "D": "People paid without complaining."
+      },
+      "answer": "A",
+      "type": "detail",
+      "explanation": {
+        "en": "'They minded if somebody who'd come after them got out first.'",
+        "cs": "Lidem vadilo předběhnutí, ne délka čekání."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why do banks now have one line?",
+      "options": {
+        "A": "It takes up less room.",
+        "B": "It is quicker.",
+        "C": "It prevents people from being overtaken.",
+        "D": "It needs fewer employees."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'It isn't faster. It feels fair.'",
+        "cs": "Není to rychlejší, ale nikdo nikoho nepředběhne."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Leo think of what the airport did?",
+      "options": {
+        "A": "He considers it dishonest.",
+        "B": "He can see both sides.",
+        "C": "He thinks that it was too expensive.",
+        "D": "He believes that it failed."
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'm in two minds. Nobody's been told a lie.'",
+        "cs": "'In two minds' = není rozhodnutý, vidí obě strany."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What impressed him about the hospital in Spain?",
+      "options": {
+        "A": "the friendliness of the staff",
+        "B": "the short waiting time",
+        "C": "the signs on the wall",
+        "D": "the simplicity of the system"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "New arrivals just ask: 'Who's last?' He calls it 'the most elegant system that I've ever seen'.",
+        "cs": "Stačí se zeptat 'kdo je poslední': jednoduché a elegantní."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What warning does he give about screens?",
+      "options": {
+        "A": "People do not read them.",
+        "B": "They make people nervous.",
+        "C": "Wrong information is worse than none.",
+        "D": "They are too expensive for small firms."
+      },
+      "answer": "C",
+      "type": "inference",
+      "explanation": {
+        "en": "If it is not true, 'you've done something worse than say nothing. You've made a promise.'",
+        "cs": "Falešný údaj je horší než žádný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does he recommend to people who are waiting?",
+      "options": {
+        "A": "to talk to the person in front",
+        "B": "to think of the people who are further back",
+        "C": "to bring something to read",
+        "D": "to choose a different time"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "'If you turn round, you see how far you've come.'",
+        "cs": "Radí podívat se, kolik lidí je za námi."
+      }
+    }
+  ]
+}

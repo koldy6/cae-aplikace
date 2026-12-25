@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-030",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: keeping a diary for the nation",
+  "topic": "history and writing",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a woman called Ottilie Crane talking about a collection of diaries."
+    },
+    {
+      "speaker": "A",
+      "text": "Good morning. I'm Ottilie Crane, and I look after twelve thousand diaries. They aren't by anybody famous. That's the whole point. We've got a plumber, a nun, and a boy who recorded nothing but his lunches for five years."
+    },
+    {
+      "speaker": "A",
+      "text": "The archive was started by a man who'd bought a chest of drawers at an auction. At the back of the bottom drawer there was a diary, by a dentist, and it was so dull and so honest that he couldn't stop reading. He put an advertisement in the newspaper, and forty sacks arrived."
+    },
+    {
+      "speaker": "A",
+      "text": "People ask me what they're about. Mostly money. After that comes the weather, and love's a long way behind. When there's a war, it's hardly mentioned. They write about butter."
+    },
+    {
+      "speaker": "A",
+      "text": "We don't correct anything, and we don't cut anything out. There's only one rule. The writer can ask us to keep it closed for as long as he or she likes. There's one that I mustn't open until 2071. I walk past it every day. I'm sixty-one, so I shall never know."
+    },
+    {
+      "speaker": "A",
+      "text": "What's it used for? Historians come, of course, and novelists, who are looking for slang. The visitors whom I hadn't expected were doctors. They're studying memory. If someone's kept a diary for sixty years, you can see from the sentences when an illness begins, long before the family does."
+    },
+    {
+      "speaker": "A",
+      "text": "How do they reach us? They're generally sent by a daughter who's been clearing a house. She'll write, \"It's probably of no interest.\" I've got a drawer full of notes that say that."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it dying out? I thought so, when phones came in. But we're getting more than ever, and they're by hand. The young ones tell me that it's the only place where nobody can press a button to say that they like it."
+    },
+    {
+      "speaker": "A",
+      "text": "If you want to begin, don't buy a beautiful book. You'll be afraid of it. Buy a cheap one. Don't write what you felt, write what you ate, and the feeling will come by itself. And put the year on it. You'd be amazed how many people forget the year."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The first diary in the collection had been written by a",
+      "after": ".",
+      "answers": [
+        "dentist"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There was a diary, by a dentist, and it was so dull and so honest that he couldn't stop reading.'",
+        "cs": "První deník napsal zubař."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The subject that diary writers mention most often is",
+      "after": ".",
+      "answers": [
+        "money"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Mostly money. After that comes the weather.'",
+        "cs": "Nejčastěji píšou o penězích."
+      }
+    },
+    {
+      "n": 3,
+      "before": "During wars, people tend to write about",
+      "after": ".",
+      "answers": [
+        "butter",
+        "food"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'When there's a war, it's hardly mentioned. They write about butter.'",
+        "cs": "Za války se píše o másle."
+      }
+    },
+    {
+      "n": 4,
+      "before": "One of the diaries must stay closed until",
+      "after": ".",
+      "answers": [
+        "2071"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'There's one that I mustn't open until 2071.'",
+        "cs": "Jeden deník se smí otevřít až v roce 2071."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Ottilie was surprised that the diaries are of interest to",
+      "after": ".",
+      "answers": [
+        "doctors"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The visitors whom I hadn't expected were doctors.'",
+        "cs": "Nečekala zájem lékařů."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Most of the diaries are sent to the archive by a",
+      "after": "of the writer.",
+      "answers": [
+        "daughter"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They're generally sent by a daughter who's been clearing a house.'",
+        "cs": "Většinou je posílá dcera."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Ottilie recommends buying a diary that is",
+      "after": ".",
+      "answers": [
+        "cheap"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Don't buy a beautiful book ... Buy a cheap one.'",
+        "cs": "Radí koupit levný sešit."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Many people forget to write down the",
+      "after": ".",
+      "answers": [
+        "year"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'You'd be amazed how many people forget the year.'",
+        "cs": "Lidé zapomínají napsat rok."
+      }
+    }
+  ]
+}

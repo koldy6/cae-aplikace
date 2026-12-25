@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rue6-018",
+  "paper": "rue",
+  "part": 6,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Should voting be compulsory?",
+  "topic": "politics",
+  "difficulty": 3,
+  "reviewed": true,
+  "texts": [
+    {
+      "id": "A",
+      "heading": "A",
+      "text": "In my country you are fined if you do not vote, and the sky has not fallen. Nine people in ten turn out. The effect is not that we choose better governments; I would not dare to claim that. It is that politicians have to speak to everybody. Where only the old and the comfortable vote, promises are made to the old and the comfortable. I am told that it is an attack on freedom, and I find this odd, coming from people who pay taxes and put on a seat belt. An hour every few years is a modest price. Besides, nobody is forced to choose. You may put a blank sheet in the box, or a drawing, and quite a few of us do."
+    },
+    {
+      "id": "B",
+      "heading": "B",
+      "text": "Not voting is also an answer. When half of a country stays at home, it is telling its politicians something, and it seems to me that the politicians would dearly love to be spared the news. Force everyone to turn up and you will have a splendid figure, and behind it exactly the same indifference. I do see that parties might take more notice of the poor if the poor had to vote; it is the best argument on the other side, and I have never heard a good reply to it. But the state exists for the citizen and not the citizen for the state, and I do not wish to live in a country where I have to account for how I spent my Sunday."
+    },
+    {
+      "id": "C",
+      "heading": "C",
+      "text": "I have taught politics to seventeen-year-olds for half my life, and my view is a simple one: people vote if they believe that it makes a difference. Fines do not create belief. In countries where voting is a duty there is no sign that people know more about politics, or trust it more, and studies of what the parties actually promise have not found that the poor do any better. What does work is habit. Let them vote at sixteen, while they are still at school, take them there together, and most of them will go on doing it for life. As for the talk of freedom, I cannot get excited. We make them learn algebra."
+    },
+    {
+      "id": "D",
+      "heading": "D",
+      "text": "I counted votes at the last election until three in the morning. Among them were eleven drawings, two poems and one recipe, and I thought, these people walked half an hour in the rain in order to tell us this. I would not exchange them for a thousand who had come to avoid a fine. A vote has value because it is given. The day it becomes a duty it will be like the thank-you letters that my mother made me write. I have no patience with those who stay at home and complain, and I tell them so. But persuading them is our job, on the doorstep, one at a time, and a law would merely allow us to stop bothering."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer shares A's belief about the effect of compulsory voting on what politicians offer?",
+      "answer": "B",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A: politicians 'have to speak to everybody'. B admits that parties 'might take more notice of the poor'. C says that studies have not found this.",
+        "cs": "A i B: strany by si víc všímaly chudých. C to popírá výsledky studií."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion about the claim that compulsory voting limits people's freedom?",
+      "answer": "C",
+      "type": "shares-view",
+      "explanation": {
+        "en": "A compares it with taxes and seat belts, and C with algebra: 'I cannot get excited.' B thinks that it does limit freedom.",
+        "cs": "A i C námitku o svobodě neberou vážně (pásy, algebra). B ano."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer has a different attitude from B towards people who choose not to vote?",
+      "answer": "D",
+      "type": "differs-from-one",
+      "explanation": {
+        "en": "B regards not voting as 'also an answer'. D has 'no patience with those who stay at home'.",
+        "cs": "B nevoliče respektuje, D s nimi nemá trpělivost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer, unlike the others, supports a law that makes voting compulsory?",
+      "answer": "A",
+      "type": "differs-from-all",
+      "explanation": {
+        "en": "A defends the system in his or her own country. B, C and D all reject a law.",
+        "cs": "Jen A povinnost obhajuje; B, C i D ji odmítají."
+      }
+    }
+  ]
+}

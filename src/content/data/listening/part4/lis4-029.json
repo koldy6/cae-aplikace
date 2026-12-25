@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-029",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who live somewhere unusual",
+  "topic": "home",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "It's a water tower. I'd gone to look at a perfectly sensible flat, and the agent had got the wrong keys. He said, \"We can have a look at this, while we're here.\" I never saw the flat."
+        },
+        {
+          "speaker": "B",
+          "text": "It's round. Nobody warns you. You can't put a cupboard against a wall. All of my furniture stands about in the middle, as if it were waiting for a bus."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "I live on a ferry. It's stopped, it hasn't been anywhere since 1986. After the fire I'd got nothing, and a friend said that I could sleep on it for a week."
+        },
+        {
+          "speaker": "A",
+          "text": "I was afraid of being cold. It's as warm as toast. What gets me is that other people envy me. They stand on the quay and say how romantic it is. I want to tell them that I'd still give anything to have my kitchen back."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm the caretaker of a castle, and the flat comes with it. Eleven rooms, and I'm on my own. My sister thought that I'd go off my head."
+        },
+        {
+          "speaker": "B",
+          "text": "I did have a bad moment, the first winter. I heard somebody walking about upstairs. It was the clock. I know all of the noises now, I could tell you what time it is by the pipes. When I'm at my sister's I can't sleep. There's nothing to listen to."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "It's a lighthouse, and I bought it because of a book that I had when I was five. There was a bear in it who lived in one. My husband thought that it was a phase. I was forty-eight."
+        },
+        {
+          "speaker": "A",
+          "text": "It's a hundred and sixty-two steps to the bedroom. If you've left your glasses downstairs, you haven't got any glasses. I've got four pairs. I've also got the legs of a girl of twenty, so I'm told."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "We live in a shop window. It really was one, a shoe shop. We couldn't afford anything else in the centre, and nobody wanted it. There's eleven metres of glass."
+        },
+        {
+          "speaker": "B",
+          "text": "We had curtains at first. Then one evening we forgot, and an old man stopped and waved at the baby. He comes every night at six. They all do, half the street. We've sold the curtains. My mother-in-law still won't sit down to eat with us."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: How did each speaker come to live there?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "after losing their home",
+      "B": "because it was cheap",
+      "C": "because it was part of a job",
+      "D": "because they had inherited it",
+      "E": "because of a childhood dream",
+      "F": "because they wanted to be near relatives",
+      "G": "because of an advertisement in a newspaper",
+      "H": "by accident"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about living there?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "It is difficult to sell.",
+      "B": "It keeps them fit.",
+      "C": "It is hard to furnish.",
+      "D": "It has brought them closer to the people around them.",
+      "E": "It is often visited by tourists.",
+      "F": "It is not as enviable as people think.",
+      "G": "They have become used to the sounds.",
+      "H": "It is too cold in winter."
+    }
+  },
+  "answers1": [
+    "H",
+    "A",
+    "C",
+    "E",
+    "B"
+  ],
+  "answers2": [
+    "C",
+    "F",
+    "G",
+    "B",
+    "D"
+  ],
+  "explanations1": [
+    {
+      "en": "The agent 'had got the wrong keys' and showed him the tower instead.",
+      "cs": "Makléř vzal omylem jiné klíče."
+    },
+    {
+      "en": "'After the fire I'd got nothing.'",
+      "cs": "O domov přišla při požáru."
+    },
+    {
+      "en": "He is the caretaker, 'and the flat comes with it'.",
+      "cs": "Byt patří k práci správce."
+    },
+    {
+      "en": "She remembered a bear in a book from when she was five.",
+      "cs": "Splnila si dětský sen."
+    },
+    {
+      "en": "They 'couldn't afford anything else in the centre'.",
+      "cs": "Na nic jiného v centru neměli."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "In a round tower 'you can't put a cupboard against a wall'.",
+      "cs": "Do kulatých zdí se nehodí nábytek."
+    },
+    {
+      "en": "Others envy her, but she would 'give anything to have my kitchen back'.",
+      "cs": "Lidé jí závidí, ona by radši svůj domov."
+    },
+    {
+      "en": "'I know all of the noises now.'",
+      "cs": "Na zvuky si zvykl a chybějí mu."
+    },
+    {
+      "en": "With 162 steps she has 'the legs of a girl of twenty'.",
+      "cs": "Schody ji udržují v kondici."
+    },
+    {
+      "en": "Half the street comes to wave at the baby.",
+      "cs": "Lidé z ulice jim chodí mávat."
+    }
+  ]
+}

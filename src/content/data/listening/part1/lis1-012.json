@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "lis1-012",
+  "paper": "listening",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Short extracts: a school play, a power cut, a tattoo",
+  "topic": "family and daily life",
+  "difficulty": 2,
+  "reviewed": true,
+  "extracts": [
+    {
+      "intro": "Extract 1.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear two parents talking after a school play. The woman speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "Wasn't it wonderful? I haven't laughed so much for ages."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't think that you were supposed to. It was a tragedy."
+        },
+        {
+          "speaker": "A",
+          "text": "I know, but when the castle fell over! And your Max just held it up with one hand and carried on dying with the other. I thought that he was marvellous."
+        },
+        {
+          "speaker": "B",
+          "text": "He's in bits about it. He says that he's never going back to school."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh no. Can I talk to him? I mean it. I've seen that play four times, with proper actors, and I've never once held my breath. Tonight I did. Everybody did. We weren't laughing at him."
+        },
+        {
+          "speaker": "B",
+          "text": "Would you? He won't take it from me. I'm his father, I have to say it was good. He's over there, behind the coats."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What happened during the play?",
+          "options": {
+            "A": "Some of the scenery collapsed.",
+            "B": "An actor forgot his words.",
+            "C": "The audience left early."
+          },
+          "answer": "A",
+          "type": "detail",
+          "explanation": {
+            "en": "'When the castle fell over!' Max held it up.",
+            "cs": "Spadla kulisa hradu."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why does the man want the woman to talk to his son?",
+          "options": {
+            "A": "He is too angry to do it.",
+            "B": "She is a professional actor.",
+            "C": "His son would believe her more easily."
+          },
+          "answer": "C",
+          "type": "purpose-function",
+          "explanation": {
+            "en": "'He won't take it from me. I'm his father, I have to say it was good.'",
+            "cs": "Syn by chválu od otce nebral vážně, od ní ano."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 2.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a man describing a power cut to a colleague. The colleague speaks first."
+        },
+        {
+          "speaker": "A",
+          "text": "You had it for three days, didn't you? We were only off for an hour."
+        },
+        {
+          "speaker": "B",
+          "text": "Three days and two nights. The first evening was an adventure. Candles, card games, the whole family round one table. The children asked if we could do it every week."
+        },
+        {
+          "speaker": "A",
+          "text": "And the second?"
+        },
+        {
+          "speaker": "B",
+          "text": "By the second we'd run out of cards and conversation. I discovered that I don't know a single story by heart. My grandmother could go on for hours. I started on one, and I got as far as the wolf and couldn't remember what he wanted."
+        },
+        {
+          "speaker": "A",
+          "text": "So you've bought a generator."
+        },
+        {
+          "speaker": "B",
+          "text": "My wife has. I've bought a book of fairy tales. I'm learning one a week. I practise in the car."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What did the man realise during the power cut?",
+          "options": {
+            "A": "that his family rarely plays games",
+            "B": "that he lacks a skill his grandmother had",
+            "C": "that his children were afraid of the dark"
+          },
+          "answer": "B",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I don't know a single story by heart. My grandmother could go on for hours.'",
+            "cs": "Neumí zpaměti vyprávět, na rozdíl od babičky."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What has he done since then?",
+          "options": {
+            "A": "bought a machine for making electricity",
+            "B": "arranged a weekly evening without lights",
+            "C": "started to learn stories"
+          },
+          "answer": "C",
+          "type": "detail",
+          "explanation": {
+            "en": "His wife has bought the generator. He is 'learning one a week'.",
+            "cs": "Generátor koupila žena; on se učí pohádky."
+          }
+        }
+      ]
+    },
+    {
+      "intro": "Extract 3.",
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "You hear a young woman talking to her grandfather about a tattoo. The grandfather speaks first."
+        },
+        {
+          "speaker": "B",
+          "text": "So that's it. I thought that it would be bigger."
+        },
+        {
+          "speaker": "A",
+          "text": "You're not shocked? Mum didn't speak to me for a week."
+        },
+        {
+          "speaker": "B",
+          "text": "Your mother dyed her hair green in 1989, and I've got the photographs. No, I'm not shocked. I'm curious. What does it say?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's in Latin. \"I shall not be moved.\""
+        },
+        {
+          "speaker": "B",
+          "text": "Hm. I did four years of Latin, you know. I hate to tell you this, but it says, \"I shall not be furniture.\""
+        },
+        {
+          "speaker": "A",
+          "text": "It doesn't!"
+        },
+        {
+          "speaker": "B",
+          "text": "It's one letter. I think it's a great improvement, to be honest. Anybody can say the other thing."
+        },
+        {
+          "speaker": "A",
+          "text": "Grandad, you've got to promise not to tell her."
+        },
+        {
+          "speaker": "B",
+          "text": "I promise. On condition that you let me be there when she finds out."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "How does the grandfather react to the tattoo at first?",
+          "options": {
+            "A": "with interest",
+            "B": "with disappointment",
+            "C": "with anger"
+          },
+          "answer": "A",
+          "type": "feeling",
+          "explanation": {
+            "en": "'I'm not shocked. I'm curious.'",
+            "cs": "Není pohoršený, je zvědavý."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does he point out about the tattoo?",
+          "options": {
+            "A": "It will be hard to remove.",
+            "B": "It contains a mistake.",
+            "C": "It is similar to his own."
+          },
+          "answer": "B",
+          "type": "detail",
+          "explanation": {
+            "en": "One wrong letter changes the meaning to 'I shall not be furniture'.",
+            "cs": "V latinském nápisu je chyba v jednom písmenu."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-023",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: being a professional queuer",
+  "topic": "jobs and city life",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Danny Okafor talking about an unusual job."
+    },
+    {
+      "speaker": "B",
+      "text": "Evening, all. I'm Danny Okafor, and I stand in queues for a living. You laugh. I'm booked until March."
+    },
+    {
+      "speaker": "B",
+      "text": "I was a student, and I was broke. There was a queue outside a theatre, and a man in a suit offered me thirty pounds to keep his place while he went back to the office. By the end of the week I'd done it four times, and I'd learned a lot about opera."
+    },
+    {
+      "speaker": "B",
+      "text": "I charge by the hour. It's twenty pounds, and I add five if it's raining. Snow, I do for the same price, because people in the snow are nicer."
+    },
+    {
+      "speaker": "B",
+      "text": "What do I queue for? You'd think concerts, but they've all gone online. It's mostly telephones, and passports. The one that I'll never do again is for a sale of wedding dresses. I was bitten."
+    },
+    {
+      "speaker": "B",
+      "text": "The secret isn't patience. I'm not patient at all. It's shoes. You want them a size too large, and you change your socks at midday. Then you need to know who's next to you. I always learn three names, the one in front and the two behind."
+    },
+    {
+      "speaker": "B",
+      "text": "If I have to leave for a minute, they'll look after me."
+    },
+    {
+      "speaker": "B",
+      "text": "I've got rules. I don't push in, and I don't do hospitals. If somebody's ill they should have my place, and I shouldn't be selling it."
+    },
+    {
+      "speaker": "B",
+      "text": "You get to see people at their best. I was in a line for nineteen hours once, for a new telephone, and by three in the morning somebody had ordered pizza for eighty. Two of the people in that queue are married now. I was the best man."
+    },
+    {
+      "speaker": "B",
+      "text": "My mother asks me when I'm going to get a proper job. I tell her that I've written a book. It's true. I wrote it standing up. It's got a chapter for every hour, and it's coming out in the autumn. I do hope there'll be a queue."
+    },
+    {
+      "speaker": "B",
+      "text": "If there is, I'll be at the end of it, because I've never once got to see what it's like to stand there for myself."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Danny was first paid to queue outside a",
+      "after": ".",
+      "answers": [
+        "theatre"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'There was a queue outside a theatre.'",
+        "cs": "Poprvé stál frontu před divadlem."
+      }
+    },
+    {
+      "n": 2,
+      "before": "When it rains, he charges an extra",
+      "after": "pounds.",
+      "answers": [
+        "five",
+        "5"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'It's twenty pounds, and I add five if it's raining.'",
+        "cs": "Za déšť si účtuje 5 liber navíc."
+      }
+    },
+    {
+      "n": 3,
+      "before": "Danny had a bad experience at a sale of",
+      "after": ".",
+      "answers": [
+        "wedding dresses",
+        "dresses"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The one that I'll never do again is for a sale of wedding dresses. I was bitten.'",
+        "cs": "Špatný zážitek má z výprodeje svatebních šatů."
+      }
+    },
+    {
+      "n": 4,
+      "before": "According to Danny, the most important thing is to have the right",
+      "after": ".",
+      "answers": [
+        "shoes"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The secret isn't patience ... It's shoes.'",
+        "cs": "Nejdůležitější jsou boty, ne trpělivost."
+      }
+    },
+    {
+      "n": 5,
+      "before": "He makes sure that he knows the",
+      "after": "of three people near him.",
+      "answers": [
+        "names"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I always learn three names.'",
+        "cs": "Zjistí si jména tří lidí kolem."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Danny refuses to work in",
+      "after": ".",
+      "answers": [
+        "hospitals"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I don't do hospitals.'",
+        "cs": "V nemocnicích místa neprodává."
+      }
+    },
+    {
+      "n": 7,
+      "before": "During a queue of nineteen hours, somebody ordered",
+      "after": "for everyone.",
+      "answers": [
+        "pizza"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Somebody had ordered pizza for eighty.'",
+        "cs": "Někdo objednal pizzu pro osmdesát lidí."
+      }
+    },
+    {
+      "n": 8,
+      "before": "In the autumn Danny is going to publish a",
+      "after": ".",
+      "answers": [
+        "book"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'I've written a book ... it's coming out in the autumn.'",
+        "cs": "Na podzim mu vyjde kniha."
+      }
+    }
+  ]
+}

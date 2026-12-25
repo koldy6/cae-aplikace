@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-009",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two friends on building a house themselves",
+  "topic": "home and work",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear two friends, Karen and Joe, talking about the house that they are building together with their families."
+    },
+    {
+      "speaker": "B",
+      "text": "Do you remember what we said at the start? One summer, two families, one roof."
+    },
+    {
+      "speaker": "A",
+      "text": "I remember that you drew it on a napkin. I should have kept the napkin. It had eight rooms and no stairs."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd forgotten the stairs. What did you honestly think, when I first suggested it?"
+    },
+    {
+      "speaker": "A",
+      "text": "I thought that you'd had too much wine. And then I looked at what we were paying in rent, and I couldn't sleep. It wasn't the dream of a garden, not for me. I did the sums, and the sums said yes. It was only later that I started to like the idea."
+    },
+    {
+      "speaker": "B",
+      "text": "For me it was the other way about. I'd wanted to build something since I was a boy. I never looked at the figures until the bank asked me to. I nearly fell off the chair."
+    },
+    {
+      "speaker": "A",
+      "text": "That's why we needed each other. You'd never have finished it, and I'd never have begun."
+    },
+    {
+      "speaker": "B",
+      "text": "The worst moment was the rain, wasn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "You say the rain. The rain was only water. The worst for me was when you and Paul weren't speaking. Eleven days, over a window. I was carrying messages across a field. I thought, we can manage without a kitchen, but we can't live next to each other like this."
+    },
+    {
+      "speaker": "B",
+      "text": "I was in the wrong. I knew it on the second day. It's just that every day that I didn't say it, it got more expensive. In the end it was your Lily who asked at lunch if we'd forgotten how to talk."
+    },
+    {
+      "speaker": "A",
+      "text": "What have you learned, then? Apart from that you're stubborn."
+    },
+    {
+      "speaker": "B",
+      "text": "That I'm slow. I'd always thought of myself as good with my hands. A real bricklayer came for one morning, and he did what I'd done in three weeks. I wasn't ashamed. I was fascinated. I just put down my tools and watched him, as you'd watch a pianist."
+    },
+    {
+      "speaker": "A",
+      "text": "I've learned to ask. I used to pretend to understand what the builders' merchant was saying. I'd come home with the wrong pipe rather than admit it. Now I say, \"Explain it to me as if I were seven,\" and do you know, they love it."
+    },
+    {
+      "speaker": "B",
+      "text": "Would you recommend it to anybody?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not to anyone who's in a hurry, or who's unhappy. If there's a crack in the marriage it'll be a canyon by the time you get to the plaster. But I'll tell you what I didn't expect. I know where every wire goes."
+    },
+    {
+      "speaker": "A",
+      "text": "When the wind blows, I lie there and I'm not worried, because I know what's holding it up."
+    },
+    {
+      "speaker": "B",
+      "text": "I lie there and think about the stairs."
+    },
+    {
+      "speaker": "A",
+      "text": "So do I, now that you mention it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What first convinced Karen to take part?",
+      "options": {
+        "A": "a childhood dream",
+        "B": "the wish to have a garden",
+        "C": "the financial advantage",
+        "D": "pressure from her family"
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'I did the sums, and the sums said yes.' The childhood dream was Joe's.",
+        "cs": "Přesvědčily ji výpočty. Dětský sen měl Joe."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Karen consider to have been the lowest point?",
+      "options": {
+        "A": "the bad weather",
+        "B": "a quarrel between two people",
+        "C": "the lack of a kitchen",
+        "D": "a mistake with a window"
+      },
+      "answer": "B",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'The worst for me was when you and Paul weren't speaking.'",
+        "cs": "Nejhorší bylo, když spolu Joe a Paul nemluvili."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why did Joe not apologise sooner?",
+      "options": {
+        "A": "He believed that he was right.",
+        "B": "Nobody told him how Paul felt.",
+        "C": "He was waiting for Paul to begin.",
+        "D": "It became harder with every day."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'Every day that I didn't say it, it got more expensive.' He knew on the second day that he was wrong.",
+        "cs": "S každým dnem to bylo těžší. Že se mýlí, věděl brzy."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What was Joe's reaction to the professional bricklayer?",
+      "options": {
+        "A": "admiration",
+        "B": "envy",
+        "C": "irritation",
+        "D": "shame"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I wasn't ashamed. I was fascinated ... watched him, as you'd watch a pianist.'",
+        "cs": "Sledoval ho s obdivem jako klavíristu."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How has Karen changed?",
+      "options": {
+        "A": "She prefers to work alone.",
+        "B": "She has become more careful with money.",
+        "C": "She is no longer afraid to admit that she does not know something.",
+        "D": "She speaks more politely to workmen."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "She used to pretend to understand. Now she says: 'Explain it to me as if I were seven.'",
+        "cs": "Už se nebojí přiznat, že něčemu nerozumí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What unexpected benefit does Karen mention?",
+      "options": {
+        "A": "a stronger marriage",
+        "B": "better health",
+        "C": "new friends in the area",
+        "D": "a feeling of security in the house"
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'I'm not worried, because I know what's holding it up.'",
+        "cs": "Cítí se v domě bezpečně, protože ví, jak drží."
+      }
+    }
+  ]
+}

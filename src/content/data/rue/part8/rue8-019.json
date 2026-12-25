@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "rue8-019",
+  "paper": "rue",
+  "part": 8,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning to drive late",
+  "topic": "learning",
+  "difficulty": 2,
+  "reviewed": true,
+  "sections": [
+    {
+      "id": "A",
+      "heading": "Margit, 58",
+      "text": "My husband drove, and then he died, and there was the car. For a year I polished it. My daughter offered to sell it, and I heard myself say that I would be needing it. The instructor was twenty-four and called me \"madam\", and he had a second brake, of which he made generous use. I failed twice, both times on account of a roundabout. What helped was singing. If I sang, I did not hold my breath. I passed in March, and I drove to the cemetery to tell him, and I took the roundabout three times, because nobody was behind me. I have not yet dared to go on a motorway. There is no hurry, as I tell the people who hoot."
+    },
+    {
+      "id": "B",
+      "heading": "Pablo, 41",
+      "text": "I had made a principle of it. I was the man without a car; I gave talks about it. Then we had twins, and a hill. I did the theory in secret and told my wife that I was at the dentist's, and she became quite concerned about my teeth. I will be frank: I loved it from the first minute, and I was ashamed of how much. I had been lecturing people for fifteen years about something that I had never tried. I still give the talks. They have got shorter, and, I am told, better, because I no longer sound as if I were addressing criminals. The twins, naturally, are sick on every bend."
+    },
+    {
+      "id": "C",
+      "heading": "Zofia, 36",
+      "text": "My brother taught me, in a field, in one afternoon, when I was seventeen, and then I drove into the only tree. I did not touch a steering wheel again for nineteen years. I arranged my entire life round it; I turned down two jobs, and I told everyone that it was for the environment. In the end I found a school for people like me. In the first lesson you do not even start the engine. You sit there. The teacher eats an apple. It took me sixty-one hours, and I paid for it by selling my piano. My brother has never known. I went back to look at the tree. It was much smaller than I remembered."
+    },
+    {
+      "id": "D",
+      "heading": "Desmond, 67",
+      "text": "I grew up on an island without cars, and I have lived in cities with trams, so the question had never come up. I learned because my grandson had bet me a hundred euros that I could not. I read the book as I used to read contracts, and I got full marks. The practical part was another story. A person of my age has forgotten what it is like to be really bad at something, and I recommend it. I was humble for a whole summer. My wife says that it was the best summer of our marriage. I got my licence, I got the hundred euros, and I have not driven since. I do not care for it at all."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "hid a real reason behind a more respectable one?",
+      "answer": "C",
+      "type": "reason-purpose",
+      "explanation": {
+        "en": "Zofia told everyone that it was 'for the environment', but she was afraid.",
+        "cs": "Zofia se vymlouvala na životní prostředí, ve skutečnosti se bála."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "kept the lessons secret from a partner?",
+      "answer": "B",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Pablo told his wife that he was 'at the dentist's'.",
+        "cs": "Pablo tvrdil, že je u zubaře."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "discovered a method for staying calm?",
+      "answer": "A",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Margit: 'If I sang, I did not hold my breath.'",
+        "cs": "Margit pomáhal zpěv."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "no longer uses the skill?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Desmond: 'I have not driven since.'",
+        "cs": "Desmond od té doby neřídil."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "changed the way they speak to others as a result?",
+      "answer": "B",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Pablo's talks are better because he no longer sounds 'as if I were addressing criminals'.",
+        "cs": "Pablo už lidi nepoučuje jako zločince."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "had to give up a possession in order to pay?",
+      "answer": "C",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Zofia sold her piano.",
+        "cs": "Zofia prodala klavír."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "thinks that it is healthy to experience failure?",
+      "answer": "D",
+      "type": "opinion-attitude",
+      "explanation": {
+        "en": "Desmond recommends being 'really bad at something'.",
+        "cs": "Desmond doporučuje zkusit, jaké to je něco neumět."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "surprised themselves by what they said?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Margit: 'I heard myself say that I would be needing it.'",
+        "cs": "Margit sama sebe překvapila větou, že auto bude potřebovat."
+      }
+    },
+    {
+      "n": 9,
+      "stem": "found the written part easy?",
+      "answer": "D",
+      "type": "specific-detail",
+      "explanation": {
+        "en": "Desmond 'got full marks'.",
+        "cs": "Desmond měl v testu plný počet bodů."
+      }
+    },
+    {
+      "n": 10,
+      "stem": "still avoids one kind of road?",
+      "answer": "A",
+      "type": "feeling-experience",
+      "explanation": {
+        "en": "Margit has 'not yet dared to go on a motorway'.",
+        "cs": "Margit se zatím neodvážila na dálnici."
+      }
+    }
+  ]
+}

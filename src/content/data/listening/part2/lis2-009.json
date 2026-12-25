@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-009",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: the history of the pencil",
+  "topic": "history and everyday objects",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Oliver Trask giving a talk about pencils."
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you. My name's Oliver Trask, and I've written a book of four hundred pages about the pencil. My wife says that it could have been a postcard."
+    },
+    {
+      "speaker": "B",
+      "text": "Let's start with the lead, because there isn't any. There never has been. What's inside a pencil is graphite. The Romans did write with lead, and the name simply stuck."
+    },
+    {
+      "speaker": "B",
+      "text": "Graphite was found in the north of England in the 1500s, after a storm had blown down some trees. And who used it first? Not artists, and not clerks. It was shepherds. They found that it was perfect for marking their sheep."
+    },
+    {
+      "speaker": "B",
+      "text": "For a long time it was so valuable that it was carried to London under guard, and miners were searched at the end of the day. It wasn't wanted for drawing. The army needed it, to make cannonballs."
+    },
+    {
+      "speaker": "B",
+      "text": "The first pencils had no wood round them. People wrapped the graphite in string, and you unwound it as you went along. The wooden case came from Italy, and it was a carpenter and his wife who thought of it. They made theirs oval, so that it wouldn't roll off the roof."
+    },
+    {
+      "speaker": "B",
+      "text": "Why are so many pencils yellow? That's an American story. In the 1890s the best graphite in the world came from Siberia, close to China. The makers wanted everybody to think of China, and yellow was the colour of the emperor."
+    },
+    {
+      "speaker": "B",
+      "text": "An ordinary pencil will draw a line fifty-six kilometres long. I'm quoting. I haven't tried it. I can tell you that you can sharpen it seventeen times, because I have tried that, on a wet Sunday."
+    },
+    {
+      "speaker": "B",
+      "text": "And the rubber on the end? You won't find it on most European pencils. Teachers here were against it. They said that it would encourage children to make mistakes."
+    },
+    {
+      "speaker": "B",
+      "text": "People tell me that the pencil is finished. Well, they sold more last year than ever before. An astronaut can write with it upside down, it works in the rain, and it never needs a password. If you've got any questions, I've brought plenty for you to write them down with."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The material inside a pencil is really",
+      "after": ".",
+      "answers": [
+        "graphite"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'What's inside a pencil is graphite.' It has never been lead.",
+        "cs": "Uvnitř je grafit, ne olovo."
+      }
+    },
+    {
+      "n": 2,
+      "before": "The first people to make use of it were",
+      "after": ".",
+      "answers": [
+        "shepherds"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It was shepherds.' They marked their sheep with it.",
+        "cs": "První ho používali pastýři ke značení ovcí."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The army needed the material in order to produce",
+      "after": ".",
+      "answers": [
+        "cannonballs",
+        "cannon balls"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The army needed it, to make cannonballs.'",
+        "cs": "Armáda z něj vyráběla formy na dělové koule."
+      }
+    },
+    {
+      "n": 4,
+      "before": "In the earliest pencils, the material was held in",
+      "after": ".",
+      "answers": [
+        "string"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'People wrapped the graphite in string.' The wood came later.",
+        "cs": "Nejdřív se grafit omotával provázkem."
+      }
+    },
+    {
+      "n": 5,
+      "before": "Yellow was chosen because it was connected with the Chinese",
+      "after": ".",
+      "answers": [
+        "emperor"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'Yellow was the colour of the emperor.'",
+        "cs": "Žlutá byla barva čínského císaře."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Oliver has found out for himself that a pencil can be sharpened",
+      "after": "times.",
+      "answers": [
+        "seventeen",
+        "17"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'You can sharpen it seventeen times.' The 56 kilometres are only a quotation.",
+        "cs": "Vyzkoušel 17 ořezání. 56 km jen cituje."
+      }
+    },
+    {
+      "n": 7,
+      "before": "European teachers believed that a rubber would encourage children to make",
+      "after": ".",
+      "answers": [
+        "mistakes"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They said that it would encourage children to make mistakes.'",
+        "cs": "Učitelé se báli, že děti budou víc chybovat."
+      }
+    },
+    {
+      "n": 8,
+      "before": "Oliver jokes that, unlike a computer, a pencil never needs a",
+      "after": ".",
+      "answers": [
+        "password"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It never needs a password.'",
+        "cs": "Tužka nepotřebuje heslo."
+      }
+    }
+  ]
+}

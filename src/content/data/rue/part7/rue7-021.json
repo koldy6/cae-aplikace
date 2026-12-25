@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue7-021",
+  "paper": "rue",
+  "part": 7,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Eating my way through the alphabet",
+  "topic": "food and habits",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "By my own estimate I had been eating the same eleven meals since 1998. I am not a bad cook. I am a careful one, and on Tuesdays we had pasta. It was my daughter, then aged eight, who asked at dinner one evening whether there was any other food.\n\n[[1]]\n\nThere are, depending on whom you ask, about a hundred and ninety-five countries in the world. A simple sum would have shown us that we were letting ourselves in for nearly four years of it. Nobody did the sum. We were busy looking for a shop that sold black cardamom.\n\n[[2]]\n\nThat was how it went on. I had supposed that we would be learning from books, and for Andorra we were. But as soon as people heard about the list, they took the matter out of our hands. The Bolivian soup was made in our kitchen by a bus driver. A dentist brought us Chad.\n\n[[3]]\n\nIt is a rule that I have since recommended to friends for other purposes. The first bite tells you only that the thing is strange. The second is spent on being brave. It is not until the third that you taste anything, and by then, as a rule, you have reached for the bread.\n\n[[4]]\n\nIt was during one of those evenings that I understood that the food was no longer the point. A man from Mali had been describing how his grandmother used to rinse the rice, seven times, always seven, and he got up to show us at the sink. He stood there with his back to us for some while after the water was clear.\n\n[[5]]\n\nMy daughter ticked it off and laid down her pencil, and there was a pause. It is awkward to come to the end of the world. Mr Rahimi, who had been there at the beginning, coughed. In his opinion, he said, we had not really done justice to Afghanistan.\n\n[[6]]\n\nOn Tuesdays, though, by general request, the door stays shut and we have pasta. I make it the way I always did, and I put it on the table, and my son, who is fourteen, looks at it with suspicion and takes three bites.",
+  "paragraphs": [
+    {
+      "id": "A",
+      "text": "By the time we got to M my daughter was ten, and she had begun to put questions to our guests that I would not have dared to ask. Why had they left? Did they want to go back? Some of them laughed, and some put down their spoons, and once or twice we ate very late indeed."
+    },
+    {
+      "id": "B",
+      "text": "Cardamom is one of the most expensive spices on the market after saffron and vanilla. It is related to ginger, it grows in the shade of tall forest trees, and more than half of the world's supply now comes from Guatemala."
+    },
+    {
+      "id": "C",
+      "text": "I began to list some, in order to impress her, and dried up after the letter C. She fetched a sheet of paper. We would do it properly, she said. We would take one country a week, in alphabetical order, and we would eat what the people ate there. The first on the list was Afghanistan."
+    },
+    {
+      "id": "D",
+      "text": "He has come to us every New Year since. A good many of them have. When we reached Zimbabwe, in the April of the fourth year, there were thirty-one people in a flat designed for four, and somebody had to sit in the bath with a plate on his knees."
+    },
+    {
+      "id": "E",
+      "text": "Not all of it was a success. There was a week in the second year of which my son still refuses to speak, and I once set fire to a tea towel in honour of Ecuador. But we had one rule, which was that everybody had to take three bites, and the third, we found, was quite often different from the first."
+    },
+    {
+      "id": "F",
+      "text": "So we have started again, more slowly. We are at B. There is no sheet of paper this time and no fixed day, and some of the guests from the first round have begun to bring guests of their own."
+    },
+    {
+      "id": "G",
+      "text": "We found it nine hundred metres from our front door. I had walked past the place for a decade and taken it for a travel agency. The owner, Mr Rahimi, wished to know what we wanted the cardamom for, and when he had heard he locked the shop and took us upstairs to his wife."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'I began to list some' refers to 'any other food'. The number of countries follows the plan.",
+        "cs": "'Some' = jiná jídla. Pak následuje počet zemí."
+      }
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'We found it' refers to the black cardamom. 'That was how it went on' follows the visit to Mr Rahimi's wife.",
+        "cs": "'It' = kardamom. 'That was how it went on' = pomoc lidí."
+      }
+    },
+    {
+      "n": 3,
+      "answer": "E",
+      "type": "lexical-link",
+      "explanation": {
+        "en": "'Not all of it was a success' introduces the rule of three bites. 'It is a rule' follows.",
+        "cs": "Odstavec uvádí pravidlo tří soust, na které navazuje 'It is a rule'."
+      }
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "type": "chronology",
+      "explanation": {
+        "en": "'By the time we got to M' moves the story on. 'One of those evenings' refers to the late dinners, and Mali begins with M.",
+        "cs": "'Those evenings' = dlouhé večery s hosty. Mali začíná na M."
+      }
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "type": "reference-link",
+      "explanation": {
+        "en": "'He has come to us' refers to the man from Mali. 'Ticked it off' refers to Zimbabwe, the last country.",
+        "cs": "'He' = muž z Mali. 'Ticked it off' = Zimbabwe."
+      }
+    },
+    {
+      "n": 6,
+      "answer": "F",
+      "type": "argument-flow",
+      "explanation": {
+        "en": "'So we have started again' is the result of Mr Rahimi's remark. Paragraph B, about cardamom as a product, does not fit.",
+        "cs": "'So' = důsledek poznámky pana Rahimiho. Odstavec B o kardamomu je navíc."
+      }
+    }
+  ]
+}

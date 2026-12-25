@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-011",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who changed their name",
+  "topic": "identity",
+  "difficulty": 3,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "A",
+          "text": "Nobody could spell it. I'd say it on the phone, and there'd be a silence, and then they'd say, \"Can you give me the postcode instead?\" I'm a freelance designer. If people can't write your name down, they can't pay you."
+        },
+        {
+          "speaker": "A",
+          "text": "So I took my grandmother's, it's got four letters. I thought that my dad would be delighted, it was his mother's. He didn't come to supper for a month. I hadn't asked him first, you see. I ought to have done that."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "B",
+          "text": "There were three Peter Smiths in my class, and two in my first office. I got one man's salary once, and another one's divorce papers. I'm serious. They came to my desk."
+        },
+        {
+          "speaker": "B",
+          "text": "I chose Orlando. My wife says that you can't be an Orlando and work in a bank. But you do stand up straighter. I walk into a room, and they've been wondering what I'd look like. I used to come in as though I were apologising."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "A",
+          "text": "When we came here, the man at the desk wrote it down the way he heard it. My parents didn't like to say anything. So for forty years I had a name that doesn't exist in any language."
+        },
+        {
+          "speaker": "A",
+          "text": "I got the old one back when my son was born. It took three offices and a judge. I was afraid that I'd feel foolish, at my age. It was like putting on a coat and finding that there's something warm in the pocket. I've never once looked back."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "B",
+          "text": "I did it when I got married. I took hers. It wasn't politics. She's the last one, there are no brothers, and there's been a baker with that name in the town since 1790. It seemed a pity to be the one who put an end to it."
+        },
+        {
+          "speaker": "B",
+          "text": "You wouldn't believe the letters. \"To Mrs\", \"To the husband of\". My own bank asked me if I was under pressure. I find it hilarious, to tell you the truth. I read them out at breakfast."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a crime writer. My publisher thought that Daisy Lamb wasn't frightening enough. She may have had a point. So on the covers I'm D. K. Stone."
+        },
+        {
+          "speaker": "A",
+          "text": "It was only going to be for the books. But he gets all of the post now, and he's invited to places. People are disappointed when I turn up in a cardigan. I sometimes feel as if I were working for him. My mother rang last week and asked to speak to Daisy, and I had to think."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker change their name?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "to break off contact with their family",
+      "B": "to get back something that had been lost",
+      "C": "to sound more professional abroad",
+      "D": "to make it easier for customers",
+      "E": "to follow the advice of an employer",
+      "F": "to keep a family name alive",
+      "G": "to avoid being confused with others",
+      "H": "to hide from journalists"
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: How does each speaker feel about it now?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "regretful about how it was done",
+      "B": "amused by the reactions",
+      "C": "worried about legal problems",
+      "D": "more confident",
+      "E": "completely satisfied",
+      "F": "disappointed by the lack of interest",
+      "G": "less sure of who they are",
+      "H": "angry with an official"
+    }
+  },
+  "answers1": [
+    "D",
+    "G",
+    "B",
+    "F",
+    "E"
+  ],
+  "answers2": [
+    "A",
+    "D",
+    "E",
+    "B",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "As a designer she needs a name that clients can write down.",
+      "cs": "Klienti její jméno neuměli napsat."
+    },
+    {
+      "en": "There were always several Peter Smiths, and he got other people's post.",
+      "cs": "Pořád si ho pletli s jinými Petery Smithy."
+    },
+    {
+      "en": "An official had written the name down wrongly, and she 'got the old one back'.",
+      "cs": "Získala zpět původní rodinné jméno."
+    },
+    {
+      "en": "His wife is 'the last one' with a name that goes back to 1790.",
+      "cs": "Nechtěl, aby jméno manželčiny rodiny zaniklo."
+    },
+    {
+      "en": "Her publisher thought that the name 'wasn't frightening enough'.",
+      "cs": "Radil jí to nakladatel."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "Her father was hurt: 'I hadn't asked him first ... I ought to have done that.'",
+      "cs": "Lituje, že se nejdřív nezeptala otce."
+    },
+    {
+      "en": "'You do stand up straighter.'",
+      "cs": "Má víc sebevědomí."
+    },
+    {
+      "en": "'I've never once looked back.'",
+      "cs": "Je úplně spokojená."
+    },
+    {
+      "en": "'I find it hilarious ... I read them out at breakfast.'",
+      "cs": "Baví ho reakce úřadů a banky."
+    },
+    {
+      "en": "'I sometimes feel as if I were working for him.' She had to think who Daisy was.",
+      "cs": "Není si jistá, kým vlastně je."
+    }
+  ]
+}

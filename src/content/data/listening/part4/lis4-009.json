@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis4-009",
+  "paper": "listening",
+  "part": 4,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Five people who live without a television",
+  "topic": "home and media",
+  "difficulty": 2,
+  "reviewed": true,
+  "speakers": [
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker one."
+        },
+        {
+          "speaker": "B",
+          "text": "It fell off the wall. There's no more to it than that. It was a Friday, and we said that we'd get a new one on the Monday, and that was four years ago."
+        },
+        {
+          "speaker": "B",
+          "text": "The first thing that I noticed was the table. We'd been eating on the sofa, all in a row, like people on a bus. Now we face each other. My son told me about a girl. I don't think he'd ever have told the side of my head."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker two."
+        },
+        {
+          "speaker": "A",
+          "text": "I did it for the sake of the children, like everybody. They were three and five, and I didn't want them asking for things in plastic."
+        },
+        {
+          "speaker": "A",
+          "text": "What they do is their own affair, they go next door and watch it there. It's me who's changed. I'd always said that I couldn't draw. I sat there on the first evening with nothing to look at, and picked up a crayon. I've got a small exhibition in the library next month."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker three."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a student, and there were five of us in the flat, and we voted. It was the licence or the pizza. It took about ten seconds."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't miss it. What I do mind is Monday mornings. They're all talking about some programme, who killed whom, and I stand there like somebody from the moon. I've started reading the summaries on my phone, on the way in. I've got opinions about people I've never seen."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker four."
+        },
+        {
+          "speaker": "A",
+          "text": "When my husband was alive it was on from morning till night. He liked the voices. After the funeral I turned it off, and I found that I could hear the birds. I gave it to the church hall."
+        },
+        {
+          "speaker": "A",
+          "text": "People keep offering me one. They think that I must be lonely. My daughter's bought me a tablet, and it's in the drawer. I wish they'd believe me. I'm not being brave. I just like it quiet."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "speaker": "N",
+          "text": "Speaker five."
+        },
+        {
+          "speaker": "B",
+          "text": "I made them. That's why. I was a producer for nineteen years, and I know how it's done. When you've spent a week making two nice people quarrel over a cake, you don't go home and put your feet up in front of it."
+        },
+        {
+          "speaker": "B",
+          "text": "I go to bed at half past nine. I'd had bags under my eyes since the 1990s, and I thought that it was my face. My mother says that I look like my wedding photograph."
+        }
+      ]
+    }
+  ],
+  "task1": {
+    "prompt": "Task 1: Why did each speaker stop having a television?",
+    "type": "reason-motivation",
+    "options": {
+      "A": "It cost too much.",
+      "B": "It was broken.",
+      "C": "It led to arguments.",
+      "D": "A family member had died.",
+      "E": "There was no room for it.",
+      "F": "They wanted to protect their children.",
+      "G": "They knew too much about the industry.",
+      "H": "A doctor had advised it."
+    }
+  },
+  "task2": {
+    "prompt": "Task 2: What does each speaker say about life without it?",
+    "type": "feeling-attitude",
+    "options": {
+      "A": "They sometimes feel left out.",
+      "B": "They are irritated by the sympathy of others.",
+      "C": "They argue less.",
+      "D": "They talk more with their family.",
+      "E": "They have discovered a talent.",
+      "F": "They read more books.",
+      "G": "They get more rest.",
+      "H": "They intend to buy a new one."
+    }
+  },
+  "answers1": [
+    "B",
+    "F",
+    "A",
+    "D",
+    "G"
+  ],
+  "answers2": [
+    "D",
+    "E",
+    "A",
+    "B",
+    "G"
+  ],
+  "explanations1": [
+    {
+      "en": "'It fell off the wall.'",
+      "cs": "Spadla ze zdi."
+    },
+    {
+      "en": "'I did it for the sake of the children.'",
+      "cs": "Kvůli dětem."
+    },
+    {
+      "en": "The students had to choose between 'the licence or the pizza'.",
+      "cs": "Poplatek, nebo pizza: šlo o peníze."
+    },
+    {
+      "en": "After her husband's funeral she turned it off.",
+      "cs": "Vypnula ji po manželově pohřbu."
+    },
+    {
+      "en": "He was a producer: 'I know how it's done.'",
+      "cs": "Byl producentem a ví, jak to chodí."
+    }
+  ],
+  "explanations2": [
+    {
+      "en": "At the table they 'face each other', and his son told him about a girl.",
+      "cs": "Rodina si u stolu víc povídá."
+    },
+    {
+      "en": "She 'couldn't draw' and now has an exhibition.",
+      "cs": "Objevila, že umí kreslit."
+    },
+    {
+      "en": "On Monday mornings he stands there 'like somebody from the moon'.",
+      "cs": "Nemůže mluvit o pořadech s ostatními."
+    },
+    {
+      "en": "'I wish they'd believe me. I'm not being brave.'",
+      "cs": "Vadí jí, že ji ostatní litují."
+    },
+    {
+      "en": "He goes to bed at half past nine and has lost the bags under his eyes.",
+      "cs": "Víc spí a je to na něm vidět."
+    }
+  ]
+}

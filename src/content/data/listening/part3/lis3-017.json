@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "lis3-017",
+  "paper": "listening",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Interview with a woman who repairs dolls and toys",
+  "topic": "crafts and memory",
+  "difficulty": 2,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear an interview with Vera Lindholm, who runs a toy hospital."
+    },
+    {
+      "speaker": "B",
+      "text": "Vera, your family has had this workshop since 1908. Did you ever want to do anything else?"
+    },
+    {
+      "speaker": "A",
+      "text": "I wanted to do everything else. I was an air hostess. I came back for three weeks in 1987, because my father had hurt his hand and there were ninety dolls waiting for Christmas. I'd forgotten that I knew how."
+    },
+    {
+      "speaker": "A",
+      "text": "You grow up handing somebody the right brush, and it turns out that you've been an apprentice since you were six."
+    },
+    {
+      "speaker": "B",
+      "text": "Who are your customers?"
+    },
+    {
+      "speaker": "A",
+      "text": "Grandmothers, mostly, who say that it's for a grandchild. I don't contradict them. But I ask what the doll's called. If it's for the grandchild, they've got to think. If it's theirs, it comes straight out."
+    },
+    {
+      "speaker": "B",
+      "text": "What's the most common injury?"
+    },
+    {
+      "speaker": "A",
+      "text": "It used to be broken heads. These days it's batteries. They bring me a bear that sings, and it's stopped singing. I open it, and there's a little box inside, all glued up. I can't mend that."
+    },
+    {
+      "speaker": "A",
+      "text": "I take the box out and sew the bear up again, and I tell the child that he's stopped singing because he's started listening. Not one of them has ever complained."
+    },
+    {
+      "speaker": "B",
+      "text": "Is it difficult to know how much to restore?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's the entire art of it. A collector wants it perfect. I had a gentleman who'd bought a doll for eleven thousand euros, and he asked me to take away a scratch. I refused. Somebody had made that scratch. A child had probably been smacked for it."
+    },
+    {
+      "speaker": "A",
+      "text": "If you want a doll that nobody's ever played with, you can buy one new."
+    },
+    {
+      "speaker": "B",
+      "text": "You take on young people as well."
+    },
+    {
+      "speaker": "A",
+      "text": "I've got two from a special school. They'd been told that they couldn't concentrate. Well, give a boy a box with four hundred glass eyes in it, and ask him to find the one that matches. He'll be there until it's dark. I've been to their school to talk about it."
+    },
+    {
+      "speaker": "A",
+      "text": "They thanked me, and I don't think that they changed anything."
+    },
+    {
+      "speaker": "B",
+      "text": "Will the workshop survive you?"
+    },
+    {
+      "speaker": "A",
+      "text": "I used to lie awake over that. My own children are engineers. Then one of those two boys came to me in the spring, and he'd made a sign, \"Lindholm and Aziz\". I said, \"Isn't it a bit early?\" And he said that it was for when I was ready. I've hung it up inside, where only we can see it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How did Vera come to work in the family business?",
+      "options": {
+        "A": "She was trained by a neighbour.",
+        "B": "She had always planned to do so.",
+        "C": "She lost her job with an airline.",
+        "D": "She came to help out for a short time."
+      },
+      "answer": "D",
+      "type": "detail",
+      "explanation": {
+        "en": "'I came back for three weeks in 1987, because my father had hurt his hand.'",
+        "cs": "Přišla jen na tři týdny vypomoct otci."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why does she ask for the doll's name?",
+      "options": {
+        "A": "to write it on the bill",
+        "B": "to discover whom it really belongs to",
+        "C": "to find out how old it is",
+        "D": "to make the customer feel at home"
+      },
+      "answer": "B",
+      "type": "inference",
+      "explanation": {
+        "en": "If it is the grandmother's own doll, the name 'comes straight out'.",
+        "cs": "Podle rychlosti odpovědi pozná, čí panenka je."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does she do with toys that no longer sing?",
+      "options": {
+        "A": "She sends them back to the manufacturer.",
+        "B": "She puts in new batteries.",
+        "C": "She removes the electronic part.",
+        "D": "She replaces them."
+      },
+      "answer": "C",
+      "type": "detail",
+      "explanation": {
+        "en": "'I take the box out and sew the bear up again.'",
+        "cs": "Krabičku vyndá a medvěda zašije."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Why did she refuse to remove the scratch?",
+      "options": {
+        "A": "It was part of the doll's history.",
+        "B": "It would have damaged the doll.",
+        "C": "The customer offered too little money.",
+        "D": "She did not have the right material."
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'Somebody had made that scratch.' It shows that a child played with the doll.",
+        "cs": "Škrábanec patří k příběhu panenky."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Vera suggest about the boys from the special school?",
+      "options": {
+        "A": "They would prefer to be at school.",
+        "B": "They need stricter teachers.",
+        "C": "They work too slowly.",
+        "D": "They can concentrate when the task suits them."
+      },
+      "answer": "D",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "'Give a boy a box with four hundred glass eyes ... He'll be there until it's dark.'",
+        "cs": "Když je práce baví, soustředit se umějí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "How does she feel about the future of the workshop now?",
+      "options": {
+        "A": "reassured",
+        "B": "disappointed in her children",
+        "C": "worried",
+        "D": "indifferent"
+      },
+      "answer": "A",
+      "type": "attitude-opinion",
+      "explanation": {
+        "en": "She 'used to lie awake', but one of the boys wants to take over, and she has hung up his sign.",
+        "cs": "Dřív se bála, teď ví, že má nástupce."
+      }
+    }
+  ]
+}

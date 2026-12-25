@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-025",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: teaching parrots to talk to each other",
+  "topic": "animals and technology",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Ravi Menon talking about an experiment with parrots."
+    },
+    {
+      "speaker": "B",
+      "text": "Hello, everyone. I'm Ravi Menon, and I teach parrots to make video calls. I'll give you a moment."
+    },
+    {
+      "speaker": "B",
+      "text": "There are millions of parrots living in people's homes. In the wild they'd be in a flock of hundreds. At home they've got one tired human being. They pull out their own feathers. It isn't illness, it's loneliness."
+    },
+    {
+      "speaker": "B",
+      "text": "We took eighteen birds, and we taught each one to ring a bell when it wanted a call. Then it was shown a tablet with pictures of the other birds, and it could choose. It pressed the picture with its tongue. That was something that we hadn't foreseen. We had to order a lot of cloths."
+    },
+    {
+      "speaker": "B",
+      "text": "What surprised us wasn't that they did it. It was that they had favourites. The ones that called the most were also called the most. Two of them, a male in Leeds and a female in Texas, wouldn't talk to anybody else. When she's asleep, he sits in front of the screen and waits."
+    },
+    {
+      "speaker": "B",
+      "text": "What do they do on these calls? They sing, they show each other their toys, and they clean their feathers side by side. One of them learned to fly by watching another."
+    },
+    {
+      "speaker": "B",
+      "text": "We limited the calls to five minutes, and only two a day. If a bird showed any sign of fear, we stopped. I can't stress that enough. Please don't just put a tablet in the cage. They've got very strong beaks, and the battery's dangerous."
+    },
+    {
+      "speaker": "B",
+      "text": "The part that I hadn't thought about was the owners. They had to be there, and hold the thing. In three months, a retired sailor and a violinist, who had nothing in common except for a parrot, had become close friends. They've been on holiday together. The birds stayed at home."
+    },
+    {
+      "speaker": "B",
+      "text": "People ask whether it's real friendship, or whether they're just looking at a moving picture. We tested that. We played them a recording. They looked at it for a few seconds, and then they went away. They knew. I'm not sure that I always do."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Pet parrots often damage their feathers because of",
+      "after": ".",
+      "answers": [
+        "loneliness"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It isn't illness, it's loneliness.'",
+        "cs": "Papoušci si trhají peří ze samoty."
+      }
+    },
+    {
+      "n": 2,
+      "before": "When a parrot wanted to make a call, it rang a",
+      "after": ".",
+      "answers": [
+        "bell"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We taught each one to ring a bell when it wanted a call.'",
+        "cs": "Papoušek zazvonil na zvonek."
+      }
+    },
+    {
+      "n": 3,
+      "before": "The birds touched the screen with their",
+      "after": ".",
+      "answers": [
+        "tongue",
+        "tongues"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It pressed the picture with its tongue.'",
+        "cs": "Na obrazovku klepali jazykem."
+      }
+    },
+    {
+      "n": 4,
+      "before": "The researchers were surprised that the birds had",
+      "after": ".",
+      "answers": [
+        "favourites",
+        "favorites"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'It was that they had favourites.'",
+        "cs": "Překvapilo je, že mají oblíbence."
+      }
+    },
+    {
+      "n": 5,
+      "before": "By watching a call, one parrot learned to",
+      "after": ".",
+      "answers": [
+        "fly"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'One of them learned to fly by watching another.'",
+        "cs": "Jeden se naučil létat."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Each call was not allowed to last longer than",
+      "after": "minutes.",
+      "answers": [
+        "five",
+        "5"
+      ],
+      "type": "number-quantity",
+      "explanation": {
+        "en": "'We limited the calls to five minutes, and only two a day.'",
+        "cs": "Hovor směl trvat nejvýš 5 minut."
+      }
+    },
+    {
+      "n": 7,
+      "before": "Ravi warns that a parrot could be hurt by the",
+      "after": "in a tablet.",
+      "answers": [
+        "battery"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'They've got very strong beaks, and the battery's dangerous.'",
+        "cs": "Nebezpečná je baterie."
+      }
+    },
+    {
+      "n": 8,
+      "before": "The parrots quickly lost interest when they were shown a",
+      "after": ".",
+      "answers": [
+        "recording"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'We played them a recording. They looked at it for a few seconds, and then they went away.'",
+        "cs": "Nahrávka je nezajímala, poznali rozdíl."
+      }
+    }
+  ]
+}

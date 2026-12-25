@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "lis2-013",
+  "paper": "listening",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Sentence completion: life as a book conservator",
+  "topic": "crafts and books",
+  "difficulty": 3,
+  "reviewed": true,
+  "segments": [
+    {
+      "speaker": "N",
+      "text": "You will hear a man called Edmund Sharpe talking about repairing old books."
+    },
+    {
+      "speaker": "B",
+      "text": "Good evening. I'm Edmund Sharpe, and I'm what they call a book conservator. My daughter tells her friends that I'm a doctor for books, and I've never heard it put better."
+    },
+    {
+      "speaker": "B",
+      "text": "The first rule of any doctor is to do no harm. For us that means one thing: whatever I do, somebody must be able to undo it. In fifty years there'll be better methods. So I never use anything permanent. My glue is made of wheat, and it comes off with warm water."
+    },
+    {
+      "speaker": "B",
+      "text": "What destroys books? You'll be thinking of fire. Fire's rare. Mice are a nuisance. But the worst enemy that I've got is sticky tape. Somebody loved the book, and wanted to help, and thirty years later the page has turned brown, and I curse them."
+    },
+    {
+      "speaker": "B",
+      "text": "Visitors expect me to wear white gloves, as they do on television. I don't. With gloves on you can't feel the paper, and you tear it. Clean, dry hands are much safer."
+    },
+    {
+      "speaker": "B",
+      "text": "The oldest book that I've worked on was nine hundred years old, and it was in excellent health. It's made of calfskin. The ones that give me sleepless nights are from the nineteenth century, because the paper then was made with acid. They're eating themselves."
+    },
+    {
+      "speaker": "B",
+      "text": "You find things, of course. Pressed flowers, a slice of bacon, used as a bookmark. My favourite was a cat's paw prints, in ink, right across a page of law from 1420. You can see exactly where the monk threw something at it."
+    },
+    {
+      "speaker": "B",
+      "text": "I don't clean everything. A bishop asked me once to take the candle wax off a prayer book. I persuaded him to leave it. You could see from the drops which prayers they'd read on the darkest nights."
+    },
+    {
+      "speaker": "B",
+      "text": "What can you do at home? Don't keep your books in the cellar or the attic. Those are the two worst places. The best room in the house, believe it or not, is the bedroom, because it's cool and nobody cooks in it."
+    },
+    {
+      "speaker": "B",
+      "text": "And please, if a page comes loose, put it in an envelope, and leave the drawer with the tape in it shut."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The glue that Edmund uses is made of",
+      "after": ".",
+      "answers": [
+        "wheat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My glue is made of wheat, and it comes off with warm water.'",
+        "cs": "Lepidlo je z pšenice, dá se odstranit."
+      }
+    },
+    {
+      "n": 2,
+      "before": "According to Edmund, the greatest enemy of books is",
+      "after": ".",
+      "answers": [
+        "sticky tape",
+        "tape"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The worst enemy that I've got is sticky tape.' Fire is rare.",
+        "cs": "Nejvíc škodí lepicí páska."
+      }
+    },
+    {
+      "n": 3,
+      "before": "He does not wear",
+      "after": "when he handles books.",
+      "answers": [
+        "gloves",
+        "white gloves"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'With gloves on you can't feel the paper, and you tear it.'",
+        "cs": "Nenosí rukavice, v nich nemá cit."
+      }
+    },
+    {
+      "n": 4,
+      "before": "Books from the nineteenth century are a problem because the paper contains",
+      "after": ".",
+      "answers": [
+        "acid"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The paper then was made with acid. They're eating themselves.'",
+        "cs": "Papír z 19. století obsahuje kyselinu."
+      }
+    },
+    {
+      "n": 5,
+      "before": "The discovery that he likes best was the prints left by a",
+      "after": ".",
+      "answers": [
+        "cat"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'My favourite was a cat's paw prints, in ink.'",
+        "cs": "Nejradši má otisky kočičích tlapek."
+      }
+    },
+    {
+      "n": 6,
+      "before": "Edmund persuaded a bishop not to have the",
+      "after": "removed.",
+      "answers": [
+        "wax",
+        "candle wax"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "The bishop wanted 'the candle wax' taken off, and Edmund 'persuaded him to leave it'.",
+        "cs": "Přesvědčil biskupa, aby nechal kapky vosku."
+      }
+    },
+    {
+      "n": 7,
+      "before": "The best place to keep books at home is the",
+      "after": ".",
+      "answers": [
+        "bedroom"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'The best room in the house ... is the bedroom.' The cellar and attic are the worst.",
+        "cs": "Nejlepší je ložnice; sklep a půda nejhorší."
+      }
+    },
+    {
+      "n": 8,
+      "before": "A loose page should be kept in an",
+      "after": ".",
+      "answers": [
+        "envelope"
+      ],
+      "type": "specific-detail",
+      "explanation": {
+        "en": "'If a page comes loose, put it in an envelope.'",
+        "cs": "Volný list patří do obálky."
+      }
+    }
+  ]
+}
