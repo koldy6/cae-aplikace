@@ -346,3 +346,11 @@ a.part-tile:hover { border-color: var(--c-primary); }
 .word-edit { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-bottom: var(--s-3); }
 .word-edit .field-label { flex-basis: 100%; margin: 0; }
 .word-edit .input { flex: 1 1 10rem; min-width: 0; }
+
+/* Part 1 options as words to tap */
+.option-words { list-style: none; margin: 0 0 var(--s-4); padding: 0; line-height: var(--lh); }
+.option-words li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-3); }
+.word-pick {
+  min-height: var(--tap); padding: 0 var(--s-1); border: 0; background: none; cursor: pointer;
+  font: inherit; color: var(--c-primary); text-decoration: underline dotted; text-underline-offset: 0.25em;
+}

@@ -17,6 +17,11 @@ const save = (store: Store, en: string, context = ''): Promise<void> => {
 const resultText = (w: Word | undefined): string =>
   w?.cs ? w.cs + (w.machine ? ' (strojový překlad)' : '') : w?.done ? 'překlad se nenašel, doplňte ho ve slovníčku' : 'uloženo, překlad se doplní, až budete online';
 
+const PICK = 'word-pick';
+/** A word to tap where text cannot be selected (answers in a <select>); opens the bar. */
+export const wordButton = (en: string, context: string): HTMLElement =>
+  h('button', { class: 'word-pick', type: 'button', lang: 'en', onclick: () => document.dispatchEvent(new CustomEvent(PICK, { detail: { en, context } })) }, en);
+
 /** Bar at the bottom of every screen: select an English word or phrase and add it. */
 export function wordBar(store: Store, main: HTMLElement): HTMLElement {
   const label = h('span', { class: 'word-bar__text', role: 'status' });
@@ -40,6 +45,13 @@ export function wordBar(store: Store, main: HTMLElement): HTMLElement {
     add.hidden = true;
     label.replaceChildren(h('strong', { lang: 'en' }, en), ' – překládám…');
     void save(store, en, context).then(() => { if (current === en && !bar.hidden) show(); });
+  });
+
+  document.addEventListener(PICK, (e) => {
+    const d = (e as CustomEvent<{ en: string; context: string }>).detail;
+    current = cleanSelection(d.en) ?? '';
+    context = d.context;
+    if (current) show();
   });
 
   let timer: ReturnType<typeof setTimeout> | undefined;

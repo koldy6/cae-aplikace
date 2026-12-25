@@ -53,6 +53,7 @@ Speaking: při prvním nahrávání prohlížeč požádá o povolení mikrofonu
 ## Slovníček
 
 1. V textu **označte slovo nebo krátkou frázi** (na mobilu podržte prst, na počítači dvojklik).
+   V **Part 1** jsou slova z nabídky vypsaná pod textem, tam na slovo jen klepněte.
 2. Dole se ukáže lišta: klepněte na **Přidat do slovníčku**. Překlad se hned zobrazí.
 3. V nabídce **Slovníček** u slova najdete překlad, anglické vysvětlení, větu, kde jste na něj narazili, a výslovnost. Překlad jde přepsat, slovo smazat nebo přidat ručně.
 4. Procvičování: **Otočit** ukáže nejdřív češtinu, kartičku pak rozklikněte.

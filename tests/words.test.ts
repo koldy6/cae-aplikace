@@ -89,3 +89,10 @@ test('the same word is saved once; data from before the dictionary still load', 
   old.settings.examDate = '2027-01-01';
   expect(parseData(JSON.stringify(old))).toMatchObject({ words: [], settings: { examDate: '2027-01-01' } });
 });
+
+test('every Part 1 option can be added to the dictionary', () => {
+  const sets = import.meta.glob<{ questions: { options: Record<string, string> }[] }>('../src/content/data/rue/part1/*.json', { eager: true, import: 'default' });
+  const options = Object.values(sets).flatMap((s) => s.questions.flatMap((q) => Object.values(q.options)));
+  expect(options.length).toBeGreaterThan(1000);
+  expect(options.filter((o) => !cleanSelection(o))).toEqual([]);
+});

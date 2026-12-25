@@ -7,7 +7,9 @@ import { labelBadge } from '../ui/components';
 import { h } from '../ui/h';
 import type { Route } from '../ui/router';
 import { correctShort } from '../domain/progress';
+import { sentenceWith } from '../domain/words';
 import { PARTS } from './home';
+import { wordButton } from './words';
 
 const notFound = (): ReturnType<Route['render']> => ({
   title: 'Nenalezeno',
@@ -172,8 +174,20 @@ export function drillScreen(store: Store, setId: string, retry?: ReadonlySet<num
     return wrap;
   };
 
+  /** Part 1: the options of a paragraph's gaps as words to tap, because text inside a <select> cannot be selected. */
+  function optionWords(segs: ReturnType<typeof parseGapText>[number]): HTMLElement | null {
+    if (set.part !== 1) return null;
+    const rows = segs.flatMap((s) => {
+      const q = s.t === 'gap' && active(s.n) ? set.questions.find((x) => x.n === s.n) : undefined;
+      if (!q) return [];
+      const sentence = sentenceWith(segs.map((x) => (x.t === 'text' ? x.value : x.n === q.n ? '_____' : '…')).join(''), '_____');
+      return h('li', {}, h('span', { class: 'gap__num' }, q.n), Object.values(q.options).map((v) => wordButton(v, sentence)));
+    });
+    return rows.length ? h('ul', { class: 'option-words', 'aria-label': 'Slova z nabídky' }, rows) : null;
+  }
+
   const paragraphs = set.part === 4 || set.part === 5 || set.part === 6 || set.part === 8 ? [] : parseGapText(set.text).map((segs) =>
-    h('p', {}, segs.map((s) => (s.t === 'text' ? s.value : gapEl(s.n)))),
+    [h('p', {}, segs.map((s) => (s.t === 'text' ? s.value : gapEl(s.n)))), optionWords(segs)],
   );
 
   const score = h('p', { class: 'score', 'aria-live': 'polite', tabindex: '-1' });
@@ -220,7 +234,7 @@ export function drillScreen(store: Store, setId: string, retry?: ReadonlySet<num
           ? h('ol', { class: 'kwt-list stack' }, kwtItems)
           : set.part === 5 || set.part === 6 || set.part === 8
           ? readingBody(set)
-          : h('div', { class: 'gap-text', lang: 'en' }, paragraphs),
+          : h('div', { class: 'gap-text', lang: 'en' }, set.part === 1 ? h('p', { class: 'muted', lang: 'cs' }, 'Neznáte slovo z nabídky? Klepněte na něj pod textem a přidejte si ho do slovníčku.') : null, paragraphs),
         set.part === 7
           ? h('div', { class: 'stack' }, dupNote, h('h2', {}, 'Odstavce'), h('dl', { class: 'para-list', lang: 'en' }, set.paragraphs.flatMap((p) => [h('dt', {}, p.id), h('dd', {}, p.text)])))
           : null,
