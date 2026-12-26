@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t012",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The interview",
+  "topic": "a new job",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I had applied for forty jobs that spring, and this was the first interview. I had not slept. On the train a stranger was not sure [[1]] to speak to me or leave me in peace. Then I dropped my papers all over the floor, and he helped me to pick them up. We laughed about it, and he got off at the same station without [[2]] telling me his name.\n\nYou will have guessed who was sitting behind the desk. He is in charge [[3]] the whole department, as it turned out. \"I'm not going to ask you about your strengths,\" he said. \"It's no [[4]]: nobody ever tells the truth about them.\" Instead he made [[5]] describe the worst day of my life. I was [[6]] surprised to invent anything. I told him about that very morning. That was six years ago. I have got [[7]] to his methods by now, and I work in the room next to his. The job has [[8]] strange moments, but I would not change it. When new people come in I look at their shoes, and if one of them is wet, or if there is mud on their papers, I send for coffee.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "whether"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'whether to' = zda; před 'to' patří 'whether'."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "even"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'without even' = aniž by vůbec."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in charge of' = mít na starosti."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "use",
+        "good"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'it's no use + -ing' = nemá cenu."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "me"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'make sb do' = nutit koho."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "too"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'too ... to' = příliš na to, aby."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "used"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'get used to' = zvyknout si."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "its"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'its' = jeho, svůj (o věci)."
+      }
+    }
+  ]
+}

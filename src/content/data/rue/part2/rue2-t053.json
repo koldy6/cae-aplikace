@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t053",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The hairdresser of the night shift",
+  "topic": "everyday conversation",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"Make [[1]] at home, my friend,\" says Bruno to everyone who comes in, and he means it. His salon opens at nine in the evening and closes at five. \"I'm sorry to keep [[2]] waiting,\" he will say, \"but there's soup in the corner.\"\n\nWhat do people do [[3]] a living who need a haircut at three in the morning? They are nurses, bakers and taxi drivers, and once there was a burglar, though he said that he was in transport. \"[[4]] don't you work in the daytime like everybody else?\" people ask him. Bruno shrugs. He does not feel [[5]] it. \"[[6]] mind the money,\" he says. \"At night people tell you the truth.\" It was very good of his wife, he adds, to marry somebody whom she meets only at breakfast. \"How [[7]] a shave?\" he asked me. I had not meant to have one. While he was working he told me about a woman who comes every month, sits down, and asks if it is all right [[8]] she just sleeps for half an hour. He turns off the lamp over her chair. When she wakes up he shows her the back of her head in the mirror. \"Lovely,\" she says, and she pays.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "yourself"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'make yourself at home' = buď jako doma."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "you"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'keep sb waiting' = nechat čekat."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "for"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'do for a living' = živit se čím."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "Why"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'why don't we' = co kdybychom."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "like"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'feel like + -ing' = mít chuť."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "Never"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'never mind' = nevadí."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "about"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'how about + -ing' = co kdybychom."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "if"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'is it all right if' = nevadí, když."
+      }
+    }
+  ]
+}

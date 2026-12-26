@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t087",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The interpreter's silence",
+  "topic": "mixed forms 23",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "A good [[1]] is somebody whom nobody notices. Marta Weiss had been one for thirty years, and she had sat between presidents. In 1994 she was sent for on the evening before an important meeting. It is [[2]] not to be tired on such days, but she had been up all night because of the [[3]] in her cellar.\n\nTwo old men sat at the table. They had been enemies for most of their lives. One of them said something to the other, and it was [[4]] rude. Marta looked at her hands. She was not there in order to express [[5]], or indeed approval. The room was full of [[6]], generals and [[7]]. She counted to five. \"He says,\" she told the other in his own language, \"that he has been thinking about your son.\" It was not true. The old man's face changed. He was silent for a long time. Then he said, very quietly, that he had been thinking about his, too. She translated it, word for word. She lost her job in the end, although nobody could say exactly why. But she had one letter, unsigned, that spoke of [[8]]. There is a border there now which you can walk across.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "INTERPRET",
+      "answers": [
+        "interpreter"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'interpreter' = tlumočník."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ADVISE",
+      "answers": [
+        "advisable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'advisable' = vhodné, doporučené."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "FLOOD",
+      "answers": [
+        "flooding"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'flooding' = záplavy."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "FRIGHT",
+      "answers": [
+        "frighteningly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'frighteningly' = děsivě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "APPROVE",
+      "answers": [
+        "disapproval"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disapproval' = nesouhlas."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ECONOMY",
+      "answers": [
+        "economists"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'economist' = ekonom."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "CERTAIN",
+      "answers": [
+        "uncertainty"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'uncertainty' = nejistota."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "GRATEFUL",
+      "answers": [
+        "gratitude"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'grateful - gratitude' = vděčnost."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t053",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A machine that says goodnight",
+  "topic": "technology",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The [[1]] was never meant to be sold. Jun Mori, a retired [[2]], had built it for his mother, who lived alone four hundred kilometres away. It looks like a small lamp. When he switches on his own in the evening, hers comes on [[3]].\n\nThat is all it does. There is no screen, and the [[4]] takes a minute. Even his mother managed it [[5]]. He thinks that most forms of communication ask too much of us. You have to say something, and then you have to say something back. [[6]] progress has given us machines that are far more [[7]], but his mother does not want to be asked how she is. She wants to know that somebody has come home. The [[8]] of the thing matters more than anything else, since a lamp that did not come on would mean something. Once it did not. She put on her coat, got into a taxi, and was at his door at five in the morning. He had fallen asleep on the sofa. \"I thought that you had made it for me,\" she told him, as she took off his shoes. \"It never occurred to me that it was for you.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "INVENT",
+      "answers": [
+        "invention"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'invention' = vynález."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PROGRAM",
+      "answers": [
+        "programmer"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'programmer' = programátor."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "AUTOMATIC",
+      "answers": [
+        "automatically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'automatically' = automaticky."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "INSTALL",
+      "answers": [
+        "installation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'installation' = instalace."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "EASY",
+      "answers": [
+        "easily"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'easy - easily' = snadno."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "TECHNOLOGY",
+      "answers": [
+        "Technological"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'technological' = technologický."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "POWER",
+      "answers": [
+        "powerful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'powerful' = výkonný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "RELY",
+      "answers": [
+        "reliability"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reliable - reliability' = spolehlivost."
+      }
+    }
+  ]
+}

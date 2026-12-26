@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t067",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The piano at the station",
+  "topic": "the power of music",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Somebody had left a piano in the main hall of our station, with a notice which said \"Play me\". It was meant for a week. [[1]] it is not easy, since half of the keys stick. It takes [[2]], and a certain lack of shame.\n\nA psychologist has been watching it. She was interested in the [[3]] effect of music on people in a hurry. She found that their [[4]] changed when somebody was playing, and that they walked more [[5]], even those who said that they had not heard anything. It can be of help in cases of [[6]], she says, but she prefers to talk about the man in the orange jacket. He empties the bins. He used to stop for a minute, listen, and go on. One night, when the hall was nearly empty, he took off his gloves and played something slow. It had been his wife's favourite. It brought back so many [[7]], he told her, that he had to sit down, although he was sitting already. He comes a quarter of an hour early now. It is a [[8]] thing to have waited for a train that was late. Nobody has ever complained about the noise.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PLAY",
+      "answers": [
+        "Playing"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "Podstatné jméno slovesné."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PATIENT",
+      "answers": [
+        "patience"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'patience' = trpělivost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EMOTION",
+      "answers": [
+        "emotional"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'emotional' = citový."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "BREATHE",
+      "answers": [
+        "breathing"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'breathing' = dýchání."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PEACE",
+      "answers": [
+        "peacefully"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'peacefully' = klidně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "DEPRESS",
+      "answers": [
+        "depression"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'depression' = deprese."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "MEMORISE",
+      "answers": [
+        "memories"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'memory' = vzpomínka."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "REWARD",
+      "answers": [
+        "rewarding"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'rewarding' = přinášející uspokojení."
+      }
+    }
+  ]
+}

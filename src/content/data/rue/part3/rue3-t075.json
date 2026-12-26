@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t075",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The museum of broken things",
+  "topic": "a small museum",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]], most things in our house do not last. That is what I thought when I went to see the Museum of Broken Things in Lund. It is run [[2]] by one man. The founder, Nils Ek, is a doctor who has retired from people.\n\nNothing in it is [[3]]. There is a cup without a handle. There is a violin that was sat upon. They are all [[4]], he says cheerfully, and he has [[5]] them by the way in which they were broken: by love, by hurry, by cats. The [[6]] beside them were written by those who gave them. They are short, and I had not thought that they would be so [[7]]. \"I threw this,\" says one, \"and then I looked for the pieces until four in the morning.\" Ek is a [[8]] man, and he depends on the generosity of clumsy people. He has more than he can show. I had brought him a clock. It had been my mother's, and I had dropped it while I was trying to mend it. He took it from me with both hands. \"Love, or hurry?\" he asked. I had to think about it for quite a long time. \"Both,\" I said. He keeps an extra shelf for that.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SAD",
+      "answers": [
+        "Sadly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'sadly' = bohužel."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ENTIRE",
+      "answers": [
+        "entirely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'entirely' = zcela."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "VALUE",
+      "answers": [
+        "valuable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'valuable' = cenný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "WORTH",
+      "answers": [
+        "worthless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'worthless' = bezcenný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ARRANGE",
+      "answers": [
+        "arranged"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'arrange' = uspořádat."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EXPLAIN",
+      "answers": [
+        "explanations"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'explanation' = vysvětlení."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "HELP",
+      "answers": [
+        "helpful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'helpful' = ochotný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "PASSION",
+      "answers": [
+        "passionate"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'passionate' = vášnivý."
+      }
+    }
+  ]
+}

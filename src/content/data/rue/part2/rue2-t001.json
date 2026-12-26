@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t001",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The violin in the cupboard",
+  "topic": "articles and determiners 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My neighbour Ruth is [[1]] honest woman, so when she told me that she had never liked music I believed her. It was therefore a surprise to learn that she plays [[2]] violin. I heard it through the wall one evening. Half [[3]] hour later I rang her bell, and she went red.\n\n\"I know,\" she said. \"What [[4]] pity that the walls are so thin!\" It turned out that she had two violins, one from each grandfather, and that [[5]] of the two had its own voice. She had not touched them for thirty years. Then she had been asked to help at a kitchen for [[6]] homeless, where an old man had told her that he missed music more than soup. Now she plays there every Friday. There are long tables on [[7]] sides of the room, left and right, and she walks up and down between them. She is still not sure that she likes it. [[8]] more she plays, she says, the more mistakes she hears. The old man has never mentioned any.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "an"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'an' podle výslovnosti: 'honest' začíná samohláskou."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "Hudební nástroje mají 'the'."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "an"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'half an hour' = půl hodiny."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "a"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'what a pity' = jaká škoda."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "each"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'each of' = každý z."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'the' + přídavné jméno = skupina lidí."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "both"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'both sides' = obě strany; 'either' by mělo 'side'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "The"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'the more ... the more' = čím víc, tím víc."
+      }
+    }
+  ]
+}

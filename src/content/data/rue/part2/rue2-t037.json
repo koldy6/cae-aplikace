@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t037",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The projectionist",
+  "topic": "films and books",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The Rex was built in 1931, and Enzo has been showing films there since he was fourteen. He is known in the town [[1]] the man who never saw an ending.\n\nThis needs explaining. In the old days a film came in six rolls, and one of them always had to be packed for the train while the next was still running. [[2]] you had closed the box, you ran. So he had to leave when he was only halfway [[3]]. He has watched the beginning of \"Casablanca\" thirty-one [[4]]. It is a love story, he will tell you, about a man with a bar; somebody had taken a bad play and made it [[5]] a good film. It is set [[6]] Morocco, and he could never understand why all those people were crying.\n\nWhen the cinema was about to close, somebody told the local paper about it, and on the last evening they turned the last seat in the last row into a kind of throne. It was the kind of kindness [[7]] makes you look at your shoes. A student worked the machine. When the plane took off in the fog, Enzo did not say a word. Afterwards they asked him what he had thought. It had not been [[8]] as sad as he had imagined, he said, in all those years on the way to the station.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "as"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'known as' = známý jako."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Once",
+        "When",
+        "After"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'once' = jakmile."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "through"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'halfway through' = v polovině."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "times"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'several times' = několikrát."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "into"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'make into' = zpracovat jako."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'set in' = odehrávající se v."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "that",
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'that' = který."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "nearly"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'not nearly as' = zdaleka ne tak."
+      }
+    }
+  ]
+}

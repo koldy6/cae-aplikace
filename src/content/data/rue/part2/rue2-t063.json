@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t063",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The clock in the square",
+  "topic": "time",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The clock on our town hall has stopped only [[1]] in its history. It was [[2]] the first of May 1945, at ten to four, and nobody ever found out why. A few people say that it was out of respect. That was a long time [[3]], but we still talk about it.\n\nIt is wound by hand. Mrs Kraus sells tickets [[4]] nine to four, and every single evening, [[5]] going home, she climbs the tower. \"I'll be down [[6]] ten minutes,\" she calls to whoever is waiting. She never is. There are 134 steps, and at the top there is a view.\nAt the [[7]] she is teaching a boy of fifteen to do it, because of her knees. The council would like to put in a motor. It could be done [[8]] Christmas at the latest, they told her, and it would never be wrong. \"It has never been wrong now,\" said Mrs Kraus. That is not quite true. It is four minutes slow. Everybody in the town knows it, and we all live four minutes behind the rest of the country, and are glad of it. The train waits.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "once"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'once' = jednou."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'on' + datum."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "ago"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'ago' = před (časem)."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "from"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'from ... to' = od ... do."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "before"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'before + -ing' = než."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "in",
+        "within"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in ten minutes' = za deset minut."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "moment"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'at the moment' = právě teď."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'by' = nejpozději do."
+      }
+    }
+  ]
+}

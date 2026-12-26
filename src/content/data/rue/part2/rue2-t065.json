@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t065",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Where the river used to be",
+  "topic": "quick mix 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"This is where we [[1]] to swim,\" said my father. We were standing on a car park. He speaks [[2]] quietly nowadays that I have to bend down. \"There was a tree there. I wish you [[3]] ten again, and I could show you.\"\n\nThe river had been put into a pipe in 1971. I had never known that it existed. He told me all [[4]] it on the way home: the boys, the rope, the mud, a girl named Vera who could stay under water for as long [[5]] anybody, and longer. \"I didn't want to go home in those days,\" he said. \"Neither did Vera.\" I had the feeling that there was something more, but I did not ask. A month later there was a letter [[6]] him from the council. Thanks [[7]] a group of students who had been studying old maps, the river was to be opened up again. We went to see it. [[8]] if it takes another ten years, there will be water there, and a rope, I dare say. He stood at the edge, with his trousers rolled up. There was only a muddy hole. \"It's exactly as I remember it,\" he said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "used"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'used to' = dříve."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "so"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so ... that' = tak, že."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "were",
+        "lived"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'wish' + minulý čas = přání o přítomnosti."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "about"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'be about' = být o."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "as"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'as fast as she could' = co nejrychleji."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'for' = pro."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "to"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'thanks to' = díky."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Even"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'even if' = i kdyby."
+      }
+    }
+  ]
+}

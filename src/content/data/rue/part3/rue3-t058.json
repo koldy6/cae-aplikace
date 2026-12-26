@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t058",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last word",
+  "topic": "mixed forms 12",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When old Mr Penrose died, his will was read out by a lawyer in a [[1]] chair in front of eleven people. Every [[2]] he had was there. The procedure was simple, the lawyer said, and he opened a very small envelope.\n\nThey had looked after him [[3]] better as he got older. There had been a [[4]] rise in the number of visits. He was one of the richest [[5]] of the town; anybody could see it from his curtains, though nobody could [[6]] it. \"I leave everything,\" read the lawyer, \"to the one who can tell me the colour of my eyes.\" It was [[7]] a joke. They laughed heartily, and then a little less so. Somebody said brown. Somebody said that it depended on the light. There was no photograph in the room. The lawyer waited. It was to everybody's [[8]] that the door opened, and the cleaner put her head in to ask if she could do the floor. He looked at her over his glasses. \"They were blue,\" she said. \"The left one was a bit green, when he laughed.\" She had not known that it was a question which anyone would have trouble with.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "WOOD",
+      "answers": [
+        "wooden"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'wooden' = dřevěný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "RELATION",
+      "answers": [
+        "relative"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'relative' = příbuzný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "STEADY",
+      "answers": [
+        "steadily"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'steady - steadily' = stabilně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "NOTICE",
+      "answers": [
+        "noticeable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'noticeable' = znatelný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CITY",
+      "answers": [
+        "citizens"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'citizen' = občan."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "PROOF",
+      "answers": [
+        "prove"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'proof - prove' = dokázat."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "OBVIOUS",
+      "answers": [
+        "obviously"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'obviously' = zjevně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "RELIEVE",
+      "answers": [
+        "relief"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'relieve - relief' = úleva."
+      }
+    }
+  ]
+}

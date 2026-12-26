@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t039",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The car that came back",
+  "topic": "mixed grammar 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Last spring my husband and I [[1]] our car stolen. It was fourteen years old, it smelled of dog, and we could not decide [[2]] to laugh or cry. [[3]] reported it to the police, we went home on foot. That, we thought, was the [[4]] time we would ever see it.\n\nIt was standing outside the house nine days later. It had been washed. [[5]] the front lights and the radio, which had not worked for years, had been repaired. On the seat was a note. \"I needed it for my mother,\" it said. \"She's better now. Thank you.\" There was not so [[6]] as a name. My husband, who [[7]] says a word if he can help it, stood in the street with his arms folded and read it four times. \"Would you be so kind [[8]] to pinch me?\" he said at last. We told the police that it had been a mistake. We have kept the car, although everybody tells us that the sooner we sell it, the better. It is a good car. And I admit that, when we go to bed, we no longer lock it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "had"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'have sth done' = něco se nám stalo."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "whether"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'whether ... or' = zda ... nebo."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "Having"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'having done' = poté, co udělal."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "last"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'the last time' = naposledy."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Both"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'both ... and' = jak ... tak."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "much"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'without so much as' = bez jediného."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "never",
+        "rarely",
+        "seldom",
+        "hardly"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'never says a word' = neřekne ani slovo."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "as"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'so kind as to' = tak laskav a."
+      }
+    }
+  ]
+}

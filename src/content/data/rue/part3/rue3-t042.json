@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t042",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The house of small rooms",
+  "topic": "nouns 8",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My great-aunt lived in a doll's house. That was how it seemed to me, at any rate: the [[1]] of the hall was that of a cupboard, and the [[2]] of the doors was such that my father had to bow. She had a deep [[3]] to it, and nothing could persuade her to leave.\n\nAfter the [[4]] of her husband, who had built it for her, we made [[5]] for her to live with us. She thanked us, and unpacked her suitcase again as soon as we had gone. \"You get no [[6]] for being sensible,\" she told me once. She never admitted to any [[7]]. The truth is that she slept for two hours every afternoon under the table. I was the only one who knew, because there was room there for two. I was seven. We lay and listened to the grown-ups looking for her. There was [[8]] upstairs, and somebody calling, and she put a finger on her lips. The house has been sold to a very tall man. He tells me that he hits his head every day, and that he has never been so happy anywhere.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "WIDE",
+      "answers": [
+        "width"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'wide - width' = šířka."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "HIGH",
+      "answers": [
+        "height"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'high - height' = výška."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "ATTACH",
+      "answers": [
+        "attachment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'attachment to' = pouto k."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DIE",
+      "answers": [
+        "death"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'die - death' = smrt."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ARRANGE",
+      "answers": [
+        "arrangements"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'make arrangements' = zařídit."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "RECOGNISE",
+      "answers": [
+        "recognition"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'recognise - recognition' = uznání."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "TIRED",
+      "answers": [
+        "tiredness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'tiredness' = únava."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "LAUGH",
+      "answers": [
+        "laughter"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'laugh - laughter' = smích."
+      }
+    }
+  ]
+}

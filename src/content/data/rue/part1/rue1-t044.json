@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t044",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My grandmother the spy",
+  "topic": "describing people",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My grandmother was as [[1]] as a mule and very [[2]] to earth, and she made excellent dumplings. \"She [[3]] from a long line of doctors,\" people used to say, and she was regarded as the [[4]] sheep of the family, because she had left school at fifteen and worked in a post office. That, at least, was what we had always been told. She had a [[5]] temper if anybody asked her about the war.\n\nAfter her death a man from a museum came to see us. He asked if we knew that she had [[6]] of steel. For three years, he explained, she had opened letters over a kettle, learned them by heart and closed them again, and in the evenings she had passed on what she had read by the way in which she hung out her washing. A red scarf meant a train. My brother, who has a [[7]] imagination, had once suggested something of the kind, and she had sent him to bed. I thought of the dumplings. I thought of how she used to stand at the window, looking at other people's washing lines. \"A sensible person never [[8]] heart,\" she used to say, even at the end, when she could hardly see. \"And you can tell a great deal about people from their sheets.\" We had all supposed that she was talking about housework.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "proud",
+        "B": "quick",
+        "C": "stubborn",
+        "D": "quiet"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'as stubborn as a mule' = tvrdohlavý jako mezek."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "up",
+        "B": "out",
+        "C": "on",
+        "D": "down"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'down to earth' = praktický, bez póz."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "goes",
+        "B": "gets",
+        "C": "comes",
+        "D": "looks"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'come from a long line of' = pocházet z rodu."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "white",
+        "B": "black",
+        "C": "grey",
+        "D": "red"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'the black sheep' = černá ovce."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "little",
+        "B": "small",
+        "C": "short",
+        "D": "low"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a short temper' = prchlivá povaha."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "nerves",
+        "B": "veins",
+        "C": "bones",
+        "D": "muscles"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'nerves of steel' = nervy ze železa."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "lively-minded",
+        "B": "loud",
+        "C": "living",
+        "D": "vivid"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a vivid imagination' = bujná fantazie."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "loses",
+        "B": "misses",
+        "C": "drops",
+        "D": "wastes"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'lose heart' = ztratit odvahu."
+      }
+    }
+  ]
+}

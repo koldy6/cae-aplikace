@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t015",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The dog at platform nine",
+  "topic": "adjectives 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There is a dog at our station that belongs to nobody. It is large and usually [[1]], and it looks as if it might bite, but it is perfectly [[2]]. It arrives at eight every morning. It has its own cushion, which does not look very [[3]], beside the ticket machine.\n\nSome people wrote to complain. Fur could be [[4]] to children, they said, and it was not reasonable to expect passengers to step over an animal. The station manager put up a notice, and the dog slept under it. Then a [[5]] young photographer spent a week there. Her pictures are [[6]], but what you notice is not the dog. It is the faces of the people as they come round the corner, half awake, and see it. They look [[7]] for a moment. That is why nobody has moved the cushion. It must be fourteen by now, and it is less [[8]] than it was. The complaints have stopped. When it was ill last winter, four hundred people signed a card, and one of them had written, \"Sorry about the letter.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "MUD",
+      "answers": [
+        "muddy"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Zdvojené 'd': 'muddy' = blátivý."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "HARM",
+      "answers": [
+        "harmless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'harmless' = neškodný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "COMFORT",
+      "answers": [
+        "comfortable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'comfortable' = pohodlný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "HARM",
+      "answers": [
+        "harmful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'harmful' = škodlivý."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "TALENT",
+      "answers": [
+        "talented"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'talented' = nadaný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "IMPRESS",
+      "answers": [
+        "impressive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'impressive' = působivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "PEACE",
+      "answers": [
+        "peaceful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'peaceful' = klidný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "ACT",
+      "answers": [
+        "active"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'active' = aktivní."
+      }
+    }
+  ]
+}

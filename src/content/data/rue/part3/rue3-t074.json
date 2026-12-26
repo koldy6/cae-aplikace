@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t074",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The three-minute wedding speech",
+  "topic": "giving a speech",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My brother is [[1]] of nothing except talking to more than two people. So when he had to make a speech at his best friend's wedding, he began to worry in January. The wedding was in August.\n\n[[2]] is everything, the books say. He had read four of them. He was to speak [[3]], make the occasional joke and look at a point at the back of the hall. He had learned the whole thing [[4]], all nine pages. He had chosen his tie [[5]], so that it would not be [[6]]. There was an endless dinner first. When he stood up at last, a waiter opened the door, and the wind took all of the paper out of his hand and laid it, page by page, on the wedding cake. Nobody breathed. He looked at the cake. \"He once drove all night,\" he said, \"to bring me my keys.\" Then he thought about it. \"They were the wrong keys,\" he added. \"I've never told him.\" He sat down. The [[7]] went on for longer than the speech had. It was the [[8]] that people remember, and he still maintains that he had planned to come to it on page seven.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "FRIGHT",
+      "answers": [
+        "frightened"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'frightened of' = vystrašený z."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PREPARE",
+      "answers": [
+        "Preparation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'preparation' = příprava."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SLOW",
+      "answers": [
+        "slowly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'slowly' = pomalu."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "PERFECT",
+      "answers": [
+        "perfectly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'perfectly' = dokonale."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CARE",
+      "answers": [
+        "carefully"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'carefully' = opatrně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "DISTRACT",
+      "answers": [
+        "distracting"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'distracting' = rušivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "APPLAUD",
+      "answers": [
+        "applause"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'applaud - applause' = potlesk."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "CONCLUDE",
+      "answers": [
+        "conclusion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'conclusion' = závěr."
+      }
+    }
+  ]
+}

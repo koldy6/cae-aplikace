@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t069",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Dinner for the boss",
+  "topic": "kitchen disasters",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My father was not a [[1]] cook, but he had been told that the way to a promotion went through the stomach. My mother was away. He had found a recipe for fish pie, and it looked [[2]] easy.\n\nHe had [[3]] one word. The [[4]] was supposed to rest in the fridge for an hour; he put it in the freezer. When the bell rang at seven there was a [[5]] smell in the hall, and I was standing at the door in my best dress with a fire blanket. The boss and his wife sat down. They were [[6]] for a moment when they saw the pie, which had a tail. They tried it [[7]]. It was inedible, and it was partly frozen. My father looked at his plate. \"I followed the [[8]],\" he said. Then the boss's wife put down her fork, and it made a sound like a bell, and she began to laugh. She had once served a duck, she told us, with the plastic still in it. We had toast. They stayed until one in the morning. He did not get the job, as it happened. But the four of them have been to Italy together six times, and my father is not allowed to touch the stove.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SKILL",
+      "answers": [
+        "skilful",
+        "skilled"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'skilful' = zručný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "DECEPTION",
+      "answers": [
+        "deceptively"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'deceptively simple' = zdánlivě snadný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "READ",
+      "answers": [
+        "misread"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'misread' = špatně přečíst."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "MIX",
+      "answers": [
+        "mixture"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'mix - mixture' = směs."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SMOKE",
+      "answers": [
+        "smoky"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'smoky' = zakouřený."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "SPEECH",
+      "answers": [
+        "speechless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'speechless' = beze slova."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "POLITE",
+      "answers": [
+        "politely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'politely' = zdvořile."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "INSTRUCT",
+      "answers": [
+        "instructions"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'instructions' = pokyny."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t039",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The play that went on too long",
+  "topic": "choosing the exact word",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The first performance of my cousin's play [[1]] six hours. It was about the sea, which is a [[2]] subject in our family, because our grandfather had drowned in it. There were forty of us in the theatre when the curtain went up. By the third act the [[3]] had shrunk to eleven, and I [[4]] that some of those were asleep, because I could hear them.\n\nI had a good [[5]] of the exit from where I was sitting. At midnight a gentleman behind me asked whether he could [[6]] my programme, and he used it to cover his eyes. And yet something happened in the last hour that I have never been able to explain. The actors were exhausted; they had stopped acting, and they were simply telling us what had been said in a kitchen on the morning after a storm. Nobody moved. When it was over there was a long silence, and then the man behind me stood up and clapped until his hands were red. The second performance was [[7]] until the following month, so that my cousin could cut the text. She has a good sense of humour, and she took out everything except the last hour. It has been running for two years. I sometimes [[8]] her that I was there on the night when it was awful.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "spent",
+        "B": "lasted",
+        "C": "delayed",
+        "D": "passed"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'last' = trvat."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "sensitive",
+        "B": "sensible",
+        "C": "sensational",
+        "D": "senseless"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'sensitive' = citlivý; 'sensible' = rozumný."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "spectators",
+        "B": "audience",
+        "C": "viewers",
+        "D": "witnesses"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'audience' = diváci v divadle; 'spectators' na sportu."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "doubt",
+        "B": "wonder",
+        "C": "ask",
+        "D": "suspect"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'suspect' = tušit; 'doubt' = pochybovat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "view",
+        "B": "sight",
+        "C": "scenery",
+        "D": "look"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'a view of' = výhled na."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "lend",
+        "B": "loan",
+        "C": "owe",
+        "D": "borrow"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'borrow' = půjčit si; 'lend' = půjčit komu."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "preceded",
+        "B": "removed",
+        "C": "postponed",
+        "D": "cancelled"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'postpone until' = odložit na."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "remember",
+        "B": "memorise",
+        "C": "remind",
+        "D": "recall"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'remind sb to do' = připomenout."
+      }
+    }
+  ]
+}

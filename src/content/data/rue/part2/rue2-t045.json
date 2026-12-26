@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t045",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Whose umbrella?",
+  "topic": "auxiliary and modal verbs 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"How long [[1]] you had that umbrella?\" asked the woman beside me at the bus stop. I said that I [[2]] bought it the week before. She looked at the handle. \"It [[3]] made for my husband in 1970,\" she said. \"It has his initials on it.\"\n\nIt did have some letters on it. I had not noticed them. \"You [[4]] have bought it last week,\" she went on, in quite a friendly way, \"because it was on the hook in our hall on Sunday.\" There was a silence. It [[5]] have been a mistake, I said; perhaps somebody had taken it to the market. \"[[6]] me tell you something about that umbrella.\" By the end of June, she said, he [[7]] have been dead for ten years. He used to forget it everywhere, and it always came back: once from Ghent, by post, and once on the arm of a bishop. The bus came. I held it out to her. If she [[8]] taken it, I would have got very wet, but I would not have minded. \"No, no,\" she said. \"You keep it until it wants to go home.\"",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "have"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předpřítomný čas pro stav, který trvá."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "had"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Nepřímá řeč: předminulý čas."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "was"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Minulý trpný rod."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "can't",
+        "cannot",
+        "couldn't"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'can't have done' = určitě ne."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "may",
+        "might",
+        "could"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'may have done' = možná."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "Let"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'let me' = dovol mi."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "will"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předbudoucí průběhový čas."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "had"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Třetí kondicionál."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t065",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The dress in the window",
+  "topic": "an old photograph",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the window of a small shop in Porto there is a [[1]] dress that is not for sale. It has been there since 1959. The [[2]] has gone out of the cloth, and it is quite unfashionable. Brides stop in front of it, and they come in, and the owner, Rui, shakes his head [[3]].\n\nIt had been ordered by a young woman for the month of May. She had paid for it. She had tried it on, very [[4]], and turned round in front of the mirror. She was to come for it on the Thursday, and she did not. His father had put it in the window as a [[5]]. It was not the kind of thing to be done, he said, to move it: she might walk past. The label has her name on it in his [[6]]. Rui has told this story a thousand times. Then, [[7]], on a wet afternoon two years ago, a woman of eighty stood outside for a long time. He saw a [[8]], or thought that he did. By the time he had found his keys, she had gone. There was a ring of breath on the glass. He has not cleaned that part of the window since then.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "WED",
+      "answers": [
+        "wedding"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'wedding' = svatba."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "BRIGHT",
+      "answers": [
+        "brightness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'brightness' = jas."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SAD",
+      "answers": [
+        "sadly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'sadly' = bohužel."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "CHEER",
+      "answers": [
+        "cheerful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'cheerful' = veselý."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "REMIND",
+      "answers": [
+        "reminder"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reminder' = připomínka."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "WRITE",
+      "answers": [
+        "handwriting"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'handwriting' = rukopis."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EXPECT",
+      "answers": [
+        "unexpectedly"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unexpectedly' = nečekaně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "RESEMBLE",
+      "answers": [
+        "resemblance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'resemblance to' = podoba s."
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t040",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A letter to myself",
+  "topic": "mixed grammar 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At the age of ten we were told to write a letter to ourselves, to be opened thirty years later. Mine arrived last Tuesday. [[1]] my handwriting at the time, it is a miracle that the post office managed it. \"I hope the news [[2]] good,\" it began. \"Have you got a horse?\"\n\nI have not. I am used to [[3]] asked about my choices, but not by somebody with such high standards. What else did she want to know? Whether I still bit my nails; whether there was any chance [[4]] I had become an explorer; whether I had learned to whistle. She was [[5]] but polite. \"I would sooner be eaten by a lion [[6]] work in an office,\" she wrote. I read that sentence in the office. My first thought was to put the letter away. It is not [[7]] its spelling mistakes, after all. Then I shut the door and tried to whistle. It took me a quarter of an hour. The [[8]] I got it right, somebody knocked and asked if there was a bird in the room. I have written back to her. I told her that there was.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Given"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'given' = vzhledem k."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "is"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'news' je v jednotném čísle."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "being"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'used to + -ing' = zvyklý."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'a chance that' = možnost, že."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "anything"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'anything but' = vše, jen ne."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'would sooner ... than' = raději ... než."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "without"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'not without its problems' = má své problémy."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "moment",
+        "minute",
+        "second",
+        "instant"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'the moment' + věta = hned jak."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t073",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A house divided",
+  "topic": "adjectives with prepositions",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Mr and Mrs Lund are devoted [[1]] each other, and they have not lived in the same house for forty years. He lives at number 12, and she lives at number 14. They are perfectly satisfied [[2]] this arrangement, and quite unaware [[3]] what people say about it.\n\nIt started with the clocks. She is married [[4]] a man who collects them, and he has sixty. He is notorious [[5]] winding them all at midnight. She could never grow accustomed [[6]] it, and so one day she took her pillow and moved next door, where the rent was low. They have breakfast at his house and supper at hers. In between they write to each other. A professor who is an authority on marriage came to see whether they were consistent [[7]] his theory. They were not. He considered his own way of life superior [[8]] theirs, says Mrs Lund, but he kept looking at his telephone. When the clocks strike in the evening, she can hear them through the wall, all sixty, one after another, like rain. Then she knows that he is well. She puts out her lamp. The one night when they were silent, she was at his door in her nightdress before the last of them ought to have finished.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'devoted to' = oddaný čemu."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "with"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'satisfied with' = spokojený s."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'unaware of' = nevědomý si."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'married to' = vdaná za."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'notorious for' = nechvalně známý čím."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'accustomed to' = zvyklý na."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "with"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'consistent with' = v souladu s."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'superior to' = nadřazený."
+      }
+    }
+  ]
+}

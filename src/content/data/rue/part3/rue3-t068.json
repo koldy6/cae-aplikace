@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t068",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last two speakers",
+  "topic": "saving a language",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In a village in the south of Mexico there were said to be only two people left who spoke Ayapaneco, and they were not on speaking terms. It was a wonderful story, and the [[1]] from all over the world was enormous. The two [[2]] men, Manuel and Isidro, became famous.\n\nThe disappearance of a language is a sad thing, and a quarrel is a good one. [[3]] arrived with microphones. A company built a school for it. The first [[4]] was in preparation, and there were weekly lessons for children. It was a pity, everyone agreed, that the two were so stubborn, and that the case seemed [[5]]. Only a few people thought of asking them. They had never really quarrelled, it turned out. They had simply not had much to say to each other. Besides, there were [[6]] a dozen others in the village who could speak it, and some of these were [[7]] annoyed. Nobody had asked them, either. There has been [[8]] progress since then. The children have learned the words for \"dog\", \"rain\" and \"newspaper\". As for the two old men, they were photographed shaking hands. They did not find it easy to keep a straight face.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "RESPOND",
+      "answers": [
+        "response"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'response' = ohlas."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ELDER",
+      "answers": [
+        "elderly"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'elderly' = v letech."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "RESEARCH",
+      "answers": [
+        "Researchers"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'researcher' = výzkumník."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DICTION",
+      "answers": [
+        "dictionary"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'dictionary' = slovník."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "HOPE",
+      "answers": [
+        "hopeless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'hopeless' = beznadějný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "APPROXIMATE",
+      "answers": [
+        "approximately"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'approximately' = přibližně."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "UNDERSTAND",
+      "answers": [
+        "understandably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'understandably' = pochopitelně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "CONSIDER",
+      "answers": [
+        "considerable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'considerable' = značný."
+      }
+    }
+  ]
+}

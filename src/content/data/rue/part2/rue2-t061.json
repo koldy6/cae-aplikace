@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t061",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The king who wanted to be a cook",
+  "topic": "history",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] the reign of King Aldo the Mild, nothing happened. He was the [[2]] of his family to sit on the throne, for he had no children, and historians do not have much to say about him. [[3]] he was king, the country was at peace, the roads were mended, and there was a new kind of dumpling.\n\nThe dumpling was his own idea. The kitchen of the old palace, which dates [[4]] the fourteenth century, was his favourite room, and he used to go down there at night in his socks. At [[5]] time a king did not cook, and so it was kept secret. When war broke out between his two neighbours, he invited both of them to dinner. They fought [[6]] the last dumpling with their forks, and then they laughed, and went home. This is not in the school books. He was succeeded [[7]] a general, a much greater king, who fought eleven battles in nine years. The palace was burnt [[8]] the ground in one of them. Only the kitchen is left. Tourists walk through it quickly, looking for the throne room, and nobody tells them that they are standing in it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "During",
+        "In",
+        "Throughout"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'during' + podstatné jméno = během."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "last"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'the last of' = poslední z."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "While",
+        "When"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'while' + věta = zatímco."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "from"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'date from' = pocházet z."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "that",
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'at that time' = tehdy."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for",
+        "over"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'fight for' = bojovat za."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "Původce děje: 'by'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'burn to the ground' = lehnout popelem."
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t080",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bakers of three o'clock",
+  "topic": "the night shift",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In our town there is a football team that plays at noon on Mondays, [[1]] everybody else is at work. They are bakers. They get up at one in the morning, and it takes years to get [[2]] to it, they say, if you ever do.\n\n\"You see less [[3]] your children,\" says Milan, the goalkeeper, \"but you smell better.\" He is the oldest of them. Bakers [[4]] said to live shorter lives than other people, [[5]] he does not believe it. He has trouble getting [[6]] sleep only on holiday, when it is too quiet. Hardly one in three stays for longer than a winter. The team was his idea. The owner of the bakery [[7]] them use the yard, and they made the goals out of old bread racks. They are not a good team. It is hard to run when your body thinks that it is midnight. But there is something [[8]] I noticed when I watched them. Nobody shouts. They have got into the habit of being quiet because of the neighbours, and so they play a whole match in silence, in white shoes, and when somebody scores they shake hands.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "while"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'while' = zatímco."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "used"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'get used to' = zvyknout si."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'see less of sb' = méně se vídat."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "are"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'be said to' = prý."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "but",
+        "though",
+        "yet"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'but' = ale."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'get to sleep' = usnout."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "let"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'let sb do' bez 'to'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "that",
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'that' = který."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t067",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The honest salesman",
+  "topic": "truth and lies",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Gerald Pike sold used cars for thirty years, and he says that he never told a single [[1]]. People find this hard to believe. When I first heard it I thought that he was lying through his [[2]]. But there is more than a [[3]] of truth in it. One of his old customers [[4]] to me, with her hand on her heart, that it was so.\n\nHe found out by accident that honesty pays. In his first week a woman asked him about a small green car, and Gerald, who was nervous, forgot what he had been taught to say. \"To [[5]] the truth,\" he said, \"it smells of fish.\" She laughed, and asked what else was wrong with it. He made a list. She bought the car, and in the next month she sent him four of her friends. After that he told everybody everything. If a story about a car did not [[6]] up, he said so. Buyers, he believes, can see [[7]] a salesman at once, and if they are going to do it anyway you may as well help them. His rivals gave him the [[8]] of the doubt for a year or so and then went out of business. He is retired now. I asked him how he was. He told me, in detail, for forty minutes.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "truth",
+        "B": "story",
+        "C": "lie",
+        "D": "trick"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a white lie' = milosrdná lež."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "teeth",
+        "B": "mouth",
+        "C": "lips",
+        "D": "nose"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'lie through your teeth' = lhát, až se práší."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "seed",
+        "B": "drop",
+        "C": "crumb",
+        "D": "grain"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a grain of truth' = zrnko pravdy."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "cursed",
+        "B": "swore",
+        "C": "confirmed",
+        "D": "ensured"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'swear to' = přísahat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "say",
+        "B": "speak",
+        "C": "talk",
+        "D": "tell"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'to tell the truth' = popravdě řečeno."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "add",
+        "B": "count",
+        "C": "sum",
+        "D": "put"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'not add up' = nedávat smysl."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "through",
+        "B": "over",
+        "C": "across",
+        "D": "past"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'see through' = prokouknout."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "advantage",
+        "B": "benefit",
+        "C": "profit",
+        "D": "favour"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'give sb the benefit of the doubt' = věřit, dokud se neprokáže opak."
+      }
+    }
+  ]
+}

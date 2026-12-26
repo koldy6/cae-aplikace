@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t068",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The twins who had never met",
+  "topic": "useful adverbs",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]], it sounds like the plot of a bad film. Two men of thirty-nine, who had been separated at birth, were brought together by a journalist. They were [[2]] similar. Both had married women named Linda, both bit their nails, and both had spent their holidays on the same beach in Florida. In photographs the two were [[3]] identical, and even their wives had to look at the shoes.\n\nScientists worked [[4]] to explain it. [[5]], after years of tests, they decided that about half of what we are is written in our genes. That is what everybody remembers. What was [[6]] mentioned at the time, and then only in a footnote, is how many differences there were. One of the brothers wrote well, and the other preferred to talk; one of them slept badly. If you [[7]] look for things that two strangers have in common, you will find some of those as well. A colleague of mine tried it with a man on a train. They had the same birthday, the same middle name and the same dentist. [[8]] for my colleague, who has quite enough relatives, they looked nothing like each other. They have been good friends ever since.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "Admiringly",
+        "B": "Accidentally",
+        "C": "Admittedly",
+        "D": "Allegedly"
+      },
+      "answer": "C",
+      "type": "linking",
+      "explanation": {
+        "cs": "'admittedly' = je pravda, že; přiznávám."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "hittingly",
+        "B": "strikingly",
+        "C": "strongly",
+        "D": "sharply"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'strikingly similar' = nápadně podobní."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "verbally",
+        "B": "vitally",
+        "C": "virtually",
+        "D": "vastly"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'virtually identical' = prakticky totožní."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "hardly",
+        "B": "heavy",
+        "C": "heavily",
+        "D": "hard"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'hard' = tvrdě; 'hardly' = sotva."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "Actually",
+        "B": "Lately",
+        "C": "Currently",
+        "D": "Eventually"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'eventually' = nakonec; 'actually' = ve skutečnosti."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "barely",
+        "B": "simply",
+        "C": "clearly",
+        "D": "merrily"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'barely' = jen taktak."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "liberally",
+        "B": "delicately",
+        "C": "desperately",
+        "D": "deliberately"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'deliberately' = úmyslně."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "Fortunately",
+        "B": "Unlikely",
+        "C": "Hopelessly",
+        "D": "Lucky"
+      },
+      "answer": "A",
+      "type": "linking",
+      "explanation": {
+        "cs": "'fortunately' = naštěstí."
+      }
+    }
+  ]
+}

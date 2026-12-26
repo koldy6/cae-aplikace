@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t007",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The rules of the house",
+  "topic": "negative prefixes 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My landlord was a good man, but he was [[1]]. If I was a day late with the rent he would knock, and before I could answer he would knock again. I think that he had been very [[2]] in his marriage, for he hated noise. It was [[3]] that we should ever be friends.\n\nOne night in March he [[4]]. His shoes were outside the door, his coat was on the hook, and he was gone. I thought at first that I had [[5]] something he had said. It would have been irresponsible to wait, so I went out to look for him. He was sitting in the park in his socks. He had gone to look at the moon, he told me, because on that date, forty years before, two men had walked on it. That was [[6]], as I found out later: it had been in July. But I did not [[7]] with him. We sat there until it got light. It is [[8]] to be in the park at night, and there is a fine of fifty euros. We paid half each.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PATIENT",
+      "answers": [
+        "impatient"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "Před 'p' je 'im-': 'impatient' = netrpělivý."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "HAPPY",
+      "answers": [
+        "unhappy"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'un-': 'unhappy'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "LIKELY",
+      "answers": [
+        "unlikely"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unlikely' = nepravděpodobný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "APPEAR",
+      "answers": [
+        "disappeared"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disappear' = zmizet."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "UNDERSTAND",
+      "answers": [
+        "misunderstood"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'mis-' = špatně: 'misunderstood'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "CORRECT",
+      "answers": [
+        "incorrect"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'in-': 'incorrect'."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "AGREE",
+      "answers": [
+        "disagree"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'dis-': 'disagree' = nesouhlasit."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "LEGAL",
+      "answers": [
+        "illegal"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "Před 'l' je 'il-': 'illegal'."
+      }
+    }
+  ]
+}

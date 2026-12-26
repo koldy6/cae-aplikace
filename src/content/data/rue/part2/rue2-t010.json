@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t010",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The night the lights came back",
+  "topic": "inversion and emphasis 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Never [[1]] I seen so many people in our street as on the night when the electricity failed. No [[2]] had it gone dark than doors began to open. [[3]] was Mr Costa from the café who first brought out a table. Little [[4]] he know what he was starting.\n\nWithin an hour there were candles on every wall. Somebody had a guitar. A girl who had lived opposite me for three years told me her name, and only then [[5]] I realise that I had never asked. The ice cream in the café was melting, and under [[6]] circumstances, said Mr Costa, should good ice cream be allowed to die alone. Not [[7]] two in the morning did the first of us think of going home. Hardly had we picked up the chairs [[8]] the lamps came on again, all of them at once. Everybody blinked. We looked at one another, in our slippers, and a few people clapped, but not very loudly. The next day a notice appeared on the door of the café. \"On the first Friday of every month,\" it said, \"the lights will fail at eight.\"",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "have"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'never' na začátku + inverze."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "sooner"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'no sooner ... than' = sotva ... když."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "It"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "Vytýkací věta 'it was ... who'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "did"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'little did she know' = netušila."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "did"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'only then' + inverze."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "no"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'under no circumstances' + inverze."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "until"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'not until' = teprve až."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "when"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'hardly ... when' = sotva ... když."
+      }
+    }
+  ]
+}

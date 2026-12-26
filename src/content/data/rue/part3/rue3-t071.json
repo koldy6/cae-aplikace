@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t071",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The empty chair",
+  "topic": "the interview",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I was [[1]] sure that I would not get the job, and so I had put on comfortable shoes. The [[2]] gave me a glass of water. There were four people behind the table and, to my surprise, five chairs. Nobody explained it.\n\nThe questions were [[3]]. What was the last thing that I had changed my mind about? What did I do [[4]], and what slowly? I answered as [[5]] as I could, though my nervousness must have been plain to see. Then the woman in the middle asked me who ought to be sitting in the fifth chair. I looked at it. I said that it should be somebody who had left the company. They would have more [[6]] of what was wrong with it than anyone in the room, and no reason to be polite. There was a pause. They did not seem to be at all [[7]], and nobody thanked me. They wrote something down. I went home, took off my shoes and forgot about it. When the letter of [[8]] came, I read it three times. On my first day I went to look at the room. There were six chairs in it now. \"Your idea,\" said the woman. \"We rang her up. She talked for four hours, and she wants to come back.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "REASON",
+      "answers": [
+        "reasonably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'reasonably' = docela, přiměřeně."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "RECEPTION",
+      "answers": [
+        "receptionist"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'receptionist' = recepční."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EXPECT",
+      "answers": [
+        "unexpected"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unexpected' = nečekaný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "QUICK",
+      "answers": [
+        "quickly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'quickly' = rychle."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "HONEST",
+      "answers": [
+        "honestly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'honestly' = upřímně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "KNOW",
+      "answers": [
+        "knowledge"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'knowledge' = znalost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "IMPRESS",
+      "answers": [
+        "impressed"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'impressed by' = ohromen čím."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "CONFIRM",
+      "answers": [
+        "confirmation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'confirmation' = potvrzení."
+      }
+    }
+  ]
+}

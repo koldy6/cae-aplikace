@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t011",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Dinner without a menu",
+  "topic": "food and restaurants",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There is no sign outside Marta Solis's restaurant, and no menu inside. You sit down, and you are given what she has decided to cook. Marta, who has [[1]] several awards for her food and keeps them in a drawer, [[2]] herself on never serving the same dish twice in one month. If the fishermen have caught nothing, there will be no fish, and if the milk has [[3]] off, you will do without the pudding.\n\nI went there on a wet Tuesday, when I had not really felt [[4]] eating out at all. But the smell from the kitchen made my mouth [[5]] before I had taken off my coat. The portions were small, to [[6]] the least: my first course was a single onion. It had been in the oven for six hours, and I have thought about it every day since. A man at the next table asked for salt, and the whole room fell silent. At the end Marta came out and told us what we owed. We had been strangers at eight o'clock, but by midnight we were pouring one another's wine, and we decided to [[7]] the bill between all eleven of us. It was not cheap, and it was [[8]] worth the money.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "reached",
+        "B": "caught",
+        "C": "won",
+        "D": "beaten"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'win an award' = získat cenu."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "prides",
+        "B": "boasts",
+        "C": "praises",
+        "D": "honours"
+      },
+      "answer": "A",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'pride yourself on' = zakládat si na."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "gone",
+        "B": "turned",
+        "C": "run",
+        "D": "put"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'go off' = zkazit se."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "for",
+        "B": "as",
+        "C": "to",
+        "D": "like"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'feel like + -ing' = mít chuť."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "water",
+        "B": "wet",
+        "C": "run",
+        "D": "drip"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'make sb's mouth water' = sbíhají se sliny."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "tell",
+        "B": "speak",
+        "C": "talk",
+        "D": "say"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'to say the least' = mírně řečeno."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "break",
+        "B": "split",
+        "C": "cut",
+        "D": "tear"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'split the bill' = rozdělit účet."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "much",
+        "B": "well",
+        "C": "good",
+        "D": "highly"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'well worth' = rozhodně stojí za."
+      }
+    }
+  ]
+}

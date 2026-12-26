@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t056",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The statue's shoes",
+  "topic": "mixed forms 10",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In front of our library stands a bronze man on a bench. [[1]], he is a writer, for he has a book. Nobody can remember his name. His left shoe is a [[2]] yellow, because people rub it when they go past.\n\nIt is said to bring luck. The elderly say that it began with the students, and the students say that it was always so. When the council decided on his [[3]], because the bench was needed for a fountain, it did not expect trouble. It had [[4]] forgotten the shoe. People came with candles. A woman who described herself as completely [[5]], and who did not believe in anything, told a reporter that she had touched it on the morning before her operation. The [[6]] of the plan would have been a mere formality; now it was put off twice. I went past at midnight on the last day, and I heard [[7]] behind me. It was the mayor. He looked to both sides. I do not think that I am naturally suspicious, and I [[8]] most kinds of weakness, especially my own. I turned round and looked at the moon for a while. The fountain is in the park now, where it had been wanted all along.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PRESUME",
+      "answers": [
+        "Presumably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'presumably' = patrně."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "GLORY",
+      "answers": [
+        "glorious"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'glorious' = nádherný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "REMOVE",
+      "answers": [
+        "removal"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'remove - removal' = odstranění."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "FOOL",
+      "answers": [
+        "foolishly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'foolishly' = pošetile."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "DEPEND",
+      "answers": [
+        "independent"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'independent' = nezávislý."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ACCEPT",
+      "answers": [
+        "acceptance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'acceptance' = přijetí."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "FOOT",
+      "answers": [
+        "footsteps"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'footstep' = krok."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "TOLERANT",
+      "answers": [
+        "tolerate"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'tolerant - tolerate' = snášet."
+      }
+    }
+  ]
+}

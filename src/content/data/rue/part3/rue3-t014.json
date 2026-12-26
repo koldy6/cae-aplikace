@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t014",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The coldest classroom",
+  "topic": "nouns 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My [[1]] was spent in a village where the school had one stove. In January we sat around it with our coats on, and we loved it, for the [[2]] made everybody kind. Miss Hale, our teacher, had very little chalk and a great deal of [[3]].\n\nShe believed that boredom was a gift. \"If you've nothing to do,\" she would say, \"look at something until it becomes interesting.\" She gave us complete [[4]] to choose what. I looked at a crack in the ceiling for most of 1961. She measured the [[5]] of our descriptions by closing her eyes and trying to draw them. It takes a certain [[6]] to be drawn badly by your teacher in front of the whole class. My crack turned into a river, with towns on it. I have been making maps for a living ever since. When she retired we each brought something that we had looked at for a long time. I thanked her for her [[7]]. She shook her head. \"It was pure [[8]],\" she said. \"I wanted to know what you would see.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "CHILD",
+      "answers": [
+        "childhood"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'childhood' = dětství."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "WARM",
+      "answers": [
+        "warmth"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'warm - warmth' = teplo."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "PATIENT",
+      "answers": [
+        "patience"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'patient - patience' = trpělivost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "FREE",
+      "answers": [
+        "freedom"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'-dom': 'freedom' = svoboda."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ACCURATE",
+      "answers": [
+        "accuracy"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'accurate - accuracy' = přesnost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "BRAVE",
+      "answers": [
+        "bravery"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'brave - bravery' = statečnost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "GENEROUS",
+      "answers": [
+        "generosity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'generous - generosity' = štědrost."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "CURIOUS",
+      "answers": [
+        "curiosity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "Vypadne 'u': 'curious - curiosity' = zvědavost."
+      }
+    }
+  ]
+}

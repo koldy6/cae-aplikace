@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t006",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The parrot in court",
+  "topic": "adverbs 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "A parrot was brought before a judge in Buenos Aires in 1997, and it was not the bird that looked nervous. [[1]], there were several reporters in the room, or nobody would believe the story.\n\nTwo women claimed that the parrot was theirs. It had [[2]] learned a whole song over the years, and it could imitate a kettle, but it refused to say a word. Both women were getting [[3]] upset. \"He's shy,\" said the first [[4]]. \"He's bored,\" said the second. The voices of the two were [[5]] alike, and the bird turned its head from one to the other. For five days it was kept in a cell, on its own, so that nobody could influence it. The judge took the matter very [[6]]. On the third day somebody [[7]] dropped a set of keys. \"Hello, Jorge!\" the parrot called out [[8]]. \"San Lorenzo! San Lorenzo!\" One of the women had a husband named Jorge, and it was his football club. He had come home every night, dropped his keys and shouted the result. The other woman went out without a word.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "FORTUNE",
+      "answers": [
+        "Fortunately"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'fortune - fortunate - fortunately' = naštěstí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "GRADUAL",
+      "answers": [
+        "gradually"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'gradually' = postupně."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "INCREASE",
+      "answers": [
+        "increasingly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'increasingly' = čím dál víc."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ANGER",
+      "answers": [
+        "angrily"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'anger - angry - angrily' = rozzlobeně."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "REMARK",
+      "answers": [
+        "remarkably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'remarkable - remarkably' = pozoruhodně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "SERIOUS",
+      "answers": [
+        "seriously"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "Příslovce na '-ly' před příčestím."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ACCIDENT",
+      "answers": [
+        "accidentally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'accidental - accidentally' = omylem."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FLUENT",
+      "answers": [
+        "fluently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'fluently' = plynule."
+      }
+    }
+  ]
+}

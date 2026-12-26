@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t031",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How to disappear",
+  "topic": "mixed forms 7",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "A walking stick insect can stand [[1]] for hours. If you haven't the [[2]] idea of what you are looking for, you will not see it, and even if you have, you will not see it [[3]]. Its life is one continuous act of not being there.\n\nPeople have a [[4]] to laugh at it. My [[5]] with stick insects goes back to the [[6]] afternoon when my son left the lid off. There had been thirty. We found four. For a year the rest lived with us, on the curtains and among the books, and once on the shoulder of a visitor from the insurance company, who thanked us for the coffee and took it away with him. I began to see how [[7]] their position was. Nobody asked them for anything. I had a hard job at the time, and when the telephone rang I used to stand still beside the lamp. It did not work. My wife can find anybody. But my son has become a scientist, and he studies them; he says that their legs are extremely [[8]]. He sometimes sends us a photograph of a branch, and we write back, \"Which one?\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "MOTION",
+      "answers": [
+        "motionless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'motionless' = nehybný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "SLIGHT",
+      "answers": [
+        "slightest"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Superlativ: 'not the slightest' = ani nejmenší."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CLEAR",
+      "answers": [
+        "clearly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'clearly' = jasně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "TEND",
+      "answers": [
+        "tendency"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'tend - tendency' = sklon."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ACQUAINT",
+      "answers": [
+        "acquaintance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'acquaintance' = známost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "DISASTER",
+      "answers": [
+        "disastrous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Vypadne 'e': 'disastrous' = katastrofální."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ENVY",
+      "answers": [
+        "enviable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'envy - enviable' = záviděníhodný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FLEX",
+      "answers": [
+        "flexible"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'flexible' = pružný."
+      }
+    }
+  ]
+}

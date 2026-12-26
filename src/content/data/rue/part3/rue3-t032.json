@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t032",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bakery that opened at midnight",
+  "topic": "mixed forms 8",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There was a [[1]] of flour in the third winter of the war, and the baker's [[2]] to the town was tested. Officially he had closed. In fact a [[3]] smell came from the cellar every night at twelve.\n\nIt was done in complete [[4]]. Anybody who was financially dependent on others, or had small children, would find a loaf behind the milk bottles in the morning. He had to [[5]] himself with every back yard in the town. He was an [[6]] man, and he could not stop himself from putting a pattern on the crust: a leaf, a bird. That was [[7]], as he admitted later, for a pattern can be recognised. A soldier came to the shop with a piece of bread in his hand. The baker said nothing. The soldier looked at him with great [[8]]. \"My mother does it with a fork,\" he said at last, in his own language. \"Like this.\" He drew it on the counter with his finger. Then he went out. The baker lived to be ninety. On the last loaf of every batch he made that pattern, with a fork, and he would never tell anybody why.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SHORT",
+      "answers": [
+        "shortage"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'shortage' = nedostatek."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "COMMIT",
+      "answers": [
+        "commitment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'commitment' = oddanost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "LOVE",
+      "answers": [
+        "lovely"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'lovely' = krásný (přídavné jméno)."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SECRET",
+      "answers": [
+        "secrecy"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'secret - secrecy' = utajení."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "FAMILIAR",
+      "answers": [
+        "familiarise",
+        "familiarize"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'familiarise yourself with' = seznámit se s."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ART",
+      "answers": [
+        "artistic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'artistic' = umělecky nadaný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "REGRET",
+      "answers": [
+        "regrettable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Zdvojené 't': 'regrettable' = politováníhodný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "INTENSE",
+      "answers": [
+        "intensity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'intensity' = intenzita."
+      }
+    }
+  ]
+}

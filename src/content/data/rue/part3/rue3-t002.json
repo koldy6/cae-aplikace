@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t002",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The rope across the lake",
+  "topic": "nouns 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every winter the people of Halden used to stretch a rope across their frozen lake. Its [[1]] was just over a kilometre, and it took the [[2]] of forty men to pull it tight. In a storm you held on to it, and it brought you home.\n\nThe [[3]] of the lake is more than ninety metres in the middle, and in the old days it was the only way to the shop. There was a good deal of [[4]] here then. A family that owned a cow was thought to be rich. But my grandmother, who had the [[5]] to make even a hard story sound funny, always spoke of the [[6]] of those years. Nobody asked who had left a sack of potatoes at the far end of the rope. \"It wasn't [[7]],\" she told me with her usual [[8]]. \"We were cold. But you always knew that there was somebody at the other end.\" There is a road now. The rope hangs in the church, and the children still learn to tie the knot.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "LONG",
+      "answers": [
+        "length"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'long - length' = délka."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "STRONG",
+      "answers": [
+        "strength"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'strong - strength' = síla."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "DEEP",
+      "answers": [
+        "depth"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'deep - depth' = hloubka."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "POOR",
+      "answers": [
+        "poverty"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'poor - poverty' = chudoba."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ABLE",
+      "answers": [
+        "ability"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'able - ability' = schopnost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "KIND",
+      "answers": [
+        "kindness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'kindness' = laskavost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "HAPPY",
+      "answers": [
+        "happiness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'y' se mění na 'i': 'happiness' = štěstí."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "HONEST",
+      "answers": [
+        "honesty"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'honest - honesty' = upřímnost."
+      }
+    }
+  ]
+}

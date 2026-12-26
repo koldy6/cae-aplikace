@@ -223,8 +223,8 @@ For `content.test.ts` (T04): ARCHITECTURE §5.5 checks "official Cambridge quest
 - `kind: grammar`: Czech intro and rules, English examples, wrong/right pairs, quiz with a hidden answer and a Czech reason.
 - `kind: vocab`: English, Czech, one English example per word. Read-only: no scoring, not counted in progress or weak areas.
 
-## Quick sets (Parts 1–4, ids `rue<part>-qNNN`)
-Ten separate sentences instead of one text; the number of questions (10) is what makes a set "quick" (`isQuick`). Only the Czech explanation is required. The mini mock never uses them, because the exam has continuous texts.
+## Practice sets (ids `rue<part>-tNNN` in Parts 1–3, `rue4-qNNN` in Part 4)
+Parts 1–3: always one continuous text with 8 gaps, as in the exam; never separate sentences (owner decision, 2026-12-26). The old `-qNNN` sets of 10 sentences were rewritten under new ids, so that saved results do not point to different questions. Part 4 is made of separate sentences in the exam too: `-q` sets have 10 items instead of 6 (`isQuick`) and the mini mock never uses them. Only the Czech explanation is required.
 
 ## 8. Reviewer checklist (per set)
 - Format matches SPEC §4 and §7 (counts, options, word limits).

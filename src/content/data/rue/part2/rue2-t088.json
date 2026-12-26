@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t088",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The house at the end of the line",
+  "topic": "mixed gaps, last round",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It was [[1]] a cold evening that the windows of the bus had frozen on the inside. By the time I noticed that I was alone, we [[2]] left the last village behind. The driver turned off the engine. \"End of the line,\" he said. I had no choice [[3]] to get out.\n\nThere was one house, and there was a light in it. I knocked. [[4]] I said to the woman who opened the door I do not know, but she took my coat. There was hardly [[5]] furniture in the room [[6]] she let me sleep. In the morning there were eggs. She would take no money. \"You'd better run now,\" she said, \"[[7]] you'll miss the only bus.\" I sent her a card at Christmas, and a box of tea. The box came back. There was no such house, the post office wrote. I went there again in the spring, with my brother, who had accused me of dreaming. There was the end of the line, and a field. But the driver, who is an old man, and who speaks as slowly as he drives, looked at me in the mirror. \"She always looks forward [[8]] the tea,\" he said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "such"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'such a' + přídavné + podstatné jméno."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "had"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předminulý čas: 'had left'."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "but"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have no choice but to' = nemít na výběr než."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "What"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'what' = to, co."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "any"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'hardly any' = skoro žádní."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "where"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'where' = kde (místo)."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "Or",
+        "Otherwise"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'or / otherwise' = jinak."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'look forward to + -ing'."
+      }
+    }
+  ]
+}

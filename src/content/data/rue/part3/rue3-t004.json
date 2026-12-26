@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t004",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The worst map in the world",
+  "topic": "adjectives 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1911 a young officer was sent to draw a map of a small and [[1]] country which nobody in his office could spell. It is, by common agreement, the worst map that has ever been printed. As a guide it is quite [[2]]. As a story it is wonderful.\n\nThe weather was [[3]], the food was strange, and it was [[4]] to go near the border. So the officer sat in a village inn, where he spent a most [[5]] summer, and used his imagination. He was a [[6]] man. He gave the country a [[7]] coast, with palm trees, although it was five hundred kilometres from the sea. It would be [[8]] to laugh at him, however. Three years later the war came. An enemy army marched into the hills with a copy of his map, looking for the harbour. They were found in October, very cold and very polite, and were given soup. The map hangs in the parliament today. There is talk of digging a small harbour.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "MOUNTAIN",
+      "answers": [
+        "mountainous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'mountainous' = hornatý."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "USE",
+      "answers": [
+        "useless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'-less' = bez: 'useless' = k ničemu."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CHANGE",
+      "answers": [
+        "changeable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'changeable' = proměnlivý."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DANGER",
+      "answers": [
+        "dangerous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'dangerous' = nebezpečný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ENJOY",
+      "answers": [
+        "enjoyable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'enjoyable' = příjemný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "CREATE",
+      "answers": [
+        "creative"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'creative' = tvořivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "TROPIC",
+      "answers": [
+        "tropical"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'tropical' = tropický."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FOOL",
+      "answers": [
+        "foolish"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'foolish' = pošetilý."
+      }
+    }
+  ]
+}

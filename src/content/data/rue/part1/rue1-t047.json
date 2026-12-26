@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t047",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The student who came by boat",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Attendance is [[1]] at the island school of Hest, but there is a note on the wall about seals. If they are lying across the landing stage, you may be late. Kirsten Aas went there until she was sixteen, in a class of three. She likes to say that she got the [[2]] marks in the class, and also the lowest.\n\nWhen she was [[3]] a scholarship to study in Oslo, she had never been in a lift. In her first lecture there were four hundred people, and she found it hard to [[4]], because she kept wondering who they all were. The professor [[5]] them an essay to write by Friday; she handed it [[6]] on Wednesday, thinking that he might have to catch a boat. She [[7]] a degree in biology, failed one examination, and had to [[8]] it, which she describes as the most useful thing that happened to her there. Last year the old teacher on Hest retired, and nobody applied for the post. Kirsten has five pupils now. The course that she gives them covers everything from fractions to knots, and on the wall, under the note about the seals, she has added another: \"It is all right to ask.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "compulsory",
+        "B": "forced",
+        "C": "necessitated",
+        "D": "strict"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'compulsory' = povinný."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "tallest",
+        "B": "highest",
+        "C": "longest",
+        "D": "biggest"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'high marks' = dobré známky."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "rewarded",
+        "B": "won",
+        "C": "earned",
+        "D": "awarded"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'be awarded a scholarship' = získat stipendium."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "pay",
+        "B": "think",
+        "C": "concentrate",
+        "D": "attend"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'concentrate on' = soustředit se na."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "set",
+        "B": "put",
+        "C": "laid",
+        "D": "stood"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'set sb a task' = zadat úkol."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "up",
+        "B": "on",
+        "C": "off",
+        "D": "in"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'hand in' = odevzdat."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "made",
+        "B": "did",
+        "C": "passed",
+        "D": "set"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'do a degree in' = studovat obor."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "retake",
+        "B": "return",
+        "C": "remake",
+        "D": "recall"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'retake an exam' = opakovat zkoušku."
+      }
+    }
+  ]
+}

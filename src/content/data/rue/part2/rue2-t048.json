@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t048",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Somebody else's supper",
+  "topic": "pronouns and quantifiers 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] had left a pot of soup outside my door. It was still warm. There was no note, and I knew hardly [[2]] about my neighbours, for I had moved in only a week before. [[3]] is said that you should never accept food from strangers. I ate it.\n\nIt was good soup, and there was [[4]] than enough for two days. I washed the pot, and I found [[5]] hard to know what to do with it next. There were two doors on my floor, and it could just as well have come from [[6]]. I put some biscuits in the pot and left it halfway between [[7]]. In the morning it had gone. The next week there was a cake, in a tin that was no tin of [[8]]. I sent it back with apples. This went on until Christmas, when I finally met both of my neighbours in the lift. I thanked them. They looked at each other. They had thought that the pot was my idea, they told me, and that the soup had been for them. None of us had made it. There is a good deal of soup in that building nowadays, and we still do not know who began.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Somebody",
+        "Someone"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'somebody' = někdo."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "anything",
+        "much"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'not anything' = nic."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "It"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "Neosobní 'it is said that'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "more"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'more than enough' = víc než dost."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "Formální předmět 'it': 'find it hard to'."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "either"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'either' = kteroukoli ze dvou."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "them"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'the two of them' = ti dva."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "mine"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'friend of mine' = můj přítel."
+      }
+    }
+  ]
+}

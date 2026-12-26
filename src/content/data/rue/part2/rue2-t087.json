@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t087",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last night of the circus",
+  "topic": "final mix",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] was no telling, that evening, whether anybody would come. It had rained all week. [[2]] that the animals were gone there were only seven of us left, and it was [[3]] who sold the tickets as well as flying through the air. \"Come [[4]] may, we begin at eight,\" said the director. He was the kind of man who irons his shirt in a storm.\n\nAt eight there was one person in the tent, a girl of about nine in a yellow coat. The director bowed to her. As [[5]] as the music began, he looked [[6]] all the world like a man in front of a thousand people, and so we played for a thousand. The clown fell over his own feet, and I heard her laugh. I would have given a great deal to hear it again. I did the triple turn, which I had not dared to do for two years. We did not stop [[7]] we had shown her everything that we knew. Then she stood up, and she clapped, slowly, with her arms above her head. \"Is it over?\" she asked. \"That's [[8]] there is,\" said the director. She thought about it. \"I'll tell the others,\" she said. The next night they were standing in the rain as far as the bridge.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "There"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'there is no telling' = kdo ví."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Now"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'now that' = teď, když."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "me"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "Po 'it wasn't' hovorově 'me'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "what"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'come what may' = ať se děje, co se děje."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "soon"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as soon as' = jakmile."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'for all the world like' = na chlup jako."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "until",
+        "till",
+        "before"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'until' = dokud ne."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "all"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'that's all there is to it' = a to je vše."
+      }
+    }
+  ]
+}

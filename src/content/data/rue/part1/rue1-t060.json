@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t060",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My brother's wedding suit",
+  "topic": "clothes and appearance",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The suit had been our grandfather's, and my brother wanted to be married in it. It did not [[1]]: our grandfather had been a head shorter. Besides, the jacket had [[2]] out at both elbows. \"The colour [[3]] you,\" said our mother, who cannot lie; she had gone quite [[4]] with the effort. I said that he looked like a boy who had been dressed [[5]] as a banker for a school play.\n\nHe [[6]] a strong resemblance to the old man all the same, and when he stood in front of the mirror with his hair combed back, we all fell silent. So we took it to Mr Levy. He walked round my brother twice. Wide trousers, he observed, were coming back [[7]] fashion, so we had only seventy years of bad luck to worry about. He let out the legs with a piece of cloth that almost [[8]], and he put leather on the elbows. In one of the pockets he found a ticket for a dance, dated June 1951. My grandmother, who was ninety, held it for a long time. \"So that's where it was,\" she said. \"He told me that he'd lost it. I went in by myself, and I danced with somebody else all evening.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "suit",
+        "B": "match",
+        "C": "fit",
+        "D": "go"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'fit' = padnout velikostí."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "used",
+        "B": "worn",
+        "C": "gone",
+        "D": "torn"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'wear out' = prodřít se, obnosit."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "fits",
+        "B": "matches",
+        "C": "suits",
+        "D": "goes"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'suit' = slušet; 'fit' = padnout velikostí."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "faint",
+        "B": "pale",
+        "C": "blank",
+        "D": "dim"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'look pale' = být bledý."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "off",
+        "B": "on",
+        "C": "up",
+        "D": "out"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'dress up as' = převléknout se za."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "carries",
+        "B": "wears",
+        "C": "holds",
+        "D": "bears"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'bear a resemblance to' = podobat se."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "on",
+        "B": "to",
+        "C": "at",
+        "D": "in"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in fashion' = v módě."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "fitted",
+        "B": "matched",
+        "C": "agreed",
+        "D": "equalled"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'match' = ladit s."
+      }
+    }
+  ]
+}

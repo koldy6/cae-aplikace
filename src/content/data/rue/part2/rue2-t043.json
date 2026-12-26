@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t043",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Smoke",
+  "topic": "prepositions 5",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] first I thought that somebody was having a barbecue. Then I heard the shouting. The hotel opposite was [[2]] fire, and there were people at the windows. I am a hairdresser. I was [[3]] holiday, and I had never done anything brave in my life.\n\n[[4]] my surprise I found that I was running. I had a wet towel in my hand; how it got there I do not know. There was a back door, which had been left open, as I learned later, [[5]] accident. An old couple were coming down the stairs very slowly. They did not see why I should be [[6]] a hurry, they told me; they had seen worse in the war. I took one on each arm. The fire engine arrived exactly [[7]] time, and a man in a helmet shouted at me, which I thought was unfair. Nobody was hurt. [[8]] my opinion he was right, though the newspaper called me a hero. I know that I cut the old lady's hair the next morning, on the beach, free of charge, and that it smelled of smoke. She wanted to pay me. She had saved her handbag, a birdcage and the bill.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "At"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'at first' = zpočátku."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'on fire' = v plamenech."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'on holiday' = na dovolené."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "To"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'to my surprise' = k mému překvapení."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'by accident' = náhodou, omylem."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in a hurry' = ve spěchu."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'on time' = přesně."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "In"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in my opinion' = podle mě."
+      }
+    }
+  ]
+}

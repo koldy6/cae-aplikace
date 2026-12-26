@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t038",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My summer with the bees",
+  "topic": "verb patterns",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It was my sister who [[1]] going to stay with our uncle for the summer. Our parents, who did not normally let us stay up after nine, were happy to agree; they had a kitchen to paint. Uncle Rolf had no children and ninety thousand bees. On the first morning he put a hat with a net on my head, and [[2]] me to put my hand into the box. I [[3]] to do it. He did not laugh, and he did not ask me again.\n\nI managed to [[4]] going near them for two weeks. We were [[5]] to wash our own plates and to be in bed by dark, but apart from that he left us in peace. Then one evening I found myself sitting beside the boxes with a book, and I noticed that I had been there for an hour. They had flown round me as if I were a chair. \"It's no [[6]] fighting them, and it's no use being afraid,\" he said, without turning round. \"They've got work to do.\" The next day I took off my gloves. I was stung twice, and I [[7]] crying a little, but not until years later. I keep four boxes of my own today, on the roof of an office building in Berlin. The people below have [[8]] to complain, but so far they have only asked for honey.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "suggested",
+        "B": "told",
+        "C": "offered",
+        "D": "invited"
+      },
+      "answer": "A",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'suggest + -ing' = navrhnout."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "suggested",
+        "B": "insisted",
+        "C": "hoped",
+        "D": "encouraged"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'encourage sb to do' = povzbudit."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "denied",
+        "B": "avoided",
+        "C": "refused",
+        "D": "disliked"
+      },
+      "answer": "C",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'refuse to do' = odmítnout."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "refuse",
+        "B": "hesitate",
+        "C": "decide",
+        "D": "avoid"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'avoid + -ing' = vyhýbat se."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "made",
+        "B": "let",
+        "C": "had",
+        "D": "got"
+      },
+      "answer": "A",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'be made to do' = být donucen."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "point",
+        "B": "use",
+        "C": "sense",
+        "D": "worth"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'it's no use + -ing' = nemá cenu."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "agreed",
+        "B": "admitted",
+        "C": "offered",
+        "D": "promised"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'admit + -ing' = přiznat."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "warned",
+        "B": "threatened",
+        "C": "accused",
+        "D": "blamed"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'threaten to do' = vyhrožovat."
+      }
+    }
+  ]
+}

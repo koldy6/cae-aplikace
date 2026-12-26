@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t035",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bear in the car park",
+  "topic": "nature",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Wild bears are rarely seen in towns, but this one had other plans. It walked into a supermarket car park in Slovakia on a Tuesday morning, sat down between two cars, [[1]] fell asleep. [[2]] most of its relatives, which are shy, it did not seem to mind being looked at.\n\nBears live [[3]] roots and berries for most of the year, and will come down to the valley when food is short. So many trees have been cut [[4]] in the hills that this happens regularly [[5]] a month. The forest used to be home [[6]] four hundred of them; the species is [[7]] danger of disappearing from the area. The police closed the doors of the shop. Inside there were sixty customers, who had now finished their shopping. After an hour somebody opened a tin of peaches. They made it a party [[8]] than a siege, and when the bear got up at last, at the hottest time of the day, some of them were sorry to see it go.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "and"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "Prosté spojení 'and'."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Unlike"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'unlike' = na rozdíl od."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'live on' = živit se čím."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "down"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'cut down' = kácet."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "once"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'once a week' = jednou týdně."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'home to' = domov pro."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in danger of' = v nebezpečí čeho."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "rather"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'rather than' = spíše než."
+      }
+    }
+  ]
+}

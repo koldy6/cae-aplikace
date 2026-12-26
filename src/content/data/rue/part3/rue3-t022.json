@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t022",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The night school",
+  "topic": "education",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Her [[1]] had stopped when she was nine. There were six younger children to look after, and nobody asked. When Dalia Haddad walked into an evening class at the age of sixty-six, her [[2]] had consisted of buying a pencil.\n\nThere is less [[3]] in our city than there used to be, but the teacher, a retired bus driver, says that people hide it well. [[4]] is not compulsory. All the subjects are [[5]], and tea is not. What he has is [[6]]. He has no theoretical knowledge of how grown-ups learn; he just reads them the football results and stops before the end. Dalia's [[7]] was slow at first. Then one evening on the way home she stood still in the middle of the street, so that a cyclist had to stop as well. She had read a sign. She had been walking past it for thirty years, and had always thought that it said something important. \"It's a shoe shop,\" she told the cyclist. She has read everything since then: jam jars, tickets, the small print. She gave me one piece of [[8]]. Never read a letter from the bank after dark.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "EDUCATE",
+      "answers": [
+        "education"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'education' = vzdělání."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PREPARE",
+      "answers": [
+        "preparation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'preparation' = příprava."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "LITERATE",
+      "answers": [
+        "illiteracy"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'illiteracy' = negramotnost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ATTEND",
+      "answers": [
+        "Attendance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'attendance' = docházka."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "OPTION",
+      "answers": [
+        "optional"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'optional' = volitelný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ENTHUSE",
+      "answers": [
+        "enthusiasm"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'enthusiasm' = nadšení."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "IMPROVE",
+      "answers": [
+        "improvement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'improvement' = zlepšení."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "ADVISE",
+      "answers": [
+        "advice"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'advise' (sloveso) - 'advice' (podstatné jméno)."
+      }
+    }
+  ]
+}

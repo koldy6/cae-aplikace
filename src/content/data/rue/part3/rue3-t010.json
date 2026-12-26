@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t010",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The slow way to Lisbon",
+  "topic": "travel",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Most people regard the journey as something to be got through between [[1]] and arrival. Ella and Tom Grant regard it as the whole point. Last year they went from Leeds to Lisbon by donkey.\n\nThe donkey, whose name was Martin, needed [[2]] as well, of course, and hotels were not always pleased. A [[3]] for two people and an animal is hard to make by telephone. They took the [[4]] path wherever they could. In the mountains the road was [[5]] because of a rock fall, so they waited for nine days in a village where a very [[6]] shepherd taught them to make cheese. They argued [[7]] about whose turn it was to carry the bucket. It took them seven months. Then, in Lisbon, they sold their tent, found Martin a home on a farm and went to the airport. The [[8]] back took two hours and forty minutes. \"We looked down,\" says Ella, \"and we could have wept. It was all there, every single hill, and nobody else on the plane was looking.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DEPART",
+      "answers": [
+        "departure"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'depart - departure' = odjezd."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ACCOMMODATE",
+      "answers": [
+        "accommodation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'accommodation' = ubytování."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "RESERVE",
+      "answers": [
+        "reservation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reservation' = rezervace."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "COAST",
+      "answers": [
+        "coastal"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'coast - coastal' = pobřežní."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PASS",
+      "answers": [
+        "impassable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'impassable' = neprůjezdný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "KNOWLEDGE",
+      "answers": [
+        "knowledgeable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'knowledgeable' = znalý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "END",
+      "answers": [
+        "endlessly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'endless - endlessly' = donekonečna."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FLY",
+      "answers": [
+        "flight"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'fly - flight' = let."
+      }
+    }
+  ]
+}

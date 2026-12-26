@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t086",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A party for a tree",
+  "topic": "planning an event",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "How do you [[1]] a party for a guest who is six hundred years old? The villagers of Hollin decided to find out. Their oak tree had been a seedling, as far as anyone could tell, in the year 1424, and it seemed wrong to let the birthday pass. They [[2]] a tent, a band and forty chairs. Admission was [[3]] of charge, though people were asked to bring a cake.\n\nIt had been announced well in [[4]], and they were hoping for a fair [[5]]. They had not expected four thousand people. Almost everything went [[6]], in spite of that. There were nine hundred cakes. Old people showed where they had carved their names, and in one or two cases the wrong name. By eight o'clock the party was in full [[7]], and the vicar, who had planned to say a few words, had been persuaded to dance. A man had come all the way from Canada, because his grandfather had been born beneath that tree, during a picnic, and quite unexpectedly. It rained a little towards midnight, but nobody suggested that they should [[8]] the speeches. They simply moved closer to the guest of honour, who has, after all, more than enough leaves. The next one is in a hundred years. The date is in the diary.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "guest",
+        "B": "host",
+        "C": "invite",
+        "D": "greet"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'host a party' = pořádat večírek."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "employed",
+        "B": "hired",
+        "C": "lent",
+        "D": "recruited"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'hire' = pronajmout si; 'lend' = půjčit komu."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "free",
+        "B": "paid",
+        "C": "costless",
+        "D": "empty"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'free of charge' = zdarma."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "forward",
+        "B": "ahead",
+        "C": "before",
+        "D": "advance"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in advance' = předem."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "outcome",
+        "B": "turnout",
+        "C": "turnover",
+        "D": "output"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'turnout' = účast; 'outcome' = výsledek."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "flatly",
+        "B": "softly",
+        "C": "smoothly",
+        "D": "evenly"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'go smoothly' = jít hladce."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "swing",
+        "B": "dance",
+        "C": "jump",
+        "D": "stream"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in full swing' = v plném proudu."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "preview",
+        "B": "prepone",
+        "C": "postpone",
+        "D": "proceed"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'postpone until' = odložit na."
+      }
+    }
+  ]
+}

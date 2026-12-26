@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t033",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The worst band in the world",
+  "topic": "hobbies",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "We meet [[1]] other week, on Tuesdays, in a garage. None of us can really play. I took up the bass [[2]] the age of forty-six, because it had only four strings, and the drummer is crazy [[3]] jazz but cannot count. Still, they all enjoy [[4]], and I enjoy it most.\n\nMy wife says that she prefers silence [[5]] music, on the whole, and leaves the house. She used to have a garage. We have been together for eleven years now and we know three songs, one of which we wrote ourselves. Last summer we were asked to play at a wedding by somebody who had never heard us. We did not have [[6]] time to learn a fourth song, so we played the three that we had, five times each, a little faster every time. By midnight they were all dancing. An old lady came up to me and told me that she hated modern music. I said that so [[7]] I. She asked whether we had ever thought [[8]] giving lessons. The drummer was so moved that he dropped a stick, exactly on the beat, for the first and only time in his life.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "every",
+        "each"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'every other day' = obden."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'at the age of' = ve věku."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "about"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'crazy about' = blázen do."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "themselves"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'enjoy yourself' = bavit se."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "to"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'prefer A to B' = dávat přednost A před B."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "enough"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'enough' = dost."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "do"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'so do I' = já také."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "of",
+        "about"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'be thinking of + -ing' = uvažovat o."
+      }
+    }
+  ]
+}

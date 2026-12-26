@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t018",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The rise of a street comedian",
+  "topic": "phrasal verbs with take",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Four years ago Danny Osei was working in a warehouse. He had a talent for taking [[1]] politicians, and he used to do it in the lunch break; everybody laughed, and he thought no more about it. Then a colleague filmed him. Within a week half a million people had seen the film, and some of them had been completely taken [[2]]: they believed that they were watching the Prime Minister.\n\nHis career has really taken [[3]] since then. A television company has taken [[4]] the management of his tours, and he has moved into a flat in which his costumes take [[5]] two of the three rooms. I did not take [[6]] him at first. He answered my questions in eleven different voices, and I began to wonder who was behind them. But when I put away my notebook he relaxed. He used to be bullied at school, he told me, and he had found that if he could sound exactly like a boy, that boy would leave him in peace. \"I never took it [[7]] on anybody,\" he said. \"I just listened very carefully.\" I asked if I could take that [[8]] after all. He thought about it, and then said yes, in what I believe was his own voice.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "up",
+        "B": "after",
+        "C": "in",
+        "D": "off"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take off' = napodobovat, parodovat."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "up",
+        "B": "in",
+        "C": "over",
+        "D": "on"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'be taken in' = nechat se napálit."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "off",
+        "B": "up",
+        "C": "out",
+        "D": "on"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take off' = prudce vzlétnout, rozjet se."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "off",
+        "B": "over",
+        "C": "in",
+        "D": "up"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take over' = převzít."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "up",
+        "B": "in",
+        "C": "on",
+        "D": "over"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take up space' = zabírat místo."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "on",
+        "B": "for",
+        "C": "up",
+        "D": "to"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take to sb' = oblíbit si."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "off",
+        "B": "away",
+        "C": "up",
+        "D": "out"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take it out on sb' = vybít si zlost na."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "off",
+        "B": "over",
+        "C": "down",
+        "D": "up"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take down' = zapsat si."
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t015",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A lesson in Greek",
+  "topic": "auxiliary and modal verbs 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My grandmother decided to learn Greek at the age of seventy-nine. She [[1]] been learning it for two years now, and she would like to go on until she can swear in it. \"You [[2]] have started earlier,\" said her teacher at the first lesson. \"Yes,\" she said. \"I wish I [[3]] met you when I was sixty. Now, [[4]] we begin?\"\n\nShe used [[5]] teach mathematics, and she does not let anybody waste her time. While the others are [[6]] shown pictures of fruit, she writes down verbs. Last summer she went to Crete by herself. She must [[7]] left her dictionary in the hotel, because when I rang her she was in a café, with no idea how to ask for the bill. \"It's a pity,\" I said. \"Not at all,\" she said. \"I've been here since ten. They keep bringing me things.\" She had by then been invited to a wedding. In the photographs she is dancing between two men with moustaches, and she looks as if she had never been anywhere else. She is wonderful, [[8]] she? In May she is going back, and she has already bought a hat.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "has"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předpřítomný průběhový čas."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "should",
+        "could",
+        "might"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'should have done' = měl jsi."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "had"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'wish' + předminulý čas = lítost."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "shall"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Dovětek k 'let's' je 'shall we'."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'used to' = dříve míval ve zvyku."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "being"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Průběhový trpný rod: 'are being done'."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "have"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'must have done' = určitě."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "isn't"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Dovětek k 'is'."
+      }
+    }
+  ]
+}

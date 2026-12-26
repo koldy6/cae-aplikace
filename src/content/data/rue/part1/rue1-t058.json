@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t058",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who never forgot",
+  "topic": "memory and thinking",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Solomon Weiss could look at a page for ten seconds and then read it to you with his eyes closed. A photographic [[1]] sounds like a gift, and for a while it was a career: he was paid to recite the telephone book on television. But when I met him (he was seventy then, if my memory [[2]] me right), he told me that he had spent most of his life trying to get rid of things.\n\n\"People say, 'It [[3]] my mind.' How I have envied them!\" he said. Every quarrel, every bill and every wet Tuesday was still there, as fresh as paint. If a name [[4]] a bell for you, he explained, then a door opens and you go in. In his case all the doors were open, all the time. He needed a whole morning to [[5]] his thoughts. His wife took it for [[6]] that he remembered their wedding day, and he did, but he also remembered what the weather had been like on each of the six hundred days before it. It had slowly [[7]] on him that remembering and understanding were not the same thing. \"You read a story and you forget the words, and so you're left with the point,\" he told me. \"I've got the words. I believe I've [[8]] the point of nearly everything.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "memory",
+        "B": "mind",
+        "C": "brain",
+        "D": "souvenir"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'photographic memory' = fotografická paměť."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "helps",
+        "B": "works",
+        "C": "serves",
+        "D": "holds"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'if my memory serves me right' = jestli si dobře pamatuji."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "slipped",
+        "B": "fell",
+        "C": "dropped",
+        "D": "skipped"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'slip your mind' = vypadnout z hlavy."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "calls",
+        "B": "rings",
+        "C": "sounds",
+        "D": "hits"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'ring a bell' = být povědomý."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "pick",
+        "B": "gather",
+        "C": "harvest",
+        "D": "join"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'gather your thoughts' = utřídit si myšlenky."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "given",
+        "B": "granted",
+        "C": "sure",
+        "D": "accepted"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take it for granted that' = předpokládat."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "sunrose",
+        "B": "shone",
+        "C": "rose",
+        "D": "dawned"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'dawn on sb' = dojít někomu."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "lost",
+        "B": "failed",
+        "C": "dropped",
+        "D": "missed"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'miss the point' = nepochopit podstatu."
+      }
+    }
+  ]
+}

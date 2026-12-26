@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t013",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The oldest team in the league",
+  "topic": "sport",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The Harbour Ladies are a football team, and their goalkeeper is seventy-three. She [[1]] up the game at the age of sixty-six, after her doctor had suggested something gentle, such as bowls. The others are not much younger. They [[2]] up before every match for half an hour, because at their age, as the captain puts it, \"the engine needs a while to start\".\n\nIn their first season they lost every single game. Then somebody's grandson offered to train them, and something changed. Last month, against all the [[3]], they reached the final of the county cup, where they met a team whose average age was twenty-nine. No one thought that they were in [[4]] a chance. Two of their best players had to pull [[5]] of the match with knee injuries, and the grandson had hidden his face in his scarf. But six hundred people had come, and they [[6]] the team on until they were hoarse. The match ended [[7]] a draw. In the end the young ones [[8]] them on penalties, by a single goal, and then carried the goalkeeper round the field on their shoulders. She has asked for a longer season next year.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "made",
+        "B": "did",
+        "C": "started",
+        "D": "took"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take up' = začít s koníčkem."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "heated",
+        "B": "warmed",
+        "C": "hotted",
+        "D": "burned"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'warm up' = rozcvičit se."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "odds",
+        "B": "chances",
+        "C": "hopes",
+        "D": "bets"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'against all the odds' = navzdory všem předpokladům."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "for",
+        "B": "with",
+        "C": "on",
+        "D": "at"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be in with a chance' = mít šanci."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "off",
+        "B": "over",
+        "C": "out",
+        "D": "up"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'pull out of' = odstoupit z."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "clapped",
+        "B": "spoke",
+        "C": "waved",
+        "D": "cheered"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'cheer sb on' = povzbuzovat."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "on",
+        "B": "by",
+        "C": "in",
+        "D": "at"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'end in a draw' = skončit remízou."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "won",
+        "B": "gained",
+        "C": "beat",
+        "D": "scored"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'beat' = porazit soupeře; 'win' = vyhrát zápas."
+      }
+    }
+  ]
+}

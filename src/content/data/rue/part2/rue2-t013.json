@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t013",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last bookshop in Vardo",
+  "topic": "articles and determiners 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It is [[1]] hour's drive from Lena Berg's shop to the nearest traffic light. She sells books in a town of two thousand people, on an island, in the dark. She is [[2]] only bookseller for three hundred kilometres. \"There isn't [[3]] competition,\" she says, \"and there aren't many customers either.\"\n\nBefore that she had worked as [[4]] nurse. When the old owner retired, he offered her the shop, together with [[5]] advice: she should never lend a book to a fisherman. She did not listen. [[6]] of the fishermen borrow from her now, every single one, and the books come back smelling of diesel. Not [[7]] book comes back, of course, but she says that this is a good sign. Last winter the roof was damaged. There were two ways of paying for a new one, and [[8]] was easy. She was about to close when a boat came in, with a box on board, and in the box was an envelope full of money. \"For the books that we lost,\" said the note. There were forty signatures. Three of them, she noticed, were in the handwriting of people who had never brought back anything.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "an"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'an hour' – 'h' se nečte."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'the only' = jediný."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "any"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "V záporu 'any'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "a"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "U povolání je v jednotném čísle člen."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "some"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'advice' je nepočitatelné, proto ne 'an'."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "All"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'all of the money' = všechny peníze."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "every"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'not every' = ne každý."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "neither"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'neither' = ani jeden (ze dvou)."
+      }
+    }
+  ]
+}

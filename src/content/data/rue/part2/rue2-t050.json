@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t050",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The smallest shop in London",
+  "topic": "comparisons 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Nobody has ever had a smaller shop than Mr Patel's. It is a metre and a half wide. The longer you look at it, [[1]] less you believe it. He sells keys, and he sells umbrellas, and there is no one [[2]] in the whole street who has been there for so many years.\n\nHis father, who opened it in 1964, was a much bigger man and had to work with the door open. \"It was cold,\" says Mr Patel, \"but the winters were getting warmer [[3]] warmer, and he got used to it.\" A chain of coffee shops once offered him ten [[4]] what the place was worth. He would rather have a key machine [[5]] a million pounds, he told them. They came back with an [[6]] higher price. He gave them a cup of tea on the pavement. The rent is not [[7]] low as it was in his father's day, but it is still the [[8]] expensive in the street, because nobody has been able to work out how to measure a shop in which the owner has to go outside in order to turn round. I bought an umbrella. It was not raining. It just seemed rude to have taken up a third of the room for so long without buying anything.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "the"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'the ... the' s komparativem."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "else"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'no one else' = nikdo jiný."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "and"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'colder and colder' = čím dál chladněji."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "times"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'three times as much as' = třikrát tolik co."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'would rather A than B' = raději A než B."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "even"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'even easier' = ještě lehčí."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "as",
+        "so"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'not quite as ... as' = ne tak docela."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "least"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'the least' = nejméně."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t076",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who answered for everyone",
+  "topic": "set phrases with prepositions",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] the end it was Tibor who went to see the minister, [[2]] behalf of the whole street. He was [[3]] a good deal of pressure, since forty families were waiting to hear whether they would lose their homes. He had put on his brother's suit.\n\nThe lift was out [[4]] order, so he climbed six floors. The minister was polite. It was a matter [[5]] great importance to the country, he said, that the new road should be straight. Tibor listened. At one time the whole region had been [[6]] war over a line on a map, he said when it was his turn, and his grandfather had been on the wrong side of it. Then he unrolled a drawing. His daughter had made it. It showed the road going round the street in a curve, like a cat going round a chair. It was, [[7]] the whole, not badly drawn. The minister looked at it for a long time. [[8]] chance he had a daughter, too. Today the road has a bend in it that no engineer can explain. Drivers complain that they have to slow down. That, says Tibor, is when they see how nice our gardens are.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "In"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in the end' = nakonec."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on behalf of' = jménem koho."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "under"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'under pressure' = pod tlakem."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'out of order' = mimo provoz."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be of importance' = být důležitý."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'at war' = ve válce."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on the whole' = celkově."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "By"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'by chance' = náhodou."
+      }
+    }
+  ]
+}

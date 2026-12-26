@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t085",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The orchestra of beginners",
+  "topic": "free time",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Everyone who ever [[1]] the Really Bad Orchestra had to meet one condition: they must not be good. Its fifty members meet on Thursdays in a school hall in Edinburgh, and in their [[2]] time they are doctors, bus drivers and, in one case, a bishop. Some of them had always wanted to [[3]] their hand at the trumpet. Some play [[4]] ear, because they never learned to read music, and it is not always the same ear.\n\nThey give one concert a year. The tickets sell out in an hour. I had not really been in the [[5]] for music that evening, and I had brought a book, which was so good that I found it hard to [[6]] down. I did not open it again. What came from the stage was not exactly Mozart, but one could see where he had been. At one point the violins finished before everybody else, and waited, looking pleased. The conductor, who has been [[7]] wrong notes for twelve years and has begun to grow fond of them, bowed to all sides. We [[8]] a wonderful time. It is a strange thing to see fifty people do something badly with their whole hearts. On the way home I noticed that I was singing. I cannot sing.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "united",
+        "B": "participated",
+        "C": "joined",
+        "D": "connected"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'join a gym' = začít chodit do fitka."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "spare",
+        "B": "loose",
+        "C": "blank",
+        "D": "empty"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'spare time' = volný čas."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "taste",
+        "B": "prove",
+        "C": "try",
+        "D": "test"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'try your hand at' = zkusit si."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "by",
+        "B": "from",
+        "C": "with",
+        "D": "on"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'play by ear' = hrát podle sluchu."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "feeling",
+        "B": "temper",
+        "C": "sense",
+        "D": "mood"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in the mood for' = mít náladu na."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "put",
+        "B": "lay",
+        "C": "set",
+        "D": "take"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'can't put a book down' = nemoci se odtrhnout."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "assembling",
+        "B": "collecting",
+        "C": "picking",
+        "D": "harvesting"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'collect stamps' = sbírat známky."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "made",
+        "B": "did",
+        "C": "had",
+        "D": "spent"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'have a great time' = dobře se bavit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t080",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What the ants knew",
+  "topic": "science",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For a long time nobody had any [[1]] that insects could count. Then a team in Germany [[2]] an experiment that is so simple that a child could have thought of it. They let a number of desert ants walk to a dish of food. On the way back they made some of the ants' legs longer, by gluing on tiny pieces of pig's hair, and others' shorter.\n\nThe ants with long legs walked straight past their own front door. Those with short legs stopped too soon. The [[3]], which were published in 2006, [[4]] what the team had suspected: the animals had been counting their steps. It was a small [[5]], but it [[6]] new light on how a very simple brain can find its way through an empty landscape. Not everything has been explained. We do not know, for instance, what happens when an ant is interrupted. The method is now being [[7]] on other species, and engineers have used the idea in robots. Of all those who have made a [[8]] to the subject, my favourite is a boy of nine, who wrote to the team after reading about it. He wanted to know whether anybody had taken the hair off again afterwards. They were able to tell him that somebody had.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "evidences",
+        "B": "evidence",
+        "C": "prove",
+        "D": "proofing"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'evidence' je nepočitatelné."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "conducted",
+        "B": "directed",
+        "C": "guided",
+        "D": "drove"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'conduct an experiment' = provést pokus."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "foundings",
+        "B": "fittings",
+        "C": "finders",
+        "D": "findings"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'findings' = zjištění."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "confirm",
+        "B": "conform",
+        "C": "consent",
+        "D": "confine"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'confirm' = potvrdit."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "breakdown",
+        "B": "outbreak",
+        "C": "breakthrough",
+        "D": "breakout"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'breakthrough' = průlom; 'breakdown' = porucha; 'outbreak' = propuknutí."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "puts",
+        "B": "drops",
+        "C": "sheds",
+        "D": "lights"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'shed light on' = vnést světlo do."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "tasted",
+        "B": "attempted",
+        "C": "tested",
+        "D": "proved"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'test on' = testovat na."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "distribution",
+        "B": "attribution",
+        "C": "retribution",
+        "D": "contribution"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make a contribution to' = přispět k."
+      }
+    }
+  ]
+}

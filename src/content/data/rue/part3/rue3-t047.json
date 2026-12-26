@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t047",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The knife grinder",
+  "topic": "verbs 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There used to be a man who came round with a bicycle and shouted. If you had a knife that needed [[1]], you ran out with it. He would put the bicycle on its stand, sit down on it backwards, and pedal until the sparks flew.\n\nI [[2]] watching him more than anything else in the week. He had never [[3]] as anything, he told us, and he had been imprisoned once, though he would not specify for what. We thought of murder. It was for sleeping in a church. One should not [[4]] about old men with bicycles, but he was the only grown-up I knew who was never in a hurry. \"You don't want to [[5]] the blade,\" he said. \"You take away as little as you can.\" He used to [[6]] everything: his words, his luggage, his meals. Later there were cheap knives, which people simply threw away. They tried to [[7]] the old trade again a few years ago, with a website. It is not the same. When I want to [[8]] a silence in the kitchen I take out my mother's bread knife, and I run my thumb along the edge. It is forty years old. It still remembers him.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SHARP",
+      "answers": [
+        "sharpening"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'sharpen' = naostřit; 'need + -ing'."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "JOY",
+      "answers": [
+        "enjoyed"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'enjoy' = užít si."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "QUALITY",
+      "answers": [
+        "qualified"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'qualify as' = získat kvalifikaci."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "GENERAL",
+      "answers": [
+        "generalise",
+        "generalize"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'generalise' = zobecňovat."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "WEAK",
+      "answers": [
+        "weaken"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'weak - weaken' = oslabit."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "MINIMUM",
+      "answers": [
+        "minimise",
+        "minimize"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'minimise' = minimalizovat."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "POPULAR",
+      "answers": [
+        "popularise",
+        "popularize"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'popularise' = popularizovat."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "DEEP",
+      "answers": [
+        "deepen"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'deepen' = prohloubit."
+      }
+    }
+  ]
+}

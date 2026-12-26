@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t055",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Four walls and a piano",
+  "topic": "house and home",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When we moved [[1]] our first house there was a piano in it. It was made [[2]] oak, it stood in a room on the first floor, and it was in need [[3]] tuning.\n\nWe asked the previous owner whom it belonged [[4]]. \"The house,\" she said. It could not be taken out, because the stairs had been changed since it came in. There used to [[5]] a door at the back, and a balcony. So we [[6]] it tuned, and we left it where it was, next [[7]] the bed. None of us could play. One afternoon I heard somebody [[8]] the front door. It was a man of about eighty with his hat in his hand. He had been a boy in that house, he told me, and he wondered if there was still a piano. I took him upstairs. He sat down on the edge of the bed. He could remember only one piece, and he played it twice, with a mistake in the same place each time. My daughter had come in, and she was standing behind him. It was she who asked if he could show her how it went. He comes on Wednesdays now. The mistake has become a part of the piece, and I should miss it if they ever got it right.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "into",
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'move into' = nastěhovat se do."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'made of' = vyrobený z (materiál patrný)."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in need of' = potřebující."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "Předložka na konci otázky."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "be"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'there used to be' = kdysi býval."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "had",
+        "got"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'have sth done' = nechat si udělat."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'next to' = vedle."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "at",
+        "outside",
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'at the door' = u dveří."
+      }
+    }
+  ]
+}

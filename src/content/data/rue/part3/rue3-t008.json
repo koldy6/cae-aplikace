@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t008",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How to build a road",
+  "topic": "verbs 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The plan was to [[1]] the road through the village of Zell, which would [[2]] lorries to pass without stopping. There was only one difficulty, and that was a pear tree. It stood exactly where the second lane was meant to go.\n\nThe council wanted to [[3]] the whole valley. The road would [[4]] the economy, said the engineer, and his drawings were so full of arrows that somebody asked him to [[5]] them. He was told politely that nobody wished to [[6]] even more lorries to come. It was an old lady who settled the matter. She had made pear jam for the school every autumn for sixty years, and she brought a pot of it to the meeting. \"You have to stir it until it begins to [[7]],\" she said, \"and you can't hurry it.\" They passed round a spoon. The engineer had three helpings. Then he [[8]], took out his rubber, and drew a small curve. Lorries still have to slow down there. In October the drivers often stop, and you can see them standing under the tree with their caps full.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "WIDE",
+      "answers": [
+        "widen"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'wide - widen' = rozšířit."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ABLE",
+      "answers": [
+        "enable"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'able - enable' = umožnit."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "MODERN",
+      "answers": [
+        "modernise",
+        "modernize"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'modernise' = modernizovat."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "STRONG",
+      "answers": [
+        "strengthen"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'strength - strengthen' = posílit."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SIMPLE",
+      "answers": [
+        "simplify"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'simple - simplify' = zjednodušit."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "COURAGE",
+      "answers": [
+        "encourage"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'encourage' = povzbuzovat."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "THICK",
+      "answers": [
+        "thicken"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'thick - thicken' = zhoustnout."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "APOLOGY",
+      "answers": [
+        "apologised",
+        "apologized"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'apology - apologise' = omluvit se."
+      }
+    }
+  ]
+}

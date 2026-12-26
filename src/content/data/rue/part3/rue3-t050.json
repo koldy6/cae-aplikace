@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t050",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bridge of string",
+  "topic": "negative prefixes 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It sounds [[1]], but once a year, in the mountains of Peru, four villages build a bridge out of grass. The old one is cut and falls into the river. It would be [[2]] to use it for another year, and to refuse to help would be an act of [[3]].\n\nIt takes three days. The first is the most [[4]], because the grass has to be beaten with stones until your hands bleed. Nothing about the work is [[5]]: every family brings forty metres of string, and small strings are twisted into larger ones, until the last are as thick as a man's leg. No one is [[6]]. A child can twist. An engineer from Lima, who had come to look, shook his head in [[7]]. It ought to be impossible, he said; his calculations told him so. Then he walked across it. There is a steel bridge not far away, and lorries use that. The end of the old one seemed [[8]] when it was built. But the villages went on. \"The bridge is not for crossing,\" an old man told the engineer. \"It is for making.\" On the fourth day there is a feast, and nobody does anything at all.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "BELIEVE",
+      "answers": [
+        "unbelievable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unbelievable' = neuvěřitelný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "SAFE",
+      "answers": [
+        "unsafe"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unsafe' = nebezpečný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "LOYAL",
+      "answers": [
+        "disloyalty"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disloyalty' = neloajalita."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "PLEASE",
+      "answers": [
+        "unpleasant"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unpleasant' = nepříjemný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ORGANISE",
+      "answers": [
+        "disorganised",
+        "unorganised"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disorganised' = chaotický."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "QUALIFY",
+      "answers": [
+        "unqualified"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unqualified' = bez kvalifikace."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "BELIEVE",
+      "answers": [
+        "disbelief"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disbelief' = nevěřícnost."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "AVOID",
+      "answers": [
+        "unavoidable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unavoidable' = nevyhnutelný."
+      }
+    }
+  ]
+}

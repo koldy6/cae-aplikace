@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t053",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The great goose escape",
+  "topic": "ways of moving",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Nobody knows who left the gate open. At ten past eight on Monday morning, forty-one geese [[1]] down the main street of Little Barrow, one behind the other, in perfect step, as if they had been told to. The postman, who stepped back to let them pass, [[2]] over his own bag. The leader, a large white bird with a bad foot, [[3]] along at the front without looking to the right or to the left.\n\nThey did not hurry. They [[4]] past the bank and the bakery, stopped to look at themselves in the window of the shoe shop, and [[5]] round the churchyard for a quarter of an hour, with no particular plan. The farmer, Mr Pugh, had been woken by the silence. He had to [[6]] across two fields in his slippers, [[7]] on the wet grass, and arrived covered in mud. The police closed the road. Children were lifted onto shoulders. When at last the birds went home, it was not because of Mr Pugh, who had by then lost both slippers and could only [[8]] after them on his hands and knees. The leader had simply had enough. It is now a tradition. On the first Monday in May the gate is left open, and the whole town comes to watch.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "wandered",
+        "B": "marched",
+        "C": "strolled",
+        "D": "drifted"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'march' = pochodovat."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "slipped",
+        "B": "jumped",
+        "C": "stepped",
+        "D": "tripped"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'trip over' = zakopnout o; 'slip on' = uklouznout na."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "skipped",
+        "B": "jogged",
+        "C": "limped",
+        "D": "marched"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'limp' = kulhat."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "rushed",
+        "B": "strolled",
+        "C": "sprinted",
+        "D": "raced"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'stroll' = procházet se."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "dashed",
+        "B": "marched",
+        "C": "wandered",
+        "D": "charged"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'wander' = bloudit."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "stroll",
+        "B": "dash",
+        "C": "crawl",
+        "D": "wander"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'dash' = pádit."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "slipped",
+        "B": "tripped",
+        "C": "limped",
+        "D": "crept"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'slip on' = uklouznout na."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "hop",
+        "B": "stroll",
+        "C": "crawl",
+        "D": "march"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'crawl' = lézt po čtyřech."
+      }
+    }
+  ]
+}

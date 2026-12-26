@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t083",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The ghost of room eleven",
+  "topic": "mixed forms 19",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The hotel at Strathmore has a ghost, and the bookings show it. Most [[1]] do not believe in such things, but two of them came all the same, with boxes and wires. They had asked for room eleven, and they had brought a young [[2]] who was more superstitious than he had told them.\n\nThey set everything up. The measurements were [[3]] compared with those from the kitchen. At midnight there was a noise. At one, the temperature fell. The situation had [[4]], whispered the assistant, whose voice had become tragically small; he would like to go home. \"Nonsense,\" said the older of the two, an [[5]] researcher with a beard. At two there was a knock. It was the [[6]] of a pizza, which nobody had ordered. The room was in need of [[7]], the report said later, and there was a hole behind the wardrobe through which one could hear the lift. They told the owner, and he thanked them for their [[8]]. He would have it mended in the winter, he said. As they were leaving, the older one turned round. \"And who ordered the pizza?\" he asked. The owner looked at him kindly. \"We don't do pizza,\" he said.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SCIENCE",
+      "answers": [
+        "scientists"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'scientist' = vědec."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ASSIST",
+      "answers": [
+        "assistant"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'assistant' = zástupce, asistent."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CONSTANT",
+      "answers": [
+        "constantly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'constantly' = neustále."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "WORSE",
+      "answers": [
+        "worsened"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'worsen' = zhoršit se."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "EXPERIENCE",
+      "answers": [
+        "experienced"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'experienced' = zkušený."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "DELIVER",
+      "answers": [
+        "delivery"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'delivery' = doručení."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "DECORATE",
+      "answers": [
+        "decorating"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'need + -ing' = potřebovat vymalovat."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FRANK",
+      "answers": [
+        "frankness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'frankness' = otevřenost."
+      }
+    }
+  ]
+}

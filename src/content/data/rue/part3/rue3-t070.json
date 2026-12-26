@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t070",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Switching off the street",
+  "topic": "the night sky",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It was the hedgehogs that began it. An animal lover in the village of Moffat had noticed that they were [[1]] run over under the street lamps, where they came to look for insects. Light [[2]], she told the council, was bad for everything that slept.\n\nThe council was [[3]]. There would be accidents, and burglars. It agreed to a few [[4]], for one month: every second lamp was to go out at eleven. The [[5]] in the bill was welcome, but nobody spoke about that afterwards. On the first night people came out to complain of the [[6]]. They looked up, in order to see which lamp had failed. Then they called their children. The Milky Way, which had been [[7]] for sixty years, was standing over the post office. There was a good deal of [[8]], and very little sleep. The change had been surprisingly simple. These days astronomers come to Moffat from all over the country, and there is a woman who sells them soup. There have been no burglars; it is thought that they cannot find the houses. As for the hedgehogs, they are doing well. They were never very interested in the sky.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "FREQUENT",
+      "answers": [
+        "frequently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'frequently' = často."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "POLLUTE",
+      "answers": [
+        "pollution"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'light pollution' = světelné znečištění."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "DOUBT",
+      "answers": [
+        "doubtful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'doubtful' = pochybující."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "RESTRICT",
+      "answers": [
+        "restrictions"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'restriction' = omezení."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "REDUCE",
+      "answers": [
+        "reduction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reduction' = snížení."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "DARK",
+      "answers": [
+        "darkness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'darkness' = tma."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "VISIBLE",
+      "answers": [
+        "invisible"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'invisible' = neviditelný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "AMAZE",
+      "answers": [
+        "amazement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'in amazement' = v úžasu."
+      }
+    }
+  ]
+}

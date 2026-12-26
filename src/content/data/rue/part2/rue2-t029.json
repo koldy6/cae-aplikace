@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t029",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Waiting for the snow",
+  "topic": "weather and seasons",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It has [[1]] raining since Christmas in the ski resort of Montclar. It has never had [[2]] a warm winter before, and the hotel owners stand at their windows and look up. At the bar they say that it looks as [[3]] the snow has forgotten the way. It gets dark at five, and there is nothing to do.\n\n\"If I [[4]] you, I'd go home,\" one of them told me. I stayed. What I found was a village that had time for once. The ski teacher was repairing violins. The two owners of the big hotels, who had been enemies for twenty years, were playing chess, and playing it [[5]] badly that they had drawn a crowd. When the sun came [[6]] for an hour everybody carried a chair into the street. The lack of snow has cost them a great [[7]] of money, and I do not want to make light of it. But when it finally began to fall, on my last evening, thick and silent, nobody cheered. They stood in the doorways. \"Well,\" said the ski teacher, and he put down his violin, \"that's the end of that.\" [[8]] the weather, I shall be back next year.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "been"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předpřítomný průběhový čas."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "such"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'such a' + přídavné + jméno."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "though",
+        "if"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'look as if' = vypadat, jako by."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "were",
+        "was"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Druhý kondicionál."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "so"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so ... that' = tak, že."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'come out' = vysvitnout."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "deal"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'a great deal of' = spousta."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Whatever"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whatever the weather' = za každého počasí."
+      }
+    }
+  ]
+}

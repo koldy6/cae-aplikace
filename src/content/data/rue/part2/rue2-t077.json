@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t077",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Did the Vikings have maps?",
+  "topic": "the art of doubt",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It is [[1]] uncommon for a museum to discover that its greatest treasure is a fake. In 1957 a map was offered for sale which appeared [[2]] show that the Vikings had known the coast of America. There was [[3]] doubt that the parchment was old. But was the ink?\n\nThe experts quarrelled for sixty years. [[4]] what extent can you trust a drop of ink? [[5]] it happened, a chemist had a new instrument that he wished to try out, and he found something in the lines which had not been made before 1923. It would [[6]] a mistake to laugh at those who had believed in it. They had every reason to hope. We now know from other evidence, from nails and a few stones in the grass, that the Vikings did reach America. The map was wrong, and the story was true. Who drew it is a question that remains to [[7]] answered. I like to think of him, [[8]] too clever for his own good, bent over his table in the lamplight. He knew that they had been there, before anybody could prove it. He only wanted to help.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "not"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'not uncommon' = docela běžné."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'appear to have done' = zdá se, že."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "no"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'there is no doubt that' = není pochyb."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "To"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'to what extent' = do jaké míry."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "As"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'as it happens' = shodou okolností."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "be"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'it would be' = bylo by."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "be"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'it remains to be seen' = to se teprve uvidí."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "far",
+        "much"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'far too' = až příliš."
+      }
+    }
+  ]
+}

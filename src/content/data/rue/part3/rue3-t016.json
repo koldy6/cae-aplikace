@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t016",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My uncle's umbrella hat",
+  "topic": "adjectives 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1978 my uncle Frank invented a hat with an umbrella on it. It was meant to be [[1]]: you had both hands free. For a man who had been so [[2]] in his youth he took the matter very seriously, and he put a [[3]] sum of money into it.\n\nIt was a [[4]] object, blue and yellow, with a string. He wore it to church on a [[5]] Sunday in March, when the wind lifted him, my aunt says, [[6]] off the ground. She may exaggerate. She is an [[7]] woman. He sold eleven, nine of them to relatives. A Japanese firm later made a fortune with something similar, and for years nobody mentioned hats in his presence. We thought that we were being [[8]]. But when he died we found out that he had kept a list of the people who had bought one, with the date and the weather. It was a quiet funeral, except that it rained, and that eleven people, one after another, reached under their coats and put on their hats.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PRACTICE",
+      "answers": [
+        "practical"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'practical' = praktický."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "REBEL",
+      "answers": [
+        "rebellious"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'rebellious' = vzpurný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CONSIDER",
+      "answers": [
+        "considerable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'considerable' = značný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DELIGHT",
+      "answers": [
+        "delightful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'delightful' = rozkošný, báječný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "MEMORY",
+      "answers": [
+        "memorable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'memorable' = památný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "NOTICE",
+      "answers": [
+        "noticeably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'notice - noticeable - noticeably' = znatelně."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EMOTION",
+      "answers": [
+        "emotional"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'emotional' = citový, citlivý."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "CONSIDER",
+      "answers": [
+        "considerate"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'considerate' = ohleduplný."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t016",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What my father meant",
+  "topic": "communication",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My father was a man who never used the telephone if he could walk. If you wanted to [[1]] in touch with him, you had to write, or stand in his garden and shout. When my brother gave him a mobile phone for his birthday, he held it as though it might bite. \"I can't [[2]] through,\" he would complain, having pressed nothing at all, or, when I rang him, \"You're [[3]] up,\" although I could hear him perfectly.\n\nHe was no easier to talk to face to face. He never [[4]] straight to the point; he would speak about the weather and the price of coal, and only when I had my coat on would he hint [[5]] what he had really wanted to say. My mother, on the other hand, [[6]] her mind to everyone, including the priest. I used to think that he was cold. It is easy to [[7]] to conclusions about such a man, and I did so for most of my life. After his death we found a box with every letter that I had ever sent him. On the envelopes he had written what he thought of them. Let me [[8]] it another way: he had been answering me for thirty years, and he had not known how to tell me.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "make",
+        "B": "take",
+        "C": "get",
+        "D": "give"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'get in touch with' = spojit se s."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "get",
+        "B": "come",
+        "C": "reach",
+        "D": "put"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get through to' = dovolat se."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "cutting",
+        "B": "breaking",
+        "C": "falling",
+        "D": "tearing"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'break up' (telefon) = vypadávat."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "comes",
+        "B": "goes",
+        "C": "arrives",
+        "D": "walks"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'come to the point' = přejít k věci."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "at",
+        "B": "on",
+        "C": "for",
+        "D": "of"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'hint at' = naznačovat."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "says",
+        "B": "tells",
+        "C": "talks",
+        "D": "speaks"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'speak your mind' = říkat, co si myslím."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "run",
+        "B": "jump",
+        "C": "drive",
+        "D": "fly"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'jump to conclusions' = dělat ukvapené závěry."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "say",
+        "B": "tell",
+        "C": "put",
+        "D": "speak"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'put it another way' = říct to jinak."
+      }
+    }
+  ]
+}

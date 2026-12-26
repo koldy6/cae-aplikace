@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t040",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The factory whistle",
+  "topic": "nouns 6",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At six in the evening, on the last day of March, the whistle of the paper mill blew for the last time. The [[1]] had been announced in a meeting that took nine minutes, and the final [[2]] was on the table in an envelope. All that they wanted was a [[3]].\n\nFor ninety years the whistle had told the town when to get up, when to eat and when to stop. Nobody had ever liked it. On the first of April people woke up late. There was a strange [[4]] over the valley, and it was hard to bear. It was not a [[5]], whatever the doctor had said about noise. The trains were missed; the soup was burnt. It is a [[6]] of human beings, I suppose, that we can get homesick for anything. Then somebody made a [[7]]. The whistle was taken down and put on the roof of the school. The children are allowed to blow it, one of them each day, and they do it badly, with great pride and a sense of [[8]]. It is never on time. You can hear the sweetness in it, my father says, but he used to say that about the old one as well.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "CLOSE",
+      "answers": [
+        "closure"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'close - closure' = uzavření."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PAY",
+      "answers": [
+        "payment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'payment' = splátka, platba."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SIGN",
+      "answers": [
+        "signature"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'sign - signature' = podpis."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "PEACE",
+      "answers": [
+        "peacefulness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'peacefulness' = klid."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "BLESS",
+      "answers": [
+        "blessing"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'blessing' = požehnání."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "WEAK",
+      "answers": [
+        "weakness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'weakness' = slabina."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SUGGEST",
+      "answers": [
+        "suggestion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'suggestion' = návrh."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "ACHIEVE",
+      "answers": [
+        "achievement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'a sense of achievement' = pocit z úspěchu."
+      }
+    }
+  ]
+}

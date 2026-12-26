@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t007",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A garden for one summer",
+  "topic": "fixed phrases 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "We knew that the garden would not last. The builders were coming in October, and [[1]] the time the first snow fell there would be a car park. In spite [[2]] that, eleven of us met every Saturday with spades. It was [[3]] to each of us what we planted, and nobody was in charge.\n\nI knew nothing. I could not tell a weed [[4]] a flower, and I pulled out all of Mrs Osei's carrots. She did her [[5]] to be kind about it. On the [[6]] hand it was a silly thing to do, all that work for a single summer; on the other, none of us had ever been so happy. By August there were beans as high as the fence. People who had walked past for years without a word began to look forward [[7]] the smell of the tomatoes. Sooner [[8]] later, of course, the machines had to come. We stood and watched them. Each of us had a bag of seeds in one pocket. There are now eleven new gardens in the neighbourhood, on roofs, on balconies and, in one case, in an old bath.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "by"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'by the time' = než, v době, kdy už."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in spite of' = navzdory."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "up"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'it's up to you' = je to na tobě."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "from"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'tell A from B' = rozeznat."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "best"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'do your best' = snažit se."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "one"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on the one hand' = na jedné straně."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "to"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'look forward to + -ing' = těšit se na."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "or"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'sooner or later' = dříve či později."
+      }
+    }
+  ]
+}

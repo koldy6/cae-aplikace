@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t030",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The coat",
+  "topic": "shopping",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"How [[1]] does that coat cost?\" I asked. The man in the shop looked at me, and then at the coat. \"It isn't [[2]] buying,\" he said. \"It's [[3]] small for you, and it has a hole.\" I asked if I could try it [[4]] all the same. He sighed.\n\nIt was a shop that sold everything [[5]] buttons to wardrobes, and he did not seem to want to part with any of it. There were cheaper coats beside the door, and there were some very fine ones at the back, but I could not afford [[6]] look at those. This one was red. I put my hand into the pocket and felt a piece of paper. It was a list, in pencil: \"Bread. Ring Anna. Be braver.\" There was a date on it, 1974. I had spent my money for the week [[7]] worse things. \"I'll take it,\" I said. \"It has [[8]] warmth nor buttons,\" said the man. He folded it up very slowly. While he was doing so I saw him take the piece of paper out of the pocket, read it, and put it back again. He gave me the coat for nothing. I rang my friend Anna that evening. It seemed to be the least that I could do.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "much"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'how much' = kolik (cena)."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "worth"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'worth + -ing' = stojí za to."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "too"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'too small' = příliš malé."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "on"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'try on' = vyzkoušet si."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "from"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'from ... to' = od ... po."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'afford to' = dovolit si."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'spend on' = utratit za."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "neither"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'neither ... nor' = ani ... ani."
+      }
+    }
+  ]
+}

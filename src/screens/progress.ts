@@ -22,7 +22,7 @@ export function progressScreen(store: Store): Screen {
   const sessionList = sessionsNewestFirst(sessions).map((s) =>
     h('li', { class: 'set-item' },
       h('span', {}, dateText(s.startedAt)),
-      h('strong', { lang: 'en' }, s.kind === 'mock' ? 'Mini mock' : setById(s.setIds[0] ?? '')?.title ?? s.setIds.join(', ')),
+      h('strong', { lang: 'en' }, s.kind === 'mock' ? 'Mini mock' : setById(s.setIds[0] ?? '')?.title ?? listeningById(s.setIds[0] ?? '')?.title ?? 'Starší cvičení'),
       s.kind === 'mock' ? h('span', { class: 'tag' }, 'mock (hrubé body)') : null,
       s.kind === 'retry' ? h('span', { class: 'tag' }, 'opakování') : null,
       h('span', { class: 'score' }, `${s.marks}/${s.maxMarks}`),
@@ -90,7 +90,8 @@ export function weakScreen(store: Store): Screen {
 }
 
 export function retryScreen(store: Store, setId?: string): Screen {
-  const groups = retryGroups(errorLog(store.get().attempts));
+  // sets that were removed or rewritten cannot be retried; their results stay in the statistics
+  const groups = retryGroups(errorLog(store.get().attempts)).filter((g) => setById(g.setId) ?? listeningById(g.setId));
   if (setId) {
     const set = setById(setId);
     const g = groups.find((x) => x.setId === setId);

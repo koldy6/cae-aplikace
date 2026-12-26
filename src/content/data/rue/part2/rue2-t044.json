@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t044",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The first woman on the mast",
+  "topic": "articles and determiners 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Astrid Vik was the [[1]] woman to work on the great bridge at Stord. It was 1978. \"[[2]] were the days,\" the old workers say now, but at the time there were very few of them who would sit at her table. She had been climbing for well [[3]] ten years when she got the job, perhaps even for twelve, and she had not had [[4]] trouble with heights since she was four.\n\n[[5]] morning at six she went up the north tower. \"[[6]] time tomorrow you'll be back in the kitchen,\" a man named Rolf told her on the first day. There were too [[7]] men like Rolf to argue with. So she sang. The wind carried it down to them, and what [[8]] awful voice it was. After a month somebody asked her to stop, and she said that she would, on the day when he said good morning. He said it. The rest took a little longer. She worked on the bridge until it was finished, and hers was the last hand to touch the highest bolt before it was painted. Rolf came to her seventieth birthday. He had learned the song by heart, all four verses.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "first"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'the first' = první."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Those"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'Those were the days' = to byly časy."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "over"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'over an hour' = přes hodinu."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "much",
+        "any"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'much' + nepočitatelné v záporu."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Every",
+        "Each"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'every time' = pokaždé, když."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "This"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'this time next week' = za týden touto dobou."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "many"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'many' + počitatelné."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "an"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'what an' + samohláska."
+      }
+    }
+  ]
+}

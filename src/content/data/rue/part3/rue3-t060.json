@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t060",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man in the lift",
+  "topic": "mixed forms 14",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every hotel in New York used to have somebody who pressed the buttons. Ruben Diaz is one of the last. He has a [[1]] memory. When visitors come back after ten years he takes them to their floor without a word, and he is never wrong.\n\nPeople tell him things. It is a very short journey, and they look at the door while they speak. He once stopped a [[2]] divorce, he believes, by letting a man go up and down until he had finished. The [[3]] of the machine is his business as well. The [[4]] takes an hour each Sunday, and he does it in white gloves. Every few years a new manager [[5]] to put in a lift that works by itself. It would be far more [[6]] than any man, he is told. Ruben nods. He asks the manager whether he would like to come for a ride. He is [[7]] good at silence. By the ninth floor most of them have begun to talk about their mothers. He feels the [[8]] of it, he says, when he takes off his jacket at night. It is not the people who are heavy. It is what they leave in the lift.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PHOTOGRAPH",
+      "answers": [
+        "photographic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'photographic memory' = fotografická paměť."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "COST",
+      "answers": [
+        "costly"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'costly' = nákladný (přídavné jméno na '-ly')."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "MAINTAIN",
+      "answers": [
+        "maintenance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'maintain - maintenance' = údržba."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "OPERATE",
+      "answers": [
+        "operation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'operation' = operace."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "THREAT",
+      "answers": [
+        "threatens"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'threaten' = vyhrožovat."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "RELY",
+      "answers": [
+        "reliable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'reliable' = spolehlivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EXCEPTION",
+      "answers": [
+        "exceptionally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'exceptionally' = výjimečně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "WEIGH",
+      "answers": [
+        "weight"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'weight' = váha."
+      }
+    }
+  ]
+}

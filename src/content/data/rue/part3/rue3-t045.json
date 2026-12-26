@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t045",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The town that lost its name",
+  "topic": "adverbs 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]], it was the man who painted the signs who made the mistake. He had been ill, and he left out a letter. For three days everybody who drove into Bramley was welcomed to Barmley, and by then it had been printed on a map.\n\nThe mayor was [[2]] upset. All attempts to have it put right failed [[3]]. Letters went back and forth [[4]] between the town hall and an office in the capital, where a lady replied that names could only be changed [[5]], and that there was no such place as Bramley in the system. \"[[6]], I'd leave it as it is,\" she added. Something strange happened then. People began to come. They wanted to be photographed beside the sign. Somebody wrote a song, which the school choir sang [[7]], and the baker sold barmcakes. The sign had been painted [[8]], no one denied that. But the baker had a second oven by then. When the letter arrived at last which said that the error had been corrected, the mayor read it twice, looked out of his window at the square, and put it carefully into the fire.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "IRONY",
+      "answers": [
+        "Ironically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'ironically' = ironií osudu."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "VISIBLE",
+      "answers": [
+        "visibly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'visible - visibly' = viditelně."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "MISERY",
+      "answers": [
+        "miserably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'misery - miserable - miserably' = žalostně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "REGULAR",
+      "answers": [
+        "regularly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'regularly' = pravidelně."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ELECTRONIC",
+      "answers": [
+        "electronically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'-ic' + '-ally'."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "PERSON",
+      "answers": [
+        "Personally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'personally' = osobně."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "BEAUTY",
+      "answers": [
+        "beautifully"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'beautiful - beautifully' = krásně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "WRONG",
+      "answers": [
+        "wrongly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'wrongly' = neprávem."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t074",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The boy who broke the window",
+  "topic": "phrasal verbs 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1979 somebody broke the big window of Harris's shop with a football. Nobody owned [[1]] to it. Old Mr Harris, who had set [[2]] the business himself, put a piece of wood over the hole, and he never got [[3]] of it. He was going through a hard time, and he had no money for glass.\n\nI knew who had done it. He was my friend, and I stood [[4]] for him when people began to talk. He dropped [[5]] of school the year after, went to sea, and did not write. It took Mr Harris a long time to get [[6]] it. It was not the glass, he used to say; it was that somebody had run away. Last summer a man with a grey beard got out of a taxi. He looked at the piece of wood. The shop belongs to the granddaughter now. He told her that he had something to make up [[7]], and that it was forty years late. She said that they had grown fond of the wood. In the end he saw [[8]] it that they got a new door instead. I came past while he was painting it. \"You kept quiet,\" he said, without turning round. \"I kept the ball,\" I said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'own up to' = přiznat se."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'set up' = založit."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "rid"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get rid of' = zbavit se."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'stand up for' = zastat se."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'drop out of' = odejít předčasně."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "over"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get over' = překonat."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "for"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make up for' = vynahradit."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'see to' = postarat se o."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t042",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The worst holiday we ever had",
+  "topic": "everyday idioms",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I must have got out of [[1]] on the wrong side that morning, for I was already in a bad temper when the boat broke down. There were nine of us on board, strangers who had paid for a trip round the islands, and now we were all, quite literally, in the same [[2]]. Nobody spoke. A man in a white hat studied his telephone, which had no signal, and a couple from Bristol had plainly just had a quarrel.\n\nIt was a girl of about six who [[3]] the ice. \"Are we going to die,\" she asked, \"or are we going to have lunch?\" Everybody laughed, and it turned out that she had [[4]] the nail on the head. Actions [[5]] louder than words, so the man in the white hat opened his bag and took out a chicken. We shared what we had. Fishing is not my [[6]] of tea, but somebody had a line, and by four o'clock I had caught something. Then, out of the [[7]], a police launch appeared and offered to tow us in. We looked at one another. \"Could you come back in an hour?\" asked the lady from Bristol. I have always [[8]] a soft spot for that girl. She sends us all a card every year, with a picture of a sinking ship.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "chair",
+        "B": "sofa",
+        "C": "bed",
+        "D": "home"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'get out of bed on the wrong side' = vstát levou nohou."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "boat",
+        "B": "ship",
+        "C": "car",
+        "D": "train"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in the same boat' = na jedné lodi."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "cut",
+        "B": "broke",
+        "C": "melted",
+        "D": "burst"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'break the ice' = prolomit ledy."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "hit",
+        "B": "pushed",
+        "C": "beat",
+        "D": "kicked"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'hit the nail on the head' = trefit hřebíček na hlavičku."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "talk",
+        "B": "say",
+        "C": "sound",
+        "D": "speak"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'Actions speak louder than words' = činy mluví víc než slova."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "glass",
+        "B": "mug",
+        "C": "cup",
+        "D": "pot"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'not my cup of tea' = není to nic pro mě."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "blue",
+        "B": "black",
+        "C": "red",
+        "D": "green"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'out of the blue' = z ničeho nic."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "taken",
+        "B": "got",
+        "C": "put",
+        "D": "made"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have a soft spot for' = mít slabost pro."
+      }
+    }
+  ]
+}

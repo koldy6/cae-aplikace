@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t057",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The flag maker",
+  "topic": "mixed forms 11",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Somebody has to make the flags. On the island of Hven it is Signe Holm, who took over the workshop from her father. She works at a table beside the [[1]], where the light is best, and the cloth runs [[2]] through her hands.\n\nA flag, she says, is a promise that has been sewn. She has made them for countries which no longer exist. She keeps one of those in a drawer, not because it is [[3]], but because the people had been so happy when they ordered it. [[4]] men have come up her stairs. A general once wanted his to be larger than his neighbour's, for he lived in a [[5]] important castle, and she had to tell him, to his [[6]], that a flag of that size could not fly. You need [[7]] to help you to fold it as well. \"What's the likelihood,\" she asked him, \"that you'll have friends when it rains?\" He took the small one. She has [[8]] a certain dislike of wind, she tells me. As I left she was ironing something white. \"It's the one I sell most of,\" she said, \"and nobody ever asks for it by name.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "ENTER",
+      "answers": [
+        "entrance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'enter - entrance' = vchod."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "END",
+      "answers": [
+        "endlessly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'endlessly' = donekonečna."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SHAME",
+      "answers": [
+        "shameful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'shameful' = hanebný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "INFLUENCE",
+      "answers": [
+        "Influential"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'influential' = vlivný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "STRATEGY",
+      "answers": [
+        "strategically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'strategically' = strategicky."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EMBARRASS",
+      "answers": [
+        "embarrassment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'embarrassment' = rozpaky."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "VOLUNTARY",
+      "answers": [
+        "volunteers"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'volunteer' = dobrovolník."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "COME",
+      "answers": [
+        "overcome"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'overcome' = překonat."
+      }
+    }
+  ]
+}

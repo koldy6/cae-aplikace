@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t026",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The class of 1985",
+  "topic": "more phrasal verbs",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There were twenty-six of us in Mr Kaplan's class, and I was the one who was always being told [[1]] for talking. When the invitation to the reunion came, I put it in a drawer. It asked us to fill [[2]] a form and to write down what we had become. I could not think what to write.\n\nIn the end it was curiosity that drove me there. I recognised nobody. Children grow [[3]] of their clothes, and later, it seems, they grow out of their faces. Only Judith still stood [[4]] from the crowd, because of her height, and even she had to read my name on my jacket. There were three letters after it, and she asked me what they stood [[5]]. \"Nothing,\" I said. \"I made them up.\" She laughed so much that she had to sit down. Mr Kaplan was there, too. He was ninety, and he had dropped [[6]] in a chair beside the piano, but when I came near he opened one eye. \"You'll have to work [[7]] the answer for yourself,\" he said, exactly as he used to. I asked him which question he meant. \"I've no idea,\" he said. \"But I was counting [[8]] you to talk to me, and you've taken forty years about it.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "out",
+        "B": "off",
+        "C": "on",
+        "D": "up"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'tell off' = vynadat."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "off"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fill in' = vyplnit."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "up",
+        "B": "out",
+        "C": "off",
+        "D": "away"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'grow out of' = vyrůst z."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "out",
+        "B": "up",
+        "C": "by",
+        "D": "off"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'stand out' = vyčnívat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "for",
+        "B": "by",
+        "C": "up",
+        "D": "to"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'stand for' = znamenat (o zkratce)."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "out",
+        "B": "in",
+        "C": "off",
+        "D": "by"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'drop off' = usnout."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "off",
+        "B": "over",
+        "C": "out",
+        "D": "in"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'work out' = vypočítat, přijít na."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "for",
+        "B": "with",
+        "C": "to",
+        "D": "on"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'count on' = spoléhat se na."
+      }
+    }
+  ]
+}

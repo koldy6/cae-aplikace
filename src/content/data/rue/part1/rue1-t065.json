@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t065",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The museum of forbidden things",
+  "topic": "rules and permission",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In most museums you are not [[1]] to touch anything. In the one that Carla Ruiz opened in Seville last year, you are [[2]] to. A notice at the entrance warns that anyone who keeps their hands in their pockets will be [[3]] fifty cents. The money goes to the cleaner.\n\nThe collection consists of things that have at some time been [[4]] by law: a pack of cards, a pair of trousers for women, a novel, a loaf of white bread, chewing gum. Beside each of them there is a card which explains when it was against the law, and where, and what happened to people who were caught. Carla, who used to be a judge, got the idea when she found that she herself had been [[5]] an old rule for years. It said that no one might sing on a balcony without the written permission of the mayor. \"Most of us [[6]] with rules because we think that they've always been there,\" she says. \"It does you good to see how silly some of them look when they are old.\" Judges and children are [[7]] from paying. On the way out visitors are given a ticket which says that they may do one foolish thing before midnight. It is [[8]] for a single day.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "allowed",
+        "B": "let",
+        "C": "admitted",
+        "D": "agreed"
+      },
+      "answer": "A",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'be allowed to' = smět; 'let' nemá takový trpný rod."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "insisted",
+        "B": "required",
+        "C": "demanded",
+        "D": "claimed"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'be required to' = být povinen."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "paid",
+        "B": "fined",
+        "C": "priced",
+        "D": "costed"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'fine' = pokutovat."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "prevented",
+        "B": "avoided",
+        "C": "prohibited",
+        "D": "denied"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'prohibited' = zakázáno."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "cracking",
+        "B": "crossing",
+        "C": "breaking",
+        "D": "cutting"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'break the rules' = porušit pravidla."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "obey",
+        "B": "comply",
+        "C": "follow",
+        "D": "respect"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'comply with' = řídit se čím; ostatní slovesa jsou bez předložky."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "exempt",
+        "B": "except",
+        "C": "expelled",
+        "D": "excepted"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'exempt from' = osvobozený od."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "valid",
+        "B": "true",
+        "C": "legitimate",
+        "D": "worth"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'valid for' = platný (jak dlouho)."
+      }
+    }
+  ]
+}

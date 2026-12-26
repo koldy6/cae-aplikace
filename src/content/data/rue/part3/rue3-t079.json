@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t079",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The lamp keeper's daughter",
+  "topic": "the lighthouse",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Sula was born on a [[1]] island where nothing grew but grass. Her father kept the light. It was [[2]] to land there in winter, and so for four months of every year there were just the three of them, and the [[3]] was something that you could almost hear.\n\nShe did not mind it. The walls were of [[4]] thickness, and inside it was warm. She had her own dutiful tasks: she wound the clock, and she wrote down the names of ships. The light was a [[5]] for hundreds of people whom she would never meet, and she used to give them faces. The [[6]] of a lamp in a window, she told me, still makes her want to wave. In 1984 it was decided that it could be run [[7]]. A man came with a box the size of a suitcase. They left the island permanently on a clear day in June. She works in an airport now, in the tower. It is very much the same, she says. You sit up high in the dark, and there are people out there, and you tell them where the ground is. [[8]] one of them says thank you. Then she writes down his name.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "ROCK",
+      "answers": [
+        "rocky"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'rocky' = skalnatý."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "POSSIBLE",
+      "answers": [
+        "impossible"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'impossible' = nemožný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "LONELY",
+      "answers": [
+        "loneliness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'loneliness' = osamělost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "BELIEVE",
+      "answers": [
+        "unbelievable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unbelievable' = neuvěřitelný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PROTECT",
+      "answers": [
+        "protection"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'protection' = ochrana."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "SEE",
+      "answers": [
+        "sight"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'see - sight' = pohled."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "AUTOMATIC",
+      "answers": [
+        "automatically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'automatically' = automaticky."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "OCCASION",
+      "answers": [
+        "Occasionally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'occasionally' = občas."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t088",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last page of the diary",
+  "topic": "final mix",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My grandfather kept a diary for sixty-one years, and I was the one who was asked to read it. I had expected secrets. I took everything he said with a [[1]] of salt, since he had been a great teller of stories, and it came as no [[2]] that the first volume began with a lie about his age.\n\nBut then the entries became short. \"Rain. Holiday [[3]]. Laughed a good deal.\" He and my grandmother had their [[4]] and downs, like anybody else, and there was a month in 1958 when he wrote nothing at all. On the first of the next month he had plainly [[5]] himself together, and there it stood: \"Painted the kitchen. Yellow. She likes it.\" He had gone to great lengths, I discovered, to hide his presents. Once he was caught [[6]]-handed with a bicycle in the bath. I do not know whether it was a good life. It is a [[7]] of opinion, I suppose. Yet as I read on, I began to notice that hardly a day went by without somebody else's name in it. The last page was written in hospital, in a hand that I could scarcely read. It was addressed to whoever might be holding the book. It said, \"[[8]] up the good work.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "spoon",
+        "B": "pinch",
+        "C": "drop",
+        "D": "piece"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take with a pinch of salt' = brát s rezervou."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "wonder",
+        "B": "amazement",
+        "C": "surprise",
+        "D": "astonish"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'come as no surprise' = nepřekvapit."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "ruined",
+        "B": "injured",
+        "C": "wounded",
+        "D": "harmed"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'ruin a holiday' = zkazit dovolenou."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "ups",
+        "B": "highs",
+        "C": "tops",
+        "D": "rises"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'ups and downs' = vzestupy a pády."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "drew",
+        "B": "pushed",
+        "C": "pulled",
+        "D": "stretched"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'pull yourself together' = vzchopit se."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "black",
+        "B": "dirty",
+        "C": "blood",
+        "D": "red"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'catch red-handed' = přistihnout při činu."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "thing",
+        "B": "matter",
+        "C": "piece",
+        "D": "point"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a matter of opinion' = věc názoru."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "Hold",
+        "B": "Stay",
+        "C": "Go",
+        "D": "Keep"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'keep up the good work' = jen tak dál."
+      }
+    }
+  ]
+}

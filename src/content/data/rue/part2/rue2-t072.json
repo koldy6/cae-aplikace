@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t072",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The night nurse of the zoo",
+  "topic": "prepositional verbs",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Between ten at night and six in the morning Rosa Klein is in charge of nine hundred animals. She prides herself [[1]] knowing each of them by its breathing. There is always something to attend to. The elephants account [[2]] most of the noise. The house where the penguins live has smelled [[3]] fish since 1950.\n\nIt is hard for animals to adapt [[4]] a new place, and in the first weeks some of them do not sleep. An animal that is deprived [[5]] sleep can become dangerous. So Rosa sits with them. She does not interfere [[6]] what they are doing; she reads to them, generally from the newspaper. A zoo inspector once charged her [[7]] wasting her time. She asked him to stay for one night. There was a young gorilla named Ben, who had been exposed [[8]] cameras all day and was banging his head against the wall. Rosa opened the paper at the weather. By the time she had reached the coast he had come over and sat down with his back against the bars, and against her back. The inspector's report was very short. It resulted in a second chair, which is quite comfortable. Now and then, says Rosa, somebody sits in it. She has never asked who told him that the gorilla prefers the football.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'pride yourself on' = zakládat si na."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'account for' = tvořit (podíl)."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'smell of' = páchnout, vonět po."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'adapt to' = přizpůsobit se."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'deprive of' = zbavit čeho."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "in",
+        "with"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'interfere in' = plést se do."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "with"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'charge with' = obvinit z."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'expose to' = vystavit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t059",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The friend I never met",
+  "topic": "friends",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I have known Marguerite [[1]] we were both forty, and I have never seen her. She is a friend of [[2]], as I sometimes say to my wife, though it is I who write the letters. It began with a wrong address. I had ordered a book from France, and what came was a recipe for plum cake, written by hand. I sent it back with a note, and we have been writing ever [[3]].\n\nWe have hardly anything [[4]] common. She keeps hens; I taught chemistry. She is [[5]] a good listener that I forget that she is reading. When my brother died I could not talk to anybody, but I could write to her, and she was there [[6]] me, in blue ink, every Thursday. We have sent each [[7]] some four hundred letters. Twice she has invited me [[8]] her house. I have got as far as looking up the trains. I believe that we are both a little afraid. What if I walked past her in the station and did not know her? What if she talked with her mouth full? Last month she wrote that she would be passing through my town on the ninth, between two trains, for forty minutes. I have bought a tie. My wife, who knows me, has written \"ninth\" on the calendar, and beside it she has drawn a hen.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "since"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'since' + začátek."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "ours"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'a friend of ours' = náš přítel."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "since"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'ever since' = od té doby."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "in"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have in common' = mít společného."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "such"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'such a ... that' = tak dobrý, že."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be there for sb' = být oporou."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "other"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'each other' = spolu navzájem."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'invite to' = pozvat na."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t005",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My cousin and I",
+  "topic": "family and friends",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "People are often surprised to hear that my cousin Leo and I are close, because we hardly ever see eye to [[1]]. He votes for one party and I vote for another; he loves camping, and I love hotels. We were [[2]] up in the same village, in houses that shared a wall, and as children we [[3]] on so badly that our mothers took turns to keep us apart. Later we [[4]] out over money that I had lent him for a motorbike, and for two years we did not exchange a word.\n\nIt was our grandmother who put an end to it. She invited each of us to lunch without mentioning the other, served the soup, and locked the door. \"You have a lot [[5]] common,\" she said. \"You're both as stubborn as I am.\" We [[6]] up over the pudding. These days we ring each other every Sunday. Leo [[7]] after her in both looks and character, and I tell him so whenever he is being impossible. We've [[8]] touch with most of our old friends from the village, but not with each other, and I sometimes think that a good quarrel is what holds a family together.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "face",
+        "B": "mind",
+        "C": "ear",
+        "D": "eye"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'see eye to eye' = shodnout se."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "brought",
+        "B": "grown",
+        "C": "raised",
+        "D": "taken"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'bring up' = vychovat; 'raise' je bez 'up'."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "gone",
+        "B": "got",
+        "C": "come",
+        "D": "kept"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get on with' = vycházet s."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "dropped",
+        "B": "fell",
+        "C": "broke",
+        "D": "went"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fall out' = pohádat se."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "with"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have in common' = mít společného."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "did",
+        "B": "took",
+        "C": "made",
+        "D": "put"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make up' = usmířit se."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "takes",
+        "B": "looks",
+        "C": "goes",
+        "D": "makes"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take after' = být po kom."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "missed",
+        "B": "dropped",
+        "C": "broken",
+        "D": "lost"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'lose touch with' = ztratit kontakt."
+      }
+    }
+  ]
+}

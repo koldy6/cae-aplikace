@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t034",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The return of the typewriter",
+  "topic": "prepositions after nouns",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Ten years ago there was no demand [[1]] typewriters any more, and Klaus Behr was thinking of closing his shop. Today he has a waiting list. There has been a sharp rise [[2]] the number of young people who want one, and he has often wondered what the reason for this might be. It cannot be speed. The advantage [[3]] a typewriter, his customers tell him, is precisely that it can do only one thing.\n\nEva, who is twenty-four and has a talent [[4]] writing crime stories, bought hers after she had spent a whole afternoon watching films about otters. She needed an alternative [[5]] the computer, she says, not because it is bad, but because it is too interesting. Her attitude [[6]] mistakes has changed as well. When you cannot delete a sentence, you think before you write it. Klaus does not claim to have found the solution [[7]] anything. His knowledge [[8]] old machines comes from his father, and he will soon have to teach somebody else, for his hands hurt in the winter. Eva comes on Thursdays. So far she has learned to change a ribbon and to swear in German, and she has written eleven pages in which a mechanic is found dead under the letter Q.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "for",
+        "B": "of",
+        "C": "after",
+        "D": "to"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'demand for' = poptávka po."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "in",
+        "B": "for",
+        "C": "on",
+        "D": "at"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'a rise in' = nárůst čeho."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "in",
+        "B": "to",
+        "C": "of",
+        "D": "for"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'advantage of' = výhoda čeho."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "of",
+        "B": "to",
+        "C": "for",
+        "D": "in"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'talent for' = nadání na."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "of",
+        "B": "from",
+        "C": "to",
+        "D": "than"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'alternative to' = náhrada za."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "for",
+        "B": "to",
+        "C": "of",
+        "D": "at"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'attitude to' = postoj k."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "to",
+        "B": "of",
+        "C": "on",
+        "D": "at"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'solution to' = řešení čeho."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "at",
+        "B": "to",
+        "C": "for",
+        "D": "of"
+      },
+      "answer": "D",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'knowledge of' = znalost čeho."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t086",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The river guide's advice",
+  "topic": "mixed forms 22",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At the [[1]] moment, just above the rapids, our guide put down her paddle and ate an apple. She had no [[2]] on paper. She had told us so in the morning, when we were signing the forms, and we had thought that it was a joke.\n\nThere were six of us in the boat, and we had each paid a [[3]] sum of money. It was questionable whether we would ever see it again. [[4]], she said between two bites, people make one mistake: they look at the rocks. You go where you look. It was a sentence of wonderful [[5]], and we repeated it to one another, and then all of us looked at the rocks. I do not remember much of the next four minutes. We came out at the bottom backwards, [[6]] and wet to the skin, and we were laughing like children. \"Was that [[7]] for beginners?\" asked a man from Hamburg. She threw the rest of the apple to a duck. She had once wanted to be a [[8]], she told us that evening beside the fire, but she had not been able to sit still. I have forgotten all the rest of what I was told that year. Look at the water. You go where you look.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "CRITIC",
+      "answers": [
+        "critical"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'critical' = rozhodující."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "QUALIFY",
+      "answers": [
+        "qualifications"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'qualification' = kvalifikace."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SUBSTANCE",
+      "answers": [
+        "substantial"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'substantial' = značný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "USUAL",
+      "answers": [
+        "Usually"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'usually' = obvykle."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CLEAR",
+      "answers": [
+        "clarity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'clear - clarity' = čistota, jasnost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EXHAUST",
+      "answers": [
+        "exhausted"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'exhausted' = vyčerpaný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SUIT",
+      "answers": [
+        "suitable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'suitable' = vhodný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "BEAUTY",
+      "answers": [
+        "beautician"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'beautician' = kosmetička."
+      }
+    }
+  ]
+}

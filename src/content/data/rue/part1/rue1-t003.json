@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t003",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The patient who asked questions",
+  "topic": "health and habits",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Tom Reilly had always thought of himself as a healthy man. He walked to work, he slept well, and he ate whatever was put in front of him. So when he [[1]] down with flu in the week before his fiftieth birthday, he expected to be back on his feet in three days. In the end it took him five weeks to [[2]] over the illness, and while he was lying there he had time to think.\n\nHis doctor was young and patient. She [[3]] some strong painkillers for his back, and then she asked him about his job. Stress, she explained, can [[4]] its toll on your body for years before you notice anything. She told him to cut [[5]] on salt, and mentioned that regular exercise was [[6]] to the heart. None of this was new to him. What impressed him was that she wanted to know why he had not done it already. He could not answer. Smoking, he knew, could [[7]] serious harm to his lungs, and he had smoked for thirty years simply because nobody had ever asked him if he enjoyed it. He [[8]] a full recovery in the spring, and he has not lit a cigarette since.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "went",
+        "B": "fell",
+        "C": "got",
+        "D": "came"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'come down with' = onemocnět (čím)."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "go",
+        "B": "come",
+        "C": "get",
+        "D": "pass"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get over' = dostat se z nemoci."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "prescribed",
+        "B": "described",
+        "C": "subscribed",
+        "D": "inscribed"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'prescribe' = předepsat lék."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "make",
+        "B": "take",
+        "C": "give",
+        "D": "put"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take its toll on' = podepsat se na."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "down",
+        "B": "off",
+        "C": "up",
+        "D": "in"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'cut down on' = omezit."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "advantage",
+        "B": "beneficial",
+        "C": "profitable",
+        "D": "favourite"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'beneficial to' = prospěšný čemu."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "make",
+        "B": "give",
+        "C": "do",
+        "D": "bring"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'do harm to' = uškodit."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "did",
+        "B": "made",
+        "C": "took",
+        "D": "got"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make a full recovery' = plně se zotavit."
+      }
+    }
+  ]
+}

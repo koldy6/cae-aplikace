@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t039",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The invention of the queue",
+  "topic": "nouns 5",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The British did not invent the queue, whatever they may think. The [[1]] of an orderly line out of a crowd is usually said to have begun in Paris, at the bread shops, in the 1790s. It must have taken a good deal of [[2]]. You do not tell a hungry man that he is fourth.\n\nThe English travellers who saw it wrote home about it. Their first [[3]] was to laugh. There has been much [[4]] since then of how such a thing could work without a policeman. It rests on an [[5]]: that there will be enough for everybody. When people stop believing that, the queue turns into something else, and there may be an [[6]]. My aunt, who has stood in many of them, says that she has no [[7]] to waiting. A queue is a kind of invitation. She has met a husband in one, and lost an umbrella. If there were ever a [[8]] of the rights of man that she could have written herself, it would have only one line. \"Everyone may ask,\" it would say, \"'Are you the last?', and must be given an answer.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "CONSTRUCT",
+      "answers": [
+        "construction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'construction' = stavba."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PERSUADE",
+      "answers": [
+        "persuasion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'persuade - persuasion' = přesvědčování."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "REACT",
+      "answers": [
+        "reaction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reaction' = reakce."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DISCUSS",
+      "answers": [
+        "discussion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'discussion' = diskuse."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ASSUME",
+      "answers": [
+        "assumption"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'assume - assumption' = předpoklad."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EXPLODE",
+      "answers": [
+        "explosion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'explode - explosion' = výbuch."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "OBJECT",
+      "answers": [
+        "objection"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'objection to' = námitka proti."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "DECLARE",
+      "answers": [
+        "declaration"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'declare - declaration' = prohlášení."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t051",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The balloon",
+  "topic": "phrasal verbs 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When my sister fell [[1]] with her husband, she did not cry. She bought half a hot-air balloon. The other half belonged to a baker whom she had met on a course, and the two of them were doing it [[2]] in his barn. I had been looking [[3]] a way to cheer her up, so I got [[4]] the bus at the end of their lane one Saturday and offered to help them sew.\n\nIn May they were ready. They picked me [[5]] at five in the morning. \"Watch [[6]]!\" shouted the baker, and a flame as tall as a house went up. I had been told that it would be quiet. It is, when the burner is off: you can hear dogs, and people talking in their kitchens. We came down in a field of cows. My sister had come up [[7]] a name for the balloon, and she had painted it on in letters two metres high, so that everybody in the valley could read it. It was her husband's name, with one word in front of it. \"He let me [[8]],\" she said. \"I thought that I'd let him know.\" I climbed out of the basket rather quickly. They do not fly so often now, since gas is expensive. The baker, I should add, is my brother-in-law now.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fall out with' = pohádat se."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'do up' = zrekonstruovat."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "for"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look for' = hledat."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "off"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get off' = vystoupit."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'pick up' = vyzvednout."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'watch out' = dávat pozor."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "with"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'come up with' = přijít s."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "down"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'let down' = zklamat."
+      }
+    }
+  ]
+}

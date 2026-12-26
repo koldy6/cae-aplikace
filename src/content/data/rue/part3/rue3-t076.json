@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t076",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The robot that was too polite",
+  "topic": "robots",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The hotel had bought it for the [[1]] work: carrying bags, bringing towels, saying good evening. It could do this [[2]], it needed no sleep, and it had a round, friendly face. The [[3]] had taken six years. There were regulations about how fast it was allowed to go.\n\nThe staff, who were afraid of [[4]], called it Kevin. They had been told that it had no [[5]]. But it had been taught to let people go first. On the opening night two guests met it at the lift. It stopped, and it bowed. They stopped as well, for they were from Japan, and they bowed too. It was [[6]] for Kevin to go in front of a guest. It was just as difficult for them to go in front of somebody who had bowed. There was no [[7]] in sight. After nine minutes a cleaner came round the corner with her trolley. She looked at the three of them with some [[8]]. \"Oh, get on with you,\" she said, and gave Kevin a push. The engineers have worked on the matter since then. They have found nothing better. There is a button on his back now, and it is labelled \"Rosa\".",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "REPEAT",
+      "answers": [
+        "repetitive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'repetitive' = opakující se, jednotvárný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "CONTINUE",
+      "answers": [
+        "continuously"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'continuously' = nepřetržitě."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "DEVELOP",
+      "answers": [
+        "development"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'development' = vývoj."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "EMPLOY",
+      "answers": [
+        "unemployment"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unemployment' = nezaměstnanost."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "FEEL",
+      "answers": [
+        "feelings"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'feelings' = city."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "POSSIBLE",
+      "answers": [
+        "impossible"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'impossible' = nemožný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "AGREE",
+      "answers": [
+        "agreement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'agreement' = shoda."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SYMPATHETIC",
+      "answers": [
+        "sympathy"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'sympathy' = soucit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t041",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The voice on the platform",
+  "topic": "nouns 7",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For forty years, a recorded voice at Embankment station told passengers to mind the gap. Then it was replaced by a modern one. Nobody thought that it was of any great [[1]]. There was some annoyance among older travellers, but there was no real [[2]].\n\nA few weeks later a woman came to the office. She had only a small request, she said, and no [[3]] as to how it was done. The old voice had belonged to her husband, an actor, who had died six years before. Since then she had often come across the city, whatever the [[4]], and sat on the platform in order to hear him. She wanted to know if she could have a copy. The staff looked at one another. You will hear a good deal about the [[5]] and the cold hearts of a great city. There is another side to it, and it rarely makes an [[6]] in the papers. They searched the archives, and mended the old tape. They gave her their [[7]] that it would be looked after. If you stand at that station today, on the northern line, you can hear the [[8]]. He is back, on that one platform, and nowhere else.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "IMPORTANT",
+      "answers": [
+        "importance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'importance' = důležitost."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "RESIST",
+      "answers": [
+        "resistance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'resist - resistance' = odpor."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "PREFER",
+      "answers": [
+        "preference"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'prefer - preference' = to, čemu dávám přednost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DISTANT",
+      "answers": [
+        "distance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'distant - distance' = vzdálenost."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "VIOLENT",
+      "answers": [
+        "violence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'violent - violence' = násilí."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "APPEAR",
+      "answers": [
+        "appearance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'appearance' = vzhled."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ASSURE",
+      "answers": [
+        "assurance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'assurance' = ujištění."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "DIFFER",
+      "answers": [
+        "difference"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'differ - difference' = rozdíl."
+      }
+    }
+  ]
+}

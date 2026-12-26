@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t084",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two minutes on the high board",
+  "topic": "fears and worries",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The board is ten metres above the water. From below it looks like nothing much. From the top, my heart [[1]], for the pool had become the size of a stamp. I was forty-four years old. I had promised my daughter, who was learning to dive, that I would do it if she did, and she had just done it.\n\nI have always been [[2]] stiff of heights. A child behind me said politely that there was no hurry. I broke out in a cold [[3]]. \"Don't [[4]],\" I said aloud, and I heard a whistle, which [[5]] me jump, though unfortunately not in the right direction. People had begun to look up. What do you tell yourself at such a moment? I tried \"There's nothing to [[6]] about\", but I knew that it was not true. I had had [[7]] in my stomach since breakfast. Then I noticed that my daughter had got out of the water and was standing at the edge, quite still, with both hands in front of her mouth. She was worried [[8]] about me. It had never crossed my mind that it could go that way round. So I waved to her, and stepped off. I would not say that I have overcome my fear. But I know now that it takes one and a half seconds, and that the water is warm.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "dived",
+        "B": "drowned",
+        "C": "swam",
+        "D": "sank"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'my heart sank' = zatrnulo mi, posmutněl jsem."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "worried",
+        "B": "scared",
+        "C": "anxious",
+        "D": "nervous"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'scared stiff' = vyděšený k smrti."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "sweat",
+        "B": "water",
+        "C": "shiver",
+        "D": "fever"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'break out in a cold sweat' = polil ho studený pot."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "scare",
+        "B": "frighten",
+        "C": "alarm",
+        "D": "panic"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'panic' = panikařit; ostatní slovesa potřebují předmět."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "did",
+        "B": "gave",
+        "C": "caused",
+        "D": "made"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'make sb do' (bez 'to') = přimět."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "annoy",
+        "B": "mind",
+        "C": "worry",
+        "D": "disturb"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'worry about' = dělat si starosti kvůli."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "bees",
+        "B": "butterflies",
+        "C": "flies",
+        "D": "birds"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'butterflies in your stomach' = mít trému."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "ill",
+        "B": "sick",
+        "C": "pale",
+        "D": "bad"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'worried sick' = strachy bez sebe."
+      }
+    }
+  ]
+}

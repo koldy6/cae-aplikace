@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t028",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The country that nobody could find",
+  "topic": "mixed forms 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the archives of a small Italian town there is a [[1]] passport. It was issued in 1954 by a country which has never existed. The police had arrested a polite man of about forty at the station, and he had no [[2]], he said, of causing any trouble.\n\nHe spoke four languages. The interview was [[3]]. He showed them on the map where his country lay, and seemed upset to find that somebody had put another one there. It was a peaceful place, he said, not at all [[4]], and well known for its hospitality. He gave them useful advice about the trains. The [[5]] of an expert was asked for, and the expert, who was [[6]] to old maps, spent a whole night with him and came out with shining eyes. [[7]] for historians, he took no notes. By the morning the man had gone. The door was locked, and the window was on the third floor. The story is [[8]] based on something which may have happened. But the passport is there. I have seen it. It has eleven stamps in it, and on the last page somebody has written, in pencil, \"Come and see us.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "MYSTERY",
+      "answers": [
+        "mysterious"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'mysterious' = záhadný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "INTEND",
+      "answers": [
+        "intention"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'intend - intention' = záměr."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "PRODUCE",
+      "answers": [
+        "unproductive"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unproductive' = neproduktivní."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "STABLE",
+      "answers": [
+        "unstable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unstable' = nestabilní."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ASSIST",
+      "answers": [
+        "assistance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'assistance' = pomoc."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ADDICT",
+      "answers": [
+        "addicted"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'addicted to' = závislý na."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "LUCK",
+      "answers": [
+        "Unluckily"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unluckily' = bohužel."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "LOOSE",
+      "answers": [
+        "loosely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'loosely' = volně."
+      }
+    }
+  ]
+}

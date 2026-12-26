@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t005",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who walked home",
+  "topic": "adjectives 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When the last train had gone, Daniel looked at the timetable once more, as if a [[1]] face could change it. It was forty kilometres to his village. A taxi would have been far too [[2]]. So he put up his collar and began to walk through the [[3]] rain.\n\nHe was [[4]] that somebody would stop for him. Nobody did. He was a young and very [[5]] lawyer, and he had not walked further than the coffee machine for years. At about three he passed the famous bridge that he had only ever crossed in his sleep. The clouds had opened, and the view was [[6]]. He sat down on the wall and ate a sandwich which was completely [[7]], and which he remembers to this day. When he came home at breakfast time, his wife asked him what had happened. He tried to think of a [[8]] explanation. \"I missed the train,\" he said, \"and then I saw the river.\" She gave him a towel. On Sunday they went to look at it together.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "HOPE",
+      "answers": [
+        "hopeful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'hopeful' = plný naděje."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "EXPENSE",
+      "answers": [
+        "expensive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'expensive' = drahý."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "ICE",
+      "answers": [
+        "icy"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'icy' = ledový."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "CONVINCE",
+      "answers": [
+        "convinced"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'-ed' = pocit: 'convinced' = přesvědčený."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "AMBITION",
+      "answers": [
+        "ambitious"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'ambitious' = ctižádostivý."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "BREATH",
+      "answers": [
+        "breathtaking"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'breathtaking' = úchvatný, bere dech."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "TASTE",
+      "answers": [
+        "tasteless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'tasteless' = bez chuti."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "CONVINCE",
+      "answers": [
+        "convincing"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'-ing' = působící: 'convincing' = přesvědčivý."
+      }
+    }
+  ]
+}

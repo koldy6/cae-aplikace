@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t084",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The oldest living thing",
+  "topic": "trees",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Somewhere in the White Mountains of California there is a tree that has been alive for well [[1]] four thousand years. When the pyramids were built it was already taller than a man. Nobody will tell you [[2]] it is, and there is a good reason for the secret.\n\nIn 1964 a student was studying such trees. He wanted to know their age, and for that he had to drill into them. His drill broke. [[3]] it he could do nothing, and so somebody provided him [[4]] a saw. When he counted the rings that evening, in his motel, he sat down on the bed. \"This [[5]] the oldest tree in the world,\" he wrote in his notebook, and it was lying on the ground. He never got over it. The people who look after the forest are careful now. They will show you a path, and they will say that it is one of those beside it, and that is all. Visitors walk more slowly after that, and speak to one another in low voices. The tree is [[6]] to be not very beautiful. It is small and twisted. [[7]] every inch that it grows it needs a hundred years, and they say that it can take a week [[8]] a visitor to stop thinking about it..",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "over"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'over' = přes, více než."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "where"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'where' = kde."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "Without"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'without' = bez."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "with"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'provide sb with' = poskytnout komu co."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "is"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'be home to' = být domovem."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "believed",
+        "thought",
+        "said"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'is believed to be' = prý je."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "For"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'for every' = za každý."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'take ... for sb to' = trvat, než."
+      }
+    }
+  ]
+}

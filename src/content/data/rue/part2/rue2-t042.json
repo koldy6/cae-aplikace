@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t042",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who laughed at funerals",
+  "topic": "prepositions 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My great-uncle Tobias had one problem: whenever things were sad, he laughed. He could not help it. When his own father died [[1]] a heart attack, he had to leave the church. People were shocked. They thought that he was laughing [[2]] them.\n\nHe became worried [[3]] going out at all. When the doctor asked him to concentrate [[4]] something dull, he thought of potatoes, and since then potatoes have made him laugh as well. Then one day an old lady stopped him in the street. She had just buried her husband. \"You were the only one who reminded me [[5]] him,\" she said. \"He'd have done the same.\" After that she used to wait [[6]] him outside the church, and they would go and have a cake. Other people came along. Some protested [[7]] it, and said that a funeral belonged [[8]] the family, but most of the families were on the side of the old lady. In the end they used to send for him. He was buried himself last May. I had a speech in my pocket, which was a serious one, and I got as far as the word \"potatoes\".",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "of",
+        "from"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'die of' = zemřít na."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'laugh at' = smát se čemu."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "about"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'worried about' = mít obavy z."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'concentrate on' = soustředit se na."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'remind sb of' = připomínat koho."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'wait for' = čekat na."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "against",
+        "about"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'protest against' = protestovat proti."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'belong to' = patřit."
+      }
+    }
+  ]
+}

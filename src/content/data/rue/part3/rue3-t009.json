@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t009",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What the storm left behind",
+  "topic": "compounds",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "After the big storm of 2003 nobody in our [[1]] recognised the landscape. Hills that had been covered with forest were as bare as a table. \"TREES GONE,\" said the [[2]] in the local paper, and it was hardly necessary to read any further.\n\nIt was in the first week, during the general [[3]] of everything (no light, no telephone, no road), that two boys discovered the [[4]]. It had been there all the time, a thin white line in the rocks behind the trees, and only a few hunters had had any [[5]] of it. The boys kept it to themselves. You had to know the [[6]] to go there with them, and I am told that it was \"sausage\". Their [[7]] has lasted, and so has the place. There are young trees around it now, taller than I am. If you go there in the evening, when the [[8]] is behind you, the water turns red for about four minutes. I have seen it, because the boys grew up, and one of them married my sister. The word still works.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "NEIGHBOUR",
+      "answers": [
+        "neighbourhood"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'-hood': 'neighbourhood' = čtvrť."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "HEAD",
+      "answers": [
+        "headline"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'headline' = titulek."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "BREAK",
+      "answers": [
+        "breakdown"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'breakdown' = ztroskotání."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "WATER",
+      "answers": [
+        "waterfall"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'waterfall' = vodopád."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "KNOW",
+      "answers": [
+        "knowledge"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'knowledge' = znalost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "PASS",
+      "answers": [
+        "password"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'password' = heslo."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "FRIEND",
+      "answers": [
+        "friendship"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'-ship': 'friendship' = přátelství."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SUN",
+      "answers": [
+        "sunset"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'sunset' = západ slunce."
+      }
+    }
+  ]
+}

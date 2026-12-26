@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t041",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bridge between two shops",
+  "topic": "prepositions 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There has been a feud between the two bakers of Little Marlow for as long as I can remember. Nobody could tell you the reason [[1]] it. Mr Hall said that there was no difference [[2]] his bread and Mr Dunn's except that his could be eaten. Mr Dunn showed no interest [[3]] what Mr Hall said, and told everybody so.\n\nThen there was a shortage [[4]] flour. It was in the winter when the road was closed, and there was a sudden increase [[5]] the number of people who wanted bread. Mr Dunn had flour but his oven had broken. Mr Hall had an oven. For a day and a half each waited for the other to speak. The whole village watched. It was Mr Hall's daughter who found the answer [[6]] the problem. She was seven, and had great influence [[7]] both of them because she bought her buns from Mr Dunn. She simply took his flour across the road on her sledge. There was no objection [[8]] the bread that came out of the oven that night. It was the best that we had ever had, and neither of them has ever admitted it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'reason for' = důvod k."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "between"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'difference between' = rozdíl mezi."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'interest in' = zájem o."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'shortage of' = nedostatek."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'increase in' = nárůst čeho."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'answer to' = odpověď na."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on",
+        "over"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'influence on' = vliv na."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'objection to' = námitka proti."
+      }
+    }
+  ]
+}

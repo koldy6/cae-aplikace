@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t083",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who could not stay awake",
+  "topic": "sleep",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "We spend [[1]] a third of our lives asleep, but Peter Lamb spends rather more. He falls asleep in the middle of a sentence. It is an illness, and it [[2]] be taken seriously, his doctor says, though Peter himself finds it funny most of the time.\n\nHe needs [[3]] ten and twelve hours a night, and even then he may drop off while he is buying stamps. [[4]] much heat makes [[5]] worse. He goes to bed [[6]] exactly the same time every evening, and he never drives. [[7]] who know him well are patient. They say that it is better to wait [[8]] to wake him, because he always goes on where he stopped. Once, at a wedding, he paused after the words \"And what I have always admired in the bride\", and forty people sat for nine minutes with their glasses in the air. \"Is her patience,\" he said. It can lead to trouble, of course. He has missed the ends of all his favourite films. But I always feel better after an afternoon in his company. There are not many people who will let you be quiet with them for so long.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "about",
+        "around",
+        "almost",
+        "nearly",
+        "over"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'about' = asi."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "should"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Doporučení v trpném rodě."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "between"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'between ... and' = mezi ... a."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "Too"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'too much' + nepočitatelné."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "Formální předmět 'it'."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'at the same time' = ve stejnou dobu."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "Those"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'those who' = ti, kdo."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'better ... than' = lepší než."
+      }
+    }
+  ]
+}

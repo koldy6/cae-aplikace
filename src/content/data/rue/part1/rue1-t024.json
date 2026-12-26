@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t024",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Learning to fly at seventy",
+  "topic": "phrasal verbs with set, hold and keep",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Most people who retire at seventy buy a better chair. Ruth Danby, who had set [[1]] her own printing business at twenty and sold it half a century later, bought a course of flying lessons. She had set [[2]] to prove nothing, she insists; she had simply always wondered what the top of a cloud looked like.\n\nIt did not go smoothly. A broken wrist set her [[3]] by three months. Then the autumn rain set [[4]], and for weeks nobody could leave the ground. Her teacher was a nervous young man who kept [[5]] telling her to relax. She felt that he was holding something [[6]], and one day she asked him straight out. He admitted that he had never taught anyone older than his mother. \"Well, keep it [[7]],\" Ruth told him. \"You're doing very nicely.\" On the morning of her first flight alone she was held [[8]] by a flock of sheep on the runway, and she used the time to finish a crossword. Then she took off, turned over the river and came back. The top of a cloud, she reports, is exactly as she had imagined it, only rather more untidy. She is seventy-three now, and she has started to look at boats.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "up",
+        "B": "off",
+        "C": "in",
+        "D": "down"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'set up' = založit."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "in",
+        "B": "up",
+        "C": "down",
+        "D": "out"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'set out to do' = dát si za cíl."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "off",
+        "B": "back",
+        "C": "out",
+        "D": "up"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'set sb back' = zdržet."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "up",
+        "B": "off",
+        "C": "out",
+        "D": "in"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'set in' = usadit se (o počasí)."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "on",
+        "B": "up",
+        "C": "off",
+        "D": "out"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'keep on doing' = pořád něco dělat."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "back",
+        "B": "up",
+        "C": "on",
+        "D": "over"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'hold back' = zatajovat."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "on",
+        "B": "up",
+        "C": "off",
+        "D": "over"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'keep it up' = jen tak dál."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "off",
+        "B": "on",
+        "C": "up",
+        "D": "out"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'hold up' = zdržet."
+      }
+    }
+  ]
+}

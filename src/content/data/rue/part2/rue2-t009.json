@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t009",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Moving in with my father",
+  "topic": "phrasal verbs 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When my father was eighty he announced that he had put [[1]] moving to a home for long enough, and that he had decided to move in with me. I had not been asked. We set [[2]] at dawn with everything that he owned, and we ran [[3]] of petrol halfway.\n\nI had been worried that we would not get [[4]] with each other. He gets up at five, and he sings. I am a quiet person; I take [[5]] my mother, who used to say that she had married a brass band. But it turned [[6]] that I was not the one who needed to be patient. It was my father who had to put [[7]] with my cooking, my cat and my habit of leaving lights on. He never complained. He simply made lists. In return he looks [[8]] the garden, and he has taught the cat to sit. Last week I came home late and there was no singing. I ran up the stairs. He was in his chair, with the cat on his knees, and he put a finger to his lips. \"He's just gone to sleep,\" he said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "off"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'put off' = odložit."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "off",
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'set off / out' = vyrazit."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'run out of' = dojít."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "on",
+        "along"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get on with' = vycházet s."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "after"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take after' = být po."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn out' = ukázat se."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'put up with' = snášet."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "after"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look after' = starat se o."
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t048",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The wrong funeral",
+  "topic": "verbs with prefixes",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My aunt has many good qualities, but she never listens. She must have [[1]] the name on the telephone. She had also [[2]], and so she arrived in a great hurry, sat down in the last row and began to cry.\n\nShe was a little surprised to see the men [[3]] the women by far, and to see that so many of them had beards. Then the vicar began to speak of a life at sea. My uncle, whose funeral it was supposed to be, had been a dentist. Aunt Joan looked at the sheet of paper. The name was not even [[4]]; it was a different one. She could hardly get up. So she listened, and she found that she had [[5]] the dead man. He had once unlocked a cage full of monkeys in the harbour of Marseilles, and he had [[6]] the same boat three times. She thinks that weddings are [[7]], but that this was a really good funeral. A bearded man asked her how she had known him. \"Not nearly well enough,\" said my aunt. They could never [[8]] my uncle, of course. But she sees the man with the beard on Thursdays, and he is teaching her to listen.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "HEAR",
+      "answers": [
+        "misheard"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'mishear' = přeslechnout se."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "SLEEP",
+      "answers": [
+        "overslept"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'oversleep' = zaspat."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "NUMBER",
+      "answers": [
+        "outnumber"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'outnumber' = být početnější."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SPELL",
+      "answers": [
+        "misspelt",
+        "misspelled"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'misspell' = napsat s chybou."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ESTIMATE",
+      "answers": [
+        "underestimated"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'underestimate' = podcenit."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "BUILD",
+      "answers": [
+        "rebuilt"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'rebuild' = znovu postavit."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "RATE",
+      "answers": [
+        "overrated"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'overrated' = přeceňovaný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "PLACE",
+      "answers": [
+        "replace"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'replace' = vyměnit."
+      }
+    }
+  ]
+}

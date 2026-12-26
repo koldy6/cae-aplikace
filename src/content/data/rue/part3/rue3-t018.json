@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t018",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The doctor's handwriting",
+  "topic": "negative prefixes 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Dr Ames's letters were famous for being [[1]]. His patients took them to the chemist, who took them to the baker, who had been to school with him and could sometimes make out a word. It was an [[2]] system, and a slow one, and he was sorry for any [[3]].\n\nHe had a strong [[4]] of machines. It was [[5]] to buy one, he said, as long as he had a good pencil. When a health inspector told him that his files were [[6]], he replied that he knew every patient by heart. It was [[7]], in his view, to look at a screen when somebody was crying in front of you. He was once fined for [[8]] a rule about forms. After he retired, the new doctor found a cupboard full of notebooks. It took her a year to learn to read them. There was hardly anything in them about illness. \"Mrs Webb,\" she read. \"Says it is her knee. It is her son.\" She has bought a pencil. She keeps the screen too, but she has turned it to the wall.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "LEGIBLE",
+      "answers": [
+        "illegible"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'illegible' = nečitelný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "USUAL",
+      "answers": [
+        "unusual"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unusual' = neobvyklý."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CONVENIENT",
+      "answers": [
+        "inconvenience"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'inconvenience' = nepříjemnost, obtíž."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "LIKE",
+      "answers": [
+        "dislike"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'dislike of' = odpor k."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "LOGIC",
+      "answers": [
+        "illogical"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'logical - illogical' = nelogický."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "RELY",
+      "answers": [
+        "unreliable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unreliable' = nespolehlivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "MORAL",
+      "answers": [
+        "immoral"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'immoral' = nemorální."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "OBEY",
+      "answers": [
+        "disobeying"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disobey' = neuposlechnout."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t008",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The thief who left a note",
+  "topic": "crime and law",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the spring of 1996 a man [[1]] into a small museum in Ghent through a back window, and got [[2]] with two paintings that were worth more than the building. The next morning the staff found an empty wall and a note, which said, in very neat handwriting, \"Your alarm does not work.\"\n\nThe police spent eleven years [[3]] into the matter. They spoke to every collector in the country, and twice they arrested the wrong man. Then, in 2007, a retired engineer walked into the station with a large flat parcel under his arm. He [[4]] having sold anything, or having shown the pictures to anyone; he had simply hung them over his bed. He was [[5]] with theft, and the case went to court. The museum's director, who was called as a witness, was asked what she thought of the man who was [[6]] of robbing her. She said that he had been perfectly right about the alarm. The jury [[7]] a verdict within an hour. In view of his age, and because the paintings were in better condition than before, he was let [[8]] with a warning. He still visits them every Thursday, and he pays for his ticket.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "broke",
+        "B": "cut",
+        "C": "went",
+        "D": "got"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'break into' = vloupat se do."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "up",
+        "B": "away",
+        "C": "round",
+        "D": "over"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get away with' = utéct s něčím (nebo bez trestu)."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "seeing",
+        "B": "searching",
+        "C": "looking",
+        "D": "watching"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look into' = prošetřovat."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "refused",
+        "B": "denied",
+        "C": "rejected",
+        "D": "declined"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'deny + -ing' = popřít."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "charged",
+        "B": "accused",
+        "C": "blamed",
+        "D": "suspected"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'charge sb with' = obvinit formálně z."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "charged",
+        "B": "blamed",
+        "C": "accused",
+        "D": "arrested"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'accuse sb of'; ale 'charge with', 'blame for', 'arrest for'."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "came",
+        "B": "reached",
+        "C": "arrived",
+        "D": "got"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'reach a verdict' = dospět k verdiktu."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "away",
+        "B": "over",
+        "C": "down",
+        "D": "off"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'let sb off' = prominout trest."
+      }
+    }
+  ]
+}

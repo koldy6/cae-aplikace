@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t077",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The school that started at ten",
+  "topic": "teenagers and sleep",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It was a pupil who brought the [[1]]. She had fallen asleep in an exam, and while she was being punished for [[2]] she read an article about sleep. The body clock of a sixteen-year-old, it said, is [[3]] from that of a teacher.\n\nShe wrote to the head. Lessons before nine were [[4]], she argued, and she had drawn a graph. He was a man who got up at five and swam in the sea. He found the idea rather [[5]], as there was the bus to think of, and he said that he would try it for a month, in order to show her that she was wrong. [[6]] was measured. So was concentration. The results were significantly better, even in mathematics. The kitchen staff reported that nobody threw bread any more. Parents noticed that breakfast had become less [[7]]: there were now whole sentences in it. \"It's been a [[8]] experiment,\" the head admitted at the end. He did not look happy. He had discovered that he had nobody to shout at between eight and ten. In the end he began to use the time to learn the guitar, and he plays it very badly, in an empty school, with the windows open.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "EVIDENT",
+      "answers": [
+        "evidence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'evidence' = důkazy."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "LAZY",
+      "answers": [
+        "laziness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'laziness' = lenost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "DIFFER",
+      "answers": [
+        "different"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'different from' = odlišný od."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "EFFECT",
+      "answers": [
+        "ineffective"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'ineffective' = neúčinný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CONVENIENT",
+      "answers": [
+        "inconvenient"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'inconvenient' = nevyhovující."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ATTEND",
+      "answers": [
+        "Attendance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'attendance' = docházka."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EMOTION",
+      "answers": [
+        "emotional"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'emotional' = citlivý."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SUCCESS",
+      "answers": [
+        "successful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'successful' = úspěšný."
+      }
+    }
+  ]
+}

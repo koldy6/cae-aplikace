@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t071",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The mountain that disappeared",
+  "topic": "harder mix 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] had we put up our tent when the fog came down. [[2]] did we know that we should not see our own feet again for three days. [[3]] was the silence that we began to whisper.\n\nThere were two of us, my brother and I, and we were not good friends. [[4]] had we spent more than an hour in the same room since our parents died. [[5]] thick was the fog that we tied ourselves together with a rope, and it occurred to me that we had not touched each other for eleven years. Not a word [[6]] he say about it. [[7]] did I. On the second night he began to talk about the dog that we used to have. He went on until it was light. I had always believed that he had left the gate open. [[8]] then did he tell me that he had been carrying this about with him as well: he had thought all his life that it was me.. On the third morning the fog lifted, and there was the mountain, a good deal nearer than we had imagined. We did not climb it. We looked at it for a while, and then we untied the rope, and he rolled it up and put it into my bag.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Hardly",
+        "Scarcely",
+        "Barely"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'hardly ... when' = sotva ... když."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Little"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'little did we realise' = vůbec jsme netušili."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "Such"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'such is ... that' = tak velká je."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "Seldom",
+        "Rarely",
+        "Never"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "Inverze po záporném příslovci."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "So"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'so' + přídavné + inverze."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "did"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'not a single' + inverze."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "Nor",
+        "Neither"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'nor' + inverze = ani."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Only"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'only after' + inverze."
+      }
+    }
+  ]
+}

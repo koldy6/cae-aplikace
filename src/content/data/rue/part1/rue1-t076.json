@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t076",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A book from the river",
+  "topic": "fixed phrases with at, by, for and out of",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] chance, I was the first customer of the day. The shop was on a boat, the owner was out of [[2]] from pumping out the water, and the shelves smelled of mud. I was looking for a novel that my grandfather used to read to me. It had been out of [[3]] since the war, and all that I could remember was that there was a horse in it.\n\n[[4]] first sight there was no order in the place. The owner, a Frenchwoman of about sixty, watched me for a while, and I must have looked as if I were [[5]] a loss, because she put down her bucket. \"Tell me about the horse,\" she said. I told her. It could talk, I said, but it did so only once, on the last page, and then it was silent for [[6]]. She closed her eyes. There were at least six thousand books on that boat, and her list of them was long out of date. She went to the back and returned with a thin green volume. The last page was missing. She was sorry about it, she said, and would take only two euros. I told her that it did not matter. That page was the one which I had always known [[7]] heart. I read it to her, and [[8]] once in her life, she had nothing to say.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "With",
+        "B": "On",
+        "C": "In",
+        "D": "By"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'by chance' = náhodou."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "air",
+        "B": "wind",
+        "C": "oxygen",
+        "D": "breath"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'out of breath' = udýchaný."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "press",
+        "B": "paper",
+        "C": "print",
+        "D": "page"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'out of print' = rozebraný (kniha)."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "In",
+        "B": "At",
+        "C": "On",
+        "D": "By"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'at first sight' = na první pohled."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "by"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'at a loss' = nevědět si rady."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "long",
+        "B": "good",
+        "C": "always",
+        "D": "better"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'for good' = navždy."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "from",
+        "B": "by",
+        "C": "with",
+        "D": "in"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'by heart' = nazpaměť."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "on",
+        "B": "by",
+        "C": "for",
+        "D": "in"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'for once' = pro jednou."
+      }
+    }
+  ]
+}

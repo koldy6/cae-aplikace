@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t003",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The letter I should not have opened",
+  "topic": "auxiliary and modal verbs 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I [[1]] not have worried about the noise in the attic; it was only a bird. But while I was up there I found a box of letters, and one of them, addressed to my grandfather, had never been opened. \"You had [[2]] leave it alone,\" said my husband. Neither he [[3]] I could sleep that night.\n\nIn the morning I opened it. It came from a Miss Ada Brown, who wrote as if she [[4]] a queen speaking to a servant. She regretted that she could not marry him. She would [[5]] left for India by the time he read this, she said, and she would rather he [[6]] not try to find her. [[7]] he opened that letter, he would have known that he was free. Instead he had waited for her for two years, and then he had married my grandmother, always feeling a little guilty. My grandmother is ninety-four. She listened to the whole story with her eyes shut. Later she denied [[8]] known anything about it. But I noticed that she had not asked me where I had found the letter, or why it had been hidden behind the water tank.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "need",
+        "should"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'need not have done' = nemusel jsi (a udělal)."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "better"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'had better' = měl bys."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "nor"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'neither ... nor' = ani ... ani."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "were",
+        "was"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'as if' + minulý čas = jako by."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "have"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'will have' + příčestí = předbudoucí čas."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "did"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'would rather' + jiná osoba + minulý čas."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "Had"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "Inverze místo 'if I had known'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "having"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'deny having done' = popřít, že udělal."
+      }
+    }
+  ]
+}

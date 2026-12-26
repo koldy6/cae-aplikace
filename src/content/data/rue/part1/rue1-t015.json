@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t015",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The art of making up your mind",
+  "topic": "decisions",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Some people stand in front of a shelf of jam for a quarter of an hour. I am one of them. I can't [[1]] up my mind about anything, and I used to believe that the answer was more information. Before I bought a kettle I would [[2]] up the pros and cons of eleven kettles, and then come home without one. When a friend offered me a job in Lisbon, I was in two [[3]] about it for so long that somebody else [[4]] at the chance.\n\nIt was my grandmother who cured me. She had taken every important decision of her life with a coin. \"It isn't the coin that decides,\" she told me. \"It's [[5]] to you. But while it's in the air, you'll notice which side you're hoping for.\" I tried it that same evening, in a restaurant. Heads was the fish. The coin was still spinning when I heard myself say to the waiter, \"On second [[6]], I'll have the soup.\" I have used her method ever since. Not everything has gone well, and we should always [[7]] our mistakes into account. But I have noticed that I do not [[8]] the things that I chose. I only think about the ones that I allowed to choose themselves.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "do",
+        "B": "make",
+        "C": "take",
+        "D": "put"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make up your mind' = rozhodnout se."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "measure",
+        "B": "judge",
+        "C": "think",
+        "D": "weigh"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'weigh up' = zvážit."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "minds",
+        "B": "heads",
+        "C": "thoughts",
+        "D": "ideas"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be in two minds' = být na vážkách."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "jumped",
+        "B": "sprang",
+        "C": "ran",
+        "D": "fell"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'jump at the chance' = chopit se příležitosti."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "on",
+        "B": "off",
+        "C": "over",
+        "D": "up"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'it's up to you' = je to na tobě."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "minds",
+        "B": "thoughts",
+        "C": "ideas",
+        "D": "views"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on second thoughts' = když si to tak rozmyslím."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "make",
+        "B": "put",
+        "C": "take",
+        "D": "bring"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take into account' = vzít v úvahu."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "apologise",
+        "B": "complain",
+        "C": "regret",
+        "D": "excuse"
+      },
+      "answer": "C",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'regret + -ing' = litovat."
+      }
+    }
+  ]
+}

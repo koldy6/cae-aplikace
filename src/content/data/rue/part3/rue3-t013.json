@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t013",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A portrait in words",
+  "topic": "nouns 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The police in Oslo have one artist left who draws faces by hand. People are often surprised by his [[1]]. He does not ask for a [[2]]. He makes tea, and asks them what they had for breakfast on the day when it happened.\n\nA computer can offer you an endless [[3]] of noses. In comparison with that, Mr Dahl has a pencil. But he has [[4]] in his method, and there is [[5]] that it works. We do not remember a face as a list, he explains. We remember a feeling, and the [[6]] does the rest. Once a boy who had been robbed could say nothing at all. His [[7]] to speak lasted for an hour. Mr Dahl drew a dog, then a man with the dog, and he made the man smile. There was a [[8]] at once. \"No,\" said the boy. \"He was sad.\" They found him within two days. He was indeed very sad, and he had bought food for four children. Mr Dahl went to the trial, and he took his pencils.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "BEHAVE",
+      "answers": [
+        "behaviour",
+        "behavior"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'behave - behaviour' = chování."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "DESCRIBE",
+      "answers": [
+        "description"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'describe - description' = popis."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "VARY",
+      "answers": [
+        "variety"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'vary - variety' = rozmanitost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "CONFIDENT",
+      "answers": [
+        "confidence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'confident - confidence' = důvěra."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PROVE",
+      "answers": [
+        "proof"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'prove - proof' = doklad, důkaz."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "IMAGINE",
+      "answers": [
+        "imagination"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'imagination' = představivost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "REFUSE",
+      "answers": [
+        "refusal"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'refuse - refusal' = odmítnutí."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "REACT",
+      "answers": [
+        "reaction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reaction' = reakce."
+      }
+    }
+  ]
+}

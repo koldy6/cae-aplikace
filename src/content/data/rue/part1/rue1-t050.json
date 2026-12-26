@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t050",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How to lose an argument",
+  "topic": "discussion and argument",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My two aunts [[1]] a heated argument in 1983 about whether a tomato is a fruit, and they are still having it. Neither of them has ever been known to say, \"I see your [[2]].\" Each of them [[3]] strong views on every subject, and each has to have the last [[4]]. As a child I thought that this was how people showed affection, and to a certain [[5]] I was right.\n\nIt was a shock to marry into a family in which everybody would simply agree to [[6]]. If I said that a film was dreadful, my mother-in-law would nod and pass me the potatoes. As a matter of [[7]], I was miserable. I felt that nobody was listening. Then one evening my father-in-law, a silent man who had never contradicted me, put down his fork. \"I'm sorry,\" he said, \"but there's no [[8]] in pretending. A tomato is a fruit.\" The room went quiet. I nearly embraced him. We argued until midnight, and he fetched a dictionary, and later a tomato. The next morning I rang both my aunts to tell them. They asked which side he had been on, and then, naturally, they both told me that he was wrong.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "did",
+        "B": "took",
+        "C": "set",
+        "D": "had"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'have a heated argument' = prudce se pohádat."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "mark",
+        "B": "spot",
+        "C": "point",
+        "D": "reason"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'I see your point' = chápu, co myslíš."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "keeps",
+        "B": "holds",
+        "C": "owns",
+        "D": "carries"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'hold views' = zastávat názory."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "sentence",
+        "B": "speech",
+        "C": "word",
+        "D": "voice"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have the last word' = mít poslední slovo."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "extent",
+        "B": "amount",
+        "C": "size",
+        "D": "length"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'to a certain extent' = do jisté míry."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "argue",
+        "B": "refuse",
+        "C": "differ",
+        "D": "oppose"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'agree to differ' = shodnout se na tom, že se neshodneme."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "truth",
+        "B": "fact",
+        "C": "event",
+        "D": "reality"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'as a matter of fact' = ve skutečnosti."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "reason",
+        "B": "purpose",
+        "C": "cause",
+        "D": "point"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'there's no point in + -ing' = nemá smysl."
+      }
+    }
+  ]
+}

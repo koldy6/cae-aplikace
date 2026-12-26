@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t055",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The shop that sells one thing",
+  "topic": "business",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In a side street in Porto there is a shop that sells nothing but brushes. It has done so since 1927, and it has been going out of [[1]], according to its neighbours, since about 1935. Rosa Pinto, the granddaughter of the founder, has 340 kinds. When a supermarket nearby [[2]] a cheap brush of its own last year, people told her that this was the end.\n\nIt was not. In the same month her sales [[3]] those of any month since the war. A film company had [[4]] a contract for two hundred old-fashioned shaving brushes, and the photographs did the rest. A large firm then suggested that the two companies should be [[5]], with Rosa as managing [[6]] of the brushes. She thanked them and showed them the door. She has no wish to increase production, for the simple reason that there is only one person who can tie the hairs, and he is seventy-nine. She makes a small [[7]], she says, and she sleeps well. Every brush has a lifelong [[8]]. In thirty years three have been brought back, and one of those had been used, for reasons that nobody could explain, on a horse.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "trade",
+        "B": "business",
+        "C": "work",
+        "D": "commerce"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'go out of business' = zkrachovat, skončit."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "launched",
+        "B": "threw",
+        "C": "lifted",
+        "D": "sailed"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'launch a product' = uvést výrobek na trh."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "exceeded",
+        "B": "overtook",
+        "C": "surrounded",
+        "D": "overcame"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'demand exceeds supply' = poptávka převyšuje nabídku."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "wrote",
+        "B": "marked",
+        "C": "signed",
+        "D": "drew"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'sign a contract' = podepsat smlouvu."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "mixed",
+        "B": "melted",
+        "C": "married",
+        "D": "merged"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'merge' = sloučit se."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "leader",
+        "B": "chief",
+        "C": "head",
+        "D": "director"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'managing director' = výkonný ředitel."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "benefit",
+        "B": "profit",
+        "C": "advantage",
+        "D": "interest"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make a profit' = dosáhnout zisku."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "promise",
+        "B": "security",
+        "C": "guarantee",
+        "D": "assurance"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'money-back guarantee' = záruka vrácení peněz."
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t047",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The ferryman of the Oder",
+  "topic": "linking words 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There is a bridge now, only two kilometres downstream, but Jan still rows people across. \"[[1]] it weren't for me,\" he says, \"they'd have to walk.\" He charges one coin, and he has done so [[2]] 1981.\n\nIt is not only slower [[3]] also wetter than the bridge. The boat is old [[4]] well made, and it takes four. [[5]] than sit in silence, most people talk, and Jan rows slowly so [[6]] they can finish. He never says anything [[7]] they reach the other side, and very little then. He has heard about debts, about babies who had not yet been announced, and about a murder, which turned out to be the plot of a novel. [[8]] well as passengers, he has carried a goat, a piano and a coffin. I went over with him in October. I had meant to ask him about his life. To get him to talk, I told him a little about my own, and when I looked up we were there, and I had not stopped once. He gave me his hand. I had crossed the river before I noticed that I had left my notebook on the bridge.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "If"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'if it hadn't been for' = nebýt."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "since"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'since' = od té doby, co."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "but"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'not only ... but also' = nejen ... ale i."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "but",
+        "though",
+        "yet"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'but' = ale."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Rather"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'rather than' = místo aby."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so that' = aby."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "until",
+        "till",
+        "before"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'until' = dokud ne."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "As"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as well as' = kromě toho, že."
+      }
+    }
+  ]
+}

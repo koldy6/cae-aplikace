@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t086",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bench warden",
+  "topic": "doing nothing",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In a park in Helsinki there is a woman who is paid to do nothing. She sits on a bench from ten until four.\n\nDoing nothing [[1]] hard work, says Aino Salo. We are so used to being busy [[2]] we feel guilty when we stop, and rest is seen [[3]] something that you have to earn. The city was worried about how fast people walked. It put up signs, which nobody had time to read. Then somebody had the idea of paying a person to sit there [[4]] order to show how it is done. People were angry at first. [[5]] she closed her eyes, somebody would take a photograph. [[6]] after a few weeks a man in a suit sat down at the other end. He looked at his watch. He lasted for [[7]] few minutes. The next day he came back. Now the bench is always full, and they have had to put up six more. She does not talk unless she is spoken to. She has nothing against talking, she says, but most of them have come because they want to be left [[8]] themselves for a while. When it rains she opens an umbrella. I asked her what she does at the weekend. \"I run,\" she said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "is"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Podmět '-ing' je v jednotném čísle."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so ... that' = tak, že."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "as"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'see as' = považovat za."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "in"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'in order to' = aby."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Whenever",
+        "When",
+        "If"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whenever' = kdykoli."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "Yet",
+        "But"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'yet' = a přesto."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "a"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'a few' = několik."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'leave sb to themselves' = nechat o samotě."
+      }
+    }
+  ]
+}

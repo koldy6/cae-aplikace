@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t059",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The lift that took too long",
+  "topic": "problems and solutions",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The tenants of a tall office building in New York complained that they had to wait too long for the lift. The owner called in some engineers. They looked for the [[1]] cause of the trouble, and found that the machinery was simply old. A new lift would [[2]] the problem, but it would cost more than the building was worth. The tenants threatened to leave, and the matter was getting out of [[3]].\n\nThen the owner's secretary, who was not an engineer, asked a question. What were people doing while they waited? The answer was nothing, and she thought that this might be the real [[4]]. There might be a way [[5]] it. She had a large mirror put up beside each door. The complaints stopped almost at once, for people were now busy looking at their hair, and at one another. From the engineers' point of view a mirror did not [[6]] the problem at all: the lift was as slow as before. The story has been told so often that nobody can be certain that it is true. But it has been [[7]] rise to useful thinking about queues for years, and it proved a [[8]] in disguise for one group of people. The makers of mirrors are said to be very grateful.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "ground",
+        "B": "seed",
+        "C": "root",
+        "D": "leg"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'the root cause' = hlavní příčina."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "lighten",
+        "B": "easier",
+        "C": "ease",
+        "D": "calm"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'ease a problem' = zmírnit problém."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "hand",
+        "B": "arm",
+        "C": "finger",
+        "D": "head"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'get out of hand' = vymknout se z rukou."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "snug",
+        "B": "snag",
+        "C": "snack",
+        "D": "snap"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'run into a snag' = narazit na zádrhel."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "off",
+        "B": "up",
+        "C": "beside",
+        "D": "round"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a way round a problem' = způsob, jak problém obejít."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "finish",
+        "B": "solve",
+        "C": "dissolve",
+        "D": "answer"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'solve a crime' = vyřešit zločin."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "making",
+        "B": "giving",
+        "C": "bringing",
+        "D": "doing"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'give rise to' = vyvolat, způsobit."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "wishing",
+        "B": "greeting",
+        "C": "praying",
+        "D": "blessing"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a blessing in disguise' = štěstí v neštěstí."
+      }
+    }
+  ]
+}

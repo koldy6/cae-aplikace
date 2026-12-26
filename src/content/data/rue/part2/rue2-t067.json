@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t067",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What if?",
+  "topic": "quick mix 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"What [[1]] we just kept driving?\" said my sister. It was four in the afternoon, and we had been to the supermarket. There was ice cream in the back. We had nowhere [[2]] be until Monday. I looked at her, and drove past our exit.\n\nBy six o'clock we could smell the sea. By nine we had eaten the ice cream, all of it, with a shoehorn. We had thought of finding a hotel, but we ended [[3]] sleeping in the car, or rather not sleeping. \"[[4]] I ever wanted was a brother,\" she told me, somewhere about three in the morning, and I said that I had wanted a dog. [[5]] from that we agreed about everything. An old man knocked on the window at dawn. He must have [[6]] fishing all night. \"Is that seat free, or is [[7]] taken?\" he asked, for it had begun to rain. He gave us a fish, and insisted [[8]] showing us how to cook it on a stone. We were at home by the evening. We had forgotten the milk. My sister has three children, and I work too much, and we do not see each other often. But I keep a shoehorn in the car.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "if"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'what if' = co když."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'nowhere to go' = nemít kam jít."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'end up + -ing' = nakonec skončit."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "All"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'all I want' = jediné, co chci."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Apart",
+        "Aside"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'apart from' = až na."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "been"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'might have been doing' = možná zrovna dělal."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'it' zastupuje 'seat'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "on",
+        "upon"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'insist on + -ing' = trvat na."
+      }
+    }
+  ]
+}

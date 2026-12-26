@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t022",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The hotel that lost its guests",
+  "topic": "phrasal verbs with look and turn",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Fifteen years ago the Grand Hotel in Varna had to turn [[1]] dozens of guests every week, because it was full from May to September. Then a motorway was built, and the visitors drove past it to newer places. When Ivan Petrov came home to look [[2]] his father, who had had a stroke, he found forty empty rooms and one cook.\n\nHe had no experience, and he turned [[3]] the cook for advice. She told him that the previous manager had looked [[4]] on anyone who arrived by bus. Ivan put a sign at the bus station. In the first week only three people turned [[5]], but they stayed for ten days, and they told their friends. He learned to turn the music [[6]], to leave the windows open and to serve breakfast until noon. \"In the first year I used to look [[7]] the names of my guests' favourite dishes in a dictionary,\" he says. \"Then I simply asked the people in the garden.\" Things are looking [[8]] at last: this summer the hotel was half full, and the cook has an assistant. His father sits at the reception desk every morning. He cannot speak very well, but he shakes hands with everybody who comes in by bus.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "over",
+        "B": "away",
+        "C": "up",
+        "D": "out"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn away' = odmítnout vpustit."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "for",
+        "B": "after",
+        "C": "into",
+        "D": "over"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look after' = starat se o."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "on",
+        "B": "for",
+        "C": "to",
+        "D": "by"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn to sb' = obrátit se na."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "up",
+        "B": "out",
+        "C": "over",
+        "D": "down"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look down on' = dívat se svrchu na."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "up",
+        "B": "on",
+        "C": "off",
+        "D": "over"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn up' = objevit se, přijít."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "in",
+        "B": "down",
+        "C": "out",
+        "D": "over"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn down' = ztlumit."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "up",
+        "B": "after",
+        "C": "out",
+        "D": "into"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look up' = vyhledat."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "on",
+        "B": "over",
+        "C": "out",
+        "D": "up"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look up' = zlepšovat se."
+      }
+    }
+  ]
+}

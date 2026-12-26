@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t038",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The slowest goal",
+  "topic": "sport",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Our village team has not won since 2011. The [[1]] is slow, the strongest player is our postman, who has to be up at four, and nobody would call the goalkeeper [[2]]. She is my mother. But we have more spectators than any other club in the league.\n\nIt has to do with one match. The other side was leading by nine goals, all of them deserved, and it was about to [[3]] interest. Then a dog ran onto the field. It was very old, and it took the ball in its mouth. [[4]] was not its strong point. It walked [[5]] round the whole field, and then towards the other goal, and everybody stood still. It was the most [[6]] thing that I have ever seen. It took eleven minutes. The referee, an honest man, looked in his book of rules, and he could find nothing against it. The other captain, a hard [[7]], was seen moving out of the way. So we had scored at last. It was an entirely [[8]] goal, as even my mother admitted. The dog slept in the goal for the rest of the game. My mother played round it.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DEFEND",
+      "answers": [
+        "defence",
+        "defense"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'defend - defence' = obrana."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ENERGY",
+      "answers": [
+        "energetic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'energetic' = energický."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "LOSS",
+      "answers": [
+        "lose"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'loss - lose' = zhubnout."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "FIT",
+      "answers": [
+        "Fitness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'fitness' = kondice."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "TIRE",
+      "answers": [
+        "tirelessly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'tireless - tirelessly' = neúnavně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EXCITE",
+      "answers": [
+        "exciting"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'exciting' = napínavý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "COMPETE",
+      "answers": [
+        "competitor"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'competitor' = závodník."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "DESERVE",
+      "answers": [
+        "undeserved"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'undeserved' = nezasloužený."
+      }
+    }
+  ]
+}

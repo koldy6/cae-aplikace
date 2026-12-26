@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t022",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The museum guard",
+  "topic": "inversion and emphasis 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] surprises Hamid most about people is how quickly they walk. He has been a guard in the same room for nineteen years, and rarely, he says, [[2]] people stop for longer than ten seconds. On no account [[3]] he speak to visitors unless they speak to him. So he watches.\n\nThere is one painting in the room, a small one, of a woman reading a letter. It was [[4]] until his fourth year that he noticed the bird in the window behind her. So surprised [[5]] he that he laughed out loud. Nobody had ever mentioned it. Not once [[6]] his superiors ask him what he thought of the picture, and he did not tell them about the bird. But one winter morning a boy of about six sat down on the floor in front of it. He stayed for twenty minutes. His mother was embarrassed. \"I [[7]] hope that he isn't in the way,\" she said. Hamid shook his head. The boy got up at last, came over and pulled at his sleeve. \"She isn't reading,\" he whispered. \"She's listening to it.\" After nineteen years, says Hamid, all [[8]] you need is somebody to sit on the floor.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "What"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "Vytýkací věta s 'what'."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "do",
+        "will",
+        "would"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'rarely' + inverze; děj je obecný ('see')."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "should",
+        "must"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'on no account' + inverze."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "not"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'it was not until ... that' = teprve."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "was"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'so' + přídavné na začátku + inverze."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "did"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'not once' + inverze."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "do"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "Zdůrazňovací 'do'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "that"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'all that matters' = jediné, na čem záleží."
+      }
+    }
+  ]
+}

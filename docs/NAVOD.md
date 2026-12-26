@@ -20,7 +20,7 @@ Pokud stránka nejde otevřít, aplikace neběží – spusťte ji znovu jedním
 
 | Sekce | Obsah |
 |---|---|
-| Reading and Use of English | Part 1–8, 521 sad, asi 4660 otázek. Part 1–4 mají každá asi 100 cvičení (z toho 88 rychlých po 10 větách), Part 5–8 mají každá 30 textů |
+| Reading and Use of English | Part 1–8, 521 sad, asi 4140 otázek. Part 1–3 mají každá asi 100 souvislých textů s 8 mezerami jako u zkoušky, Part 4 asi 100 sad přepisování vět, Part 5–8 mají každá 30 textů |
 | Listening | Part 1–4, 120 sad (30 v každé části), 750 otázek (čte hlas prohlížeče) |
 | Writing | 50 zadání (22 esejí, 7 dopisů a e-mailů, 7× proposal, 7× report, 7× review) |
 | Učivo | 14 gramatických témat (pravidla, časté chyby, 56 otázek) a 14 balíčků slovíček (242 výrazů, kartičky oběma směry) |

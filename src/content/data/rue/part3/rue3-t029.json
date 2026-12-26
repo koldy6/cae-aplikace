@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t029",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "My father learns a poem",
+  "topic": "mixed forms 5",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "After his [[1]] from the bank my father had nothing to do. He was a man of few words and great [[2]], my mother used to say, though she said it with a sigh. One day he came into the kitchen and said [[3]] that he was going to memorise a poem.\n\nIt was a long one, about a ship. He practised on his bicycle, which was [[4]], since he closed his eyes in the difficult places and once came [[5]] close to a tram. My mother said that the noise was [[6]]. \"It isn't noise, it's verse four,\" he told her. He had tried a whole [[7]] of poems before he found the right one. It was not a very good one, I think. At my wedding he stood up. There was a long [[8]], and I could see my mother moving her lips, because by then she knew it as well as he did. He got as far as the storm. Then he forgot it. He looked at the ceiling, and at his shoes. And from the kitchen of the hotel, where nobody had been listening, as we thought, a cook's voice called out the next line.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "RESIGN",
+      "answers": [
+        "resignation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'resign - resignation' = rezignace."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "WISE",
+      "answers": [
+        "wisdom"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'wise - wisdom' = moudrost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EXPECT",
+      "answers": [
+        "unexpectedly"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unexpectedly' = nečekaně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "HAZARD",
+      "answers": [
+        "hazardous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'hazard - hazardous' = nebezpečný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "DANGER",
+      "answers": [
+        "dangerously"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'dangerously' = nebezpečně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "BEAR",
+      "answers": [
+        "unbearable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unbearable' = nesnesitelný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SELECT",
+      "answers": [
+        "selection"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'selection' = výběr."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SILENT",
+      "answers": [
+        "silence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'silent - silence' = ticho."
+      }
+    }
+  ]
+}

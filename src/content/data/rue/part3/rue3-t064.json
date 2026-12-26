@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t064",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The manager who made mistakes",
+  "topic": "the new boss",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Shortly after her [[1]] as head of the city library, Olivia Hart dropped a tray of cups in front of the whole staff. \"That's one,\" she said. She had put up a list on the wall. It had her name on it, and beside it there was now a line.\n\nShe had plenty of [[2]] experience, and she could see that people here felt [[3]]. Nobody had ever admitted anything. A computer had been broken since the spring, and she was told so only in a whisper. She did not talk about [[4]] or about flexibility. She politely went on adding lines. She had forgotten a name. She had been [[5]] twice. By the end of the month there was a second name on the list, in pencil, very small, and then there were nine. The [[6]] had changed by the summer. People began to work more [[7]], because they could be wrong. When the council asked her how she had managed to [[8]] the place so quickly, she showed them the wall. \"Who's that?\" asked the chairman. He was pointing at the longest row of all. \"That's the best librarian I've got,\" said Olivia. \"She tries things.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "APPOINT",
+      "answers": [
+        "appointment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'appointment' = jmenování."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "MANAGE",
+      "answers": [
+        "managerial"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'managerial' = manažerský."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EASE",
+      "answers": [
+        "uneasy"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'uneasy' = nesvůj."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "FAIR",
+      "answers": [
+        "fairness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'fairness' = spravedlivost."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PUNCTUAL",
+      "answers": [
+        "unpunctual"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unpunctual' = nedochvilný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ATMOSPHERIC",
+      "answers": [
+        "atmosphere"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'atmosphere' = atmosféra."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "CREATE",
+      "answers": [
+        "creatively"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'creatively' = tvořivě."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "MODERN",
+      "answers": [
+        "modernise",
+        "modernize"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'modernise' = modernizovat."
+      }
+    }
+  ]
+}

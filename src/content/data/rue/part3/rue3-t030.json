@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t030",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The museum of small complaints",
+  "topic": "mixed forms 6",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Nobody was [[1]] at the opening, though it might have been expected. The museum in Turku consists of a single room full of letters, and every one of them is a [[2]]. The editor of the local newspaper gave them away when it closed after 140 years.\n\nThey go back to the [[3]] of the paper in 1871. Dogs, neighbours, soup: it is all there. A farmer writes that a train looks at his cows [[4]]. A lady who is [[5]] to sleep demands that the sea be moved. There is a boy in his [[6]] who finds the whole town [[7]], and signs himself \"Yours, already gone\". The visitors walk round with their hands behind their backs. They begin by laughing. After a while they become quiet. People used to put on a clean collar in order to say that they were lonely, only they said that it was about the drains. In the corner there is a small [[8]] box with a slot in it, and beside it a pencil and some paper. It is emptied on Fridays. \"Too short,\" somebody had written, on the day when I was there. \"And I should have brought my sister.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "TEAR",
+      "answers": [
+        "tearful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'tearful' = uplakaný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "COMPLAIN",
+      "answers": [
+        "complaint"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'complain - complaint' = stížnost."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "FOUND",
+      "answers": [
+        "foundation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'foundation' = založení."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SUSPECT",
+      "answers": [
+        "suspiciously"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'suspicious - suspiciously' = podezíravě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ABLE",
+      "answers": [
+        "unable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unable' = neschopný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ADOLESCENT",
+      "answers": [
+        "adolescence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'adolescence' = dospívání."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "MEAN",
+      "answers": [
+        "meaningless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'meaningless' = bezvýznamný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "HAND",
+      "answers": [
+        "handmade"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'handmade' = ručně vyrobený."
+      }
+    }
+  ]
+}

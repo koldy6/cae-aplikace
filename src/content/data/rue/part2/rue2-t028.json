@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t028",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The speech that was never given",
+  "topic": "news and politics",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The prime minister had been [[1]] power for nine years when he lost his voice. There had [[2]] rumours for weeks that he was ill. At ten to eight, just before a speech on television, he could only squeak. It was too late to cancel, and people had a right [[3]] see that he was alive.\n\nSo he sat at his desk and wrote. The camera showed his hand. He wrote slowly, for he was used to having it done for him, and [[4]] a result of this he used very few words. He was sorry about the hospitals. He had voted [[5]] the new law himself, years ago, and he had been wrong to change his mind. He is said to [[6]] crossed out one sentence and then written it again. Then he held up the paper with both hands. The whole country was silent. The next day even his enemies refused to comment [[7]] it. In [[8]] of everything, he won the election. It was a pity, a journalist remarked some months later, that his voice came back.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in power' = u moci."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "been"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'there have been' = byly, došlo k."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'the right to' = právo na."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "as"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as a result of' = v důsledku."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "against"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'vote against' = hlasovat proti."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "have"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'is said to have done' = prý udělal."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'comment on' = vyjádřit se k."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "spite"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in spite of' = navzdory."
+      }
+    }
+  ]
+}

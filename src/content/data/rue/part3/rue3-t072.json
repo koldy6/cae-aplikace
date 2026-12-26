@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t072",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The year of one bag",
+  "topic": "living with less",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Mark and Tessa Hill had a house with three bathrooms and a garage in which there was no room for a car. [[1]], they had never been asked to choose. Then there was a flood, and in nine minutes each of them had to fill one bag.\n\nThey were surprised by what they found in them afterwards. Tessa had packed a stone. Mark had saved the cat, which had already saved itself, and a pan. It was an [[2]] collection, and most of it was [[3]], but they were strangely pleased with it. When the insurance money came they bought very little. It was not for [[4]] reasons, though people always suppose so. They had simply noticed that [[5]] have to be dusted. The cleaning of their two rooms takes them ten minutes. It has given them a sense of [[6]], and also a good many quarrels, for you cannot go into another room. A [[7]] life than before is not always an easier one, they say. But there is a certain [[8]] in knowing where everything is. The pan hangs on the wall. The stone lies on the windowsill, and when visitors ask about it, Tessa tells them that it is from a beach. She has forgotten which.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "ADMIT",
+      "answers": [
+        "Admittedly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'admittedly' = pravda je, že."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PRACTICE",
+      "answers": [
+        "impractical"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'impractical' = nepraktický."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "NECESSARY",
+      "answers": [
+        "unnecessary"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unnecessary' = zbytečný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ENVIRONMENT",
+      "answers": [
+        "environmental"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'environmental' = ekologický."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "POSSESS",
+      "answers": [
+        "possessions"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'possessions' = majetek."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "FREE",
+      "answers": [
+        "freedom"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'freedom' = svoboda."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SIMPLE",
+      "answers": [
+        "simpler"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Komparativ: 'simpler'."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SATISFY",
+      "answers": [
+        "satisfaction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'satisfaction' = uspokojení."
+      }
+    }
+  ]
+}

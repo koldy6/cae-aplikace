@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t071",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The translator between the lines",
+  "topic": "mixed challenge 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Mara Lind translates poems from a language that is spoken by four hundred people. It is not well paid. Few people would be willing to do it at all, and she often says that she would [[1]] have been a plumber. But she has a [[2]] knowledge of the subject, chiefly because there is nobody else.\n\nThe work is [[3]] but simple. In that language there are eleven words for \"snow\", as you would expect, but there are also six for \"to wait\", and there is none for \"please\". The two languages are [[4]] apart. If she writes that a man is waiting, it [[5]] a great difference whether he is hoping that somebody will come, or is afraid of it. In the original you know at once. In English there is a hole. Her first versions, she admits, left a great deal to be [[6]]. She was [[7]] the point of giving up when the old man who had written the poems took her out to a frozen lake, and they stood there for two hours without speaking. \"Which one was that?\" he asked her at last. She told him. It was the sixth, the rarest, the one that means to wait without so [[8]] as a wish. He nodded. She went home and changed one word.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "better",
+        "B": "prefer",
+        "C": "rather",
+        "D": "instead"
+      },
+      "answer": "C",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'would rather' + infinitiv bez 'to'."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "through",
+        "B": "thorough",
+        "C": "throughout",
+        "D": "tough"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a thorough understanding' = důkladné porozumění."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "anything",
+        "B": "nothing",
+        "C": "something",
+        "D": "everything"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'anything but' = vše jen ne."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "seas",
+        "B": "walls",
+        "C": "ends",
+        "D": "poles"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'poles apart' = diametrálně odlišní."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "makes",
+        "B": "does",
+        "C": "gives",
+        "D": "has"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make no difference' = být jedno."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "wished",
+        "B": "hoped",
+        "C": "desired",
+        "D": "wanted"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'leave a lot to be desired' = zanechat mnoho k přání."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "at",
+        "B": "on",
+        "C": "in",
+        "D": "by"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on the point of + -ing' = chystat se právě."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "many",
+        "B": "far",
+        "C": "much",
+        "D": "long"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'without so much as' = aniž by i jen."
+      }
+    }
+  ]
+}

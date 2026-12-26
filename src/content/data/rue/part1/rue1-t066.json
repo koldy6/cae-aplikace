@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t066",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A house by the sea, almost",
+  "topic": "hopes and plans",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"I [[1]] for a house by the sea,\" my uncle Bernard used to say, with a sigh. He lived in the middle of the country, in a flat over a garage, and he had [[2]] his heart on a white cottage with a blue door. He had been [[3]] to buy it for so long that he knew where every cup would stand.\n\nWhen he retired he sold the flat and went [[4]] for it. Nothing went [[5]] to plan. The cottages that he could afford had no roof, and those that had a roof had already been bought by dentists. For a while he was [[6]] giving up the whole idea. Then he was shown an old signal box beside a railway line that nobody used any more. It was forty kilometres from the coast. But it had windows on all four sides, and in the evening, when the mist lay on the fields, you could easily believe that there was water beneath you. He saw its [[7]] at once. He painted the door blue, and he put a chair on the roof. \"She [[8]] of a bigger place,\" he tells his visitors, pointing at the cat. \"I live by the fog. It's much cheaper, and it never gets into your shoes.\" In winter he sometimes hears gulls. They are lost, he says, and he puts out bread for them.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "long",
+        "B": "like",
+        "C": "desire",
+        "D": "want"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'long for' = toužit po."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "put",
+        "B": "set",
+        "C": "laid",
+        "D": "placed"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'set your heart on' = velmi si přát."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "thinking",
+        "B": "considering",
+        "C": "dreaming",
+        "D": "planning"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'plan to do'; ostatní se pojí s '-ing'."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "seeing",
+        "B": "watching",
+        "C": "looking",
+        "D": "viewing"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look for' = hledat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "due",
+        "B": "owing",
+        "C": "according",
+        "D": "thanks"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'according to plan' = podle plánu."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "planning",
+        "B": "considering",
+        "C": "hoping",
+        "D": "intending"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'consider + -ing' = zvažovat."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "potent",
+        "B": "possible",
+        "C": "capable",
+        "D": "potential"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'have the potential to' = mít potenciál."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "hopes",
+        "B": "wishes",
+        "C": "dreams",
+        "D": "longs"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'dream of + -ing' = snít o."
+      }
+    }
+  ]
+}

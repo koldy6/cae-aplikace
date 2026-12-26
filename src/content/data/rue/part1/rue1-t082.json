@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t082",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The quiet captain",
+  "topic": "personality and behaviour",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Captain Ines Duarte does not look like someone who has crossed the Atlantic ninety times. She is small, she is [[1]]-going, and she is so [[2]] that she knocks at the door of her own cabin in case somebody is asleep in it. But when it matters, her crew say, you can [[3]] on her completely.\n\nIn her first year she had a sailor of the kind who always [[4]] the queue at meals. He was twice her size, he was very full of [[5]], and everyone was waiting to see what she would do. She did nothing. She let him go first, day after day, and she watched. Then one night in a storm a rope had to be cut, at the far end of the deck, and nobody moved. \"You like to be first,\" she said to him. He went. He has sailed with her ever since, and he eats last. She was [[6]] to become a captain from the age of six, although her teachers told her not to be so childish. She has never been too [[7]] to ask a question. If there is one thing that worries her in young officers it is a [[8]] to pretend. The sea, she says, always finds out, and usually at three in the morning.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "easy",
+        "B": "light",
+        "C": "simple",
+        "D": "calm"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'easy-going' = pohodový."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "considerate",
+        "B": "considerable",
+        "C": "considered",
+        "D": "considering"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'considerate' = ohleduplný; 'considerable' = značný."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "trust",
+        "B": "believe",
+        "C": "rely",
+        "D": "confide"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'rely on' = spolehnout se na."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "goes",
+        "B": "walks",
+        "C": "cuts",
+        "D": "jumps"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'jump the queue' = předbíhat ve frontě."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "oneself",
+        "B": "him",
+        "C": "his",
+        "D": "himself"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be full of yourself' = být domýšlivý."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "determining",
+        "B": "decisive",
+        "C": "determined",
+        "D": "definite"
+      },
+      "answer": "C",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'determined to do' = odhodlaný."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "arrogantly",
+        "B": "proud",
+        "C": "pride",
+        "D": "boast"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'too proud to' = příliš hrdý na to, aby."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "trend",
+        "B": "fashion",
+        "C": "tense",
+        "D": "tendency"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'have a tendency to' = mít sklon."
+      }
+    }
+  ]
+}

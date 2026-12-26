@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t062",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The day nobody spoke",
+  "topic": "mixed forms 16",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The [[1]] came from the smallest pupil in the school. What if nobody said a word for a whole day? The [[2]] of the summer festival had asked for ideas, and they had been hoping for something with balloons. They laughed, and she did not. Her silence was [[3]], in a way, and it won.\n\nIt was a challenging day for the teachers. By nine o'clock one of them was [[4]] certain that she would burst. The [[5]] of it was the strangest part: one moment there were six hundred voices, and then there was a clock. The dinner ladies pointed. In the yard a football match went on without a single argument, for you cannot argue with your eyebrows. Two boys who had been enemies since Easter, and who had spoken of each other with great [[6]], found that they had nothing to do but share an orange. Silence and listening are [[7]] related, says the headmaster. At three the bell rang, and nobody shouted. They stood about, not knowing how to begin. The [[8]] person there was a girl of six. She opened her mouth, and closed it again, and went home, holding her father's hand.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PROPOSE",
+      "answers": [
+        "proposal"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'propose - proposal' = návrh."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ORGANISE",
+      "answers": [
+        "organisers",
+        "organizers"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'organiser' = pořadatel."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CONTAGION",
+      "answers": [
+        "contagious"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'contagious' = nakažlivý."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ABSOLUTE",
+      "answers": [
+        "absolutely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'absolutely' = naprosto."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SUDDEN",
+      "answers": [
+        "suddenness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'suddenness' = náhlost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "BITTER",
+      "answers": [
+        "bitterness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'bitterness' = hořkost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "CLOSE",
+      "answers": [
+        "closely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'closely related' = blízce příbuzný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "PROUD",
+      "answers": [
+        "proudest"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Superlativ: 'proudest'."
+      }
+    }
+  ]
+}

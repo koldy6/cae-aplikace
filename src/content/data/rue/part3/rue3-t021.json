@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t021",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The beach that swallowed a town",
+  "topic": "environment",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The sea took the village of Dunmere in 1953, and now it is giving it back. Nobody can explain it. For half a century the [[1]] went on, a metre a year, and the people who lived there moved away one by one. Then the sand began to return.\n\nIt is not all good news. [[2]] of fresh water has always been a problem on this coast, and the [[3]] of the soil makes it hard to grow anything. Years of [[4]] have left the mud near the old harbour [[5]] to fish. But rare birds have come. One of them was close to [[6]] in this country, and its survival may depend on a place where nobody lives. So when a hotel company offered to build something [[7]] friendly on the new beach, with solar panels and very small towels, there was a meeting. Six of the old villagers came. They listened politely. Then a woman of ninety said that the sea had taken her kitchen, all the [[8]] goods and a cat, and that she did not trust it an inch. The birds, she added, at least could fly.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DESTROY",
+      "answers": [
+        "destruction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'destroy - destruction' = ničení."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "SCARCE",
+      "answers": [
+        "Scarcity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'scarcity' = nedostatek."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "DRY",
+      "answers": [
+        "dryness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'dryness' = suchost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "POLLUTE",
+      "answers": [
+        "pollution"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'pollution' = znečištění."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "POISON",
+      "answers": [
+        "poisonous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'poisonous' = jedovatý."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EXTINCT",
+      "answers": [
+        "extinction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'extinction' = vyhynutí."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ENVIRONMENT",
+      "answers": [
+        "environmentally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'environmentally friendly' = šetrný k přírodě."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "HOUSE",
+      "answers": [
+        "household"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'household waste' = domovní odpad."
+      }
+    }
+  ]
+}

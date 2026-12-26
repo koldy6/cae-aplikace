@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t061",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The gold in the garden",
+  "topic": "mixed forms 15",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The [[1]] was made by a dog. It had been digging under a pear tree which belonged to two brothers, and it brought one of them, the [[2]] one, a coin. He told no one. He bought a spade.\n\nIn the following week the garden began to look like the moon. When he was asked about it, he became [[3]] angry. His brother, who had offered him [[4]] help, noticed a marked change in him: he had begun to whisper. The [[5]] to a letter that he wrote to a museum came quickly. They would be glad to see the [[6]] coin, it said, and he could shorten the journey by taking the early train. He put on a suit which was quite [[7]] for the weather. The expert looked at the coin for some time. It was chocolate, he told him, or it had been. The gold was only paper. [[8]] the man laughed. He laughed until somebody brought him a glass of water. There are fourteen new pear trees in the garden, since the holes were there already. The two of them share the fruit, and the dog has its own grave under the largest.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DISCOVER",
+      "answers": [
+        "discovery"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'discovery' = objev."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "GREED",
+      "answers": [
+        "greedy"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'greedy' = chamtivý."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "REASON",
+      "answers": [
+        "unreasonably"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unreasonably' = přehnaně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ADDITION",
+      "answers": [
+        "additional"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'additional' = dodatečný, další."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "RESPOND",
+      "answers": [
+        "response"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'respond - response' = odpověď."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "IMPRESS",
+      "answers": [
+        "impressive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'impressive' = působivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SUIT",
+      "answers": [
+        "unsuitable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unsuitable' = nevhodný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FINAL",
+      "answers": [
+        "Finally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'finally' = konečně."
+      }
+    }
+  ]
+}

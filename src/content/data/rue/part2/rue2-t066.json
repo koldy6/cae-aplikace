@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t066",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The expert",
+  "topic": "quick mix 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My aunt Cecily is something [[1]] an expert on doors. She can tell from the way in which somebody knocks what they want. There were children at the door last night, for example, and she had no choice [[2]] to buy eleven tickets for a school play. She may as well go and see it, she says, all eleven times.\n\nIt is a gift that is [[3]] worth having. [[4]] it not for her, my grandfather would not be alive: she heard a knock one night, a very soft one, said \"That's not right\", and found him lying on the step. He is thought to [[5]] been there for only a minute. The police once asked her to help them. She made the decision [[6]] say no. It is by no [[7]] an exact science, she told them. Last year, however, she was wrong. There was a knock, three short ones, and she said that it would be a man selling brushes. It was a man, and he did have a brush in his hand; our gate was being painted that week. \"It's about [[8]] you opened,\" he said. They were married in June. She still says that it was the wind, and that she ought to have noticed.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'something of a(n)' = tak trochu."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "but"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'no choice but to' = nezbývá než."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "well"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'well worth' = rozhodně stojí za."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "Were"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'were it not for' = nebýt."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "have"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'be thought to have done' = prý udělal."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'decision to do' = rozhodnutí udělat."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "means"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'by no means' = rozhodně ne."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "time"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'it's about time' + minulý čas = už bylo načase."
+      }
+    }
+  ]
+}

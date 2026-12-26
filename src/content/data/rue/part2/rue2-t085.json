@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t085",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The fence",
+  "topic": "two brothers",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Two brothers lived side by side on [[1]] farm where they had been born, and there was a fence between them. [[2]] of the two would say [[3]] it was for. They had not spoken to one another since their father's funeral. Each blamed [[4]] other.\n\nThe [[5]] one, Emil, who was seventy-one, used [[6]] go to market on Tuesdays, and so his brother Otto went on Thursdays. One winter a storm blew the fence down. It lay in the snow for a week. Emil came out with a hammer, and at the same moment Otto came out with a box of nails, and there they stood. They needed each other, for you cannot put up a fence alone. One has to hold it. They worked until dark without a word. When it was finished, Otto went in and came back with two cups of coffee, and he passed one of them over the top. From then [[7]], they met there every morning. It is a good height to put a cup on. In the spring Otto [[8]] ill, and Emil looked after him. He had taken out a piece of the fence in order to get there sooner. He never put it back.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "Určeno vedlejší větou, proto 'the'."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Neither"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'neither of' = ani jeden."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "what"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'what ... about' = o čem."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'each ... the other' = jeden druhého."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "younger"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "Ze dvou: 'the' + komparativ."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'used to' = míval ve zvyku."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'from then on' = od té doby."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "fell",
+        "was"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'fall ill' = onemocnět."
+      }
+    }
+  ]
+}

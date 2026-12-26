@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t040",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The banker who sells cheese",
+  "topic": "idioms with parts of the body",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Until the age of forty Robert Hale worked in a bank. He had a good [[1]] for figures, and a car that had cost him an arm and a [[2]], and he had a lot on his [[3]] all the time. One evening he told his wife that he was going to give it all up and make cheese. She thought that he was pulling her [[4]]. He was not; he had already bought the goats.\n\nThe first year was a disaster. They lived [[5]] to mouth, and most of what had been written in the books was over his [[6]]. The goats ate the curtains. His mother-in-law, the kind of person who [[7]] her nose into other people's business, came every Sunday to say that she had known it from the beginning. Robert turned a blind [[8]] to her, and went on stirring. Then a cook from the city stopped to ask the way, and was given a piece of cheese while he waited. He bought the lot. These days there is a queue at the gate on Saturdays, and Robert can add up the bill in his head before you have found your purse. His mother-in-law serves at the counter. She tells everyone that the goats were her idea, and he has decided to let her.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "brain",
+        "B": "mind",
+        "C": "face",
+        "D": "head"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have a good head for figures' = mít hlavu na čísla."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "hand",
+        "B": "foot",
+        "C": "head",
+        "D": "leg"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'cost an arm and a leg' = stát majlant."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "mind",
+        "B": "head",
+        "C": "heart",
+        "D": "brain"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have a lot on your mind' = mít toho v hlavě moc."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "arm",
+        "B": "hair",
+        "C": "leg",
+        "D": "foot"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'pull sb's leg' = utahovat si z někoho."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "foot",
+        "B": "hand",
+        "C": "finger",
+        "D": "arm"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'live hand to mouth' = žít z ruky do úst."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "eyes",
+        "B": "ears",
+        "C": "head",
+        "D": "hair"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'over my head' = nad mé chápání."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "sets",
+        "B": "sticks",
+        "C": "hangs",
+        "D": "lays"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'stick your nose into' = strkat nos do."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "ear",
+        "B": "face",
+        "C": "nose",
+        "D": "eye"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'turn a blind eye' = přimhouřit oko."
+      }
+    }
+  ]
+}

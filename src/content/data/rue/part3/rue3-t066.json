@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t066",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The grammar of snow",
+  "topic": "moving abroad",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When Joao Silva came to Tromso from Brazil, it was dark. It stayed dark for two months. [[1]] he had expected, and the cold, but not this: people looked at their feet when he said hello. They seemed [[2]].\n\nHe had some linguistic difficulties as well, which led to [[3]]. He told his landlady that he was full, and she took it that he was drunk. [[4]] he learned the rules. You do not sit down beside somebody on an empty bus. You take your shoes off. [[5]], he decided, was mostly a matter of socks. The [[6]] that he had been wrong about these people came in February. He had slipped on the ice, and he was lying on his back. Three of them came out of their houses. They did not say anything [[7]]. One of them put a hat on him, one picked up his shopping, and the third began, quietly, to put sand on the whole street. In the morning there was a pair of boots at his door, with nails in them. He has lived there for twelve years. His experience has been an [[8]] help to those who have come after him. \"They'll never say it,\" he tells them. \"Look at the sand.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "HOME",
+      "answers": [
+        "Homesickness"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'homesickness' = stesk po domově."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "FRIEND",
+      "answers": [
+        "unfriendly"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unfriendly' = nepřátelský."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "MISUNDERSTAND",
+      "answers": [
+        "misunderstandings"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'misunderstanding' = nedorozumění."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "GRADUAL",
+      "answers": [
+        "Gradually"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'gradually' = postupně."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ADAPT",
+      "answers": [
+        "Adaptation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'adaptation' = přizpůsobení."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "REALISE",
+      "answers": [
+        "realisation",
+        "realization"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'realisation' = uvědomění."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EXCITE",
+      "answers": [
+        "exciting"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'exciting' = vzrušující."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "VALUE",
+      "answers": [
+        "invaluable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'invaluable' = neocenitelný (velmi cenný)."
+      }
+    }
+  ]
+}

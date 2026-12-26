@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t069",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The town that sleeps after lunch",
+  "topic": "sleep and daily life",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At two o'clock in the afternoon the whole of Ador lies down. The shops are closed, the church bell is switched off, and children are asked not to play with a ball. The mayor made it official some years ago, but the custom is much older. \"In August it is forty degrees,\" he told me. \"Nobody could work. So we lie down for a while, and then we go on until late.\"\n\nI am not a morning [[1]], and I am a [[2]] sleeper, and I had not slept a [[3]] the night before because of the frogs. I was therefore delighted. I drew the curtains and lay down like everybody else. I woke up at seven. I had [[4]] so badly that I had missed the last bus. My landlady, Amparo, who [[5]] her ironing at that hour, was not at all surprised. Visitors always do it wrong, she explained. They think that it is like a [[6]] on a Sunday. Twenty minutes is enough, and you must do it in a chair, with a bunch of keys in your hand. When the keys fall, you get up. She [[7]] exactly that long asleep each day, and she has done so for sixty years. She went out to [[8]] a few errands. I looked for my keys.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "man",
+        "B": "human",
+        "C": "being",
+        "D": "person"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a morning person' = ranní ptáče."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "light",
+        "B": "slight",
+        "C": "thin",
+        "D": "weak"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a light sleeper' = kdo má lehké spaní."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "blink",
+        "B": "wink",
+        "C": "nap",
+        "D": "minute's"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'not sleep a wink' = nezamhouřit oka."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "overlooked",
+        "B": "overlaid",
+        "C": "overslept",
+        "D": "overtook"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'oversleep' = zaspat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "does",
+        "B": "makes",
+        "C": "has",
+        "D": "puts"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'do the ironing' = žehlit."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "drop-in",
+        "B": "sleepover",
+        "C": "stand-in",
+        "D": "lie-in"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'a lie-in' = pospat si ráno."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "passes",
+        "B": "takes",
+        "C": "uses",
+        "D": "spends"
+      },
+      "answer": "D",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'spend time + -ing' = trávit čas čím."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "run",
+        "B": "go",
+        "C": "walk",
+        "D": "make"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'run errands' = vyřídit pochůzky."
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t049",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The unfinished cathedral",
+  "topic": "negative prefixes 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In a small town near Madrid stands a cathedral that one man built, without a plan, an architect or a crane. When Justo Gallego was young he had a disease that was thought to be [[1]]. He promised that if he lived he would build a chapel. Then he got better, and he could not stop.\n\nHe began in 1961. [[2]] as he was, he learned from books about castles. He used old bicycle wheels, tins and broken bricks. It must have been a cold and [[3]] life for a man of his age. People called him mad, and children threw stones, which he used. Architects were [[4]] with everything: the walls were [[5]], they said, and no two windows were alike. But the dome is forty metres high, and it stood. It would be [[6]] to ask what it was for. He did not think that his work was [[7]] because it was slow. \"If I lived again,\" he told a visitor, \"I'd build it again, only bigger.\" He died in 2021, at the age of ninety-six, and it was still [[8]]. That, he had always said, was the next man's part. There is dust on the floor, and somebody has swept a path through it.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "CURE",
+      "answers": [
+        "incurable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'incurable' = nevyléčitelný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "EXPERIENCE",
+      "answers": [
+        "Inexperienced"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'inexperienced' = nezkušený."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "COMFORT",
+      "answers": [
+        "uncomfortable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'uncomfortable' = nepohodlný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SATISFY",
+      "answers": [
+        "dissatisfied",
+        "unsatisfied"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'dissatisfied' = nespokojený."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CONSISTENT",
+      "answers": [
+        "inconsistent"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'inconsistent' = rozporný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "POLITE",
+      "answers": [
+        "impolite"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'impolite' = nezdvořilý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SUCCESS",
+      "answers": [
+        "unsuccessful"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unsuccessful' = neúspěšný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FINISH",
+      "answers": [
+        "unfinished"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unfinished' = nedokončený."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t046",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The beach that counted its rubbish",
+  "topic": "environment",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every Sunday for six years, a group of schoolchildren in Cornwall has picked up everything that the sea leaves on one small beach, and written it down. The idea was to [[1]] awareness of what is thrown away. Plastic [[2]] a threat to sea life everywhere, of course, but nobody had known how much of it arrived here, or where it came from.\n\nThe children found out. Most of it was not dropped by tourists at all. It came from a single factory up the coast, which had been allowed to [[3]] its waste in the river since the 1960s. They wrote to the owner. He invited them in, showed them his accounts, and explained that he was trying to [[4]] a balance between the environment and two hundred jobs. They showed him their list. Within a year he had put in a filter, and he now uses [[5]] energy for half of his machines. It is a step in the right [[6]], the children say, though some of the damage may [[7]] impossible to repair. One kind of seabird which used to nest on the cliffs is still [[8]] with extinction. Last spring they counted four pairs. This year there were seven.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "rise",
+        "B": "lift",
+        "C": "grow",
+        "D": "raise"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'raise awareness' = zvyšovat povědomí."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "puts",
+        "B": "poses",
+        "C": "makes",
+        "D": "sets"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'pose a threat to' = představovat hrozbu."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "fall",
+        "B": "bin",
+        "C": "dump",
+        "D": "lay"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'dump waste' = vypouštět, vyhazovat odpad."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "hit",
+        "B": "beat",
+        "C": "knock",
+        "D": "strike"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'strike a balance' = najít rovnováhu."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "repeated",
+        "B": "renewable",
+        "C": "returnable",
+        "D": "recycled"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'renewable' = obnovitelný."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "way",
+        "B": "road",
+        "C": "path",
+        "D": "direction"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a step in the right direction' = krok správným směrem."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "prove",
+        "B": "show",
+        "C": "test",
+        "D": "turn"
+      },
+      "answer": "A",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'prove' + přídavné jméno = ukázat se jako."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "threatened",
+        "B": "scared",
+        "C": "frightened",
+        "D": "warned"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'threatened with extinction' = ohrožený vyhynutím."
+      }
+    }
+  ]
+}

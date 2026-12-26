@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t043",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The clockmaker's apprentice",
+  "topic": "time expressions",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It was [[1]] time I found a job, my mother said, and so at sixteen I was sent to work for Mr Anselm, who mended clocks. I arrived right [[2]] time, at eight exactly, and he told me that I was early. In his shop there were ninety clocks, and no two of them agreed. \"For the time [[3]],\" he said, \"you may sweep the floor.\"\n\nI swept it for six weeks. From time to [[4]] he would hold up a wheel no bigger than a lentil and ask me what was wrong with it, and I never knew. I was sure that he would send me away at the [[5]] of the month. But [[6]] or later, if you stand beside a man who works around the [[7]], you start to hear what he hears. One evening I said that the third clock from the door was limping. He put down his tools. He got up on a chair, opened it, and found a spider sitting on the spring, in the [[8]] of time, as he put it, for one more turn would have been the end of both of them. After that I was allowed to hold the lamp. I have had my own shop for thirty years now. None of my clocks agree, either, and I no longer mind.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "right",
+        "B": "top",
+        "C": "full",
+        "D": "high"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'it's high time' + minulý čas = je nejvyšší čas."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "by",
+        "D": "on"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on time' = přesně podle plánu."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "going",
+        "B": "lasting",
+        "C": "being",
+        "D": "passing"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'for the time being' = prozatím."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "time",
+        "B": "hour",
+        "C": "day",
+        "D": "moment"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'from time to time' = občas."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "finish",
+        "B": "end",
+        "C": "last",
+        "D": "final"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'at the end of' = na konci čeho."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "sooner",
+        "B": "earlier",
+        "C": "faster",
+        "D": "later"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'sooner or later' = dříve či později."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "hour",
+        "B": "time",
+        "C": "day",
+        "D": "clock"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'around the clock' = nepřetržitě."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "bit",
+        "B": "spot",
+        "C": "nick",
+        "D": "point"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in the nick of time' = na poslední chvíli."
+      }
+    }
+  ]
+}

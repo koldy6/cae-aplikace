@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t054",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A street that closed for lunch",
+  "topic": "the city",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] towns are not known for their charm, and Wexley, with a [[2]] of ninety thousand, was no exception. The crowded high street was a river of cars. Then, one Wednesday, a water pipe burst, and it had to be shut.\n\nThe [[3]] put chairs outside because there was nothing else to do. By noon the [[4]] had come down to see what the silence was. It was their first look at the [[5]], some of them said, for you do not raise your eyes when you are trying not to be run over. There was a clock up there. There was a stone lion of some [[6]] interest. The place was suddenly lively: somebody was playing cards on the white line. On Thursday the pipe had been mended. Nobody told the drivers. The council, which had been planning the [[7]] of the car park, received eleven hundred letters in a week. It is closed every Wednesday now, between twelve and two. Strangers speak of the [[8]] of the people of Wexley, and the people of Wexley are a little surprised. They had always been like that, they say. There had just been too much noise to notice.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "INDUSTRY",
+      "answers": [
+        "Industrial"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'industrial' = průmyslový."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "POPULATE",
+      "answers": [
+        "population"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'population' = počet obyvatel."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SHOP",
+      "answers": [
+        "shopkeepers"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'shopkeeper' = majitel obchodu."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "RESIDE",
+      "answers": [
+        "residents"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'resident' = obyvatel."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "BUILD",
+      "answers": [
+        "buildings"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'building' = budova."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "HISTORY",
+      "answers": [
+        "historical",
+        "historic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'historical' = historický."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EXPAND",
+      "answers": [
+        "expansion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'expand - expansion' = rozšíření."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "FRIENDLY",
+      "answers": [
+        "friendliness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'friendliness' = přátelskost."
+      }
+    }
+  ]
+}

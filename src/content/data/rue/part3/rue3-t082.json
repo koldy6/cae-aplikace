@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t082",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The garden behind the wall",
+  "topic": "mixed forms 18",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The main [[1]] of our town is a garden that you cannot enter. There is a wall round it, and in the wall there is a hole, just large enough for one eye. On Sundays the pavement is [[2]], and everybody waits for a turn.\n\nIt belongs to a Miss Vane. She is said to have shut the gate in 1971 after an [[3]] attack on her roses. Some think it an act of [[4]] not to open it again. But I fully understand her. What you see through the hole is [[5]], no doubt: a path, a pear tree, the end of a bench. What you do not see is better. I have heard people swear that there is a lake. As a child I used to approach it with great [[6]], for I believed that one day there would be an eye on the other side. Last year she was ill, and I was asked to bring her some soup. It is not an [[7]] garden, I must tell you. There is no lake. There is a clothes line. She saw my face, and she smiled [[8]]. \"Don't tell them,\" she said. \"It took me fifty years to make it look like that from the hole.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "ATTRACT",
+      "answers": [
+        "attraction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'attraction' = lákadlo."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "CROWD",
+      "answers": [
+        "crowded"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'crowded' = přeplněný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "WARRANT",
+      "answers": [
+        "unwarranted"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unwarranted' = neoprávněný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "CRUEL",
+      "answers": [
+        "cruelty"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'cruelty' = krutost."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ATTRACT",
+      "answers": [
+        "attractive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'attractive' = půvabný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "CAUTIOUS",
+      "answers": [
+        "caution"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'cautious - caution' = opatrnost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "EXCEPTION",
+      "answers": [
+        "exceptional"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'exceptional' = výjimečný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "REGRET",
+      "answers": [
+        "regretfully"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'regretfully' = s lítostí."
+      }
+    }
+  ]
+}

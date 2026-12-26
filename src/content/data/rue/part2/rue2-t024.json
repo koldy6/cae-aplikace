@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t024",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Swimming for beginners",
+  "topic": "health and sport",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At the age of fifty-eight I had never been able to swim. I had managed to hide this fact for half a century. Then I came [[1]] with a bad back, and my doctor told me to get into the water twice [[2]] week.\n\nThere were nine of us in the course. The teacher, a boy named Finn, was recovering [[3]] a broken leg, so he shouted at us from a chair. On the first evening I swallowed at least a litre of the pool. In [[4]] of that, I went back. I got better day [[5]] day, though so slowly that nobody else could see it. In the sixth week I let go of the side, and I moved. It cannot have been more than four metres. Finn was so excited [[6]] he stood up, forgot about his leg and fell in. I went and got him. That is not quite true: I held out my hand, and he took it. But that is how he tells the story to every new group, and I have never corrected him. They all congratulated me [[7]] saving his life. If I had been able to stop smiling, I [[8]] have told them the truth.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "down"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'come down with' = onemocnět."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "a",
+        "each",
+        "every"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'twice a day' = dvakrát denně."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "from"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'recover from' = zotavovat se z."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "spite"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'in spite of + -ing' = přestože."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "by"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'day by day' = den ze dne."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so ... that' = tak, že."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'congratulate on' = blahopřát k."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "would",
+        "could",
+        "might"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Třetí kondicionál."
+      }
+    }
+  ]
+}

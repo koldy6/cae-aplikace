@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t034",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The burglar who did the washing-up",
+  "topic": "crime",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When Edith Crane came home from a weekend at her sister's, she knew that somebody had been in the house. He must have come in [[1]] the kitchen window. There was [[2]] sign of any damage at all, but the plates were clean, and she had left them dirty.\n\nHe had got away [[3]] a radio and an old clock. The police wanted to know [[4]] he had found the key to the desk. Edith was more interested in the note on the table. He was not a bad man, it said; he had been out of work for a year; the soup in the fridge had been excellent. A man [[5]] fitted the description was arrested a month later [[6]] another burglary. He admitted [[7]] having been in twenty houses. In court Edith was asked what she would like to say to him. She said that he had missed a pan. The judge let him [[8]] with a year of community work, and because nobody else would have him he did it in her garden. The clock is back on the shelf. It has never kept such good time, she says, and she suspects that he has repaired it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "through"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'through' = skrz, oknem."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "no"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'no evidence' = žádné důkazy."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "with"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get away with' = utéct s."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "how"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'how' = jak."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "who",
+        "that"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'who' = který."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'arrested for' = zatčen za."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'admit to + -ing' = přiznat se k."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "off"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'let off' = nechat jít bez trestu."
+      }
+    }
+  ]
+}

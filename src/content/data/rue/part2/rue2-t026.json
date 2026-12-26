@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t026",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The school on wheels",
+  "topic": "at school",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At seven in the morning the school arrives. It is a blue bus with a stove in it, and it has been coming to the camp [[1]] since the winter of 2015. The children have [[2]] been waiting for an hour. \"They run to it,\" says Mira Dost, who drives it and teaches in it. \"I haven't seen that anywhere else [[3]].\"\n\nThere are thirty places and fifty children, so they take turns. Nobody is made [[4]] come. Pupils are allowed [[5]] bring their little brothers, as long as they keep quiet, and one of the best readers is a goat, according to the register; somebody wrote it in for fun, and it has never missed a day. Mira is good [[6]] finding things. She has found paper, a globe and a piano with half of its keys. The work is much [[7]] tiring than any job that she has had before, and she has been a miner. \"Hands [[8]] if you know what this is,\" she says on the last day before the holidays, and she holds up an orange. Forty hands. \"And who can spell it?\" Fewer. The goat, it is agreed, could do it if it wanted to.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "ever"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'ever since' = už od té doby, co."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "already"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'already' = už."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "yet",
+        "before"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'not ... yet' = ještě ne."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'be made to do' = být donucen."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'be allowed to' = smět."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'good at' = dobrý v."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "more"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'much more difficult' = mnohem těžší."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "up"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'hands up' = ruce nahoru."
+      }
+    }
+  ]
+}

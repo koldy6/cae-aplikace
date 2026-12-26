@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t027",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "One small favour",
+  "topic": "make or do?",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It began when an old lady on the third floor asked Sam Ortega if he could [[1]] her a favour. She could not open a jar. He opened it, and stayed for an hour. \"People think that you have to change the world,\" Sam says. \"I just [[2]] my best with the jars.\" Within a year there were thirty young people in the neighbourhood who gave two hours a week, and a list on a door of what was needed: a lamp, a letter, a walk.\n\nNot everybody was pleased. A man from the ground floor [[3]] a complaint about the noise on the stairs, and somebody else [[4]] fun of Sam's list by adding a request for a palace. But when a team from the university, which had [[5]] a lot of research into loneliness, came to count the visits, the results surprised them. The old people did sleep better. The young ones, however, had changed even more. They [[6]] an effort to be on time; several had gone back to school. \"I thought a cup of tea with her would [[7]] Mrs Lang good,\" one girl wrote. \"I didn't know that it was for me.\" The man from the ground floor, by the way, has joined. It was the jars, he says, that [[8]] a real difference to his life: he had been eating soup for a year.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "make",
+        "B": "give",
+        "C": "do",
+        "D": "take"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'do sb a favour' = udělat laskavost."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "do",
+        "B": "make",
+        "C": "give",
+        "D": "have"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'do your best' = snažit se, jak to jde."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "did",
+        "B": "had",
+        "C": "made",
+        "D": "put"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make a complaint' = podat stížnost."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "did",
+        "B": "gave",
+        "C": "said",
+        "D": "made"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'make fun of' = dělat si legraci z."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "made",
+        "B": "done",
+        "C": "taken",
+        "D": "given"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'do research' = provádět výzkum."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "made",
+        "B": "did",
+        "C": "took",
+        "D": "held"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make an effort' = vynaložit úsilí."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "do",
+        "B": "make",
+        "C": "give",
+        "D": "get"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'do sb good' = prospět."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "done",
+        "B": "taken",
+        "C": "given",
+        "D": "made"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'make a difference' = mít vliv, něco změnit."
+      }
+    }
+  ]
+}

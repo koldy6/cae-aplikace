@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t084",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The exam I failed twice",
+  "topic": "mixed forms 20",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I failed my driving test for the first time because I was [[1]]. The examiner had asked me my name. The second time I drove very well, but in the wrong direction. By then I had had [[2]] lessons, and my brother, who had passed at once, was jealously watching the calendar in case I overtook him.\n\nMy teacher was a man named Gus. He never read me the [[3]] chapter of any book. He told me to drive to the sea. \"What about the plan?\" I said. \"The sea is the plan,\" he answered. I turned left [[4]], and we were there in two hours. He bought himself an ice cream and he sat on the wall. He would not break the rules of [[5]], he said, but there had once been a pupil who needed eleven tests, and she drove an ambulance now. It was a [[6]] of sun, salt and that piece of news. On the way home I noticed that my hands had stopped shaking. Fear is only a kind of attention, he told me, that has got nothing to do. I passed in the autumn. The [[7]] of the licence is forty years. I have driven past that wall many times since then, and it has been good for me: I always feel [[8]] when I have.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SPEECH",
+      "answers": [
+        "speechless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'speechless' = beze slova."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "NUMBER",
+      "answers": [
+        "numerous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'numerous' = četný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "INTRODUCE",
+      "answers": [
+        "introductory"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'introductory' = úvodní."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "OBEDIENT",
+      "answers": [
+        "obediently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'obediently' = poslušně."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CONFIDENT",
+      "answers": [
+        "confidentiality"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'confidentiality' = mlčenlivost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "COMBINE",
+      "answers": [
+        "combination"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'combination' = kombinace."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "VALID",
+      "answers": [
+        "validity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'validity' = platnost."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "HEALTH",
+      "answers": [
+        "healthier"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Komparativ: 'healthier'."
+      }
+    }
+  ]
+}

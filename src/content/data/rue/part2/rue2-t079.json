@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t079",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Cut off",
+  "topic": "the village shop",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When the snow closed the road to Corrie for nineteen days, the shop had bread for two. It has been run by [[1]] same woman, Peg Mackay, since 1988, and it sells almost everything that [[2]] could wish for, but not in such quantities. Peg made a list. She knew all [[3]] customers by name, and she knew what they had in their cupboards.\n\n\"[[4]] that list we'd have been in trouble,\" says the doctor. The village got [[5]] in the hall on the second evening. Those who had flour brought flour. They took it in [[6]] to bake, and they went from door to door to see that nobody was cold. It was more [[7]] a matter of food. People who had not spoken for years found themselves peeling potatoes side by side. They had a good deal to catch [[8]] on. When the snowplough came through at last, the driver expected to be cheered. A few people waved. There was a concert that evening, and they were still practising. At least three couples have married since then, and Peg has the list in a frame behind the counter. The last thing on it is \"salt\".",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "the"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'the same' = tentýž."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "you",
+        "one",
+        "anyone"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "Vztažná věta bez 'that'."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "her",
+        "his"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "Přivlastňovací zájmeno k 'owner'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "Without"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'without' = bez."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "together"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get together' = sejít se, spojit síly."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "turns"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take it in turns' = střídat se."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'more than' = víc než."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'catch up on' = dozvědět se nejnovější."
+      }
+    }
+  ]
+}

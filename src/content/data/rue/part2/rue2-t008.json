@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t008",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The slowest train in Switzerland",
+  "topic": "comparisons 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The Glacier Express is an express in name only. It is [[1]] far the slowest train in the country, and nobody who travels on it would want it to be faster [[2]] it is. It takes eight hours to go 290 kilometres. A cyclist would be nowhere [[3]] as comfortable, but he would arrive at about the [[4]] time.\n\nPeople think that sitting still is easy. It is not as simple [[5]] it sounds. In the first hour everybody takes photographs. In the second they look at their telephones. Then, somewhere above the trees, something changes, and the [[6]] there is to do, the less anyone wants to do it. When I went, an old man opposite me had been asleep since the start. His wife told me that he took the journey every year, and that he had never seen the famous bridge, because he was always [[7]] tired to keep his eyes open. There was nothing [[8]] it, he used to say, for a good rest. She had stopped waking him up long ago. She told him about the view at supper, and he enjoyed it enormously.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "by"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'by far' + superlativ = zdaleka."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "Po komparativu 'than'."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "near"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'nowhere near as' = zdaleka ne tak."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "same"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'the same as' = stejný jako."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "as"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'as ... as' = tak ... jak."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "less"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'the less ... the better' = čím méně, tím lépe."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "too"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'too ... to' = příliš ... na to, aby."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "like"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'there's nothing like' = není nad."
+      }
+    }
+  ]
+}

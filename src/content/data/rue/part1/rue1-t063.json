@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t063",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "One wet match",
+  "topic": "cause and effect",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "A single careless act can [[1]] a chain of events that nobody could have foreseen. In the summer of 1904 a cook on a small steamer struck a match, found that it was wet, and threw it away. The match was not as wet as he had supposed. The fire which resulted [[2]] his mistake was put out in ten minutes, and nobody was hurt. But the ship was carrying bananas, and the smoke spoiled them.\n\nThe bananas had been meant for a factory in Hamburg, whose owner now had three hundred workers and nothing for them to do. It is not known what [[3]] him the idea of drying apples instead. In a letter to his customers he blamed the shortage of bananas [[4]] the weather, and he sent each of them a free box of apples. It was a great success. The demand for apples had serious [[5]] for the villages nearby, where every spare field was soon planted with trees, and this in turn led [[6]] a quarrel about water that is still going on. A new law on the subject came into [[7]] as recently as 2011, and it [[8]] a wave of protests. The cook, meanwhile, had left the sea. He opened a small restaurant, and on the door, people say, there was a sign asking guests not to smoke.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "shoot",
+        "B": "trigger",
+        "C": "fire",
+        "D": "bang"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'trigger' = spustit."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "in",
+        "B": "of",
+        "C": "by",
+        "D": "from"
+      },
+      "answer": "D",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'result from' = být následkem čeho."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "gave",
+        "B": "made",
+        "C": "took",
+        "D": "put"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'give sb an idea' = přivést na myšlenku."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "for",
+        "B": "to",
+        "C": "on",
+        "D": "at"
+      },
+      "answer": "C",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'blame sth on' = svádět co na; 'blame sb for' = vinit koho z."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "sequences",
+        "B": "successes",
+        "C": "subsequences",
+        "D": "consequences"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'consequences' = následky."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "in",
+        "B": "to",
+        "C": "for",
+        "D": "at"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'lead to' = vést k."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "affect",
+        "B": "effect",
+        "C": "result",
+        "D": "action's"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'come into effect' = vstoupit v platnost."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "sparked",
+        "B": "lit",
+        "C": "shone",
+        "D": "burnt"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'spark protests' = vyvolat protesty."
+      }
+    }
+  ]
+}

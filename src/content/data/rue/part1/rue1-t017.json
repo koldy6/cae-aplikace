@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t017",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Seven years on an island",
+  "topic": "phrasal verbs with get",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When Joan and Eric Mackay bought a lighthouse, their friends asked what they were getting [[1]]. Were they ill? Were they in debt? \"We were trying to get [[2]] of having dinner with people,\" says Eric, and it is hard to know whether he is joking. They had one small pension, and they thought that they could get [[3]] on it if they grew their own potatoes.\n\nThe first winter was hard. There were days when the wind really got them [[4]], and Joan talked to the kettle. There were so many repairs that they never got [[5]] to half of them. But they learned. \"You get [[6]] to business straight after breakfast,\" she says, \"because by three it's dark.\" In the fourth year a storm took the roof off the shed and left the house alone, and they felt that they had got [[7]] lightly. Now they have written a book about it. Joan is trying to get one message [[8]] to young people who write to her, dreaming of a life like theirs: you will not escape from yourself. You will simply have more time to listen to yourself complain.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "to"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'What are you getting at?' = Kam tím míříš?"
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "out",
+        "B": "off",
+        "C": "away",
+        "D": "over"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get out of' = vyhnout se povinnosti."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "on",
+        "B": "off",
+        "C": "up",
+        "D": "by"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get by' = vystačit, vyjít."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "off",
+        "B": "down",
+        "C": "away",
+        "D": "under"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get sb down' = deprimovat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "round",
+        "B": "across",
+        "C": "over",
+        "D": "along"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get round to' = dostat se k něčemu (najít si čas)."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "up",
+        "B": "on",
+        "C": "down",
+        "D": "into"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get down to' = pustit se do."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "down",
+        "B": "off",
+        "C": "over",
+        "D": "along"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get off lightly' = vyváznout lehce."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "across",
+        "B": "through",
+        "C": "by",
+        "D": "along"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'get sth across to' = srozumitelně sdělit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t068",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The understudy of the lion",
+  "topic": "harder mix 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] as he admired the theatre, my uncle was never a good actor. He was not a bad one as [[2]]; he simply disappeared. You could look straight at him and not see him. \"He was very quiet, to say [[3]] least,\" wrote a critic in 1961, and that was his only review.\n\nSo they put him into costumes. He was the back half of a horse, and he was a tree. He knew next [[4]] nothing about lions when they asked him to be one, but he went to the zoo every day for the [[5]] of his art, and sat in front of the cage. He had not only four legs now but a voice. [[6]] as they might, the other actors could not keep their eyes off him. People have yet [[7]] see a better one, I am told. When the play came to an end he took off the head, and there was nobody there: just a small man, very hot. He was offered larger parts, and he turned them down [[8]] the grounds that they had faces. He is ninety now. When I bring my children to see him he gets down on the carpet. They have never asked me how he does it. They only ask him to stop, and then not to.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Much"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'much as' = ačkoli, jakkoli."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "such"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'as such' = jako takový."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "the"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'to say the least' = mírně řečeno."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'next to nothing' = skoro nic."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "sake"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'for the sake of' = kvůli, v zájmu."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "Try"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'try as he might' = ať se snažil sebevíc."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'have yet to do' = ještě ne-."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on the grounds that' = z důvodu, že."
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t036",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "An apology in six parts",
+  "topic": "feelings",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"I'm sorry [[1]] what I said,\" began the first card. It was in the letter box on Monday. There was no name on it. I felt as [[2]] I ought to know who had sent it, but I could not think of anybody who had been rude to me, at least not since Easter.\n\nOn Tuesday there was a second. \"You were right to be angry [[3]] me,\" it said. I was not angry at all; [[4]] I felt was a growing curiosity. By Thursday I could not [[5]] running to the door when I heard the postman. The fifth card was the longest. He had been proud [[6]] his own cleverness, he wrote, and there was nothing to be more ashamed of. He missed her more [[7]] he could say. Her? I am a man of sixty with a beard. On Saturday I went to the wrong flat, or rather to the right one: the number on my door had lost its screw years ago, and the 6 had turned into a 9. My neighbour upstairs opened. She looked as though she had not slept. \"Is something the [[8]]?\" she asked. I gave her the five cards. The sixth came that evening, on foot.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "for",
+        "about"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'sorry for / about' = lituji čeho."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "if",
+        "though"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as if' = jako by."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "with",
+        "at"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'angry with sb' = naštvaný na."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "what"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'what' = to, co."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "help"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'can't help + -ing' = nemoci si pomoct."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'proud of' = hrdý na."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "Po komparativu 'than'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "matter"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'What's the matter?' = Co se děje?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t061",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The woman who said no to promotion",
+  "topic": "success at work",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When Frances Bell was [[1]] to head of department, she lasted for eleven weeks. She had [[2]] the respect of everyone in the workshop, she worked well [[3]] pressure, and it seemed obvious that she had [[4]] what it takes. What nobody had mentioned was that a job like that [[5]] sitting at a desk all day. By the second month she was [[6]] to her ears in paperwork. She had not touched an engine since May.\n\nShe asked for her old job back. Her director thought at first that it was a joke, and then that it was a way of asking for more money. When they had [[7]] her a larger office as well, she had to explain it to them a third time. It took a while for the firm to understand, but what it did next was sensible. It asked everybody the same question: what would you like to do less of? Nine people wanted fewer meetings. One, to general surprise, wanted more. He has Frances's office now, and he is said to be very good. She still goes up there now and then, whenever she has to [[8]] in for a colleague who is ill. She sits down, looks out of the window and comes down again a little faster than she went up.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "increased",
+        "B": "raised",
+        "C": "lifted",
+        "D": "promoted"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'be promoted to' = být povýšen."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "grew",
+        "B": "made",
+        "C": "earned",
+        "D": "paid"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'earn respect' = získat si respekt."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "in",
+        "B": "below",
+        "C": "under",
+        "D": "on"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'work under pressure' = pracovat pod tlakem."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "made",
+        "B": "done",
+        "C": "had",
+        "D": "got"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have got what it takes' = mít na to."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "requires",
+        "B": "involves",
+        "C": "consists",
+        "D": "contains"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'involve + -ing' = obnášet."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "on",
+        "B": "over",
+        "C": "up",
+        "D": "down"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'up to your ears in' = až po uši v."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "suggested",
+        "B": "offered",
+        "C": "proposed",
+        "D": "recommended"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'offer sb sth'; ostatní slovesa takto dva předměty nemají."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "put",
+        "B": "cover",
+        "C": "set",
+        "D": "fill"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fill in for' = zastoupit."
+      }
+    }
+  ]
+}

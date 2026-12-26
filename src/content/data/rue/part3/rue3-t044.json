@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t044",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The hotel for books",
+  "topic": "adjectives 6",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the hills north of Lisbon there is a hotel where you pay with a book. It was a [[1]] idea when it was born, in 1996, and the bank said that it was more [[2]] than practical. The owner, Telmo, admits that he was young and [[3]].\n\nIt is not luxurious. There are eleven beds, and forty thousand volumes. The rules are not [[4]]: you bring a book that you have loved, you write in the front of it why, and you may stay for a night. The soil must be [[5]], for every year there are more shelves. Telmo is [[6]] to his guests, but he does not disturb them when they are reading. He told me that he can guess from the book how people will take their coffee. Those who bring something [[7]] want it black. The town has some [[8]] links with printing, it is true, but nobody thinks that this explains it. A thief came once. He took a radio, and he left a novel, with two lines in it, rather badly spelled. \"I liked the end,\" they said. \"He goes home.\" It is on the shelf beside the front door.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "REVOLUTION",
+      "answers": [
+        "revolutionary"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'revolutionary' = převratný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "HUMOUR",
+      "answers": [
+        "humorous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Vypadne 'u': 'humour - humorous'."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "IDEAL",
+      "answers": [
+        "idealistic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'idealistic' = idealistický."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "RESTRICT",
+      "answers": [
+        "restrictive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'restrictive' = omezující."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "FERTILITY",
+      "answers": [
+        "fertile"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'fertility - fertile' = úrodný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ATTENTION",
+      "answers": [
+        "attentive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'attentive' = pozorný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "TRAGEDY",
+      "answers": [
+        "tragic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'tragedy - tragic' = tragický."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "HISTORY",
+      "answers": [
+        "historical",
+        "historic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'historical' = historický."
+      }
+    }
+  ]
+}

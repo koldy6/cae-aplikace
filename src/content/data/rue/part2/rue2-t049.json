@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t049",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The wedding guest",
+  "topic": "fixed phrases 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"I'm afraid [[1]] has been a mistake,\" said the bride's father. He had been watching me for some time. I had eaten his fish, I had kissed his mother, and I had just given a short speech. I looked at the cake. There were two names on it, and I had never heard of either.\n\nThere were two weddings in the hotel that day, and I had gone up the wrong stairs. I got up to leave. \"It's [[2]] of the question,\" said the bride. \"You haven't danced yet. Would you [[3]] staying? We were thirteen at the table without you.\" Her uncle, a small man who could not look after [[4]] very well, had spilled wine on my sleeve, and I do not think that he had done it [[5]] purpose. [[6]] second thoughts, I sat down again. For the time being, I thought, the others could do without me. I stayed until four in the morning. I did visit the right wedding for a while, and I arrived just as somebody was saying, \"And last but [[7]] least, my old friend Paul, who could not be here tonight.\" People were wiping their eyes. We still write to each other, the bride and I. I am the godfather of her second son. My old friend has never quite forgiven me. \"[[8]] late than never,\" I had said, as I came in at the door.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "there"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'there has been' = došlo k."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "out"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'out of the question' = nepřichází v úvahu."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "mind"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'would you mind + -ing' = vadilo by ti."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "himself"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'look after yourself' = postarat se o sebe."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on purpose' = schválně."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "On"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on second thoughts' = když si to rozmyslím."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "not"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'last but not least' = v neposlední řadě."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Better"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "Přísloví: lépe pozdě než nikdy."
+      }
+    }
+  ]
+}

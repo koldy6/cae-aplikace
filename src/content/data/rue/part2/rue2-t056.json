@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t056",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The wrong Sydney",
+  "topic": "travel tips",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "It is quite possible to fly to the wrong Sydney. There is one in Canada. Every year somebody arrives there with a swimming costume, and it is Pam Coles, who works at the tiny airport, who has to tell them. She has done it eleven times. \"I always remember [[1]] give them tea first,\" she says. \"[[2]] they are angry or in tears, it helps.\"\n\nMost of them booked well [[3]] advance, and had been so proud of the price. They are often young, and travelling [[4]] themselves. Pam keeps [[5]] eye on them, and if the guest house is closed, as it is [[6]] Mondays, she drives them [[7]] the long tunnel under the harbour to her own house. One boy from Argentina stayed for two weeks. He told her that it was the best place he had [[8]] seen, and he had by then seen the lighthouse and the coal museum. He sends her a card every year from somewhere warm. The last one had a picture of the famous opera house on it. \"I got there at last,\" he had written on the back. \"It's all right. But there is nobody here to make the tea.\"",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'remember to do' = nezapomenout udělat."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Whether"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'whether ... or' = ať už ... nebo."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "in"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in advance' = předem."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "by"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'by myself' = sám."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "an"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'keep an eye on' = hlídat."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'on Mondays' = v pondělí."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "through"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'through' = skrz."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "ever"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "Superlativ + 'ever' = jaký jsem kdy."
+      }
+    }
+  ]
+}

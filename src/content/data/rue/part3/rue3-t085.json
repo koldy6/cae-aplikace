@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t085",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The club with no purpose",
+  "topic": "mixed forms 21",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every Thursday nineteen people meet in a room above a pub in Leeds. They have a [[1]], though there is no money, and they have a chairman, who is [[2]] at saying nothing. When strangers ask what the club is for, there is a pause.\n\n\"We used to know,\" says Beryl, who has been coming since 1983. She looks a little [[3]]. It may have been about stamps. It would not be realistic to look for the answer in the records, for there is [[4]] evidence. A former secretary mistakenly threw them away. What remains is a box of [[5]], and they are all of the same horse. There was once a newcomer who wanted to change things. He suggested a plan, and an aim. He was met with some [[6]], for the first and only time. After a month he understood. He was seen one evening, when he thought that nobody was looking, to be [[7]] wiping his eyes. They had remembered that it was his birthday. He gets [[8]] treatment now, like everybody else: his own chair, beside the radiator, and a cup with his name on it. He has told his wife that it is about stamps.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "TREASURE",
+      "answers": [
+        "treasurer"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'treasurer' = pokladník."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "OUT",
+      "answers": [
+        "outstanding"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'outstanding' = vynikající."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "GUILT",
+      "answers": [
+        "guilty"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'guilty' = provinilý."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SUFFICIENT",
+      "answers": [
+        "insufficient"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'insufficient' = nedostatečný."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ILLUSTRATE",
+      "answers": [
+        "illustrations"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'illustration' = ilustrace."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "HOSTILE",
+      "answers": [
+        "hostility"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'hostility' = nepřátelství."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SECRET",
+      "answers": [
+        "secretly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'secretly' = tajně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "PREFER",
+      "answers": [
+        "preferential"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'preferential' = přednostní."
+      }
+    }
+  ]
+}

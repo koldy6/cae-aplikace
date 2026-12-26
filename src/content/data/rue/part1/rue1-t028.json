@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t028",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The village that shares a car",
+  "topic": "collocations with take",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There are ninety people in Oberau, and since last April there has been only one car. Nobody was forced to give up their own. A teacher called Ines Vogt had simply counted, one wet afternoon, how many hours the cars in the village stood still. The answer was twenty-three a day. A meeting was arranged, which was to [[1]] place in the school, and she expected perhaps ten people. She got everybody.\n\nFrom the very first day they [[2]] turns to drive. There is a calendar on the wall of the bakery, and it is an unwritten rule that nobody should [[3]] the car for granted. In the first month it was returned with an empty tank three times, and nobody offered to [[4]] the blame. The baker did not [[5]] any notice of excuses; he put up a second list, and that was the end of it. There have been quarrels. One farmer [[6]] offence at a joke about his dog, and walked for six weeks. But people who used to wave through a window now talk for half an hour on the way to town. When a stranger missed the last bus, they [[7]] pity on him, and he was driven home by a woman of eighty, who [[8]] great pride in her parking.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "take",
+        "B": "have",
+        "C": "make",
+        "D": "hold"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take place' = konat se."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "took",
+        "B": "made",
+        "C": "did",
+        "D": "put"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take turns' = střídat se."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "make",
+        "B": "take",
+        "C": "get",
+        "D": "bring"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take for granted' = brát jako samozřejmost."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "take",
+        "B": "make",
+        "C": "get",
+        "D": "catch"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take the blame' = vzít vinu na sebe."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "make",
+        "B": "put",
+        "C": "hold",
+        "D": "take"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take no notice of' = nevšímat si."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "made",
+        "B": "took",
+        "C": "gave",
+        "D": "did"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take offence at' = urazit se."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "made",
+        "B": "did",
+        "C": "gave",
+        "D": "took"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take pity on' = slitovat se nad."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "makes",
+        "B": "puts",
+        "C": "takes",
+        "D": "does"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'take pride in' = být hrdý na."
+      }
+    }
+  ]
+}

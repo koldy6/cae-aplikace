@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t082",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A correspondence with the gas board",
+  "topic": "letters and emails",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"Dear Mr Flynn, I am writing [[1]] reply to your letter of 3 March. I apologise [[2]] the delay. With [[3]] to your question, we regret that we cannot send you a bill for nothing.\"\n\nMr Flynn wrote back at once. It was good to hear [[4]] them, he said. But he had no gas; he had never had any; and he had received a bill for 0.00 pounds every month since the autumn. He would be grateful [[5]] they could stop. A Miss Tate answered. \"Do [[6]] hesitate to ring,\" she wrote, \"if there is anything else that I can do.\" She also thanked him in advance for his payment. He sent a cheque for nothing. She sent him a receipt. After that the letters became longer. He told her about his roses. She looked [[7]] to the post, and she put \"Say hello to the cat [[8]] me\" at the bottom, under the name of the company. The bills went on, because the computer could not be persuaded. When she retired he came to the office with a bunch of yellow roses. He would like to settle his account, he said. They found that he was three pounds in credit.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "in"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in response to' = v reakci na."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'apologise for' = omluvit se za."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "regard",
+        "respect"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'with regard to' = ohledně."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "from"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'hear from sb' = dostat zprávu od."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "if"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'I'd be grateful if' = byl bych vděčný, kdyby."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "not"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'do not hesitate to' = neváhejte."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "forward"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'look forward to + -ing' = těšit se."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "from"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'say hello from' = pozdravuj ode mě."
+      }
+    }
+  ]
+}

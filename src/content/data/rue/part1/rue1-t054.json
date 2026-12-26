@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t054",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The town that got younger",
+  "topic": "trends and figures",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1995 the average age in Pralognan was fifty-eight, and the [[1]] majority of its shops were empty. Unemployment had reached a [[2]] the year before, the last baker had left, and the experts who came to measure the decline suggested that the school should be closed. Then somebody noticed a small thing. Everyone supposed that the number of births [[3]] every year. In fact it had [[4]] stable, and in one valley there had even been a [[5]] increase.\n\nThe reason was a dentist's waiting room, where a nurse looked after children for nothing on three mornings a week. Mothers had begun to move there from the city. The town copied the idea. It offered rooms, toys and tea in seven empty shops, at prices which still [[6]] from nothing at all to two euros. That was cheap; the effect was not small. The number of young families has [[7]] since then, and one [[8]] four people in the town is now under eighteen. There are two bakers, who do not speak to each other. The school is so full that lessons are held in the fire station. A new report predicts that the population will double by 2050, and the older residents have begun to complain about the noise.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "wide",
+        "B": "thick",
+        "C": "vast",
+        "D": "deep"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'the vast majority' = drtivá většina."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "peak",
+        "B": "summit",
+        "C": "mountain",
+        "D": "roof"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'reach a peak' = dosáhnout vrcholu."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "lost",
+        "B": "fell",
+        "C": "reduced",
+        "D": "lowered"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'fall' je bez předmětu; 'reduce / lower' ho potřebují."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "kept",
+        "B": "continued",
+        "C": "remained",
+        "D": "lasted"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'remain stable' = zůstat stabilní."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "slight",
+        "B": "light",
+        "C": "little",
+        "D": "thin"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a slight increase' = mírný nárůst."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "reach",
+        "B": "count",
+        "C": "spread",
+        "D": "range"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'range from ... to ...' = pohybovat se od do."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "flown",
+        "B": "swum",
+        "C": "sailed",
+        "D": "soared"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'soar' = prudce vzrůst."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "from",
+        "B": "in",
+        "C": "of",
+        "D": "at"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'one in five' = každý pátý."
+      }
+    }
+  ]
+}

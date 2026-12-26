@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t002",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A blessing in disguise",
+  "topic": "work and offices",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When Hannah Price was [[1]] redundant after ten years with the same insurance firm, she went home and cleaned the oven. \"I couldn't think of anything else to do,\" she says. \"I'd been [[2]] under with work for so long that I had no idea what people did on a Tuesday.\" For a month she sent off letters. More than ninety people [[3]] for one of the posts that she wanted, and the interview for another was [[4]] off an hour before it was due to begin.\n\nThen a neighbour who ran a small bakery fell ill, and asked whether Hannah could [[5]] for her while she was in hospital. It was supposed to be for a fortnight. The first morning did not [[6]] up to her expectations: she burned sixty rolls and cut her thumb. But by the end of the second week she had a queue outside the door, and a very tight deadline to [[7]] for a wedding cake. That was four years ago. Today she is a partner in the business, and is responsible [[8]] training the new staff. \"The first thing that I tell them,\" she says, \"is that everybody burns the rolls once.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "given",
+        "B": "turned",
+        "C": "made",
+        "D": "put"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'be made redundant' = být propuštěn pro nadbytečnost."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "rained",
+        "B": "covered",
+        "C": "flooded",
+        "D": "snowed"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be snowed under' = být zavalen prací."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "applied",
+        "B": "asked",
+        "C": "demanded",
+        "D": "requested"
+      },
+      "answer": "A",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'apply for a post' = ucházet se o místo."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "held",
+        "B": "called",
+        "C": "kept",
+        "D": "made"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'call off' = zrušit."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "cover",
+        "B": "hide",
+        "C": "wrap",
+        "D": "protect"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'cover for sb' = zaskočit za někoho."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "look",
+        "B": "stand",
+        "C": "live",
+        "D": "keep"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'live up to expectations' = splnit očekávání."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "catch",
+        "B": "reach",
+        "C": "meet",
+        "D": "touch"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'meet a deadline' = stihnout termín."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "of",
+        "B": "for",
+        "C": "to",
+        "D": "with"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'responsible for' = zodpovědný za."
+      }
+    }
+  ]
+}

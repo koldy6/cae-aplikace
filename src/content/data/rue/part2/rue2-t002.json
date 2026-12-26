@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t002",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man in black",
+  "topic": "prepositions 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Everybody in our street knew Mr Lindqvist, though nobody had ever spoken to him. He was always dressed [[1]] black from head to foot, and he went out every evening at six, apart [[2]] Sunday, when he stayed at home with the curtains closed. According [[3]] the postman, he was a retired judge. My sister thought that he was a spy.\n\nThen one winter my car would not start, and he offered me a lift. He was not used [[4]] having company, he explained, and he hoped that I did not mind the smell of paint. He turned out to be a clown. He had been born [[5]] the early forties in a circus wagon, and he had been married [[6]] a tightrope walker for fifty years. In the evenings he visited the children's hospital, which was [[7]] walking distance, and he wore black on the way there so as not to waste any of the colour. We sat in the car and talked [[8]] hours. I have never been able to walk past his door since then without smiling.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'dressed in' = oblečený do."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "from"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'apart from' = kromě."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'according to' = podle."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'be used to + -ing' = být zvyklý."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in the nineties' = v devadesátých letech."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'get married to' = vzít si koho."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "within"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'within walking distance' = v docházkové vzdálenosti."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'for hours' = celé hodiny."
+      }
+    }
+  ]
+}

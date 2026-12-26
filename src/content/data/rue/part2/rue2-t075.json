@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t075",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The recipe",
+  "topic": "phrasal verbs 5",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My grandmother's fish soup was famous along the whole coast, and she would not tell anybody how it was made. A hotel offered her money for it, and she turned it [[1]]. It all came down to one thing, she used to say, and she would tell us before she died.\n\nShe passed [[2]] on a Sunday, very suddenly. We had to face up [[3]] the fact that it was gone. My cousins and I tried for years. We cut [[4]] the garlic, and we left [[5]] the wine. It nearly split the family [[6]], because each of us was sure that the others were lying. When the shouting died [[7]] after yet another Christmas, my youngest cousin said that perhaps nobody had ever known. It was she who thought of asking the fishmonger. He was very old. He scratched his head. \"She never bought any fish,\" he said. \"She was allergic to it. She made it with chicken.\" We sat in his shop and laughed until we cried, all nine of us. We make it every Christmas now. It does not taste the same, and we put that [[8]] to the fact that we know.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "down"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn down' = odmítnout."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "away"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'pass away' = zemřít."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "to"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'face up to' = postavit se čelem."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'cut out' = úplně vyřadit."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'leave out' = vynechat."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'split up' = rozejít se."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "down",
+        "away"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'die down' = utichnout."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "down"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'put down to' = přičítat."
+      }
+    }
+  ]
+}

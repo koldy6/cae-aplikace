@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t004",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A town with two names",
+  "topic": "relative words 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The town [[1]] I grew up has two names, one for each of the languages that are spoken there. The signs show both of them, [[2]] surprises visitors, who often think that they have driven through two different places. My parents, both of [[3]] were teachers, spoke one language at breakfast and the other at supper.\n\nThere is a baker [[4]] bread is famous on both sides of the river. He refuses to say which language is his own. \"[[5]] you need is a loaf,\" he tells people who ask, \"so point at it.\" I remember the day [[6]] a politician came and made a speech about keeping the two sides apart. He had brought ten boxes of flags with him, none of [[7]] he took home again: the children had turned them into kites, and the kites had two colours. [[8]] thought of it first deserves a prize, but nobody has ever admitted it. The baker smiles when you mention the matter. His own flour sacks, as everyone noticed at the time, were short of string.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "where"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'where' = kde."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'which' = což."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "whom"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "Po předložce o lidech 'whom'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "whose"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whose' = jehož."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "What"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'what' = to, co."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "when",
+        "that"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'the day when' = den, kdy."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "Po předložce o věcech 'which'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Whoever"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whoever' = kdokoli."
+      }
+    }
+  ]
+}

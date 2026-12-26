@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t078",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The wall in Mill Street",
+  "topic": "street art",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the morning there was a painting on the wall of Mr Ali's shop. It had appeared [[1]]. It showed a very large and [[2]] cat with a fish on its head. Mr Ali rang the police, because it was [[3]] damage, and then he went out to look at it again.\n\nThe [[4]] of the neighbours were mixed. Some thought it [[5]]. Others were [[6]]. The meaning of the fish was discussed for a whole week. Then somebody came from a newspaper, and asked if it might not be the work of one of the most famous [[7]] in the country. Suddenly there was glass in front of it, and a guard, and [[8]] buses had to turn round in the yard. Mr Ali sold a great deal of tea. It was worth more than the house, they told him. He should cut it out and sell it. He was still thinking about it when a girl of twelve came into the shop and put two pounds on the counter. \"It's for the paint,\" she said. \"I took it from my dad's shed. I'm sorry about the wall. I thought that you looked sad.\" He has never told the newspaper. The glass is still there. So is the cat.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "NIGHT",
+      "answers": [
+        "overnight"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'overnight' = přes noc."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "COLOUR",
+      "answers": [
+        "colourful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'colourful' = barevný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CRIME",
+      "answers": [
+        "criminal"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'criminal' = trestný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "REACT",
+      "answers": [
+        "reactions"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reaction' = reakce."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ACCEPT",
+      "answers": [
+        "unacceptable"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unacceptable' = nepřijatelný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "DELIGHT",
+      "answers": [
+        "delighted"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'delighted' = nadšený."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ART",
+      "answers": [
+        "artists"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'artist' = umělec."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "TOUR",
+      "answers": [
+        "tourist"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'tourist attraction' = turistická atrakce."
+      }
+    }
+  ]
+}

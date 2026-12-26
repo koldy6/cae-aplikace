@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t014",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How a rumour is made",
+  "topic": "media and news",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On a Monday in October somebody in a small town in Kent wrote on the internet that the swimming pool was going to be sold. By lunchtime the news had [[1]] quickly through every school. By the evening there were two hundred angry people outside the town hall, and on Tuesday the story [[2]] the headlines of a national newspaper. The mayor, who had been on a plane, refused to [[3]] on the report, for the simple reason that she had never heard of it. This was taken as proof.\n\nThe rumour [[4]] out to be false. The person who had started it had misread a notice about the sale of the pool's old chairs. No harm had been meant. But a study which [[5]] with the case shows how quickly we [[6]] things out of proportion, and how little we care about corrections: the article that explained the mistake was read by one person in forty. Its authors [[7]] attention to a simple habit. Before you pass something on, they say, [[8]] in mind that you may be the next link in the chain, and wait for ten minutes. In the town in question, a third of the people still believe that the pool has been sold. Many of them swim there.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "poured",
+        "B": "expanded",
+        "C": "stretched",
+        "D": "spread"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'news spreads' = zprávy se šíří."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "hit",
+        "B": "beat",
+        "C": "struck",
+        "D": "kicked"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'hit the headlines' = dostat se do titulků."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "say",
+        "B": "comment",
+        "C": "remark",
+        "D": "answer"
+      },
+      "answer": "B",
+      "type": "dependent-preposition",
+      "explanation": {
+        "cs": "'comment on' = vyjádřit se k."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "turned",
+        "B": "came",
+        "C": "went",
+        "D": "ended"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'turn out' = ukázat se."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "deals",
+        "B": "treats",
+        "C": "handles",
+        "D": "covers"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'deal with' = zabývat se; ostatní slovesa jsou bez 'with'."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "throw",
+        "B": "push",
+        "C": "blow",
+        "D": "draw"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'blow sth out of proportion' = zveličit."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "pulled",
+        "B": "took",
+        "C": "made",
+        "D": "drew"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'draw attention to' = upozornit na."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "carry",
+        "B": "take",
+        "C": "bear",
+        "D": "have"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'bear in mind' = mít na paměti."
+      }
+    }
+  ]
+}

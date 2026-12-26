@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t006",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Back to school at sixty",
+  "topic": "studying",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "At the age of sixty, Edward Nash decided to finish what he had begun. He had [[1]] out of university after a year, back in the 1970s, to play the guitar in a band which nobody now remembers. The first lecture was a shock. The students around him typed without looking at their fingers, and the lecture itself was so dull that he [[2]] off in the third row.\n\nHe soon learned how to manage. Because he had missed forty years, he had a great deal to [[3]] up on, and a girl named Priya, who sat next to him, offered to share her notes. In return he helped her with her essays, since he had an excellent [[4]] of English and she was still a little unsure of hers. \"Don't [[5]] behind,\" she used to tell him, \"or you'll never see daylight again.\" He learned whole poems by [[6]] on the bus. In the oral examination the professor asked him about the 1970s, and Edward simply told him what he remembered. He [[7]] the exam with flying colours. Now he is trying to [[8]] up on his French, because Priya has invited him to her wedding in Lyon.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "fell",
+        "B": "left",
+        "C": "dropped",
+        "D": "gave"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'drop out of' = předčasně odejít ze školy."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "bowed",
+        "B": "shook",
+        "C": "bent",
+        "D": "nodded"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'nod off' = usnout, klímnout."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "hold",
+        "B": "fetch",
+        "C": "reach",
+        "D": "catch"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'catch up on' = dohnat."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "command",
+        "B": "order",
+        "C": "rule",
+        "D": "power"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'have a good command of' = dobře ovládat jazyk."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "go",
+        "B": "fall",
+        "C": "jump",
+        "D": "step"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fall behind with' = zpozdit se s."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "head",
+        "B": "heart",
+        "C": "memory",
+        "D": "mind"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'learn by heart' = naučit se nazpaměť."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "passed",
+        "B": "took",
+        "C": "succeeded",
+        "D": "made"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'pass with flying colours' = projít na výbornou."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "brush",
+        "B": "clean",
+        "C": "polish",
+        "D": "wash"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'brush up on' = oprášit znalosti."
+      }
+    }
+  ]
+}

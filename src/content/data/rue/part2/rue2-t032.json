@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t032",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The strike of one",
+  "topic": "work problems",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On the first of March Lars Holm, who worked in a biscuit factory, sat down on the floor and refused to get up. He was fed [[1]] with broken promises. A colleague had been fired [[2]] complaining about the heat, and [[3]] of the others, who were all afraid for their jobs, had dared to say a word.\n\nThe director came down to see him. There was no [[4]] to make a scene, he said, as they could easily talk about it upstairs. Lars said that he was not making a scene; he was sitting. He had worked [[5]] hard as anybody for twenty-two years, he got paid [[6]] the hour, and he was quite willing to be paid nothing for this one. The biscuits went round him. By the afternoon the factory was behind [[7]] its orders, because everybody walked past slowly in order to look. The second day was the same. On the third day there was a cushion on the floor, and nobody knew who had put it there. On the fourth there were eleven people sitting beside him. The director was [[8]] the point of calling the police when his own secretary took off her shoes and sat down as well. The colleague was back at work by Monday, and there are now fans in the ceiling. Lars got up. His knees hurt, he said. He has kept the cushion.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fed up with' = mít dost."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'fired for' = vyhozen za."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "none"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'none of us' = nikdo z nás."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "need"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'no need to' = není třeba."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "as"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'as hard as' = stejně tvrdě jako."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'by the hour' = od hodiny."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "with"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'behind with' = pozadu s."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "on"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on the point of' = těsně před."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t009",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "When the river came back",
+  "topic": "weather and nature",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "For most of the year the Orla is the kind of river that children can jump across. In March, after nine days during which it had been [[1]] with rain, it burst its [[2]] in the middle of the night and carried away two bridges and a bakery. The flood [[3]] extensive damage to crops all along the valley. When the fog finally [[4]] the next day, the farmers saw that their fields had become a lake.\n\nWhat followed was unusual. The easy answer would have been to build a higher wall. Instead, the villages asked why the water had come so fast. Upstream, whole hillsides of trees had been [[5]] down in the 1980s to make space for a road, and there was nothing left to hold the rain. So they planted new ones, forty thousand in three years, and let part of the land turn into marsh. Nobody claims that a single valley can [[6]] climate change. But the water now takes four days to arrive instead of one, and the new forest is already [[7]] to birds that no one had seen there for decades. One of them, a small brown heron, had been on the [[8]] of extinction in this region. It nests, as it happens, where the bakery used to be.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "dropping",
+        "B": "falling",
+        "C": "pouring",
+        "D": "spilling"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'pour with rain' = lít jako z konve."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "sides",
+        "B": "shores",
+        "C": "edges",
+        "D": "banks"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'burst its banks' = vylít se z břehů."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "made",
+        "B": "put",
+        "C": "caused",
+        "D": "gave"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'cause damage' = způsobit škodu; 'make damage' se neříká."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "raised",
+        "B": "lifted",
+        "C": "jumped",
+        "D": "climbed"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'fog lifts' = mlha se zvedá."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "taken",
+        "B": "knocked",
+        "C": "put",
+        "D": "cut"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'cut down' = pokácet."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "tackle",
+        "B": "hold",
+        "C": "touch",
+        "D": "treat"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'tackle a problem' = řešit problém."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "house",
+        "B": "place",
+        "C": "habitat",
+        "D": "home"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be home to' = být domovem pro."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "verge",
+        "B": "border",
+        "C": "side",
+        "D": "limit"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on the verge of' = na pokraji."
+      }
+    }
+  ]
+}

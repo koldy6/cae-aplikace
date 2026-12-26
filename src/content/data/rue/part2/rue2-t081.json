@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t081",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Last across the line",
+  "topic": "the marathon runner",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In every marathon somebody has to be last, and in Bristol it is Harold Dove. He took [[1]] running at sixty-nine, when his wife died, because the house was too quiet. [[2]] his bad hip he has finished eleven races, and he [[3]] never once been in a hurry.\n\nHis doctor advised him [[4]] it. Harold sent him a photograph of the medal. In the first months he could go [[5]] further than the letter box. Now he is out [[6]] morning before the birds, and he is in [[7]] shape, he says, than he was at fifty. He has no intention [[8]] getting faster. When you are at the front, all you see is the road, but at the back there are people. He has walked beside a bride who was crying, and a man dressed as a rhinoceros. He has carried other people's shoes. He knows that by the time he reaches the end they will have taken down the tent. Last year he came round the final corner at dusk and it was all still there. Four hundred runners had waited, with their medals round their necks. They clapped him in. He thanked them politely. Then he asked who was making the tea.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'take up' = začít s koníčkem."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Despite"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'despite' = navzdory."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "has"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'has since done' = od té doby."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "against"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'advise against' = nedoporučit."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "no"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'no more than' = pouze, ne víc než."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "every",
+        "each"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'every morning' = každé ráno."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "better"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'in better shape than' = v lepší kondici než."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'no intention of' = nemít v úmyslu."
+      }
+    }
+  ]
+}

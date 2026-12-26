@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t006",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Two of a kind",
+  "topic": "pronouns and quantifiers 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] people can tell the Marsh twins apart, and they have never done anything to help. One of them is a surgeon; the [[2]] drives a taxi. They live on [[3]] own, at opposite ends of the same town, and they may not see [[4]] other for weeks. All the same, there are stories.\n\nA man once got into a taxi outside the hospital with his arm in a bandage, looked at the driver and screamed. A patient woke up after an operation and said that he had very [[5]] money with him, but could pay for the ride by card. The twins find this very funny. Their parents did not: [[6]] of them could ever be sure whom they had just sent to bed. I met the two brothers at a party last month. There was [[7]] point in asking which was which, because they would only have lied. \"Help [[8]] to some cake,\" said one of them to me. I did, and I cut my finger. He looked at it, said that it was nothing and put a plaster on it very neatly. Then he asked where I was going, and whether I needed a lift.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Few"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'few' = málokdo."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "other"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'the other' = ten druhý (ze dvou)."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "their"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'on their own' = sami."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "each"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'each other' = navzájem."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "little"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'little' + nepočitatelné = málo."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "neither"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'neither of' = ani jeden ze dvou."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "no",
+        "little"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'there's no point in' = nemá smysl."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "yourself"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'help yourself' = poslužte si."
+      }
+    }
+  ]
+}

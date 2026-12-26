@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t021",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Lost property",
+  "topic": "phrasal verbs 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When you hand something in at the lost property office in Vienna, you have to fill [[1]] a form. I came [[2]] the office by accident, while I was looking for the lavatory, and I stayed for two hours. Mr Gruber, who was brought [[3]] next door to it, has run the place for twenty-six years.\n\nHe has umbrellas, of course, and teeth. He has a wedding dress which someone must have grown [[4]] of, or run away from. Once thieves broke [[5]] the building and took nothing at all; they left a bicycle. He showed me a small violin with a label that had got wet, so that I could not make [[6]] the name. It has been there since 1998. Now and then people ring up. \"Hold [[7]] a moment,\" he says to them, and he goes to look, although he knows every object by heart. Sometimes the search has to be called [[8]] after a year; that is the rule. The things are then sold. He has never been able to do it with the violin. He takes it out at Christmas, he told me, and he tunes it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "in",
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fill in' = vyplnit."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "across"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'come across' = narazit na."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'bring up' = vychovat."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'grow out of' = vyrůst z."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "into"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'break into' = vloupat se."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "out"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make out' = rozeznat."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "on"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'hold on' = počkat."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "off"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'call off' = zrušit."
+      }
+    }
+  ]
+}

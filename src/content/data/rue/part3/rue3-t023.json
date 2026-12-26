@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t023",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who weighed the soul",
+  "topic": "science",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1907 an American doctor named MacDougall claimed that he had made an extraordinary [[1]]: the human soul weighed twenty-one grams. He had put dying people on a scale. His [[2]] were poor, there were only six patients, and four of the results had to be thrown away.\n\nNothing about it could be [[3]] defended, and any careful [[4]] would have ended the matter. Other doctors pointed out a much simpler [[5]]: when the lungs stop cooling the blood the body gets warmer, and so it loses water. But the number was too good. It had been meant [[6]] as a mere footnote, and it has been the title of a song and of a film. We like to have a figure, however [[7]], for something that cannot be counted. MacDougall went on to weigh fifteen dogs, and they lost nothing. He concluded that they had no souls. Anybody who has ever had a dog will doubt at this point that his other findings are very [[8]]. The doctor died in 1920. Nobody, as far as we know, was standing by with a scale.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DISCOVER",
+      "answers": [
+        "discovery"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'discovery' = objev."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "MEASURE",
+      "answers": [
+        "measurements"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'measurement' = měření."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SCIENCE",
+      "answers": [
+        "scientifically"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'scientifically' = vědecky."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ANALYSE",
+      "answers": [
+        "analysis"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'analyse - analysis' = rozbor."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SOLVE",
+      "answers": [
+        "solution"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'solve - solution' = řešení."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "ORIGIN",
+      "answers": [
+        "originally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'originally' = původně."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "HYPOTHESIS",
+      "answers": [
+        "hypothetical"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'hypothetical' = hypotetický."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "VALUE",
+      "answers": [
+        "valuable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'valuable' = cenný."
+      }
+    }
+  ]
+}

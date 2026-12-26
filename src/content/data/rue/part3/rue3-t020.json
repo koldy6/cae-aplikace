@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t020",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bench of quarrels",
+  "topic": "relationships",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Behind the town hall in Trieste there is a bench for couples who are having a [[1]]. It is shaped like an S, so that you sit side by side and look in opposite directions. It was put there after the [[2]] of the mayor's daughter had been broken off three times.\n\nShe was [[3]] and he was rather [[4]]; those who knew them saw no [[5]] at all between them. They sat there in the rain one evening and told each other what they thought. It is easier when you cannot see the face. They have been married for thirty years, and he has proved to be very [[6]]. Not every [[7]] can be saved by a piece of furniture. But the gardener says that the grass is always worn away on both sides. [[8]] brings people there as well, he has noticed: they sit down on one half, and wait. \"You'd be surprised how often somebody takes the other,\" he says. He met his wife like that. He could not see what she looked like. He only thought that she had a kind way of being angry.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "AGREE",
+      "answers": [
+        "disagreement"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'disagreement' = neshoda."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ENGAGE",
+      "answers": [
+        "engagement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'engagement' = zasnoubení."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "AFFECTION",
+      "answers": [
+        "affectionate"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'affectionate' = láskyplný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "FRIEND",
+      "answers": [
+        "unfriendly"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unfriendly' = nepřátelský."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SIMILAR",
+      "answers": [
+        "similarity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'similarity' = podobnost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "SUPPORT",
+      "answers": [
+        "supportive"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'supportive' = podporující."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "MARRY",
+      "answers": [
+        "marriage"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'marry - marriage' = manželství."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "LONELY",
+      "answers": [
+        "Loneliness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'loneliness' = osamělost."
+      }
+    }
+  ]
+}

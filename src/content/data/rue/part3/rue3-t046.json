@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t046",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The postman who read aloud",
+  "topic": "adverbs 4",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1950 almost nobody in San Rocco could read. The village lies in a [[1]] wooded valley, and the post came up twice a week on foot. The postman, Nino, would knock, and he would be greeted [[2]], and then somebody would look at him nervously and hold out the envelope.\n\nSo he read. It took him [[3]] longer to do his round than it was supposed to. He sat in every kitchen and waited [[4]] until they had found their glasses, which were of no use to them. Letters from Argentina he read slowly. Bills he read as [[5]] as he could. He was asked once if he had always done so [[6]]. Basically, yes, he said. But there had been a letter in the winter of 1956, for an old couple whose only son had gone to the mines. He had opened it, and he had read it out, and it had gone [[7]] well: the son sent his love, he was eating properly, he had met a girl. He wrote such letters for nine years. \"I [[8]] hope that they never knew,\" he said. In a drawer, after they had died, all of them were found, tied up with string. On the last one, in a shaky hand, somebody had learned to write \"Thank you, Nino\".",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DENSE",
+      "answers": [
+        "densely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'densely populated' = hustě obydlený."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "WARM",
+      "answers": [
+        "warmly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'warmly' = vřele."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CONSIDER",
+      "answers": [
+        "considerably"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'considerably' = značně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "PATIENT",
+      "answers": [
+        "patiently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'patiently' = trpělivě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "EFFICIENT",
+      "answers": [
+        "efficiently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'efficiently' = efektivně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "HONEST",
+      "answers": [
+        "honestly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'honestly' = upřímně."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SURPRISE",
+      "answers": [
+        "surprisingly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'surprisingly' = překvapivě."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SINCERE",
+      "answers": [
+        "sincerely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'sincerely' = upřímně."
+      }
+    }
+  ]
+}

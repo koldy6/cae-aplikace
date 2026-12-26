@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t041",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How the choir found its voice",
+  "topic": "idioms with animals and nature",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Our office choir was meant to kill two [[1]] with one stone: it would be good for our health, and we would get to know each other. Nobody had expected Trevor. He worked in accounts, he had never said more than \"Good morning\", and he turned out to be a dark [[2]]. When he opened his mouth to sing, the windows shook.\n\nHe begged us not to tell anyone, but somebody let the [[3]] out of the bag, and the director decided that we should perform at the annual dinner. \"Hold your [[4]],\" said Trevor, who had gone white. That was only the tip of the [[5]], as it turned out. He had been a professional singer once, he told us, until the night when he had forgotten the words in front of two thousand people. He had not sung in public since. We did not want to make a mountain out of a [[6]], so we simply went on practising, and all of us learned his part as well as our own. On the evening of the dinner he was under the [[7]], or so he said, but he came. In the second verse he stopped. Sixteen of us sang the line for him, not very beautifully, and he joined in again. He told us afterwards that the rest had been a piece of [[8]].",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "birds",
+        "B": "flies",
+        "C": "cats",
+        "D": "fish"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'kill two birds with one stone' = dvě mouchy jednou ranou."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "dog",
+        "B": "cow",
+        "C": "wolf",
+        "D": "horse"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a dark horse' = člověk se skrytým talentem."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "dog",
+        "B": "cat",
+        "C": "mouse",
+        "D": "rabbit"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'let the cat out of the bag' = prozradit tajemství."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "dogs",
+        "B": "horses",
+        "C": "cows",
+        "D": "sheep"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'hold your horses' = počkej, ne tak rychle."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "mountain",
+        "B": "glacier",
+        "C": "iceberg",
+        "D": "island"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'the tip of the iceberg' = špička ledovce."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "hill",
+        "B": "valley",
+        "C": "molehill",
+        "D": "stone"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'make a mountain out of a molehill' = dělat z komára velblouda."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "rain",
+        "B": "cloud",
+        "C": "storm",
+        "D": "weather"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'under the weather' = necítit se dobře."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "cake",
+        "B": "bread",
+        "C": "pie",
+        "D": "fruit"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a piece of cake' = hračka, snadné."
+      }
+    }
+  ]
+}

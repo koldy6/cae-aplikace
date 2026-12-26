@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t001",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The clock room",
+  "topic": "nouns 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When the town museum had to close one of its rooms, the [[1]] was made by a computer. It counted visitors, and it came to the [[2]] that nobody needed the clocks. There were ninety of them, the finest [[3]] of its kind in the region.\n\nThe caretaker, Mr Novotny, could not hide his [[4]]. He asked for permission to spend one last night there, and wound up every clock. In the morning they all began to strike at once, and they did not agree. There was a good deal of [[5]] in the building. A school class that had come to see the dinosaurs ran up the stairs. The [[6]] was simple, Mr Novotny told them: each clock had been set to the time of the town where it was made. The children stayed for two hours. It must have made an [[7]] on somebody, because on the following day there was a queue. The room is still open. As for the computer, it has been asked to give a better [[8]] of the word \"need\".",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "DECIDE",
+      "answers": [
+        "decision"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'decide - decision' = rozhodnutí."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "CONCLUDE",
+      "answers": [
+        "conclusion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'conclude - conclusion' = závěr."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "COLLECT",
+      "answers": [
+        "collection"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'collection' = sbírka."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "DISAPPOINT",
+      "answers": [
+        "disappointment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'-ment': 'disappointment' = zklamání."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "CONFUSE",
+      "answers": [
+        "confusion"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'confuse - confusion' = zmatek."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EXPLAIN",
+      "answers": [
+        "explanation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "Vypadne 'i': 'explain - explanation'."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "IMPRESS",
+      "answers": [
+        "impression"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'impression' = dojem."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "DEFINE",
+      "answers": [
+        "definition"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'define - definition' = definice."
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t003",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "An island needs a doctor",
+  "topic": "people",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The [[1]] of Fair Skerry, all fifty-four of them, had been without a doctor for a year when they wrote an advertisement. Every [[2]] had to send a photograph of a favourite pair of boots. There were four hundred replies.\n\nA [[3]] for the island, who also drove the bus, explained that they did not need a [[4]]. They needed somebody who could deliver a lamb. One of those who wrote was a [[5]] from Geneva who had always wanted to keep bees. Another was a [[6]] who promised to play the cello to his patients. In the end they chose a former [[7]], Anna Reed, who had gone back to university at forty. She was the only one who had asked a question: what had the last doctor done wrong? \"Nothing,\" they told her. \"He was lonely.\" So before she came they each wrote down one evening of the month. She has never eaten alone on a Friday since. She has six [[8]] now, if you count the two who look after the boat, and a very old pair of boots.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "INHABIT",
+      "answers": [
+        "inhabitants"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'inhabitant' = obyvatel."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "APPLY",
+      "answers": [
+        "applicant"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'applicant' = uchazeč."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SPOKE",
+      "answers": [
+        "spokesperson",
+        "spokesman",
+        "spokeswoman"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'spokesperson' = mluvčí."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SPECIAL",
+      "answers": [
+        "specialist"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'specialist' = odborník."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PHYSICS",
+      "answers": [
+        "physicist"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'physicist' = fyzik; 'physician' = lékař."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "MUSIC",
+      "answers": [
+        "musician"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'musician' = hudebník."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "LIBRARY",
+      "answers": [
+        "librarian"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'librarian' = knihovník."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "EMPLOY",
+      "answers": [
+        "employees"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'employee' = zaměstnanec, 'employer' = zaměstnavatel."
+      }
+    }
+  ]
+}

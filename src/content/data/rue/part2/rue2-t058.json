@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t058",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The man who fell twice",
+  "topic": "accidents",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On 6 January 1998 a window cleaner named Alain Robin fell [[1]] the side of a hotel in Lyon and landed on a lorry full of mattresses. He hurt [[2]] a little when he climbed down from it, but nothing was broken. \"He's lucky to [[3]] alive,\" said the doctor. \"If the lorry had left on time, he would not [[4]] survived.\"\n\nThe driver of the lorry was late because he had been stopped by the police: he was driving [[5]] his lights on. He was fined ninety euros. The police officer had been standing at that corner only because a van had crashed [[6]] a lamp post there the day before. And so on. It [[7]] have gone differently at any point. Robin, who had been taken [[8]] hospital for a night, had plenty of time to think about all this. He wrote to the driver and offered to pay the fine. They became friends. The window cleaner does not like to talk about luck, but he still has one of the mattresses. As for the second fall, it was from a kitchen chair. He was changing a light bulb, at home, and he broke both his arms.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "down"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'fall down the stairs' = spadnout ze schodů."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "himself"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'hurt yourself' = zranit se."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "be"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'lucky to be alive' = mít štěstí, že žije."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "have"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Třetí kondicionál."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "without"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'without' = bez."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "into"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'crash into' = narazit do."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "might",
+        "could",
+        "would"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'it could have been worse' = mohlo to být horší."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'take to hospital' = odvézt do nemocnice."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t081",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bearded saint of Ulm",
+  "topic": "mixed forms 17",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In the church there was a picture of a [[1]] saint who had, according to the priest, a [[2]] power: he found things. The truth is that he had been painted by a baker, and that he looked like him. People came with lost rings, lost dogs, and once with a lost [[3]].\n\nMy aunt did not believe in it. She had lost her driving licence. She walked in [[4]], stood in front of him and told him that she had parked [[5]] because of him, and that she had no time. It was hardly a [[6]] way of speaking to a saint. A visitor who was sitting behind her began to laugh. He was a teacher from Graz, a rather [[7]] man, as he himself used to say, whose pupils fell asleep; he had come in to get out of the rain. He offered to help her look. They looked in the car, and in her bag, and in two cafes. He was [[8]] about it: he asked her to describe the day backwards. By the time they had got to breakfast it was dark. They found it in the end, eleven years later, behind the drawer in the kitchen. By then they had been married for ten.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "BEARD",
+      "answers": [
+        "bearded"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'bearded' = vousatý."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "MIRACLE",
+      "answers": [
+        "miraculous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'miracle - miraculous' = zázračný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "ELECT",
+      "answers": [
+        "election"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'election' = volby."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "CONFIDENT",
+      "answers": [
+        "confidently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'confidently' = sebejistě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ILLEGAL",
+      "answers": [
+        "illegally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'illegally' = nezákonně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "SATISFY",
+      "answers": [
+        "satisfactory"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'satisfactory' = uspokojivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "BORE",
+      "answers": [
+        "boring"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'boring' = nudný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "IMAGINE",
+      "answers": [
+        "imaginative"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'imaginative' = nápaditý."
+      }
+    }
+  ]
+}

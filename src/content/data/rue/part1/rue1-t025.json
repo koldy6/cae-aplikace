@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t025",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A lesson from a thief",
+  "topic": "phrasal verbs with make, give and fall",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On my first day in Naples a boy on a scooter made [[1]] with my bag. In it were my money, my telephone and the only copy of a speech that I was due to give the next morning. I sat down on the steps of a church. I could not even make [[2]] what the signs said, because my glasses had been in the bag as well.\n\nA woman who was giving [[3]] free water to a group of runners came over and asked me what had happened. It was my accent that had given me [[4]], she said; I might as well have worn a flag. She did not give [[5]] until I had agreed to come home with her. There were nine people round the table, and a bowl of lemons that gave [[6]] a scent which I can still remember. They wanted to hear the speech. I could not recall a word of it, so I made [[7]] another one, about a man who loses everything and is given lunch. They corrected it, all nine of them at once. The next day I gave that speech instead. I had expected the whole thing to fall [[8]], and it was the only time in my life that an audience has stood up. I should like to thank the boy, if he reads this.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "off",
+        "B": "up",
+        "C": "out",
+        "D": "over"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make off with' = utéct s."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "up",
+        "B": "out",
+        "C": "off",
+        "D": "over"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make out' = rozeznat."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "up",
+        "B": "in",
+        "C": "out",
+        "D": "off"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'give out' = rozdávat."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "up",
+        "B": "in",
+        "C": "over",
+        "D": "away"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'give away' = prozradit."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "off",
+        "B": "over",
+        "C": "in",
+        "D": "out"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'give in' = ustoupit."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "off",
+        "B": "up",
+        "C": "in",
+        "D": "over"
+      },
+      "answer": "A",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'give off' = vydávat (vůni)."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "on",
+        "B": "over",
+        "C": "up",
+        "D": "off"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'make up' = vymyslet si."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "out",
+        "B": "off",
+        "C": "over",
+        "D": "through"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fall through' = nevyjít."
+      }
+    }
+  ]
+}

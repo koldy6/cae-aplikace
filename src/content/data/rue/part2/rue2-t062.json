@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t062",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Living with a tortoise",
+  "topic": "animals",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Tortoises can live for [[1]] to a hundred and fifty years, so you do not buy one; you join it. Ours is called Winston. He came with the house. [[2]] all animals show their feelings, and Winston shows only one, which is a kind of tired surprise.\n\nMy son was allergic [[3]] everything with fur, and he treated Winston as [[4]] he were a dog. He taught him to walk on a lead. It took them forty minutes to reach the gate. \"Is he able [[5]] hear me?\" he used to ask, and we said that we thought so. One summer Winston disappeared. We looked everywhere. A bird can fly [[6]], but how do you lose a tortoise? He was away for eleven months. Then one morning I had the feeling that somebody was looking [[7]] me while I was hanging out the washing. He was standing beside the gate. My son has a daughter of his own now. She is still too young [[8]] walk, but she can crawl, and last Sunday the two of them set out across the lawn, side by side. I should not like to say who was ahead.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "up"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'up to' = až."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Not"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'not all' = ne všichni."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "to"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'allergic to' = alergický na."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "if",
+        "though"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as if' = jako by."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "to"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'able to' = schopen."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "away",
+        "off"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'fly away' = odletět."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "at"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look at' = dívat se na."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'too ... to' = příliš na to, aby."
+      }
+    }
+  ]
+}

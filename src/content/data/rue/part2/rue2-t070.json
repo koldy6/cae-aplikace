@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t070",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Chalk and cheese",
+  "topic": "harder mix 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Nora and Bill are as different [[1]] chalk and cheese, and for thirty years they have run a hotel together. She is at her [[2]] at six in the morning. He is not seen before eleven. He is every [[3]] as stubborn as she is, but he does it silently.\n\nThey once had an argument about a lamp. She wanted it on the left. Things went from bad to [[4]], and for a whole summer they spoke to each other only through the cook. The hotel did not suffer; [[5]] anything, it was fuller than ever, because the guests enjoyed it. The cook was [[6]] the happier for it, and in September he put the lamp in the soup. [[7]] the same, neither of them would say sorry. \"I would no [[8]] apologise than fly,\" said Nora. That night there was a storm, and the electricity failed. She heard Bill come down in the dark. She heard him fall over something, and swear, and then she heard nothing at all. She ran. He was sitting on the floor with a grin from ear to ear, holding the lamp, which he had been trying to put on the left. \"In the event of an accident,\" he said, \"please inform my wife.\" It hangs from the ceiling now, exactly in the middle. The guests are always hitting their heads on it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "as"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'as different as chalk and cheese' = úplně rozdílní."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "best"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'be at your best' = být ve vrcholné formě."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "bit"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'every bit as ... as' = zrovna tak."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "worse"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'go from bad to worse' = zhoršovat se čím dál víc."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "if"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'if anything' = pokud vůbec něco, tak."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "none"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'none the happier' = o nic šťastnější."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "All",
+        "Just"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'all the same' = přesto."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "more"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'no more ... than' = o nic spíš ... než."
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t031",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The last lighthouse keeper",
+  "topic": "adjective and noun pairs",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There was [[1]] traffic on the coast road, and by the time I reached the point it was nearly dark. Hamish Reid was waiting at the gate. He speaks with a [[2]] Scottish accent, he used to be a [[3]] smoker, and until 1998 he was the last man in the country to live in a lighthouse and be paid for it. Then a computer took over.\n\nI had only a [[4]] idea of what a keeper actually did. He showed me. He had climbed the 211 steps four times a night, wound up the machinery by hand, and written down the weather in a book. He told me about a [[5]] escape in the winter of 1979, when a wave had taken the door away just after he had closed it. \"They sent a man in a suit to thank us,\" he says. \"He made a [[6]] speech and looked at his watch.\" There was [[7]] support for keeping the lights as they were, but it came too late. Hamish has only a [[8]] memory of the last evening. He knows that he switched off the lamp, and that he then walked down, and sat in his car, and waited for it to go on again by itself. It did. He had hoped, a little, that it would not.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "heavy",
+        "B": "strong",
+        "C": "hard",
+        "D": "thick"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'heavy traffic' = hustý provoz."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "big",
+        "B": "hard",
+        "C": "strong",
+        "D": "high"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'strong accent' = silný přízvuk."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "strong",
+        "B": "hard",
+        "C": "thick",
+        "D": "heavy"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'heavy smoker' = silný kuřák."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "raw",
+        "B": "rude",
+        "C": "bumpy",
+        "D": "rough"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a rough idea' = hrubá představa."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "slim",
+        "B": "narrow",
+        "C": "tight",
+        "D": "thin"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a narrow escape' = o vlásek."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "tiny",
+        "B": "low",
+        "C": "brief",
+        "D": "thin"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a brief speech' = krátký proslov."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "spacious",
+        "B": "lengthy",
+        "C": "stretched",
+        "D": "widespread"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'widespread support' = široká podpora."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "vast",
+        "B": "grey",
+        "C": "vague",
+        "D": "thin"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a vague memory' = mlhavá vzpomínka."
+      }
+    }
+  ]
+}

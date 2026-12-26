@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t081",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The day the clocks were wrong",
+  "topic": "tricky look-alikes",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On the [[1]] day when the railway came to Lower Finch, in 1847, the train arrived eleven minutes before it had left. Every town at that time had its own clock, which was set by the sun, and nobody had thought that this could [[2]] anyone but farmers. The [[3]] of the village school, who was waiting on the platform with a brass band, was so upset that he dropped his speech.\n\nThe railway company gave the villagers some [[4]]: they should put their clocks right. The villagers replied that it was the train that was wrong. [[5]] being proud, they were stubborn, and they saw no reason to [[6]] eleven minutes of their lives because of a machine. For five years the church tower had two minute hands, one black and one red. An [[7]] solution, somebody called it, as it saved buying a second clock. To make sure that nobody missed the train, a boy was paid to stand in the square and shout. He was my great-great-grandfather. When he was asked in later life which hand had been the right one, he refused to [[8]]. \"The black one was the time,\" he would say. \"The red one was the train.\" My own watch, I am told, is always a little slow.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "historical",
+        "B": "historic",
+        "C": "history",
+        "D": "hysterical"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'historic' = historicky významný."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "effect",
+        "B": "infect",
+        "C": "reflect",
+        "D": "affect"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'affect' = mít vliv na; 'effect' = účinek."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "principle",
+        "B": "principal",
+        "C": "prince",
+        "D": "principled"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'principal' = ředitel; 'principle' = zásada."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "advice",
+        "B": "advise",
+        "C": "advises",
+        "D": "advices"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'advice' = rada, nepočitatelné; 'advise' = radit."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "Beside",
+        "B": "Aside",
+        "C": "Inside",
+        "D": "Besides"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'besides' = kromě; 'beside' = vedle."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "lose",
+        "B": "loose",
+        "C": "lost",
+        "D": "loss"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'lose' = ztratit; 'loose' = volný."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "economic",
+        "B": "economical",
+        "C": "economics",
+        "D": "economist"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'economical' = úsporný; 'economic' = hospodářský."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "collaborate",
+        "B": "celebrate",
+        "C": "elaborate",
+        "D": "deliberate"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'elaborate on' = rozvést podrobněji."
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t005",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The race that nobody won",
+  "topic": "linking words 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The village of Upper Dale holds a race every August, and [[1]] you have seen it you will not believe the rules. Two teams push a bed up a hill. There must be somebody in it, and that person has to look as [[2]] he or she were asleep. [[3]] the danger, for there is a pond at the bottom, no one has ever been badly hurt.\n\nLast year my cousin was the sleeper. He had eaten nothing since breakfast so [[4]] to be as light as possible, and he had put on a swimming costume under his pyjamas in [[5]] things went wrong. They did. Both beds reached the top at the same moment, and it was [[6]] steep there that neither team could hold on. [[7]] only did they roll all the way back down, but they also met in the middle. The judges could not agree about the winner. In the end they said that both teams could have the prize, provided [[8]] they got it out of the water themselves. It was a cheese. My cousin, who had not opened his eyes once, was carried home in triumph.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "unless"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'unless' = pokud ne."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "though",
+        "if"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as though / as if' = jako by."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "Despite"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'despite' + podstatné jméno; nenásleduje 'of'."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "as"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so as not to' = aby ne-."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "case"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'in case' = pro případ, že."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "so"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so ... that' = tak, že."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "Not"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'not only' na začátku + inverze."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'provided that' = pod podmínkou, že."
+      }
+    }
+  ]
+}

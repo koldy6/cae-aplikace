@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t043",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The worst audition of my life",
+  "topic": "adjectives 5",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I have done some [[1]] things in my life, but none of them comes near the audition for \"Hamlet\". I had prepared for it for months. I had [[2]] notes on every line. When my name was called I walked out into a [[3]] hall, opened my mouth, and said the whole speech in the voice of a duck.\n\nI still do not know why. I was so [[4]] that I went on. There were three people at the table. One of them wore an [[5]] grey suit, and he put down his pen. I expected some [[6]] remark. I got to the end, which is tiring enough even for a man, and there was a silence. \"Could you do that again?\" said the one in the suit. I was [[7]]. Was it not enough? He gave me an encouraging smile. \"The same,\" he said, \"but a little sadder.\" I did it again. I have been a duck for eleven years now, on a children's programme which is said to be [[8]]. My son is at drama school. He asked me not to come to his first night, but there was a feather on his mirror, for luck.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "EMBARRASS",
+      "answers": [
+        "embarrassing"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'embarrassing' = trapný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "DETAIL",
+      "answers": [
+        "detailed"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'detailed' = podrobný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "SPACE",
+      "answers": [
+        "spacious"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'spacious' = prostorný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "EMBARRASS",
+      "answers": [
+        "embarrassed"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'embarrassed' = v rozpacích."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ELEGANCE",
+      "answers": [
+        "elegant"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'elegance - elegant' = elegantní."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "HEART",
+      "answers": [
+        "heartless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'heartless' = bezcitný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "ASTONISH",
+      "answers": [
+        "astonished"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'astonished' = užaslý."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "EDUCATION",
+      "answers": [
+        "educational"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'educational' = vzdělávací."
+      }
+    }
+  ]
+}

@@ -37,8 +37,8 @@ export type DrillSet = GapSet | Rue4Set | Rue7Set | ReadingSet;
 export type DrillQuestion = GapQuestion | Rue4Set['items'][number] | Rue7Set['questions'][number] | ReadingSet['questions'][number];
 export const isDrillSet = (s: ContentSet): s is DrillSet => s.paper === 'rue';
 export const questionsOf = (s: DrillSet): DrillQuestion[] => (s.part === 4 ? s.items : s.questions);
-/** Quick set: 10 separate sentences instead of an exam-style text (Parts 1-4). */
-export const isQuick = (s: ContentSet): boolean => isDrillSet(s) && s.part <= 4 && questionsOf(s).length === 10;
+/** Quick set: 10 key word transformations instead of the 6 in the exam (Part 4). */
+export const isQuick = (s: ContentSet): boolean => isDrillSet(s) && s.part === 4 && questionsOf(s).length === 10;
 
 /** Open answers can be self-marked. */
 export const isOpen = (part: number): boolean => part === 2 || part === 3 || part === 4;

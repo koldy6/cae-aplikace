@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t078",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The kettle that came home",
+  "topic": "shopping and services",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I am no good at shopping. I buy things on [[1]], or because the assistant looks sad. So when I saw an old copper kettle in a market in Antwerp for six euros, I could not [[2]] it. It was a real [[3]], the man said. He was [[4]] off everything that he had, because he was moving to Spain, and he could not give me a [[5]], but he gave me his word.\n\nIt leaked. My wife, who always likes to [[6]] around for a week before she buys a sponge, asked whether I was going to ask for a [[7]]. I said that you could not do that to a man who was moving to Spain. I took it to a shop that mended such things. They did not have the right metal [[8]] stock just then, and I was told to come back in a month. When I did, the old woman behind the counter had it in front of her, and she was crying. There was a small letter M under the handle. Her father had made it, she told me, in 1938, and it had been taken from their house with everything else. She asked what I wanted for it. I said that we did not need a kettle. It was the best six euros that I have ever spent.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "pulse",
+        "B": "instance",
+        "C": "impulse",
+        "D": "reflex"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'on impulse' = impulzivně."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "refuse",
+        "B": "resist",
+        "C": "oppose",
+        "D": "deny"
+      },
+      "answer": "B",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'can't resist + -ing' = neodolat."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "discount",
+        "B": "cheap",
+        "C": "sale",
+        "D": "bargain"
+      },
+      "answer": "D",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'a bargain' = výhodná koupě."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "buying",
+        "B": "giving",
+        "C": "selling",
+        "D": "putting"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'sell off' = vyprodávat."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "recipe",
+        "B": "reception",
+        "C": "receipt",
+        "D": "prescription"
+      },
+      "answer": "C",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'receipt' = účtenka; 'recipe' = recept na vaření."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "look",
+        "B": "shop",
+        "C": "buy",
+        "D": "walk"
+      },
+      "answer": "B",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'shop around' = porovnat nabídky."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "repay",
+        "B": "refund",
+        "C": "return",
+        "D": "reward"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'refund' = vrácení peněz."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "by"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in stock' = na skladě."
+      }
+    }
+  ]
+}

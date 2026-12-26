@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t036",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Why I walk to work",
+  "topic": "linking words",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] it was raining this morning, I went to work on foot. It takes me an hour and ten minutes, [[2]] the bus takes twelve. My colleagues think that I am either ill or very poor. I took it up two years ago, when the main road was closed; [[3]], the buses did not run, and I had no choice. After a week the road was opened again, and I went on walking.\n\nI leave early, [[4]] that I can go along the river. I always carry an umbrella in case it gets worse, and I have never used it. [[5]] far as I know, I am the only person in the office who has seen a kingfisher this year. I have thought about my mother's birthday, and about how to end a difficult letter, and sometimes about nothing at all, which is harder than it sounds. People ask me how they can start. You can do it as [[6]] as you do not call it exercise, I tell them. [[7]] you enjoy it, you will give it up by March. My boss has begun to walk as [[8]], though only on Fridays. He says that it is for his back. This morning I saw him standing on the bridge, quite still, with the rain running down his neck.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "Despite",
+        "B": "However",
+        "C": "Although",
+        "D": "Because"
+      },
+      "answer": "C",
+      "type": "linking",
+      "explanation": {
+        "cs": "'although' + věta; 'despite' + podstatné jméno."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "whereas",
+        "B": "despite",
+        "C": "unlike",
+        "D": "instead"
+      },
+      "answer": "A",
+      "type": "linking",
+      "explanation": {
+        "cs": "'whereas' = kdežto."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "nevertheless",
+        "B": "otherwise",
+        "C": "meanwhile",
+        "D": "consequently"
+      },
+      "answer": "D",
+      "type": "linking",
+      "explanation": {
+        "cs": "'consequently' = v důsledku toho."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "for",
+        "B": "so",
+        "C": "because",
+        "D": "order"
+      },
+      "answer": "B",
+      "type": "linking",
+      "explanation": {
+        "cs": "'so that' = aby."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "That",
+        "B": "Such",
+        "C": "As",
+        "D": "Too"
+      },
+      "answer": "C",
+      "type": "linking",
+      "explanation": {
+        "cs": "'as far as I know' = pokud vím."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "long",
+        "B": "far",
+        "C": "well",
+        "D": "soon"
+      },
+      "answer": "A",
+      "type": "linking",
+      "explanation": {
+        "cs": "'as long as' = pokud (pod podmínkou)."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "If",
+        "B": "Until",
+        "C": "Without",
+        "D": "Unless"
+      },
+      "answer": "D",
+      "type": "linking",
+      "explanation": {
+        "cs": "'unless' = pokud ne."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "good",
+        "B": "well",
+        "C": "also",
+        "D": "much"
+      },
+      "answer": "B",
+      "type": "linking",
+      "explanation": {
+        "cs": "'as well as' = stejně jako, a také."
+      }
+    }
+  ]
+}

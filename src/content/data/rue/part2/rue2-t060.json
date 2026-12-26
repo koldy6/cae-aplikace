@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t060",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Questions from class 3B",
+  "topic": "science facts",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every week Dr Amara Obi, who is an astronomer, answers letters from children. \"Does the Sun go [[1]] the Earth?\" asks a boy named Leo. \"No,\" she writes, \"it is the other way about, and it was very hard to believe when people first heard it.\"\n\nIs there anybody on the Moon? [[2]] is no life there, she explains, but there are some footprints, and they will stay for millions of years, as there is no wind to blow them away. Why do you see lightning before you hear thunder? Because sound travels more slowly [[3]] light. What is my brain made [[4]] of? Mostly water, and some electricity. Do we know for [[5]] how many stars there are? We do not. A girl asked what would be left of the snow on Kilimanjaro when she was old, and Dr Obi thought for a long time before she answered. The last of it [[6]] have melted by then, she wrote; but she added that nothing proves [[7]] people cannot change their habits. She keeps all the letters. [[8]] simpler the question is, she says, the longer it takes her to answer it.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "round",
+        "around"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'go round' = obíhat."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "There"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'there is' = existuje."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'more slowly than' = pomaleji než."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'be made up of' = skládat se z."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "sure",
+        "certain"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'for sure' = s jistotou."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "will"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předbudoucí čas."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "that"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'prove that' = dokázat, že."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "The"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'the ... the' s komparativem."
+      }
+    }
+  ]
+}

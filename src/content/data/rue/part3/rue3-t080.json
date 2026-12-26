@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t080",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The firm of Hart and Daughter",
+  "topic": "family businesses",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]], the eldest child took over the shop, and there had never been many [[2]] about it. The disadvantage was that the eldest child had always been a boy. Now there was only Ivy, and for nearly a century the sign had said \"Hart and Son\".\n\nHer father sold clocks. He was [[3]] to change the sign, he told her, for professional reasons: customers knew it. She did not quarrel with him. She came to work every day, and she was [[4]] good at it. She looked after the old customers with great [[5]], and she remembered the names of their dogs. It was this [[6]] touch, his accountant told him, that accounted for the [[7]] of the business. He grunted. On the day of his [[8]] there was a small party among the clocks. He had not said a word about the sign. When she came to open the shop on the following Monday, a ladder was leaning against the wall. He was standing on it, at the age of seventy-four, with a brush in his hand. He had got as far as the D. \"Don't talk to me,\" he said. \"I'm trying to get it straight. It'll have to last for a hundred years.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "TRADITION",
+      "answers": [
+        "Traditionally"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'traditionally' = tradičně."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ARGUE",
+      "answers": [
+        "arguments"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "Vypadne 'e': 'argument' = hádka."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "WILLING",
+      "answers": [
+        "unwilling"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unwilling' = neochotný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "EXTREME",
+      "answers": [
+        "extremely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'extremely' = nesmírně."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "LOYAL",
+      "answers": [
+        "loyalty"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'loyalty' = věrnost."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "PERSON",
+      "answers": [
+        "personal"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'personal' = osobní."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SURVIVE",
+      "answers": [
+        "survival"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'survival' = přežití."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "RETIRE",
+      "answers": [
+        "retirement"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'retirement' = odchod do důchodu."
+      }
+    }
+  ]
+}

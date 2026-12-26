@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t069",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A town without a mayor",
+  "topic": "harder mix 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The mayor of Fossa left his office on a Monday morning, never to return. He had left a note, which said that there was more to life [[1]] paper. [[2]] from being shocked, the town was rather relieved. The election was a year away. Who would run the place until then? Most people could not name the councillors, [[3]] alone trust them.\n\nIt was the postwoman who suggested a bell. If something was in need of attention, you rang it, and whoever came was the council. With [[4]] without a mayor, the holes in the road had to be filled. On the first evening four people came, and on the second there were sixty. The system was good in [[5]] far as it was quick; the trouble was that children enjoyed it, too. [[6]] of the hour, there was always somebody at the bell. By the spring the old way of doing things had been [[7]] but forgotten. Then the mayor came back, brown from the sun. Nobody was angry. \"[[8]] that as it may,\" he was told, when he tried to explain, \"it's your turn.\" The bell had just rung. There was a cow in the library.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "than"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'there's more to ... than' = je víc než jen."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "Far"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'far from + -ing' = vůbec ne, naopak."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "let"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'let alone' = natož."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "or"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'with or without' = s ... nebo bez."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "so"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'in so far as' = pokud, v tom smyslu."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "Regardless"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'regardless of' = bez ohledu na."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "all"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'all but' = téměř."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Be"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be that as it may' = ať je to jakkoli."
+      }
+    }
+  ]
+}

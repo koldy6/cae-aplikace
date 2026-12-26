@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t051",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A night in the snow hotel",
+  "topic": "fine shades of meaning",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The receptionist, a man of [[1]] words, gave me a sleeping bag and pointed to a door made of ice. Everything in the hotel was made of ice: the walls, the chairs and the bed. The light was too [[2]] to read by, and it was so quiet that I could hear my own eyelashes. By four in the morning I was [[3]] awake. My nose hurt. In the next room somebody who had paid as much as I had was [[4]] asleep and snoring.\n\nI got up and went out. The path behind the building was so [[5]] that I had to use my hands, but it led to a hut with a stove, and there sat the receptionist. He gave me soup. It was a little [[6]], and he passed me the salt before I had said a word. We sat there for an hour. He came from Senegal, he told me at last, in [[7]] Swedish and then in English, and he had seen snow for the first time at the age of thirty. Did he miss the heat? He thought about it. There was a [[8]] of a smile on his face. \"People travel a long way,\" he said, \"to find out that they like a warm room.\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "little",
+        "B": "small",
+        "C": "few",
+        "D": "short"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'a man of few words' = málomluvný člověk."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "faded",
+        "B": "dim",
+        "C": "pale",
+        "D": "shallow"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'dim light' = tlumené světlo."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "deep",
+        "B": "broad",
+        "C": "large",
+        "D": "wide"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'wide awake' = úplně vzhůru."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "deep",
+        "B": "quick",
+        "C": "strong",
+        "D": "fast"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'fast asleep' = tvrdě spící."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "steep",
+        "B": "sharp",
+        "C": "deep",
+        "D": "high"
+      },
+      "answer": "A",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'steep' = strmý."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "blank",
+        "B": "bland",
+        "C": "plain-spoken",
+        "D": "pale"
+      },
+      "answer": "B",
+      "type": "meaning-in-context",
+      "explanation": {
+        "cs": "'bland' = bez chuti, nevýrazný."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "fluent",
+        "B": "fluid",
+        "C": "flowing",
+        "D": "flawed"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'fluent' = plynulý (o jazyce)."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "clue",
+        "B": "mark",
+        "C": "tip",
+        "D": "hint"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'a hint of' = náznak čeho."
+      }
+    }
+  ]
+}

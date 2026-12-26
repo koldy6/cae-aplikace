@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t035",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bank with one customer",
+  "topic": "money and business",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The smallest bank in Germany was, for many years, a very [[1]] business, and it had one desk. Peter Breiter did everything: he opened the door, he counted the [[2]], and he cleaned the windows. There was no computer. He wrote it all down by hand, which he found more [[3]].\n\nBig banks pay a fortune to [[4]] agencies. Mr Breiter had a bench. When the [[5]] crisis of 2008 came, and larger houses were close to [[6]], reporters drove out to the village to ask him for his secret. He did not understand the question. He lent money to people whom he knew, he said, and he knew them because they sat on the bench. [[7]] did not interest him very much. The [[8]] farmer in the district was treated exactly like the boy who came in with a jar of coins. Once a man in a good suit wanted to buy the place. Mr Breiter listened to him to the end. Then he told him that the bus went at ten past four, and that if he hurried he could still get a seat at the front, from which there was a lovely view.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "PROFIT",
+      "answers": [
+        "profitable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'profitable' = výnosný."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "PAY",
+      "answers": [
+        "payments"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'payment' = platba."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "ECONOMY",
+      "answers": [
+        "economical"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'economical' = úsporný."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ADVERTISE",
+      "answers": [
+        "advertising"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'advertising agency' = reklamní agentura."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ECONOMY",
+      "answers": [
+        "economic"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'economic' = hospodářský."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "BANKRUPT",
+      "answers": [
+        "bankruptcy"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'bankruptcy' = bankrot."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "INFLATE",
+      "answers": [
+        "Inflation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'inflation' = inflace."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "WEALTH",
+      "answers": [
+        "wealthiest"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "Superlativ: 'wealthiest' = nejbohatší."
+      }
+    }
+  ]
+}

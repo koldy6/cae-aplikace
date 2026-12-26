@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t011",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Three weeks on a ferry",
+  "topic": "a trip abroad",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "\"How long does the crossing take?\" I asked the man at the harbour. He looked at the sky. \"That depends,\" he said. We have been here [[1]] three weeks now, and I have stopped asking. The island has one road, one shop and a hotel [[2]] owner used to be a wrestler. The storm began on the evening when we came, just [[3]] time to see our ferry disappear.\n\nThere is [[4]] to do here at all, in the usual sense of the words. In the first few days we were [[5]] bored that we counted the sheep. Later we got to know them. We go everywhere [[6]] foot, since the only bus has not moved [[7]] the spring, and it took [[8]] a week to learn that people here say hello twice: once when they meet you, and once more when they have thought about it. Last night the wind dropped. This morning the wrestler knocked at our door and told us that the ferry was coming at noon. We thanked him. Then we looked at each other, went downstairs and asked whether we could keep the room until Sunday.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'for' + délka doby."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "whose"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whose' = jehož."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "in"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'in time' = včas."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "nothing",
+        "little"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'nothing to do' = nic na práci."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "so"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'so ... that' = tak, že."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'on foot' = pěšky."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "since"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'since' + počátek."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "us"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'it takes sb time' = trvat komu."
+      }
+    }
+  ]
+}

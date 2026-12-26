@@ -5,9 +5,8 @@ import { LISTENING_TAGS, RUE_TAGS } from './tags';
 const str = z.string().min(1);
 const letter4 = z.enum(['A', 'B', 'C', 'D']);
 const explanation = z.strictObject({ en: str, cs: str });
-/** Quick sets (10 separate sentences, Parts 1-4) may have a Czech explanation only. */
+/** Practice sets in Parts 1-4 may have a Czech explanation only. */
 const shortExplanation = z.strictObject({ en: str.optional(), cs: str });
-const EXAM_OR_QUICK = (exam: number) => (a: unknown[]) => a.length === exam || a.length === 10;
 
 export const gapNumbers = (text: string): number[] =>
   [...text.matchAll(/\[\[(\d+)\]\]/g)].map((m) => Number(m[1])).filter((n) => n > 0);
@@ -66,10 +65,10 @@ const p1q = z.strictObject({
   explanation: shortExplanation,
 });
 export const rue1Schema = z
-  .strictObject({ ...rueBase, part: z.literal(1), text: str, questions: z.array(p1q).refine(EXAM_OR_QUICK(8), 'needs 8 questions (or 10 in a quick set)') })
+  .strictObject({ ...rueBase, part: z.literal(1), text: str, questions: z.array(p1q).length(8) })
   .superRefine((v, ctx) => {
     checkSource(ctx, v);
-    checkGaps(ctx, v.text, v.questions.map((q) => q.n), v.questions.length);
+    checkGaps(ctx, v.text, v.questions.map((q) => q.n), 8);
     v.questions.forEach((q, i) => {
       if (new Set(Object.values(q.options).map(norm)).size !== 4)
         fail(ctx, `question ${q.n}: the 4 options must be distinct`, ['questions', i, 'options']);
@@ -84,10 +83,10 @@ const p2q = z.strictObject({
   explanation: shortExplanation,
 });
 export const rue2Schema = z
-  .strictObject({ ...rueBase, part: z.literal(2), text: str, questions: z.array(p2q).refine(EXAM_OR_QUICK(8), 'needs 8 questions (or 10 in a quick set)') })
+  .strictObject({ ...rueBase, part: z.literal(2), text: str, questions: z.array(p2q).length(8) })
   .superRefine((v, ctx) => {
     checkSource(ctx, v);
-    checkGaps(ctx, v.text, v.questions.map((q) => q.n), v.questions.length);
+    checkGaps(ctx, v.text, v.questions.map((q) => q.n), 8);
     v.questions.forEach((q, i) =>
       q.answers.forEach((a, j) => {
         if (!oneWord(a)) fail(ctx, `question ${q.n}: answer "${a}" must be exactly one word`, ['questions', i, 'answers', j]);
@@ -104,10 +103,10 @@ const p3q = z.strictObject({
   explanation: shortExplanation,
 });
 export const rue3Schema = z
-  .strictObject({ ...rueBase, part: z.literal(3), text: str, questions: z.array(p3q).refine(EXAM_OR_QUICK(8), 'needs 8 questions (or 10 in a quick set)') })
+  .strictObject({ ...rueBase, part: z.literal(3), text: str, questions: z.array(p3q).length(8) })
   .superRefine((v, ctx) => {
     checkSource(ctx, v);
-    checkGaps(ctx, v.text, v.questions.map((q) => q.n), v.questions.length);
+    checkGaps(ctx, v.text, v.questions.map((q) => q.n), 8);
     v.questions.forEach((q, i) =>
       q.answers.forEach((a, j) => {
         const path = ['questions', i, 'answers', j];
@@ -135,7 +134,7 @@ const p4item = z.strictObject({
 const hasPhrase = (full: string, phrase: string) => ` ${norm(full)} `.includes(` ${norm(phrase)} `);
 
 export const rue4Schema = z
-  .strictObject({ ...rueBase, part: z.literal(4), items: z.array(p4item).refine(EXAM_OR_QUICK(6), 'needs 6 items (or 10 in a quick set)') })
+  .strictObject({ ...rueBase, part: z.literal(4), items: z.array(p4item).refine((a) => a.length === 6 || a.length === 10, 'needs 6 items (or 10 in a quick set)') })
   .superRefine((v, ctx) => {
     checkSource(ctx, v);
     v.items.forEach((it, i) => {

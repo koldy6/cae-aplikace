@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t016",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The door with no handle",
+  "topic": "relative words 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "There is a door in our office building [[1]] purpose nobody can explain. It is on the fourth floor, it is green, and it has no handle. The people [[2]] work beside it say that they have stopped noticing it. I do not believe them. There are evenings [[3]] I am the last to leave, and I walk past it rather quickly.\n\nI asked the caretaker, a man to [[4]] everybody brings such questions. \"[[5]] you do,\" he said, \"don't paint it.\" He would not say why. He was the only one [[6]] had been there when the building was opened, in 1962. Later he told me [[7]] he knew. The architect had drawn the door by mistake. By the time that anyone noticed, it had already been ordered, [[8]] made the manager so angry that he had it put into the wall as a punishment. The architect had to walk past it every day until he retired. \"And behind it?\" I asked. \"Bricks,\" said the caretaker. Then he thought for a moment. \"Unless you listen,\" he said. I have not worked late since then.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "whose"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whose' = jehož."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "who",
+        "that"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'who' = kteří."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "when"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'days when' = dny, kdy."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "whom"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "Po předložce 'whom'."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Whatever"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whatever' = ať děláš cokoli."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "who",
+        "that"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'the only one who' = jediný, kdo."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "what",
+        "all",
+        "everything"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'what' = co."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'which' = což."
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t057",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How to say nothing in Finnish",
+  "topic": "learning a language",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My mother-in-law speaks [[1]] English nor German, and I had no Finnish. We spent our first weekend together smiling. By Sunday evening my face hurt, and I decided to do something about [[2]].\n\nI was afraid [[3]] making a fool of myself, so I learned in secret. I put labels on everything in the kitchen. I looked [[4]] thirty words [[5]] day, and I forgot twenty-nine. It is not a language that you can pick up by listening, [[6]] you have ten years to spare. \"What [[7]] 'niin' mean?\" I asked my husband, since she said it all the time. He thought about it. \"Yes,\" he said. \"Or 'I see'. Or 'I'm still here'.\" I learned to say it. At Christmas I sat beside her for a whole evening, and now and then, when there was a pause, I said \"niin\". She would look at the fire. \"Niin,\" she would answer. It was the best conversation that I have ever had [[8]] any language. The next day she told my husband that I spoke beautifully. I have left the labels where they are, all the same.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "neither"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'neither ... nor' = ani ... ani."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "it"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'it' zastupuje 'Italian'."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'afraid of + -ing' = bát se."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'look up' = vyhledat."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "each",
+        "every",
+        "a"
+      ],
+      "type": "article-determiner",
+      "explanation": {
+        "cs": "'every day' = každý den."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "unless"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'unless' = pokud ne."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "does"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Otázka s 'does'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in Finnish' = finsky."
+      }
+    }
+  ]
+}

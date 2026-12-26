@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t017",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The painter of white rooms",
+  "topic": "adverbs 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The flat had been [[1]] decorated by somebody who loved gold, and the first thing that Lea did was to paint it white. She covered the furniture [[2]] with sheets. By the evening she was [[3]] exhausted, and the walls looked worse than before.\n\n[[4]], the gold came through. She painted it again, and [[5]] over the next two weeks. Eventually she scratched a little of it off with a knife, and she saw that there was something underneath: a hand, and then a face. It was a garden full of people, dancing. Somebody had painted over it, and not [[6]] either. They had put a sheet of paper over every face first. An expert came, and he told her that it was about a hundred years old and that nobody would ever know who had done it. She was not [[7]] secure, and a museum had offered her a good price for the wall. She thought about it for a night. She lives there [[8]] with sixty dancers. The bedroom is still white, because she is a little afraid of what is under it.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "TASTE",
+      "answers": [
+        "tastefully"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'tastefully' = vkusně."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "CARE",
+      "answers": [
+        "carefully"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'carefully' = opatrně."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "COMPLETE",
+      "answers": [
+        "completely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'completely' = úplně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "SURPRISE",
+      "answers": [
+        "Surprisingly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'surprisingly' = překvapivě."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "REPEAT",
+      "answers": [
+        "repeatedly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'repeated - repeatedly' = opakovaně."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "CARE",
+      "answers": [
+        "carelessly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'carelessly' = ledabyle."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "FINANCE",
+      "answers": [
+        "financially"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'financially' = finančně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "HAPPY",
+      "answers": [
+        "happily"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'y' se mění na 'i': 'happily'."
+      }
+    }
+  ]
+}

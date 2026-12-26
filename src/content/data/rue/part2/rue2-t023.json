@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t023",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "Beans on Sunday",
+  "topic": "food and cooking",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My flatmate Oskar eats [[1]] but beans. He says that they are cheap, and that they are good for him, and that a meal without them tastes [[2]] paper. I was not keen [[3]] them at first. I am still not sure.\n\nHis sister taught [[4]] to cook when she was eleven, because their mother worked at night, and later she taught him. You cannot make a proper stew [[5]] burning at least one pot, he says, and he has burned mine. On Sundays he cooks for anyone who comes. There are usually about twelve of us in a kitchen that could do [[6]] another window. \"Would you mind [[7]] I brought my aunt?\" somebody will ask, and Oskar puts another plate on the floor. Last Sunday we had run out [[8]] chairs, plates and in the end beans, and I thought that he would send the last guests away. He looked into the cupboard. There was one egg. He made something out of it, with bread and a great deal of pepper, for five people. It was well worth waiting for. When I asked him for the recipe he told me that you needed to be eleven years old, and hungry, and alone in the house.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "nothing"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'nothing but' = nic než."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "like"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'taste like' = chutnat jako."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'keen on' = mít rád."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "herself"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'teach yourself' = naučit se sám."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "without"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "Přísloví: kde se kácí les, tam létají třísky."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "with"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'could do with' = potřeboval by."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "if"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'would you mind if' + minulý čas."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "of"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'run out of' = dojít."
+      }
+    }
+  ]
+}

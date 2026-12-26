@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t052",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The ship that turned round",
+  "topic": "inversion and emphasis 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Seldom [[1]] a captain turn his ship round for a dog. But no sooner had the ferry left Bergen [[2]] a boy ran up to the bridge, and it was clear from his face that something was wrong. Not only [[3]] he forget to say good morning, but he also forgot to breathe.\n\nThe dog had been on the quay. [[4]] was the noise of the engines that nobody had heard it barking. \"In [[5]] way can I turn a ship of nine thousand tonnes round because of a dog,\" the captain explained to him, kindly enough. The boy nodded. He did not say anything. Only [[6]] looking at the floor for a long time did he manage not to cry. At no time, the captain wrote later in his report, [[7]] the ship in danger. Had it not [[8]] for the weather, which was unusually calm, he would never have tried it. There were four hundred people on board, and most of them had somewhere to be. When they felt the ship turn, they came out on deck. They saw a small brown dog sitting on the very edge of the quay, exactly where it had been told to stay.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "does",
+        "will",
+        "would",
+        "can"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'seldom' + inverze."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "than"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'no sooner ... than' = sotva ... už."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "did"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'not only' + inverze."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "Such"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'such was ... that' = tak velký byl."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "no"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'in no way' + inverze."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "by"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'only by + -ing' + inverze."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "was"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'at no time' + inverze."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "been"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "'had it not been for' = nebýt."
+      }
+    }
+  ]
+}

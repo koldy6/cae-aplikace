@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t019",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A word with the king",
+  "topic": "fixed phrases 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Once [[1]] a time there was a king who wanted to know what his people thought of him. He put on an old coat and went out. He sat down in an inn, and little [[2]] little he began to talk to a farmer. \"I'd like to have a word [[3]] you about the king,\" he said. The farmer looked at the door.\n\n\"It goes [[4]] saying that he's a great man,\" said the farmer. \"As a [[5]] of fact, I'd like to give him a hand.\" \"Would you?\" said the king, who was pleased. \"In what way?\" \"He takes everything [[6]] granted,\" said the farmer. \"The bread, the roads, the soldiers. If he came here he'd leave without paying.\" The king laughed, and called for the bill, and put his hand into his pocket. All [[7]] a sudden he went very red. The coat was not his own, and there was nothing in it. To [[8]] matters worse, everybody had begun to watch. The farmer paid. He never found out who the stranger had been, or so he told his wife. But from that year on nobody in the village was asked for taxes, and from time to time somebody left a coin on the farmer's step.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "upon"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'once upon a time' = bylo nebylo."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "by"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'little by little' = postupně."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "with"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have a word with' = promluvit si s."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "without"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'it goes without saying' = to se rozumí."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "matter"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'as a matter of fact' = vlastně, ve skutečnosti."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'take for granted' = brát jako samozřejmost."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "of"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'all of a sudden' = najednou."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "make"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'to make matters worse' = a aby toho nebylo málo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t046",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bench by the sea",
+  "topic": "relative words 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "[[1]] my grandfather had something important to say, he took us to the bench. It was a place [[2]] nobody could overhear us, and [[3]] hard the wind blew, he would not go home until he had finished. I learned there that he was selling the boat, [[4]] had been in the family since 1920, and that my mother was getting married again.\n\nHe had four grandchildren, all of [[5]] knew what it meant when he reached for his cap. \"Sit [[6]] you like,\" he would say, but the place on the left was his. The man [[7]] had made the bench had carved a fish on it, and he used to put his thumb on its eye while he looked for the words. I never told him [[8]] I thought of these talks. I found them terrible at the time. Last autumn I had to explain something difficult to my own son. We were in the kitchen, and the telephone kept ringing, and I could not get it out. I looked for my cap. It is a long drive to the sea. He did not ask me a single question on the way.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Whenever",
+        "When"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'whenever' = kdykoli."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "where"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'where' = kde."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "however"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'however hard' = ať sebevíc."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "Vložená věta s čárkami: 'which'."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "whom"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "Po 'of' o lidech 'whom'."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "wherever",
+        "where"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'wherever' = kdekoli."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "who",
+        "that"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'who' = o kterém; předložka na konci."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "what"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'what' = co."
+      }
+    }
+  ]
+}

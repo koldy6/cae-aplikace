@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t024",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The picture that was hung upside down",
+  "topic": "arts",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1961 a museum in New York showed a small picture by Henri Matisse, \"The Boat\". The [[1]] was a great success, and more than a hundred thousand people came. Not one of them noticed that the boat was upside down.\n\nIt had been hanging like that for forty-seven days. There is something very [[2]] about this, and a little frightening. Among the visitors, it is said, there had been a famous [[3]], several people with a good deal of artistic training, and even the painter's own son. A [[4]] had taken pictures of it for the press. It was a stockbroker, Genevieve Habert, who saw that it could not be right: why would an artist put the [[5]] above its reflection? She told a guard. He was not interested. She rang a newspaper, and the [[6]] of her story caused a good many red ears. The museum admitted its [[7]] at once and turned the picture round. It is [[8]] today, and nobody would sell it at any price. When I look at it in a book, I always turn the page upside down, to be on the safe side.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "EXHIBIT",
+      "answers": [
+        "exhibition"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'exhibition' = výstava."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "AMUSE",
+      "answers": [
+        "amusing"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'amusing' = zábavný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "NOVEL",
+      "answers": [
+        "novelist"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'novelist' = romanopisec."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "PHOTO",
+      "answers": [
+        "photographer"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'photographer' = fotograf."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ORIGIN",
+      "answers": [
+        "original"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'original' = původní, originální."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "PUBLISH",
+      "answers": [
+        "publication"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'publication' = vydání."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "FAIL",
+      "answers": [
+        "failure"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'failure' = neúspěch."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "PRICE",
+      "answers": [
+        "priceless"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'priceless' = nedocenitelný."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t073",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The keeper of the old lion",
+  "topic": "a day at the zoo",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The old lion at Bristol did very little. He lay [[1]] near the entrance for most of the day, so that he was the first animal that people saw, and he was regarded as a disappointment. \"Is he dead?\" the children used to ask, in spite of all the [[2]] not to knock on the glass.\n\nHis [[3]], a quiet woman named Joyce, had known him since he was a cub. He had been [[4]] then. The feeding took place at four, and she used to go [[5]] afterwards, when the gates were shut and he had had his dinner, and sit with her back against the wall. It was strictly against the rules. Her talks were short and not very [[6]]. Visitors wanted to know what he weighed and whether his kind was [[7]]. \"He's thinking,\" she would say. When he died there was a queue at the gate. [[8]] was free on that day. People had brought flowers, and they did not know where to put them, so they laid them down in the place where he had slept. Joyce read the cards. One of them was from a man of forty. \"He looked at me once,\" it said. \"In 1985.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "SLEEP",
+      "answers": [
+        "asleep"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'asleep' = spící."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "WARN",
+      "answers": [
+        "warnings"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'warning' = varování."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "KEEP",
+      "answers": [
+        "keeper"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'(zoo) keeper' = ošetřovatel."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "PLAY",
+      "answers": [
+        "playful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'playful' = hravý."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SIDE",
+      "answers": [
+        "inside"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'inside' = dovnitř."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "INFORM",
+      "answers": [
+        "informative"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'informative' = poučný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "DANGER",
+      "answers": [
+        "endangered"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'endangered' = ohrožený."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "ADMIT",
+      "answers": [
+        "Admission"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'admission' = vstup."
+      }
+    }
+  ]
+}

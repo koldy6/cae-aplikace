@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t027",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "What my aunt remembered",
+  "topic": "family stories",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "My parents have been married [[1]] forty years, and they have never agreed about how they met. My mother says that it was at a dance. My father says that there was [[2]] dance; it was a bus stop. They named me [[3]] the saint of the day, because they could not agree about that either.\n\nIt was my aunt who told me the truth. She was the [[4]] who had introduced them. In those days she [[5]] spend every Saturday at the dance hall, and she used to take her little sister along. My father played the drums there. He was so bad that he was asked to leave, and my mother, who had very little [[6]] common with him but who hated injustice, walked out as well. They stood in the rain. They waited for a bus that did not come, and so he drummed something for her on the roof of a parked car. \"So they are both right,\" I said. \"Of course,\" said my aunt. \"Don't tell them. They've been so happy with it.\" She was silent for a while. Every now and [[7]] she looked at the photograph on the wall. \"He's [[8]] a dreadful drummer,\" she said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'for' + délka doby."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "no"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have no idea' = nemít ponětí."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "after"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'name after' = pojmenovat po."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "one",
+        "person",
+        "woman"
+      ],
+      "type": "pronoun",
+      "explanation": {
+        "cs": "'the one who' = ta, která."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "would"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "'would' = opakovaný děj v minulosti."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "in"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'have in common' = mít společného."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "then",
+        "again"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'every now and then' = tu a tam."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "still"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'still' = stále."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t059",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bus driver's opera",
+  "topic": "mixed forms 13",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The number 9 to Kladno has a reputation, and it is [[1]] deserved. The [[2]] is always late. The driver, whose name is Pavel, gives no [[3]], because he is waiting for the end of the second act.\n\nHe sings. It began on a foggy morning when the radio was broken and there was no [[4]]. He was not hopeful that anybody would like it; he simply could not drive in silence. His [[5]] is very quiet, and it is only when he sings that you notice how large he is. An inspector came to put a stop to it. Pavel offered him an [[6]] excuse about safety. The inspector got on, and he got off again at the last stop, eleven kilometres after his own, with a red nose. The rules, he wrote, were [[7]] in this case. He called it an [[8]] approach to customer service. There is one passenger, a small woman with a shopping bag, who has never said a word about it. She was a singer in the theatre in Prague until 1970. She always gets on at the same place. When he goes wrong she coughs, just once, and he goes back to the beginning of the line.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "BARE",
+      "answers": [
+        "barely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'bare - barely' = sotva."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "DEPART",
+      "answers": [
+        "departure"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'departure' = odjezd."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EXPLAIN",
+      "answers": [
+        "explanation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'explanation' = vysvětlení."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "ALTERNATE",
+      "answers": [
+        "alternative"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'alternative' = alternativa."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "SPEAK",
+      "answers": [
+        "speech"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'speak - speech' = projev."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "CONVINCE",
+      "answers": [
+        "unconvincing"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unconvincing' = nepřesvědčivý."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "NEGOTIATE",
+      "answers": [
+        "negotiable"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'negotiable' = k jednání."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "INNOVATE",
+      "answers": [
+        "innovative"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'innovative' = novátorský."
+      }
+    }
+  ]
+}

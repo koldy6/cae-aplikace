@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t033",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The two sisters who climbed",
+  "topic": "personality",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Everything that has been written about the Voss sisters mentions their [[1]]. They climbed eleven mountains together between 1921 and 1936, and they did not agree about one of them. Clara was [[2]], talkative and always in front. Emma was [[3]] shy, and she carried the food.\n\nThe newspapers wrote about Clara. She was called a woman of high [[4]] and great determination, and when she was [[5]] nobody mentioned it, except Emma. Out of [[6]], or so everybody thought, Emma never corrected a word. She was only a little [[7]], she used to say, if somebody asked her about a certain night on the Eiger. She could not remember who had held the rope. It was after both of them had died that their niece opened Clara's diary. \"It was my own [[8]] that brought us there,\" she read. \"I went on when E. told me to turn back. I fell at four. She held me until it was light, and she sang, because I had asked her not to be cross.\" Under it, in another hand, somebody had added in pencil: \"I was cross. That is why I sang.\"",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "STUBBORN",
+      "answers": [
+        "stubbornness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'stubbornness' = tvrdohlavost."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "ADVENTURE",
+      "answers": [
+        "adventurous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'adventurous' = dobrodružný."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EXTREME",
+      "answers": [
+        "extremely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'extremely' = nesmírně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "INTELLIGENT",
+      "answers": [
+        "intelligence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'intelligence' = inteligence."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "MOOD",
+      "answers": [
+        "moody"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'moody' = náladový."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "MODEST",
+      "answers": [
+        "modesty"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'modesty' = skromnost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "FORGET",
+      "answers": [
+        "forgetful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'forgetful' = zapomnětlivý."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "SELF",
+      "answers": [
+        "selfishness"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'selfish - selfishness' = sobectví."
+      }
+    }
+  ]
+}

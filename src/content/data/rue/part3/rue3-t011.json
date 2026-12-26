@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t011",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The factory that shut at noon",
+  "topic": "work",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Everybody warned Helga Stein. [[1]] was high in the region, orders were falling, and here was the new head of a shoe factory telling her staff to go home at lunchtime. The [[2]] of other firms came to see it for themselves.\n\nShe had the idea from her father, who used to say that [[3]] was a matter of wanting to be somewhere else. People were given the same money for five hours as for eight. In return each of them took [[4]] for one whole shoe instead of a single piece of it. There was no less work; there was simply no [[5]], since she had thrown the forms away. The [[6]] of finishing by twelve, she says, taught them things which no expert could have. Wages are paid [[7]], and every few months somebody who is highly [[8]] applies for a job there. Promotion is rare, because hardly anyone wants to be a boss. In the afternoon the building is silent. Helga is usually the last to leave. She has taken up the trumpet, and there is a good echo.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "EMPLOY",
+      "answers": [
+        "Unemployment"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unemployment' = nezaměstnanost."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "MANAGE",
+      "answers": [
+        "management"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'management' = vedení."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "EFFICIENT",
+      "answers": [
+        "efficiency"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'efficient - efficiency' = efektivita."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "RESPONSIBLE",
+      "answers": [
+        "responsibility"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'responsibility' = zodpovědnost."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "PAPER",
+      "answers": [
+        "paperwork"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'paperwork' = papírování."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "NECESSARY",
+      "answers": [
+        "necessity"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'necessary - necessity' = nutnost."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "MONTH",
+      "answers": [
+        "monthly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'monthly' = měsíčně."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "QUALIFY",
+      "answers": [
+        "qualified"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'qualified' = kvalifikovaný."
+      }
+    }
+  ]
+}

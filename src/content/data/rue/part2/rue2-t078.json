@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t078",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The wallet on the wall",
+  "topic": "the lost wallet",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "I had left my wallet on a wall while I tied my shoe, [[1]] was careless of me, and I did not miss it [[2]] I was sitting in the train. There was [[3]] any money in it, no more than a few coins. But there was a photograph.\n\nIt was the only one that I had of my mother as a girl. I rang the police, [[4]] were very kind and not at all hopeful. After three weeks I had given [[5]] looking at the letter box every morning. Then a small parcel came from Poland. The wallet was in it, and the coins, and the photograph, and there was a letter as well. A lorry driver [[6]] seen it on the wall. He had meant to hand it in, he wrote, but he had looked at the picture, and he had shown it to his mother. [[7]] he not done so, I would never have learned that the two girls had been at school together. She was the one on the left, half out of the picture, with the plaits. I wrote to thank him [[8]] everything. My mother has been dead for ten years. Hers is ninety, and I am going there in May.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "which"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "'which' = což."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "until",
+        "till"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'not until' = až když."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "hardly",
+        "scarcely",
+        "barely"
+      ],
+      "type": "quantifier",
+      "explanation": {
+        "cs": "'hardly any' = skoro žádné."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "who"
+      ],
+      "type": "relative-pronoun",
+      "explanation": {
+        "cs": "Vložená vztažná věta o lidech."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'give up hope' = ztratit naději."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "had"
+      ],
+      "type": "auxiliary-verb",
+      "explanation": {
+        "cs": "Předminulý čas: děj před jiným minulým dějem."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "Had"
+      ],
+      "type": "inversion",
+      "explanation": {
+        "cs": "Inverze místo 'if she had not found'."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "for"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'thank for' = poděkovat za."
+      }
+    }
+  ]
+}

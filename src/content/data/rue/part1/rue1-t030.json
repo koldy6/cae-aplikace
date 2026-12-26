@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t030",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bridge that nobody trusted",
+  "topic": "strong adverb collocations",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When the new footbridge over the Tarn was opened, it began to sway. It was not dangerous, the engineers said, and they were [[1]] aware of what had caused it: people who walk on a moving surface start to walk in step, and the two things are [[2]] linked. The more it moved, the more they marched. Nobody was [[3]] injured, but one lady lost a shoe, and the mayor, who had cut the ribbon that morning, was [[4]] disappointed.\n\nThe bridge was closed the same evening. \"We [[5]] regret any inconvenience,\" said a notice, under which somebody had written, \"I regret my shoe.\" The town had been bombed [[6]] during the war and had lost all three of its old bridges, so people cared about this one. It took two years to put things right. A young woman from the local college, who was not even [[7]] qualified at the time, suggested hanging weights under the floor, like the ones that are used in tall towers. It is [[8]] unlikely that you will feel anything today, unless you stand in the middle and close your eyes. Many visitors do exactly that. Some of them, I was told, are rather sorry that it was mended.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "fully",
+        "B": "highly",
+        "C": "strongly",
+        "D": "heavily"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'fully aware' = plně si vědom."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "tightly",
+        "B": "nearly",
+        "C": "shortly",
+        "D": "closely"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'closely linked' = úzce propojené."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "hardly",
+        "B": "highly",
+        "C": "seriously",
+        "D": "strictly"
+      },
+      "answer": "C",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'seriously injured' = těžce zraněný."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "bitterly",
+        "B": "sharply",
+        "C": "heavily",
+        "D": "sourly"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'bitterly disappointed' = trpce zklamaný."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "highly",
+        "B": "strongly",
+        "C": "heavily",
+        "D": "deeply"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'deeply regret' = hluboce litovat."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "strongly",
+        "B": "heavily",
+        "C": "highly",
+        "D": "hugely"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'heavily bombed' = těžce bombardovaný."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "strongly",
+        "B": "highly",
+        "C": "deeply",
+        "D": "fully"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'highly qualified' = vysoce kvalifikovaný."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "deeply",
+        "B": "highly",
+        "C": "heavily",
+        "D": "strongly"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'highly unlikely' = vysoce nepravděpodobné."
+      }
+    }
+  ]
+}

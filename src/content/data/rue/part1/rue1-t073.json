@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t073",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The bus that became a theatre",
+  "topic": "mixed challenge 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "The number 14 is a slow bus. It is generally so full that there is no room to lift your elbow, and in the rush hour the journey [[1]] on for an hour and a quarter. For the passengers it was simply a part of the day to be got through, until a driver called Winston Clarke bought a microphone.\n\nHe began by describing the weather. Then he started to make up stories about the people whom he saw at the bus stops. They were [[2]] imaginary, he always pointed out, and he [[3]] over backwards to be kind. Some passengers were [[4]] aback. \"The noise [[5]] me mad,\" one gentleman wrote to the company. But others began to miss their own stops because they wanted to hear the end. Before long somebody had brought a guitar, and one Friday Winston asked whether anyone would like to say a poem. Eleven people [[6]]. He has [[7]] up a loyal audience since then, and there are those who take the number 14 although they have nowhere to go. The company was in no [[8]] to complain: ticket sales had doubled. The gentleman who had written the letter still travels every morning. He sits at the front. Last week he corrected a rhyme.",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "pulled",
+        "B": "drew",
+        "C": "dragged",
+        "D": "towed"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'drag on' = vléct se."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "cleanly",
+        "B": "thinly",
+        "C": "deeply",
+        "D": "purely"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'purely fictional' = čistě vymyšlený."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "broke",
+        "B": "turned",
+        "C": "bent",
+        "D": "pulled"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'bend over backwards' = přetrhnout se (snahou)."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "caught",
+        "B": "held",
+        "C": "got",
+        "D": "taken"
+      },
+      "answer": "D",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'be taken aback' = být zaskočen."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "drives",
+        "B": "makes",
+        "C": "brings",
+        "D": "puts"
+      },
+      "answer": "A",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'drive sb mad' = přivádět k šílenství."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "volunteered",
+        "B": "suggested",
+        "C": "participated",
+        "D": "insisted"
+      },
+      "answer": "A",
+      "type": "verb-pattern",
+      "explanation": {
+        "cs": "'volunteer to do' = dobrovolně se přihlásit."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "made",
+        "B": "done",
+        "C": "built",
+        "D": "raised"
+      },
+      "answer": "C",
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'build up' = vybudovat."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "place",
+        "B": "position",
+        "C": "point",
+        "D": "post"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'be in no position to' = nemít právo."
+      }
+    }
+  ]
+}

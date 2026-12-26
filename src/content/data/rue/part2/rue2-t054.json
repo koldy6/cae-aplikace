@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t054",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "A loan of ten euros",
+  "topic": "money",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "When I was [[1]] debt, and had been for two years, I borrowed ten euros [[2]] a man on a train. I had lost my ticket. He wrote his address on a newspaper, and he said that there was no hurry.\n\nI could not live [[3]] my salary at the time. Prices had gone [[4]] and my rent had risen [[5]] a third. I meant to send him the money every month, and every month something else was more important. When things got better I was ashamed, for by then I owed him an apology as well, which is harder to save [[6]] for. After four years I went to the address. He lived in a tiny house, though I had imagined something larger. I gave him twenty euros, [[7]] as much as he had lent me. He gave me ten of them back. \"You get what you pay [[8]],\" he said. \"And you paid for a ticket.\" He made some coffee. He had lent money to eleven people on trains, he told me, and I was the ninth to come. I asked about the other two. \"They've still got the address,\" he said.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "in"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'in debt' = zadlužený."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "from"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'borrow from' = půjčit si od."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "on"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'live on' = žít z."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'go up' = vzrůst."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "by"
+      ],
+      "type": "preposition",
+      "explanation": {
+        "cs": "'rise by' = stoupnout o."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "up"
+      ],
+      "type": "phrasal-verb",
+      "explanation": {
+        "cs": "'save up for' = šetřit na."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "twice"
+      ],
+      "type": "comparison",
+      "explanation": {
+        "cs": "'twice as much as' = dvakrát tolik."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "for"
+      ],
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'you get what you pay for' = za málo peněz málo muziky."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t036",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The trial of the caterpillars",
+  "topic": "law and order",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "In 1587, in a village in France, a number of insects were accused of [[1]]. They had eaten the vines. It was a serious matter, and it was treated with complete seriousness. The [[2]] took weeks, and the insects were given a lawyer.\n\nHe was a good one. He fought for [[3]] as if they had been dukes. There was no real evidence against his clients, he argued; there was not a single [[4]]; and in any case they had been told in the Bible to be fruitful. How could it be [[5]], he asked, for a caterpillar to eat a leaf? He did not claim that they were blameless, but he did speak of their [[6]]. The villagers grew nervous. They did not want the [[7]] to be too hard, they said, only that the criminals should go somewhere else. In the end they offered them a field of their own. The lawyer asked for time, for he had to go and look at it with his clients. We do not know whether they were found [[8]]. The last page of the record is missing. It has been eaten.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "THIEF",
+      "answers": [
+        "theft"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'thief' = zloděj, 'theft' = krádež."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "INVESTIGATE",
+      "answers": [
+        "investigation"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'investigation' = vyšetřování."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "JUST",
+      "answers": [
+        "justice"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'justice' = spravedlnost."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "WITNESS",
+      "answers": [
+        "eyewitness"
+      ],
+      "type": "compound-word",
+      "explanation": {
+        "cs": "'eyewitness' = očitý svědek."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "LAW",
+      "answers": [
+        "unlawful"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'unlawful' = nezákonný."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "INNOCENT",
+      "answers": [
+        "innocence"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'innocent - innocence' = nevina."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "PUNISH",
+      "answers": [
+        "punishment"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'punishment' = trest."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "GUILT",
+      "answers": [
+        "guilty"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'guilt - guilty' = vinný."
+      }
+    }
+  ]
+}

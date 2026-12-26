@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue2-t017",
+  "paper": "rue",
+  "part": 2,
+  "label": "ai-generated",
+  "source": null,
+  "title": "How to eat alone",
+  "topic": "linking words 2",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Most people would rather go hungry than sit down in a restaurant by themselves. [[1]] I understand them, I think that they are missing something. I began by accident. A friend rang to say that she could not come because [[2]] the snow, and I had already eaten all the bread.\n\n[[3]] of leaving, I ordered. At first I felt that everybody was looking at me, [[4]] though the room was nearly empty. [[5]] you have got over that, it becomes interesting. You notice what you are eating. You hear things. Everyone in a restaurant is talking, [[6]] you, and nobody lowers their voice for a woman with a book. That is the first rule, in fact: take a book, or people will feel sorry for you. As [[7]] as you turn a page from time to time, you will be left in peace. That night the couple beside me were deciding whether to get married. I must admit that I had pudding, and then coffee, only to hear the end. [[8]] it was snowing, they were in no hurry. In the end she said yes, or else she was asking for the salt; there was some noise from the kitchen at that moment, and I shall never know.",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "Whereas",
+        "While",
+        "Although",
+        "Though"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'whereas' = kdežto."
+      }
+    },
+    {
+      "n": 2,
+      "answers": [
+        "of"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'because of' + podstatné jméno."
+      }
+    },
+    {
+      "n": 3,
+      "answers": [
+        "Instead"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'instead of + -ing' = místo aby."
+      }
+    },
+    {
+      "n": 4,
+      "answers": [
+        "even"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'even though' = i když."
+      }
+    },
+    {
+      "n": 5,
+      "answers": [
+        "Once",
+        "When",
+        "After"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'once' = jakmile."
+      }
+    },
+    {
+      "n": 6,
+      "answers": [
+        "except",
+        "but"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'except' = kromě."
+      }
+    },
+    {
+      "n": 7,
+      "answers": [
+        "long"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'as long as' = pokud."
+      }
+    },
+    {
+      "n": 8,
+      "answers": [
+        "Since",
+        "As",
+        "Because"
+      ],
+      "type": "linking",
+      "explanation": {
+        "cs": "'since' = protože, když už."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t027",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The restaurant critic's mistake",
+  "topic": "mixed forms 3",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Nothing could [[1]] what I wrote about the Blue Door, and I would like to put it right. I had received a good deal of [[2]] for being too gentle. So when the waiter brought me cold soup, I was almost [[3]] surprised.\n\nI called the place haunted, by which I meant that it was empty. I compared the fish to a shoe, and then said that there was no [[4]], since a shoe has some taste. I was proud of that. I remember the [[5]] with which I read it aloud to my wife. A week later I had a letter from the cook. It was short, and a very [[6]] person had written it. Her father had died that afternoon. She had thought that he would want her to open, and she had been given [[7]] advice about it by her whole family. I went back. I did not say who I was, but she came out and sat down at my table. \"You were quite right about the fish,\" she said. I have an [[8]] habit of being clever, and I have tried to keep it for people who can defend themselves.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "JUST",
+      "answers": [
+        "justify"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'just - justify' = ospravedlnit."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "CRITIC",
+      "answers": [
+        "criticism"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'criticism' = kritika."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "PLEASE",
+      "answers": [
+        "pleasantly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'pleasant - pleasantly' = příjemně."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "COMPARE",
+      "answers": [
+        "comparison"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'comparison' = srovnání."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "ARROGANT",
+      "answers": [
+        "arrogance"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'arrogant - arrogance' = arogance."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "COURAGE",
+      "answers": [
+        "courageous"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'courageous' = odvážný."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "CONTRADICT",
+      "answers": [
+        "contradictory"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'contradictory' = protichůdný."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "IRRITATE",
+      "answers": [
+        "irritating"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'irritating' = otravný."
+      }
+    }
+  ]
+}

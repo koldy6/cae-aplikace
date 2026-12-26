@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "rue1-t049",
+  "paper": "rue",
+  "part": 1,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The mountain can wait",
+  "topic": "risk and danger",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "Every winter the volunteers of the rescue team at Glen Marr go out about sixty times. Most of the people whom they bring down are not hurt; they are cold, embarrassed and very grateful to be [[1]] and sound. \"Nobody sets out to [[2]] his life at risk,\" says Isla Munro, who leads the team. \"They just [[3]] their luck. They think, we've come this far.\"\n\nIt is the last hundred metres that kill, in her experience. Four years ago two students ignored a warning about the snow and [[4]] escaped being buried by it. They had been told that they were climbing at their own [[5]]. What they had not understood was that six other people would then have to climb at theirs. One of the two is now a member of the team. When there are lives [[6]] stake, he goes first, and he is the one who turns back soonest. Isla approves. She prefers to [[7]] on the side of caution, and she has no patience with heroes. Over the door of the hut there is an old wooden sign. It does not say \"Better [[8]] than sorry\", as visitors expect. It says, \"The mountain will be here tomorrow. Will you?\"",
+  "questions": [
+    {
+      "n": 1,
+      "options": {
+        "A": "safe",
+        "B": "sure",
+        "C": "secure",
+        "D": "whole"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'safe and sound' = živý a zdravý."
+      }
+    },
+    {
+      "n": 2,
+      "options": {
+        "A": "gave",
+        "B": "made",
+        "C": "took",
+        "D": "put"
+      },
+      "answer": "D",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'put at risk' = vystavit riziku."
+      }
+    },
+    {
+      "n": 3,
+      "options": {
+        "A": "pull",
+        "B": "press",
+        "C": "push",
+        "D": "knock"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'push your luck' = pokoušet štěstí."
+      }
+    },
+    {
+      "n": 4,
+      "options": {
+        "A": "closely",
+        "B": "narrowly",
+        "C": "thinly",
+        "D": "slightly"
+      },
+      "answer": "B",
+      "type": "collocation",
+      "explanation": {
+        "cs": "'narrowly escape' = o vlásek uniknout."
+      }
+    },
+    {
+      "n": 5,
+      "options": {
+        "A": "danger",
+        "B": "fault",
+        "C": "risk",
+        "D": "hand"
+      },
+      "answer": "C",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'at your own risk' = na vlastní nebezpečí."
+      }
+    },
+    {
+      "n": 6,
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "under",
+        "D": "at"
+      },
+      "answer": "D",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'at stake' = v sázce."
+      }
+    },
+    {
+      "n": 7,
+      "options": {
+        "A": "fail",
+        "B": "err",
+        "C": "stand",
+        "D": "fall"
+      },
+      "answer": "B",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'err on the side of caution' = raději být opatrný."
+      }
+    },
+    {
+      "n": 8,
+      "options": {
+        "A": "safe",
+        "B": "sure",
+        "C": "secure",
+        "D": "careful"
+      },
+      "answer": "A",
+      "type": "fixed-phrase",
+      "explanation": {
+        "cs": "'better safe than sorry' = jistota je jistota."
+      }
+    }
+  ]
+}

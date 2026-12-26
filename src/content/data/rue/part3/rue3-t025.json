@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rue3-t025",
+  "paper": "rue",
+  "part": 3,
+  "label": "ai-generated",
+  "source": null,
+  "title": "The house with one light",
+  "topic": "mixed forms 1",
+  "difficulty": 2,
+  "reviewed": true,
+  "text": "On the hill above Loch Arn there is a [[1]] situated farmhouse in which one lamp burns all night. When I was a child we used to drive past it, and my father always said [[2]], \"She's still up.\" I was [[3]] who \"she\" was, and I never asked.\n\nMany years later my car broke down there, not very [[4]], at two in the morning. The door opened before I had knocked. Mrs Baird was eighty-eight. She had put the lamp in the window in 1944, for her brother, whose ship was late. There had been a sharp [[5]] in the number of ships by then. She did not say whether he had come back; she [[6]] only that it was no trouble, and that a lamp uses very little. It was not about [[7]], she told me. It was so that people should know. She made some [[8]] pancakes. \"You'd need professional help with that car,\" she said, \"but you can have the sofa.\" I slept there until eight. The last time I drove past I had my own daughter with me. \"She's still up,\" I heard myself say.",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "REMOTE",
+      "answers": [
+        "remotely"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "Příslovce před příčestím."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "QUIET",
+      "answers": [
+        "quietly"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'quietly' = tiše."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "CERTAIN",
+      "answers": [
+        "uncertain"
+      ],
+      "type": "negative-prefix",
+      "explanation": {
+        "cs": "'uncertain' = nejistý."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "CONVENIENT",
+      "answers": [
+        "conveniently"
+      ],
+      "type": "adverb-formation",
+      "explanation": {
+        "cs": "'conveniently' = výhodně."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "REDUCE",
+      "answers": [
+        "reduction"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'reduce - reduction' = snížení."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "EMPHASIS",
+      "answers": [
+        "emphasised",
+        "emphasized"
+      ],
+      "type": "verb-formation",
+      "explanation": {
+        "cs": "'emphasis - emphasise' = zdůraznit."
+      }
+    },
+    {
+      "n": 7,
+      "stem": "SECURE",
+      "answers": [
+        "security"
+      ],
+      "type": "noun-formation",
+      "explanation": {
+        "cs": "'secure - security' = bezpečnost."
+      }
+    },
+    {
+      "n": 8,
+      "stem": "WONDER",
+      "answers": [
+        "wonderful"
+      ],
+      "type": "adjective-formation",
+      "explanation": {
+        "cs": "'wonderful' = nádherný."
+      }
+    }
+  ]
+}
